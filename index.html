@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool predicted line-ups</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-g4WqrXFj6OcF/CHOa7yc+zP0ptJ7a/Dk5yySxsTmjyc='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool predicted line-ups</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ORvxSB4i+My0D5HEZfI5alHGdVgB81NHxYQMf3j+NQY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -184,6 +184,17 @@ th button[data-s]::after{content:" ↓";color:var(--red)}
 .banner p{margin:4px 0 0}
 .chip .ok{position:absolute;left:-8px;top:-6px;border-radius:999px;font:700 11px/17px Barlow,sans-serif;padding:0 5px;background:var(--teal);color:#fff}
 .chip .ok.x{background:#1b1214}
+.chip .rt{font:700 12px/17px Barlow,sans-serif;border-radius:5px;padding:0 6px;color:#fff;background:#5c5853;box-shadow:0 0 0 1.5px #fff}
+.chip .rt.g{background:#1f8a4c}.chip .rt.a{background:#c98a00}.chip .rt.r{background:#b3261e}.chip .rt.t{background:#2f6fd1}
+.chip .cd{position:absolute;left:-5px;top:-4px;width:10px;height:14px;border-radius:2px;background:#ffd400;box-shadow:0 1px 2px rgb(0 0 0/.4)}
+.chip .cd.r{background:#d7191c}.chip .cd.yr{background:linear-gradient(135deg,#ffd400 50%,#d7191c 50%)}
+.chip .so{position:absolute;right:-12px;top:-6px;background:#fff;color:#b3261e;font:700 11px/17px Barlow,sans-serif;border-radius:999px;padding:0 5px;white-space:nowrap}
+.chip .so.inj{color:#fff;background:#b3261e}
+.chip .on{font:600 11px/1.2 Barlow,sans-serif;color:#b9f0c9;background:rgb(0 0 0/.55);border-radius:5px;padding:0 5px;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.subs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.subs button{display:flex;gap:6px;align-items:center;font:500 14px Barlow,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:44px;cursor:pointer}
+.subs .up{color:#1f8a4c;font-weight:700}.subs .rt{font:700 12px/17px Barlow,sans-serif;border-radius:5px;padding:0 6px;color:#fff;background:#5c5853}
+.subs .rt.g{background:#1f8a4c}.subs .rt.a{background:#c98a00}.subs .rt.r{background:#b3261e}.subs .rt.t{background:#2f6fd1}
 .live{border:2px solid var(--red);border-radius:14px;padding:14px 16px;margin-bottom:16px;background:var(--card)}
 .lhead{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .lbadge{background:var(--red);color:#fff;font-weight:700;font-size:14px;border-radius:999px;padding:2px 10px}
@@ -285,8 +296,9 @@ footer li{margin:4px 0;font-size:15px}
   </div>
   <div class="main">
    <div>
+    <div class="seg" id="xit" role="group" aria-label="Which line-up" hidden><button type="button" data-v="pred" aria-pressed="true">Predicted</button><button type="button" data-v="conf" aria-pressed="false">Confirmed</button></div>
     <p class="note" id="xvdiff" hidden></p>
-    <div class="pitch" id="pitch">
+    <div class="pitch" id="pitch" aria-live="polite">
      <svg viewBox="0 0 68 88" preserveAspectRatio="none" aria-hidden="true">
       <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width=".35">
        <rect x="2" y="2" width="64" height="84"/><line x1="2" y1="44" x2="66" y2="44"/><circle cx="34" cy="44" r="7"/>
@@ -298,6 +310,7 @@ footer li{margin:4px 0;font-size:15px}
     <div class="meta" id="meta"></div>
     <div class="mp" id="mpred" hidden></div>
     <div class="w2w" id="w2w"></div>
+    <div class="subs" id="subsbar" hidden></div>
     <p class="note" id="pnote">Percentages are my own estimate of each player starting, not official. Tap a shirt for stats.</p>
    </div>
    <div class="side">
@@ -544,6 +557,66 @@ function mpred(f){
  const seg=(c,v,t)=>v>0?`<span class="${c}" style="width:${+v}%" title="${t}">${v>=9?`${t} ${+v}%`:""}</span>`:"";
  el.innerHTML=`<h4>Stats prediction</h4><div class="sc">${esc(a)} ${esc(x)}–${esc(y)} ${esc(b)}</div><div class="wdl" role="img" aria-label="Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%">${seg("w",P.win,"Win")}${seg("d",P.draw,"Draw")}${seg("l",P.loss,"Loss")}</div><p class="note">Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%. Expected goals ${(+P.xgFor).toFixed(1)} v ${(+P.xgAgainst).toFixed(1)}, from both teams' scoring and conceding this season${f.home===false?"":" and home advantage"}. ${esc(P.note||"")}</p>`;
 }
+// ---- Confirmed line-up, live ratings and match events (from ESPN on the site; from the saved team sheet otherwise)
+let pview=null,pviewFx=null;
+function slotOf(ab){ab=String(ab||"").toUpperCase();
+ const row=ab==="G"||ab==="GK"?"GK":/^(LB|RB|LWB|RWB|CB|CD|SW)/.test(ab)?"DEF":/^(DM|CDM)/.test(ab)?"DM":/^(AM|CAM)/.test(ab)?"AM":/^(F|CF|LF|RF|ST|SS|LW|RW)/.test(ab)?"FWD":"MID";
+ const side=/^L|-L$/.test(ab)?0:/^R|-R$/.test(ab)?2:1;return{row,side}}
+function placeXI(list){const Y={GK:91,DEF:74,DM:62,MID:51,AM:38,FWD:22},g={};
+ list.forEach(p=>{const s=slotOf(p.pos);(g[s.row]=g[s.row]||[]).push(Object.assign(p,{_s:s.side}))});
+ for(const r in g){const a=g[r].sort((x,y)=>x._s-y._s||(x.fp||0)-(y.fp||0)),n=a.length;a.forEach((p,i)=>{p.x=n===1?50:10+80*(i+.5)/n;p.y=Y[r]})}
+ return list}
+function shortName(full){const nf=norm(full);return Object.keys(D.players).find(n=>nf.includes(norm(n)))||String(full).split(" ").slice(-1)[0]}
+function rating(st,row,lead){const v=k=>Number.isFinite(+st[k])?+st[k]:0;
+ let r=6+v("totalGoals")+.7*v("goalAssists")+.15*v("shotsOnTarget")+.05*(v("totalShots")-v("shotsOnTarget"))+.1*v("foulsSuffered")-.1*v("foulsCommitted")-.05*v("offsides")-.3*v("yellowCards")-1.5*v("redCards")-v("ownGoals");
+ if(row==="GK")r+=.25*v("saves")-.3*v("goalsConceded");else if(row==="DEF")r-=.15*v("goalsConceded");
+ r+=lead>0?.3:lead<0?-.3:0;return Math.max(3,Math.min(10,Math.round(r*10)/10))}
+function rcls(r){return r>=8.5?"t":r>=7?"g":r>=6?"a":"r"}
+function liveLineup(f){
+ const d=SITE?eData[f.id]:null;
+ if(d){const c=d.header?.competitions?.[0]||{},state=c.status?.type?.state||"pre";
+  const T=(d.rosters||[]).find(t=>/Liverpool/.test(t.team?.displayName||""));const R=Array.isArray(T?.roster)?T.roster:[];
+  if(R.filter(p=>p&&p.starter).length<11)return null;
+  const me=(c.competitors||[]).find(x=>/Liverpool/.test(x.team?.displayName||"")),them=(c.competitors||[]).find(x=>x!==me);
+  const lead=me&&them?(+me.score||0)-(+them.score||0):0;
+  const KE=Array.isArray(d.keyEvents)?d.keyEvents:[],minOf=k=>String(k?.clock?.displayValue||"").replace(/[^0-9+']/g,"");
+  const injAt={};KE.forEach(k=>{const t=String(k?.text||"");const m=t.match(/because of an injury (.+?) \(Liverpool\)/);if(m)injAt[norm(m[1])]=parseInt(minOf(k))||0});
+  const subs=KE.filter(k=>k?.type?.type==="substitution"&&/Liverpool/.test(String(k?.text||k?.team?.displayName||""))).map(k=>{const t=String(k.text||""),m=t.match(/\. (.+?) replaces (.+?)(?: because of an injury)?\.?$/),pa=Array.isArray(k.participants)?k.participants.map(x=>x?.athlete?.displayName||""):[];
+   const on=pa[0]||(m&&m[1])||"",off=pa[1]||(m&&m[2])||"",mi=minOf(k),im=parseInt(mi)||0,inj=/injur/i.test(t)||(injAt[norm(off)]!=null&&im-injAt[norm(off)]<=8);return{on,off,min:mi,inj}});
+  const cards=KE.filter(k=>/card/.test(k?.type?.type||"")).map(k=>({t:k.type.type,min:minOf(k),who:norm((Array.isArray(k.participants)&&k.participants[0]?.athlete?.displayName)||String(k.text||"").split(" (")[0])}));
+  const mk=p=>{const full=p.athlete?.displayName||"",st={};(p.stats||[]).forEach(x=>{if(x&&x.name)st[x.name]=x.value});const s=slotOf(p.position?.abbreviation);
+   const played=p.starter||p.subbedIn===true||(+st.subIns>0);const ycs=+st.yellowCards||0,rcs=+st.redCards||0;
+   return{full,n:shortName(full),no:p.jersey||"",pos:p.position?.abbreviation||"",fp:+p.formationPlace||0,gk:s.row==="GK",
+    rating:played&&state!=="pre"?rating(st,s.row,lead):null,card:rcs&&ycs?"yr":rcs?"r":ycs?"y":"",
+    off:subs.find(x=>norm(x.off)===norm(full)),on:subs.find(x=>norm(x.on)===norm(full))}};
+  const xi=placeXI(R.filter(p=>p&&p.starter).slice(0,11).map(mk));
+  const bench=R.filter(p=>p&&!p.starter).map(mk).filter(p=>p.on);
+  return{xi,bench,state,src:"ESPN",formation:T.formation||""}}
+ const C=Array.isArray(f.confirmed)&&f.confirmed.length===11?f.confirmed:null;if(!C)return null;
+ const pr=Object.fromEntries((modelXI(f)||f.xi).map(r=>[r[0],r]));
+ const grp=n=>{const t=((D.players[n]||{}).pos||"").toLowerCase();return /goalkeeper/.test(t)?"G":/left-back/.test(t)?"LB":/right-back/.test(t)?"RB":/back|defender/.test(t)?"CD":/left wing/.test(t)?"LF":/right wing/.test(t)?"RF":/wing|striker|forward/.test(t)?"F":/number 10/.test(t)?"AM":"CM"};
+ const xi=placeXI(C.map(n=>({full:n,n,no:(D.players[n]||{}).n||"",pos:grp(n),gk:grp(n)==="G",rating:null,card:"",off:null,on:null})));
+ return{xi,bench:[],state:"post",src:"team sheet",formation:""}}
+function drawPitch(f){
+ const pitch=$("pitch");pitch.querySelectorAll(".chip").forEach(c=>c.remove());
+ if(pviewFx!==f.id){pview=null;pviewFx=f.id}
+ const LL=liveLineup(f),view=LL?(pview||"conf"):"pred";
+ $("xit").hidden=!LL;$("xit").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===view)));
+ const sb=$("subsbar");
+ if(view==="conf"){
+  const rt=r=>r==null?"":`<span class="rt ${rcls(r)}">${r.toFixed(1)}</span>`;
+  pitch.insertAdjacentHTML("beforeend",LL.xi.map(p=>`<button type="button" class="chip ${p.gk?"gk":""}" style="left:${(+p.x).toFixed(1)}%;top:${(+p.y).toFixed(1)}%" data-n="${esc(p.n)}" aria-pressed="false" aria-label="${esc(p.full)}${p.rating!=null?", rated "+p.rating.toFixed(1):""}${p.card?", booked":""}${p.off?", subbed off "+esc(p.off.min):""}"><span class="shirt">${SHIRT}<b>${esc(p.no)}</b>${p.card?`<span class="cd ${p.card==="y"?"":esc(p.card)}"></span>`:""}${p.off?`<span class="so ${p.off.inj?"inj":""}">${p.off.inj?"✚ ":"↓ "}${esc(p.off.min)}</span>`:""}</span><span class="nm">${esc(p.n)}</span>${rt(p.rating)}${p.off?`<span class="on">↑ ${esc(shortName(p.off.on))}</span>`:""}</button>`).join(""));
+  sb.hidden=!LL.bench.length;
+  sb.innerHTML=LL.bench.length?`<h4 style="margin:0 0 2px">Substitutes used</h4>`+LL.bench.map(p=>`<button type="button" data-n="${esc(p.n)}"><span class="up">↑ ${esc(p.on.min)}</span> ${esc(p.n)} <span class="note">for ${esc(shortName(p.on.off))}${p.on.inj?" (injury)":""}</span>${p.card?" 🟨":""}${rt(p.rating)}</button>`).join(""):"";
+  $("pnote").textContent=LL.src==="ESPN"?`The confirmed line-up${LL.formation?" ("+LL.formation+")":""} from ESPN's match feed. Ratings are the app's own, worked out live from match stats (goals, assists, shots, saves, fouls, cards and the score), not official ratings. ↓ shows a substitution, ✚ an injury substitution, and the coloured tab a booking.`:"The confirmed line-up from the official team sheet. Live ratings, subs and cards appear here during the game on the website version.";
+ }else{
+  sb.hidden=true;sb.innerHTML="";
+  const MX=modelXI(f),XI=MX||f.xi,C=f.confirmed||f._live||null;
+  pitch.insertAdjacentHTML("beforeend",XI.map(([n,x,y,c])=>`<button type="button" class="chip ${(D.players[n]||{}).pos==="Goalkeeper"?"gk":""} ${c<65?"lo":""}" style="left:${+x}%;top:${+y}%" data-n="${esc(n)}" data-c="${+c}" aria-pressed="false" aria-label="${esc(n)}, ${+c}% to start"><span class="shirt">${SHIRT}<b>${esc((D.players[n]||{}).n??"")}</b><span class="cf">${+c}%</span>${C?`<span class="ok ${C.includes(n)?"":"x"}">${C.includes(n)?"✓":"✗"}</span>`:""}</span><span class="nm">${esc(n)}</span></button>`).join(""));
+  $("pnote").textContent="Percentages are the chance of each player starting. They combine the latest team news (injuries, bans, what Iraola has said) with what he has actually done this season, and the mix is re-tuned after every game. Not official. Tap a shirt for stats.";
+ }
+ if(sel)pitch.querySelectorAll(".chip").forEach(ch=>ch.setAttribute("aria-pressed",String(ch.dataset.n===sel)));
+}
 function lineups(){
  const F=D.fixtures;
  if(!F.find(f=>f.id===cur))cur=F.find(f=>f.id===saved.fx)?.id||F[0].id;
@@ -554,8 +627,7 @@ function lineups(){
  {const d=$("xvdiff"),ins=MM&&Array.isArray(MM.ins)?MM.ins:[],outs=MM&&Array.isArray(MM.outs)?MM.outs:[];d.hidden=!(MX&&ins.length);d.textContent=MX&&ins.length?`What it has learned changed this from the team news alone: ${ins.join(", ")} in for ${outs.join(", ")}.`:""}
  $("pitch").classList.toggle("away",f.home===false);
  $("fx").innerHTML=F.map(x=>`<button type="button" data-k="${esc(x.id)}" aria-pressed="${x.id===cur}">${esc(x.tab)}<small>${esc(x.sub)}</small></button>`).join("");
- const pitch=$("pitch");pitch.querySelectorAll(".chip").forEach(c=>c.remove());
- pitch.insertAdjacentHTML("beforeend",XI.map(([n,x,y,c])=>`<button type="button" class="chip ${(D.players[n]||{}).pos==="Goalkeeper"?"gk":""} ${c<65?"lo":""}" style="left:${+x}%;top:${+y}%" data-n="${esc(n)}" data-c="${+c}" aria-pressed="false" aria-label="${esc(n)}, ${+c}% to start"><span class="shirt">${SHIRT}<b>${esc((D.players[n]||{}).n??"")}</b><span class="cf">${+c}%</span>${C?`<span class="ok ${C.includes(n)?"":"x"}">${C.includes(n)?"✓":"✗"}</span>`:""}</span><span class="nm">${esc(n)}</span></button>`).join(""));
+ drawPitch(f);
  let md="";
  if(f.result)md+=`<div class="banner res"><b>${esc(f.result.score)}</b><p>${esc(f.result.text||"")}</p></div>`;
  if(C){const right=XI.filter(r=>C.includes(r[0])).length,miss=C.filter(n=>!XI.some(r=>r[0]===n));md+=`<div class="banner"><b>Confirmed team: the prediction got ${right} of 11</b><p>${miss.length?"Started instead of the predicted players: "+esc(miss.join(", "))+". ":""}✓ means the pick started, ✗ means they didn't.</p></div>`}
@@ -563,7 +635,6 @@ function lineups(){
  liveSetup(f);
  let rec=Array.isArray(D.record)?D.record:[];$("recsec").hidden=!rec.length;
  rec=rec.filter(r=>r&&Number.isFinite(+r.right)&&+r.of>0).map(r=>({match:r.match,right:+r.right,of:+r.of}));if(rec.length){const t=rec.reduce((a,r)=>a+r.right,0),o=rec.reduce((a,r)=>a+r.of,0),last=rec.slice(-5),lt=last.reduce((a,r)=>a+r.right,0),lo=last.reduce((a,r)=>a+r.of,0);$("recfig").innerHTML=`<div><b>${Math.round(t/o*100)}%</b><span>Starters predicted correctly, all games (${t} of ${o})</span></div>`+(rec.length>5?`<div><b>${Math.round(lt/lo*100)}%</b><span>Last five games</span></div>`:"");$("rec").innerHTML=rec.map(r=>`<div class="cr"><span>${esc(r.match)}</span><i style="width:${(r.right/r.of*100).toFixed(1)}%"></i><em>${r.right} of ${r.of}</em></div>`).join("")}
- $("pnote").textContent="Percentages are the chance of each player starting. They combine the latest team news (injuries, bans, what Iraola has said) with what he has actually done this season, and the mix is re-tuned after every game. Not official. Tap a shirt for stats.";
  mpred(f);$("w2w").innerHTML=`<h4>Where to watch (UK)</h4>${tvHtml(f.date)}<p>${AUDIO}</p>`;
  $("meta").innerHTML=f.meta.map(m=>`<span>${esc(m)}</span>`).join("");
  $("why").textContent=f.why;
@@ -765,6 +836,7 @@ function espnSetup(f){
  $("lnote").textContent="Live data from ESPN's free match feed, updated every minute while the game is on. It can lag the TV by a minute or so.";
  if(eData[f.id])espnRender(f,eData[f.id]);
  else{$("lstate").textContent="Not started";$("lstate").className="lbadge idle";$("lscore").textContent=(f.home===false?f.opponent+" v Liverpool":"Liverpool v "+f.opponent);$("lbody").innerHTML=`<p>Line-ups appear here about an hour before kick-off, then live score, events, stats and commentary.</p>`}
+ if(changed&&!eData[f.id]&&!eWin(f)&&n>k&&n-k<4*864e5)espnFetch(f); // finished in the last few days: load the team sheet and ratings once
  if(changed||!eT)espnLoop();
 }
 function espnLoop(){
@@ -785,7 +857,7 @@ async function espnFetch(f){
    f._live=st.map(full=>{const nf=norm(full);const mine=Object.keys(D.players).find(n=>nf.includes(norm(n)));return mine||full.split(" ").slice(-1)[0]});
    if(eF===f){lineups();eBusy=false;b.disabled=false;b.textContent="Update now";return}
   }
-  if(eF===f)espnRender(f,d);
+  if(eF===f){espnRender(f,d);if(cur===f.id)drawPitch(f)}
  }catch(e){$("lbody").insertAdjacentHTML("afterbegin",`<p class="note">Couldn't reach the live feed just now; trying again shortly.</p>`)}
  eBusy=false;b.disabled=false;b.textContent="Update now";
 }
@@ -824,6 +896,8 @@ function all(){
 
 $("fx").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cur=b.dataset.k;sel=null;save();lineups()}});
 $("pitch").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b)pick(b.dataset.n,+b.dataset.c)});
+$("xit").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pview=b.dataset.v;pviewFx=cur;sel=null;const f=D.fixtures.find(x=>x.id===cur);if(f)drawPitch(f)}});
+$("subsbar").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pick(b.dataset.n,null);$("card").scrollIntoView({block:"nearest",behavior:"smooth"})}});
 $("bench").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pick(b.dataset.n,null);$("card").scrollIntoView({block:"nearest",behavior:"smooth"})}});
 $("chart").addEventListener("click",e=>{const c=e.target.closest(".col");if(c)tip(+c.dataset.i)});
 $("chart").addEventListener("focusin",e=>{const c=e.target.closest(".col");if(c)tip(+c.dataset.i)});
