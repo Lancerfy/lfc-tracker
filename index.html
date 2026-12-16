@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-dZogdT/5wfGtngkhywCv3spctfOV8XThDGioSLWcHOw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Oa8lt2PE8UIgnOU1EUNKrXX+VVnKEGWwA8IrK/vqD+0='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -37,6 +37,7 @@ nav a[aria-current=page]{color:var(--red)}
 .chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:16px}
 .chips button{flex:none;font:600 15px Barlow,sans-serif;min-height:48px;padding:6px 14px;border-radius:12px;border:2px solid var(--red);background:transparent;color:var(--ink);cursor:pointer;text-align:left}
 .chips button small{display:block;font-weight:500;font-size:13px;color:var(--mute)}
+.chips button small.tvs{font-weight:600;white-space:nowrap}
 .chips button[aria-pressed=true]{background:var(--red);color:#fff}
 .chips button[aria-pressed=true] small{color:#fff;opacity:.85}
 .main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:start}
@@ -335,7 +336,6 @@ footer li{margin:4px 0;font-size:15px}
     </div>
     <p class="note" id="pnote">Percentages are my own estimate of each player starting, not official. Tap a shirt for stats.</p>
     <div class="meta" id="meta"></div>
-    <div class="w2w" id="w2w"></div>
    </div>
    <div class="side">
     <div class="player" id="card"></div>
@@ -666,6 +666,7 @@ function drawPitch(f){
  }
  if(sel)pitch.querySelectorAll(".chip").forEach(ch=>ch.setAttribute("aria-pressed",String(ch.dataset.n===sel)));
 }
+function tvShort(d){const w=D.watch&&D.watch[d];if(!w||!Array.isArray(w.tv))return "TV to be confirmed";if(!w.tv.length)return /blacked out/i.test(w.note||"")?"Not on UK TV (3pm blackout)":"Not on UK TV";return w.tv.join(" / ")+(w.ok?"":" (expected)")}
 function lineups(){
  const F=D.fixtures;
  if(!F.find(f=>f.id===cur))cur=F.find(f=>f.id===saved.fx)?.id||F[0].id;
@@ -675,7 +676,7 @@ function lineups(){
  const XI=MX||f.xi,BENCH=MM&&Array.isArray(MM.bench)?MM.bench:f.bench;
  {const d=$("xvdiff"),ins=MM&&Array.isArray(MM.ins)?MM.ins:[],outs=MM&&Array.isArray(MM.outs)?MM.outs:[];d.hidden=!(MX&&ins.length);d.textContent=MX&&ins.length?`What it has learned changed this from the team news alone: ${ins.join(", ")} in for ${outs.join(", ")}.`:""}
  $("pitch").classList.toggle("away",f.home===false);
- $("fx").innerHTML=F.map(x=>`<button type="button" data-k="${esc(x.id)}" aria-pressed="${x.id===cur}">${esc(x.tab)}<small>${esc(x.sub)}</small></button>`).join("");
+ $("fx").innerHTML=F.map(x=>`<button type="button" data-k="${esc(x.id)}" aria-pressed="${x.id===cur}">${esc(x.tab)}<small>${esc(x.sub)}</small><small class="tvs">${esc(tvShort(x.date))}</small></button>`).join("");
  drawPitch(f);
  let md="";
  if(f.result)md+=`<div class="banner res"><b>${esc(f.result.score)}</b><p>${esc(f.result.text||"")}</p></div>`;
@@ -683,7 +684,7 @@ function lineups(){
  liveSetup(f);
  let rec=Array.isArray(D.record)?D.record:[];$("recsec").hidden=!rec.length;
  rec=rec.filter(r=>r&&Number.isFinite(+r.right)&&+r.of>0).map(r=>({match:r.match,right:+r.right,of:+r.of}));if(rec.length){const t=rec.reduce((a,r)=>a+r.right,0),o=rec.reduce((a,r)=>a+r.of,0),last=rec.slice(-5),lt=last.reduce((a,r)=>a+r.right,0),lo=last.reduce((a,r)=>a+r.of,0);$("recfig").innerHTML=`<div><b>${Math.round(t/o*100)}%</b><span>Starters predicted correctly, all games (${t} of ${o})</span></div>`+(rec.length>5?`<div><b>${Math.round(lt/lo*100)}%</b><span>Last five games</span></div>`:"");$("rec").innerHTML=rec.map(r=>`<div class="cr"><span>${esc(r.match)}</span><i style="width:${(r.right/r.of*100).toFixed(1)}%"></i><em>${r.right} of ${r.of}</em></div>`).join("")}
- mpred(f);mtabs(f);$("w2w").innerHTML=`<h4>Where to watch (UK)</h4>${tvHtml(f.date)}<p>${AUDIO}</p>`;
+ mpred(f);mtabs(f);
  $("meta").innerHTML=f.meta.map(m=>`<span>${esc(m)}</span>`).join("");
  $("why").textContent=f.why;
 
