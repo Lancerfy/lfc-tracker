@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool predicted line-ups</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-nXyrVpAhH7xgUtwn+MGwyg+M+DFD4vDJCxLu1bbc+CQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool predicted line-ups</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ETmwTOR3Xnj7f2iPQCfxLa6R8lzhc1++6OO40Dro8OY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -269,7 +269,7 @@ footer li{margin:4px 0;font-size:15px}
   </div>
   <div class="main">
    <div>
-    <div class="seg" id="xiview" role="group" aria-label="Whose prediction"><button type="button" data-v="me" aria-pressed="true">My pick</button><button type="button" data-v="model" aria-pressed="false">Model's pick</button></div>
+    <div class="seg" id="xiview" role="group" aria-label="Which prediction"><button type="button" data-v="me" aria-pressed="true">Team news</button><button type="button" data-v="model" aria-pressed="false">Stats model</button></div><p class="note" id="xvnote" hidden>Two predictions of the line-up Iraola will pick, not a squad you choose. <b>Team news</b> is Claude's pick from press conferences, injuries and bans. <b>Stats model</b> only looks at who has started this season.</p><p class="note" id="xvdiff" hidden></p>
     <div class="pitch" id="pitch">
      <svg viewBox="0 0 68 88" preserveAspectRatio="none" aria-hidden="true">
       <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width=".35">
@@ -295,7 +295,7 @@ footer li{margin:4px 0;font-size:15px}
    </div>
   </div>
   <div class="sec" id="recsec" hidden>
-   <h2>Prediction record: me v the model</h2>
+   <h2>Prediction record: team news v stats model</h2>
    <div class="figs" id="rec"></div>
   </div>
   <div class="sec">
@@ -516,19 +516,19 @@ function lineups(){
  const C=f.confirmed||f._live||null;
  const MX=modelXI(f);if(!MX&&xiView==="model")xiView="me";
  const XI=xiView==="model"?MX:f.xi;
- $("xiview").hidden=!MX;$("xiview").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===xiView));
+ $("xiview").hidden=!MX;$("xvnote").hidden=!MX;{const d=$("xvdiff");if(MX){const a=f.xi.map(r=>r[0]),b=MX.map(r=>r[0]),na=a.filter(n=>!b.includes(n)),nb=b.filter(n=>!a.includes(n));d.hidden=!na.length;d.textContent=na.length?`Where they differ: team news has ${na.join(", ")}; the stats model has ${nb.join(", ")} instead. The model can't see injuries, bans or what Iraola has said, so it favours whoever started most recently.`:""}else d.hidden=true}$("xiview").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===xiView));
  $("pitch").classList.toggle("away",f.home===false);
  $("fx").innerHTML=F.map(x=>`<button type="button" data-k="${esc(x.id)}" aria-pressed="${x.id===cur}">${esc(x.tab)}<small>${esc(x.sub)}</small></button>`).join("");
  const pitch=$("pitch");pitch.querySelectorAll(".chip").forEach(c=>c.remove());
  pitch.insertAdjacentHTML("beforeend",XI.map(([n,x,y,c])=>`<button type="button" class="chip ${(D.players[n]||{}).pos==="Goalkeeper"?"gk":""} ${c<65?"lo":""}" style="left:${+x}%;top:${+y}%" data-n="${esc(n)}" data-c="${+c}" aria-pressed="false" aria-label="${esc(n)}, ${+c}% to start"><span class="shirt">${SHIRT}<b>${esc((D.players[n]||{}).n??"")}</b><span class="cf">${+c}%</span>${C?`<span class="ok ${C.includes(n)?"":"x"}">${C.includes(n)?"✓":"✗"}</span>`:""}</span><span class="nm">${esc(n)}</span></button>`).join(""));
  let md="";
  if(f.result)md+=`<div class="banner res"><b>${esc(f.result.score)}</b><p>${esc(f.result.text||"")}</p></div>`;
- if(C){const right=f.xi.filter(r=>C.includes(r[0])).length,mr=MX?MX.filter(r=>C.includes(r[0])).length:null,miss=C.filter(n=>!XI.some(r=>r[0]===n));md+=`<div class="banner"><b>Confirmed team: I got ${right} of 11${mr!=null?`, the model got ${mr}`:""}</b><p>${miss.length?"Started instead of "+(xiView==="model"?"the model's":"my")+" picks: "+esc(miss.join(", "))+". ":""}✓ means the pick started, ✗ means they didn't.</p></div>`}
+ if(C){const right=f.xi.filter(r=>C.includes(r[0])).length,mr=MX?MX.filter(r=>C.includes(r[0])).length:null,miss=C.filter(n=>!XI.some(r=>r[0]===n));md+=`<div class="banner"><b>Confirmed team: team news got ${right} of 11${mr!=null?`, the stats model got ${mr}`:""}</b><p>${miss.length?"Started instead of the "+(xiView==="model"?"stats model's":"team news")+" picks: "+esc(miss.join(", "))+". ":""}✓ means the pick started, ✗ means they didn't.</p></div>`}
  $("md").innerHTML=md;
  liveSetup(f);
  let rec=Array.isArray(D.record)?D.record:[];$("recsec").hidden=!rec.length;
- rec=rec.filter(r=>r&&Number.isFinite(+r.right)&&+r.of>0).map(r=>({match:r.match,right:+r.right,of:+r.of,model:Number.isFinite(+r.model)&&r.model!=null?+r.model:null}));if(rec.length){const t=rec.reduce((a,r)=>a+r.right,0),o=rec.reduce((a,r)=>a+r.of,0),mr=rec.filter(r=>r.model!=null),mt=mr.reduce((a,r)=>a+r.model,0),mo=mr.reduce((a,r)=>a+r.of,0);$("rec").innerHTML=`<div><b>${Math.round(t/o*100)}%</b><span>My picks correct (${t} of ${o})</span></div>`+(mo?`<div><b>${Math.round(mt/mo*100)}%</b><span>Model's picks correct (${mt} of ${mo})</span></div>`:"")+rec.map(r=>`<div><b>${r.right}${r.model!=null?" v "+r.model:""}</b><span>${esc(r.match)}: me v model, of ${r.of}</span></div>`).join("")}
- $("pnote").textContent=xiView==="model"?`The model's pick comes purely from this season's team sheets: who Iraola has started recently in this competition, and who needs rest. Percentages are its start probabilities.`:"Percentages are my own estimate of each player starting, from team news and the press conference, not official. Tap a shirt for stats.";
+ rec=rec.filter(r=>r&&Number.isFinite(+r.right)&&+r.of>0).map(r=>({match:r.match,right:+r.right,of:+r.of,model:Number.isFinite(+r.model)&&r.model!=null?+r.model:null}));if(rec.length){const t=rec.reduce((a,r)=>a+r.right,0),o=rec.reduce((a,r)=>a+r.of,0),mr=rec.filter(r=>r.model!=null),mt=mr.reduce((a,r)=>a+r.model,0),mo=mr.reduce((a,r)=>a+r.of,0);$("rec").innerHTML=`<div><b>${Math.round(t/o*100)}%</b><span>Team news correct (${t} of ${o})</span></div>`+(mo?`<div><b>${Math.round(mt/mo*100)}%</b><span>Stats model correct (${mt} of ${mo})</span></div>`:"")+rec.map(r=>`<div><b>${r.right}${r.model!=null?" v "+r.model:""}</b><span>${esc(r.match)}: team news v model, of ${r.of}</span></div>`).join("")}
+ $("pnote").textContent=xiView==="model"?`Stats model: built purely from this season's team sheets: who Iraola has started recently in this competition, and who needs rest. Percentages are its start probabilities.`:"Team news pick: Claude's estimate of each player's chance of starting, from injuries, bans and what Iraola has said. Not official. Tap a shirt for stats.";
  $("w2w").innerHTML=`<h4>Where to watch (UK)</h4>${tvHtml(f.date)}<p>${AUDIO}</p>`;
  $("meta").innerHTML=f.meta.map(m=>`<span>${esc(m)}</span>`).join("");
  $("why").textContent=f.why;
