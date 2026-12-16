@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool predicted line-ups</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-1rer/i2QXkGmRulzkpZ/Zja+RyBhpxQrgTFoZYFYKhg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool predicted line-ups</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Ue8UkSB6O+On/uidA8pNIMJtVi333obNheDsray+f5o='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -70,7 +70,11 @@ nav a[aria-current=page]{color:var(--red)}
 .dot{width:14px;height:14px;border-radius:50%;border:2px solid var(--red)}
 .dot.on{background:var(--red)}
 .dot.sub{background:linear-gradient(90deg,var(--red) 50%,transparent 50%)}
-.bench{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 16px}
+.bench{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
+.benchbox{margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.benchbox h3{font-size:20px}
+.benchbox .subs{margin:6px 0 0}
+.benchbox .lab{font-size:13px;color:var(--mute);margin:8px 0 0}
 .bench button{font:500 14px Barlow,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:44px;cursor:pointer}
 .opp{border-left:4px solid var(--teal);padding:4px 0 4px 12px;margin:0;list-style:none}
 .opp li{margin:2px 0}
@@ -311,18 +315,20 @@ footer li{margin:4px 0;font-size:15px}
       </g>
      </svg>
     </div>
+    <div class="benchbox">
+     <h3 id="benchH">Bench and alternatives</h3>
+     <div class="subs" id="subsbar" hidden></div>
+     <div class="bench" id="bench"></div>
+    </div>
+    <p class="note" id="pnote">Percentages are my own estimate of each player starting, not official. Tap a shirt for stats.</p>
     <div class="meta" id="meta"></div>
     <div class="mp" id="mpred" hidden></div>
     <div class="w2w" id="w2w"></div>
-    <div class="subs" id="subsbar" hidden></div>
-    <p class="note" id="pnote">Percentages are my own estimate of each player starting, not official. Tap a shirt for stats.</p>
    </div>
    <div class="side">
     <div class="player" id="card"></div>
     <h3>Why this XI</h3>
     <p class="why" id="why"></p>
-    <h3>Bench and alternatives</h3>
-    <div class="bench" id="bench"></div>
     <h3 id="oppH"></h3>
     <ul class="opp" id="opp"></ul>
     <div id="oppx"></div>
@@ -597,13 +603,14 @@ function liveLineup(f){
     goals:goals.filter(g=>g.by&&g.by===norm(full)),assists:goals.filter(g=>g.as&&g.as===norm(full)&&!g.og),card:rcs&&ycs?"yr":rcs?"r":ycs?"y":"",
     off:subs.find(x=>norm(x.off)===norm(full)),on:subs.find(x=>norm(x.on)===norm(full))}};
   const xi=placeXI(R.filter(p=>p&&p.starter).slice(0,11).map(mk));
-  const bench=R.filter(p=>p&&!p.starter).map(mk).filter(p=>p.on);
-  return{xi,bench,state,src:"ESPN",formation:T.formation||""}}
+  const all=R.filter(p=>p&&!p.starter).map(mk),bench=all.filter(p=>p.on),unused=all.filter(p=>!p.on).map(p=>p.n);
+  return{xi,bench,unused,state,src:"ESPN",formation:T.formation||""}}
  const C=Array.isArray(f.confirmed)&&f.confirmed.length===11?f.confirmed:null;if(!C)return null;
  const pr=Object.fromEntries((modelXI(f)||f.xi).map(r=>[r[0],r]));
  const grp=n=>{const t=((D.players[n]||{}).pos||"").toLowerCase();return /goalkeeper/.test(t)?"G":/left-back/.test(t)?"LB":/right-back/.test(t)?"RB":/back|defender/.test(t)?"CD":/left wing/.test(t)?"LF":/right wing/.test(t)?"RF":/wing|striker|forward/.test(t)?"F":/number 10/.test(t)?"AM":"CM"};
  const xi=placeXI(C.map(n=>({full:n,n,no:(D.players[n]||{}).n||"",pos:grp(n),gk:grp(n)==="G",rating:null,card:"",off:null,on:null})));
- return{xi,bench:[],state:"post",src:"team sheet",formation:""}}
+ const pb=(modelFx(f)&&Array.isArray(modelFx(f).bench)?modelFx(f).bench:f.bench||[]).concat((modelXI(f)||f.xi).map(r=>r[0])).filter(n=>!C.includes(n));
+ return{xi,bench:[],unused:[...new Set(pb)],state:"post",src:"team sheet",formation:"",guess:true}}
 function evl(p,inline){const g=Array.isArray(p.goals)?p.goals:[],a=Array.isArray(p.assists)?p.assists:[];if(!g.length&&!a.length)return "";
  const parts=g.map(x=>`<span class="gl" title="${x.og?"Own goal":x.pen?"Penalty":"Goal"} ${esc(x.min)}">⚽${x.og?"OG ":x.pen?"P ":""}${esc(x.min)}</span>`).concat(a.map(x=>`<span class="as" title="Assist ${esc(x.min)}">A ${esc(x.min)}</span>`));
  return `<span class="evs${inline?" in":""}">${parts.join("")}</span>`}
@@ -617,10 +624,13 @@ function drawPitch(f){
   const rt=r=>r==null?"":`<span class="rt ${rcls(r)}">${r.toFixed(1)}</span>`;
   pitch.insertAdjacentHTML("beforeend",LL.xi.map(p=>`<button type="button" class="chip ${p.gk?"gk":""}" style="left:${(+p.x).toFixed(1)}%;top:${(+p.y).toFixed(1)}%" data-n="${esc(p.n)}" aria-pressed="false" aria-label="${esc(p.full)}${p.rating!=null?", rated "+p.rating.toFixed(1):""}${p.card?", booked":""}${p.off?", subbed off "+esc(p.off.min):""}"><span class="shirt">${SHIRT}<b>${esc(p.no)}</b>${p.card?`<span class="cd ${p.card==="y"?"":esc(p.card)}"></span>`:""}${p.off?`<span class="so ${p.off.inj?"inj":""}">${p.off.inj?"✚ ":"↓ "}${esc(p.off.min)}</span>`:""}</span><span class="nm">${esc(p.n)}</span>${rt(p.rating)}${evl(p)}${p.off?`<span class="on">↑ ${esc(shortName(p.off.on))}</span>`:""}</button>`).join(""));
   sb.hidden=!LL.bench.length;
-  sb.innerHTML=LL.bench.length?`<h4 style="margin:0 0 2px">Substitutes used</h4>`+LL.bench.map(p=>`<button type="button" data-n="${esc(p.n)}"><span class="up">↑ ${esc(p.on.min)}</span> ${esc(p.n)} <span class="note">for ${esc(shortName(p.on.off))}${p.on.inj?" (injury)":""}</span>${p.card?" 🟨":""}${rt(p.rating)}${evl(p,1)}</button>`).join(""):"";
+  sb.innerHTML=LL.bench.length?`<p class="lab" style="width:100%;margin:0">Came on</p>`+LL.bench.map(p=>`<button type="button" data-n="${esc(p.n)}"><span class="up">↑ ${esc(p.on.min)}</span> ${esc(p.n)} <span class="note">for ${esc(shortName(p.on.off))}${p.on.inj?" (injury)":""}</span>${p.card?" 🟨":""}${rt(p.rating)}${evl(p,1)}</button>`).join(""):"";
+  $("benchH").textContent="Bench";
+  $("bench").innerHTML=(LL.unused.length?`<p class="lab" style="width:100%">${LL.guess?"Likely on the bench (the full bench list comes from the live feed on the website)":LL.bench.length?"Unused":"Substitutes"}</p>`:"")+LL.unused.map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join("");
   $("pnote").textContent=LL.src==="ESPN"?`The confirmed line-up${LL.formation?" ("+LL.formation+")":""} from ESPN's match feed. Ratings are the app's own, worked out live from match stats (goals, assists, shots, saves, fouls, cards and the score), not official ratings. ⚽ is a goal and A an assist, with the minute. ↓ shows a substitution, ✚ an injury substitution, and the coloured tab a booking.`:"The confirmed line-up from the official team sheet. Live ratings, subs and cards appear here during the game on the website version.";
  }else{
   sb.hidden=true;sb.innerHTML="";
+  {const MM=modelFx(f),B=MM&&Array.isArray(MM.bench)?MM.bench:f.bench||[];$("benchH").textContent="Bench and alternatives";$("bench").innerHTML=B.map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join("")}
   const MX=modelXI(f),XI=MX||f.xi,C=f.confirmed||f._live||null;
   pitch.insertAdjacentHTML("beforeend",XI.map(([n,x,y,c])=>`<button type="button" class="chip ${(D.players[n]||{}).pos==="Goalkeeper"?"gk":""} ${c<65?"lo":""}" style="left:${+x}%;top:${+y}%" data-n="${esc(n)}" data-c="${+c}" aria-pressed="false" aria-label="${esc(n)}, ${+c}% to start"><span class="shirt">${SHIRT}<b>${esc((D.players[n]||{}).n??"")}</b><span class="cf">${+c}%</span>${C?`<span class="ok ${C.includes(n)?"":"x"}">${C.includes(n)?"✓":"✗"}</span>`:""}</span><span class="nm">${esc(n)}</span></button>`).join(""));
   $("pnote").textContent="Percentages are the chance of each player starting. They combine the latest team news (injuries, bans, what Iraola has said) with what he has actually done this season, and the mix is re-tuned after every game. Not official. Tap a shirt for stats.";
@@ -648,7 +658,7 @@ function lineups(){
  mpred(f);$("w2w").innerHTML=`<h4>Where to watch (UK)</h4>${tvHtml(f.date)}<p>${AUDIO}</p>`;
  $("meta").innerHTML=f.meta.map(m=>`<span>${esc(m)}</span>`).join("");
  $("why").textContent=f.why;
- $("bench").innerHTML=(BENCH||[]).map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join("");
+
  $("oppH").textContent=f.oppH;
  const O=(D.opponents&&D.opponents.opponents||[]).find(o=>o.kickoff_utc===f.ko);
  const SR=(D.opponents&&D.opponents.sources)||{};
