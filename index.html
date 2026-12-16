@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool predicted line-ups</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Ue8UkSB6O+On/uidA8pNIMJtVi333obNheDsray+f5o='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool predicted line-ups</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-jkYTkM5q9ktFYf4JQj4Q7twdtmC3ZFmTjhHmdgfOeAE='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -291,7 +291,6 @@ footer li{margin:4px 0;font-size:15px}
 <section class="view band" id="v-lineups">
  <div class="wrap">
   <div class="chips" id="fx"></div>
-  <div id="md"></div>
   <div id="livebox" class="live" hidden>
    <div class="lhead"><span class="lbadge" id="lstate">Live</span><span class="note" id="lwhen"></span></div>
    <div class="lscore" id="lscore"></div>
@@ -302,6 +301,7 @@ footer li{margin:4px 0;font-size:15px}
    </div>
    <p class="note" id="lnote">Found by an AI web search of live match reports, so it can run a few minutes behind and may miss things. Use the official app or TV for anything that matters.</p>
   </div>
+  <div id="md"></div>
   <div class="main">
    <div>
     <div class="seg" id="xit" role="group" aria-label="Which line-up" hidden><button type="button" data-v="pred" aria-pressed="true">Predicted</button><button type="button" data-v="conf" aria-pressed="false">Confirmed</button></div>
@@ -315,6 +315,7 @@ footer li{margin:4px 0;font-size:15px}
       </g>
      </svg>
     </div>
+    <p class="note" id="ticknote" style="margin:6px 0 0" hidden>✓ started the game, ✗ didn't start.</p>
     <div class="benchbox">
      <h3 id="benchH">Bench and alternatives</h3>
      <div class="subs" id="subsbar" hidden></div>
@@ -620,6 +621,7 @@ function drawPitch(f){
  const LL=liveLineup(f),view=LL?(pview||"conf"):"pred";
  $("xit").hidden=!LL;$("xit").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===view)));
  const sb=$("subsbar");
+ $("ticknote").hidden=true;
  if(view==="conf"){
   const rt=r=>r==null?"":`<span class="rt ${rcls(r)}">${r.toFixed(1)}</span>`;
   pitch.insertAdjacentHTML("beforeend",LL.xi.map(p=>`<button type="button" class="chip ${p.gk?"gk":""}" style="left:${(+p.x).toFixed(1)}%;top:${(+p.y).toFixed(1)}%" data-n="${esc(p.n)}" aria-pressed="false" aria-label="${esc(p.full)}${p.rating!=null?", rated "+p.rating.toFixed(1):""}${p.card?", booked":""}${p.off?", subbed off "+esc(p.off.min):""}"><span class="shirt">${SHIRT}<b>${esc(p.no)}</b>${p.card?`<span class="cd ${p.card==="y"?"":esc(p.card)}"></span>`:""}${p.off?`<span class="so ${p.off.inj?"inj":""}">${p.off.inj?"✚ ":"↓ "}${esc(p.off.min)}</span>`:""}</span><span class="nm">${esc(p.n)}</span>${rt(p.rating)}${evl(p)}${p.off?`<span class="on">↑ ${esc(shortName(p.off.on))}</span>`:""}</button>`).join(""));
@@ -633,6 +635,7 @@ function drawPitch(f){
   {const MM=modelFx(f),B=MM&&Array.isArray(MM.bench)?MM.bench:f.bench||[];$("benchH").textContent="Bench and alternatives";$("bench").innerHTML=B.map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join("")}
   const MX=modelXI(f),XI=MX||f.xi,C=f.confirmed||f._live||null;
   pitch.insertAdjacentHTML("beforeend",XI.map(([n,x,y,c])=>`<button type="button" class="chip ${(D.players[n]||{}).pos==="Goalkeeper"?"gk":""} ${c<65?"lo":""}" style="left:${+x}%;top:${+y}%" data-n="${esc(n)}" data-c="${+c}" aria-pressed="false" aria-label="${esc(n)}, ${+c}% to start"><span class="shirt">${SHIRT}<b>${esc((D.players[n]||{}).n??"")}</b><span class="cf">${+c}%</span>${C?`<span class="ok ${C.includes(n)?"":"x"}">${C.includes(n)?"✓":"✗"}</span>`:""}</span><span class="nm">${esc(n)}</span></button>`).join(""));
+  $("ticknote").hidden=!C;
   $("pnote").textContent="Percentages are the chance of each player starting. They combine the latest team news (injuries, bans, what Iraola has said) with what he has actually done this season, and the mix is re-tuned after every game. Not official. Tap a shirt for stats.";
  }
  if(sel)pitch.querySelectorAll(".chip").forEach(ch=>ch.setAttribute("aria-pressed",String(ch.dataset.n===sel)));
@@ -650,7 +653,6 @@ function lineups(){
  drawPitch(f);
  let md="";
  if(f.result)md+=`<div class="banner res"><b>${esc(f.result.score)}</b><p>${esc(f.result.text||"")}</p></div>`;
- if(C){const right=XI.filter(r=>C.includes(r[0])).length,miss=C.filter(n=>!XI.some(r=>r[0]===n));md+=`<div class="banner"><b>Confirmed team: the prediction got ${right} of 11</b><p>${miss.length?"Started instead of the predicted players: "+esc(miss.join(", "))+". ":""}On the Predicted tab, ✓ means the pick started and ✗ means they didn't.</p></div>`}
  $("md").innerHTML=md;
  liveSetup(f);
  let rec=Array.isArray(D.record)?D.record:[];$("recsec").hidden=!rec.length;
@@ -838,7 +840,7 @@ function liveRender(r){
  const luHtml=lu.length>=11?`<p><b>Starting XI:</b> ${lu.map(n=>{const hit=pred.some(p=>p.includes(String(n).toLowerCase())||String(n).toLowerCase().includes(p));return esc(n)+(hit?" ✓":"")}).join(", ")}</p><p class="note">✓ marks the players I predicted would start.</p>`:"";
  const src=Array.isArray(r.sources)?r.sources.filter(x=>x&&/^https:\/\//.test(x.url)).slice(0,4):[];
  $("lbody").innerHTML=(sv.length?`<div class="lstats">${sv.map(([l,v])=>`<div><b>${esc(v)}</b><span>${l}</span></div>`).join("")}</div>`:"")+
-  (ev.length?`<ul class="lev">${ev.map(e=>`<li><span class="m">${esc(e.minute)}</span><span class="ic ${ty(e.type)}" title="${esc(e.type)}"></span><span>${e.team==="Liverpool"?"<b>LFC</b> ":""}${esc(e.text)}</span></li>`).join("")}</ul>`:`<p class="note">No goals, cards or subs reported yet.</p>`)+luHtml+
+  (ev.length?`<ul class="lev">${ev.map(e=>`<li><span class="m">${esc(e.minute)}</span><span class="ic ${ty(e.type)}" title="${esc(e.type)}"></span><span>${e.team==="Liverpool"?"<b>LFC</b> ":""}${esc(e.text)}</span></li>`).join("")}</ul>`:`<p class="note">No goals, cards or subs reported yet.</p>`)+
   `<p class="note">Checked ${new Date(r.at).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}${src.length?" · "+src.filter(x=>x&&typeof x==="object").map(x=>`<a href="${url(x.url)}">${esc(x.title||"source")}</a>`).join(" · "):""}</p>`;
 }
 // ---- Standalone site: live data straight from ESPN's public JSON feed (no AI, no key) ----
@@ -899,7 +901,7 @@ function espnRender(f,d){
  const com=(d.commentary||[]).filter(x=>x.text).slice(-12).reverse();
  $("lbody").innerHTML=(stats.length&&st.state!=="pre"?`<div class="lstats">${stats.map(([l,v])=>`<div><b>${esc(v)}</b><span>${l}</span></div>`).join("")}</div>`:"")+
   (ev.length?`<ul class="lev">${ev.map(e=>`<li><span class="m">${esc(e.m)}</span><span class="ic ${e.t}"></span><span>${/Liverpool/.test(e.team)?"<b>LFC</b> ":""}${esc(e.x)}</span></li>`).join("")}</ul>`:st.state!=="pre"?`<p class="note">No goals, cards or subs yet.</p>`:"")+
-  (xi.length>=11?`<p><b>Liverpool XI:</b> ${xi.map(n=>esc(n)+(pred.some(p=>norm(n).includes(p))?" ✓":"")).join(", ")}</p><p class="note">✓ marks players I predicted would start. The pitch above now shows ✓ and ✗ too.</p>`:"")+
+  ""+
   (com.length?`<details class="com"${st.state==="in"?" open":""}><summary>Live commentary</summary><ul class="lev">${com.map(x=>`<li style="grid-template-columns:3em minmax(0,1fr)"><span class="m">${esc(x.time?.displayValue||"")}</span><span>${esc(x.text)}</span></li>`).join("")}</ul></details>`:"")+
   `<p class="note">Checked ${new Date(d.at).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}</p>`;
 }
