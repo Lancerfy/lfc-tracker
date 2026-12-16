@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool predicted line-ups</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LzyXCp2xxjzAY8c8H5jLGzcRV0xkN4mXCfMKh7wsWSk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool predicted line-ups</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-1rer/i2QXkGmRulzkpZ/Zja+RyBhpxQrgTFoZYFYKhg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -191,6 +191,10 @@ th button[data-s]::after{content:" ↓";color:var(--red)}
 .chip .so{position:absolute;right:-12px;top:-6px;background:#fff;color:#b3261e;font:700 11px/17px Barlow,sans-serif;border-radius:999px;padding:0 5px;white-space:nowrap}
 .chip .so.inj{color:#fff;background:#b3261e}
 .chip .on{font:600 11px/1.2 Barlow,sans-serif;color:#b9f0c9;background:rgb(0 0 0/.55);border-radius:5px;padding:0 5px;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.chip .evs,.subs .evs{display:flex;gap:3px;flex-wrap:wrap;justify-content:center}
+.evs span{font:700 11px/16px Barlow,sans-serif;border-radius:5px;padding:0 5px;white-space:nowrap;background:#fff;color:#1b1214;box-shadow:0 1px 2px rgb(0 0 0/.35)}
+.evs .as{background:#2f6fd1;color:#fff}
+.subs .evs.in{display:inline-flex}
 .subs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
 .subs button{display:flex;gap:6px;align-items:center;font:500 14px Barlow,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:44px;cursor:pointer}
 .subs .up{color:#1f8a4c;font-weight:700}.subs .rt{font:700 12px/17px Barlow,sans-serif;border-radius:5px;padding:0 6px;color:#fff;background:#5c5853}
@@ -561,7 +565,7 @@ function mpred(f){
 let pview=null,pviewFx=null;
 function slotOf(ab){ab=String(ab||"").toUpperCase();
  const row=ab==="G"||ab==="GK"?"GK":/^(LB|RB|LWB|RWB|CB|CD|SW)/.test(ab)?"DEF":/^(DM|CDM)/.test(ab)?"DM":/^(AM|CAM)/.test(ab)?"AM":/^(F|CF|LF|RF|ST|SS|LW|RW)/.test(ab)?"FWD":"MID";
- const side=/^L|-L$/.test(ab)?0:/^R|-R$/.test(ab)?2:1;return{row,side}}
+ const side=/-L$/.test(ab)?1:/-R$/.test(ab)?3:/^L/.test(ab)?0:/^R/.test(ab)?4:2;return{row,side}}
 function placeXI(list){const Y={GK:91,DEF:74,DM:62,MID:51,AM:38,FWD:22},g={};
  list.forEach(p=>{const s=slotOf(p.pos);(g[s.row]=g[s.row]||[]).push(Object.assign(p,{_s:s.side}))});
  for(const r in g){const a=g[r].sort((x,y)=>x._s-y._s||(x.fp||0)-(y.fp||0)),n=a.length;a.forEach((p,i)=>{p.x=n===1?50:10+80*(i+.5)/n;p.y=Y[r]})}
@@ -583,11 +587,14 @@ function liveLineup(f){
   const injAt={};KE.forEach(k=>{const t=String(k?.text||"");const m=t.match(/because of an injury (.+?) \(Liverpool\)/);if(m)injAt[norm(m[1])]=parseInt(minOf(k))||0});
   const subs=KE.filter(k=>k?.type?.type==="substitution"&&/Liverpool/.test(String(k?.text||k?.team?.displayName||""))).map(k=>{const t=String(k.text||""),m=t.match(/\. (.+?) replaces (.+?)(?: because of an injury)?\.?$/),pa=Array.isArray(k.participants)?k.participants.map(x=>x?.athlete?.displayName||""):[];
    const on=pa[0]||(m&&m[1])||"",off=pa[1]||(m&&m[2])||"",mi=minOf(k),im=parseInt(mi)||0,inj=/injur/i.test(t)||(injAt[norm(off)]!=null&&im-injAt[norm(off)]<=8);return{on,off,min:mi,inj}});
+  const goals=KE.filter(k=>{const t=String(k?.type?.type||""),x=String(k?.text||"");return (/goal/.test(t)||/penalty---scored/.test(t))&&!/missed|saved|disallowed/.test(t)}).map(k=>{const x=String(k.text||""),pa=Array.isArray(k.participants)?k.participants.map(q=>q?.athlete?.displayName||""):[];
+   return{min:minOf(k),by:norm(pa[0]||""),as:/Assisted by/i.test(x)?norm(pa[1]||(x.match(/Assisted by (.+?)\./)||[])[1]||""):"",og:/own-goal/.test(String(k.type.type))||/own goal/i.test(x),pen:/penalty/.test(String(k.type.type))||/penalty/i.test(x)}});
   const cards=KE.filter(k=>/card/.test(k?.type?.type||"")).map(k=>({t:k.type.type,min:minOf(k),who:norm((Array.isArray(k.participants)&&k.participants[0]?.athlete?.displayName)||String(k.text||"").split(" (")[0])}));
   const mk=p=>{const full=p.athlete?.displayName||"",st={};(p.stats||[]).forEach(x=>{if(x&&x.name)st[x.name]=x.value});const s=slotOf(p.position?.abbreviation);
    const played=p.starter||p.subbedIn===true||(+st.subIns>0);const ycs=+st.yellowCards||0,rcs=+st.redCards||0;
    return{full,n:shortName(full),no:p.jersey||"",pos:p.position?.abbreviation||"",fp:+p.formationPlace||0,gk:s.row==="GK",
-    rating:played&&state!=="pre"?rating(st,s.row,lead):null,card:rcs&&ycs?"yr":rcs?"r":ycs?"y":"",
+    rating:played&&state!=="pre"?rating(st,s.row,lead):null,
+    goals:goals.filter(g=>g.by&&g.by===norm(full)),assists:goals.filter(g=>g.as&&g.as===norm(full)&&!g.og),card:rcs&&ycs?"yr":rcs?"r":ycs?"y":"",
     off:subs.find(x=>norm(x.off)===norm(full)),on:subs.find(x=>norm(x.on)===norm(full))}};
   const xi=placeXI(R.filter(p=>p&&p.starter).slice(0,11).map(mk));
   const bench=R.filter(p=>p&&!p.starter).map(mk).filter(p=>p.on);
@@ -597,6 +604,9 @@ function liveLineup(f){
  const grp=n=>{const t=((D.players[n]||{}).pos||"").toLowerCase();return /goalkeeper/.test(t)?"G":/left-back/.test(t)?"LB":/right-back/.test(t)?"RB":/back|defender/.test(t)?"CD":/left wing/.test(t)?"LF":/right wing/.test(t)?"RF":/wing|striker|forward/.test(t)?"F":/number 10/.test(t)?"AM":"CM"};
  const xi=placeXI(C.map(n=>({full:n,n,no:(D.players[n]||{}).n||"",pos:grp(n),gk:grp(n)==="G",rating:null,card:"",off:null,on:null})));
  return{xi,bench:[],state:"post",src:"team sheet",formation:""}}
+function evl(p,inline){const g=Array.isArray(p.goals)?p.goals:[],a=Array.isArray(p.assists)?p.assists:[];if(!g.length&&!a.length)return "";
+ const parts=g.map(x=>`<span class="gl" title="${x.og?"Own goal":x.pen?"Penalty":"Goal"} ${esc(x.min)}">⚽${x.og?"OG ":x.pen?"P ":""}${esc(x.min)}</span>`).concat(a.map(x=>`<span class="as" title="Assist ${esc(x.min)}">A ${esc(x.min)}</span>`));
+ return `<span class="evs${inline?" in":""}">${parts.join("")}</span>`}
 function drawPitch(f){
  const pitch=$("pitch");pitch.querySelectorAll(".chip").forEach(c=>c.remove());
  if(pviewFx!==f.id){pview=null;pviewFx=f.id}
@@ -605,10 +615,10 @@ function drawPitch(f){
  const sb=$("subsbar");
  if(view==="conf"){
   const rt=r=>r==null?"":`<span class="rt ${rcls(r)}">${r.toFixed(1)}</span>`;
-  pitch.insertAdjacentHTML("beforeend",LL.xi.map(p=>`<button type="button" class="chip ${p.gk?"gk":""}" style="left:${(+p.x).toFixed(1)}%;top:${(+p.y).toFixed(1)}%" data-n="${esc(p.n)}" aria-pressed="false" aria-label="${esc(p.full)}${p.rating!=null?", rated "+p.rating.toFixed(1):""}${p.card?", booked":""}${p.off?", subbed off "+esc(p.off.min):""}"><span class="shirt">${SHIRT}<b>${esc(p.no)}</b>${p.card?`<span class="cd ${p.card==="y"?"":esc(p.card)}"></span>`:""}${p.off?`<span class="so ${p.off.inj?"inj":""}">${p.off.inj?"✚ ":"↓ "}${esc(p.off.min)}</span>`:""}</span><span class="nm">${esc(p.n)}</span>${rt(p.rating)}${p.off?`<span class="on">↑ ${esc(shortName(p.off.on))}</span>`:""}</button>`).join(""));
+  pitch.insertAdjacentHTML("beforeend",LL.xi.map(p=>`<button type="button" class="chip ${p.gk?"gk":""}" style="left:${(+p.x).toFixed(1)}%;top:${(+p.y).toFixed(1)}%" data-n="${esc(p.n)}" aria-pressed="false" aria-label="${esc(p.full)}${p.rating!=null?", rated "+p.rating.toFixed(1):""}${p.card?", booked":""}${p.off?", subbed off "+esc(p.off.min):""}"><span class="shirt">${SHIRT}<b>${esc(p.no)}</b>${p.card?`<span class="cd ${p.card==="y"?"":esc(p.card)}"></span>`:""}${p.off?`<span class="so ${p.off.inj?"inj":""}">${p.off.inj?"✚ ":"↓ "}${esc(p.off.min)}</span>`:""}</span><span class="nm">${esc(p.n)}</span>${rt(p.rating)}${evl(p)}${p.off?`<span class="on">↑ ${esc(shortName(p.off.on))}</span>`:""}</button>`).join(""));
   sb.hidden=!LL.bench.length;
-  sb.innerHTML=LL.bench.length?`<h4 style="margin:0 0 2px">Substitutes used</h4>`+LL.bench.map(p=>`<button type="button" data-n="${esc(p.n)}"><span class="up">↑ ${esc(p.on.min)}</span> ${esc(p.n)} <span class="note">for ${esc(shortName(p.on.off))}${p.on.inj?" (injury)":""}</span>${p.card?" 🟨":""}${rt(p.rating)}</button>`).join(""):"";
-  $("pnote").textContent=LL.src==="ESPN"?`The confirmed line-up${LL.formation?" ("+LL.formation+")":""} from ESPN's match feed. Ratings are the app's own, worked out live from match stats (goals, assists, shots, saves, fouls, cards and the score), not official ratings. ↓ shows a substitution, ✚ an injury substitution, and the coloured tab a booking.`:"The confirmed line-up from the official team sheet. Live ratings, subs and cards appear here during the game on the website version.";
+  sb.innerHTML=LL.bench.length?`<h4 style="margin:0 0 2px">Substitutes used</h4>`+LL.bench.map(p=>`<button type="button" data-n="${esc(p.n)}"><span class="up">↑ ${esc(p.on.min)}</span> ${esc(p.n)} <span class="note">for ${esc(shortName(p.on.off))}${p.on.inj?" (injury)":""}</span>${p.card?" 🟨":""}${rt(p.rating)}${evl(p,1)}</button>`).join(""):"";
+  $("pnote").textContent=LL.src==="ESPN"?`The confirmed line-up${LL.formation?" ("+LL.formation+")":""} from ESPN's match feed. Ratings are the app's own, worked out live from match stats (goals, assists, shots, saves, fouls, cards and the score), not official ratings. ⚽ is a goal and A an assist, with the minute. ↓ shows a substitution, ✚ an injury substitution, and the coloured tab a booking.`:"The confirmed line-up from the official team sheet. Live ratings, subs and cards appear here during the game on the website version.";
  }else{
   sb.hidden=true;sb.innerHTML="";
   const MX=modelXI(f),XI=MX||f.xi,C=f.confirmed||f._live||null;
