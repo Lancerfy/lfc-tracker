@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-hvpiPsTk9rJGDcYOFeJUTKhaILNMxiN+3h1mRUFMPE0='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DDiCqPMYW51klQIbI+j/NOiH3+0bV29GGmngb42eEoU='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -210,8 +210,16 @@ th button[data-s]::after{content:" ↓";color:var(--red)}
 .lhead{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .lbadge{background:var(--red);color:#fff;font-weight:700;font-size:14px;border-radius:999px;padding:2px 10px}
 .lbadge.idle{background:var(--line);color:var(--ink)}
-.lscore{font:700 clamp(30px,7vw,44px)/1.1 "Barlow Condensed",sans-serif;margin:8px 0}
+.lscore{margin:4px 0}
 .lscore small{font:500 16px Barlow,sans-serif;color:var(--mute);margin-left:8px}
+.sb{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;margin:10px 0 6px;text-align:center}
+.sb .tm{font:700 clamp(13px,4vw,18px)/1.15 Barlow,sans-serif;overflow-wrap:normal;word-break:normal;hyphens:none}
+.sb .sc{font:800 clamp(42px,12vw,68px)/1 "Barlow Condensed",sans-serif;letter-spacing:1px;white-space:nowrap}
+.sb .sc.vs{font-size:30px;color:var(--mute)}
+.sb .ck{font:700 16px/1.2 Barlow,sans-serif;color:var(--red);margin-top:4px;font-variant-numeric:tabular-nums}
+.sb .ck.idle{color:var(--mute)}
+.sb .ck.on::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:6px;vertical-align:1px;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
 .lsub{margin:10px 0 2px;font:700 18px "Barlow Condensed",sans-serif}
 .lev{list-style:none;padding:0;margin:6px 0;display:grid;gap:4px}
 .lev li{display:grid;grid-template-columns:3em 1.6em minmax(0,1fr);gap:6px;font-size:15px}
@@ -539,6 +547,7 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const url=u=>/^https:\/\//.test(u)?esc(u):"#";
 let D=JSON.parse($("seed").textContent);
+let CLK={at:0,secs:null,txt:"",run:false};
 // Newer data (data.json or the saved feed) only replaces fields of the same kind; if the page can't draw it, keep the old data
 const kindOf=v=>Array.isArray(v)?"a":v===null?"n":typeof v;
 function take(nd){
@@ -841,7 +850,7 @@ function liveSetup(f){
  box.hidden=!(inWindow(f)||n<k&&k-n<3*864e5);
  $("lwhen").textContent=k.toLocaleString("en-GB",{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit",timeZone:"Europe/London"})+" UK";
  const L=liveLast[f.id];
- if(L)liveRender(L);else{$("lstate").textContent=inWindow(f)?"Live":"Not started";$("lstate").className="lbadge"+(inWindow(f)?"":" idle");$("lscore").innerHTML=`Liverpool v ${esc(f.opponent||f.tab)}`;$("lbody").innerHTML=inWindow(f)?`<p>Tap Update now for the latest.</p>`:`<p>The live panel switches on 20 minutes before kick-off.</p>`}
+ if(L)liveRender(L);else{$("lstate").textContent=inWindow(f)?"Live":"Not started";$("lstate").className="lbadge"+(inWindow(f)?"":" idle");CLK.run=false;$("lscore").innerHTML=f.home===false?sbHtml(f.opponent||f.tab,"Liverpool",null,null,"",false):sbHtml("Liverpool",f.opponent||f.tab,null,null,"",false);$("lbody").innerHTML=inWindow(f)?`<p>Tap Update now for the latest.</p>`:`<p>The live panel switches on 20 minutes before kick-off.</p>`}
  liveSchedule();
 }
 function liveSchedule(){
@@ -868,7 +877,7 @@ function liveRender(r){
  $("lstate").className="lbadge"+(st==="live"||st==="half-time"?"":" idle");
  const num=v=>Number.isFinite(+v)&&v!==null?+v:"–";
  const lh=f.home===false?[f.opponent,num(r.opponent),num(r.liverpool),"Liverpool"]:["Liverpool",num(r.liverpool),num(r.opponent),f.opponent];
- $("lscore").innerHTML=`${esc(lh[0])} ${lh[1]}–${lh[2]} ${esc(lh[3])}${r.minute?`<small>${esc(r.minute)}</small>`:""}`;
+ CLK.run=false;$("lscore").innerHTML=sbHtml(lh[0],lh[3],lh[1],lh[2],r.minute||({"full-time":"Full-time","half-time":"Half-time"}[st]||""),st==="live");
  const ty=t=>["goal","yellow","red","sub"].includes(t)?t:"other";
  const ev=Array.isArray(r.events)?r.events:[];
  const s=r.stats||{};const sv=[["Possession",s.possession],["Shots",s.shots],["On target",s.onTarget],["xG",s.xg]].filter(x=>x[1]);
@@ -894,7 +903,7 @@ function espnSetup(f){
  $("lauto").parentElement.hidden=true;
  $("lnote").textContent="Live data from ESPN's free match feed, updated every minute while the game is on. It can lag the TV by a minute or so.";
  if(eData[f.id])espnRender(f,eData[f.id]);
- else{$("lstate").textContent="Not started";$("lstate").className="lbadge idle";$("lscore").textContent=(f.home===false?f.opponent+" v Liverpool":"Liverpool v "+f.opponent);$("lbody").innerHTML=`<p>Line-ups appear here about an hour before kick-off, then live score, events, stats and commentary.</p>`}
+ else{$("lstate").textContent="Not started";$("lstate").className="lbadge idle";{const k=kickoff(f),ko=k?k.toLocaleTimeString("en-GB",{hour:"numeric",minute:"2-digit",hour12:true,timeZone:"Europe/London"}).replace(" ",""):"";CLK.run=false;$("lscore").innerHTML=f.home===false?sbHtml(f.opponent,"Liverpool",null,null,ko,false):sbHtml("Liverpool",f.opponent,null,null,ko,false)}$("lbody").innerHTML=`<p>Line-ups appear here about an hour before kick-off, then live score, events, stats and commentary.</p>`}
  if(changed&&!eData[f.id]&&!eWin(f)&&n>k&&n-k<4*864e5)espnFetch(f); // finished in the last few days: load the team sheet and ratings once
  if(changed||!eT)espnLoop();
  mtabs(f);
@@ -910,7 +919,9 @@ async function espnFetch(f){
  if(eBusy)return;eBusy=true;const b=$("lnow");b.disabled=true;b.textContent="Checking…";
  try{
   const r=await fetch(`${ESPN}${encodeURIComponent(f.espn.league)}/summary?event=${encodeURIComponent(f.espn.id)}`,{cache:"no-store",signal:TO(10000)});
-  if(!r.ok)throw 0;const d=await r.json();d.at=Date.now();eData[f.id]=d;{const st=d.header?.competitions?.[0]?.status?.type?.state;liveChecked=st==="in"?d.at:null;updLabel()}
+  if(!r.ok)throw 0;const d=await r.json();d.at=Date.now();
+  try{const sr=await fetch(`${ESPN}${encodeURIComponent(f.espn.league)}/scoreboard`,{cache:"no-store",signal:TO(8000)});if(sr.ok){const sj=await sr.json();const ev=(sj.events||[]).find(x=>String(x?.id)===String(f.espn.id));const v=+ev?.status?.clock;if(Number.isFinite(v))d._clock=v}}catch(_){}
+  eData[f.id]=d;{const st=d.header?.competitions?.[0]?.status?.type?.state;liveChecked=st==="in"?d.at:null;updLabel()}
   const lfc=(d.rosters||[]).find(t=>/Liverpool/.test(t.team?.displayName||""));
   const st=(lfc?.roster||[]).filter(p=>p.starter).map(p=>p.athlete?.displayName||"");
   if(st.length>=11&&!f._live){
@@ -921,14 +932,22 @@ async function espnFetch(f){
  }catch(e){$("lbody").insertAdjacentHTML("afterbegin",`<p class="note">Couldn't reach the live feed just now; trying again shortly.</p>`)}
  eBusy=false;b.disabled=false;b.textContent="Update now";
 }
+function sbHtml(home,away,hs,as,txt,on){return `<div class="sb"><div class="tm">${esc(home)}</div><div><div class="sc${hs==null?" vs":""}">${hs==null?"v":esc(hs)+"–"+esc(as)}</div><div class="ck ${on?"on":"idle"}" id="lclock">${esc(txt)}</div></div><div class="tm">${esc(away)}</div></div>`}
+function mmss(x){x=Math.max(0,Math.floor(x));return String(Math.floor(x/60)).padStart(2,"0")+":"+String(x%60).padStart(2,"0")}
+setInterval(()=>{const el=$("lclock");if(!el||!CLK.run||CLK.secs==null)return;const e=(Date.now()-CLK.at)/1000;el.textContent=mmss(CLK.secs+Math.min(e,150))},1000);
 function espnRender(f,d){
  const c=d.header?.competitions?.[0]||{},st=c.status?.type||{};
  const state=st.state==="in"?(st.name==="STATUS_HALFTIME"?"Half-time":"Live"):st.state==="post"?"Full-time":"Not started";
  $("lstate").textContent=state;$("lstate").className="lbadge"+(st.state==="in"?"":" idle");
  const cs=c.competitors||[],h=cs.find(x=>x.homeAway==="home")||cs[0]||{},a=cs.find(x=>x.homeAway==="away")||cs[1]||{};
  const nm=x=>x.team?.shortDisplayName||x.team?.displayName||"";
- const clk=st.state==="in"?(c.status?.displayClock||st.shortDetail||""):st.state==="post"?(st.shortDetail||"FT"):"";
- $("lscore").innerHTML=`${esc(nm(h))} ${st.state==="pre"?"v":esc(h.score??"0")+"–"+esc(a.score??"0")} ${esc(nm(a))}${clk?`<small>${esc(clk)}</small>`:""}`;
+ {const dc=String(c.status?.displayClock||st.shortDetail||""),half=st.name==="STATUS_HALFTIME",stop=/\+/.test(dc);
+  const sb=Number.isFinite(+d._clock)?+d._clock:null,ev=Math.max(0,...(d.commentary||[]).map(x=>+x?.time?.value||0),...(d.keyEvents||[]).map(x=>+x?.clock?.value||0));
+  const anchor=sb!=null?Math.max(sb,ev):ev||null;
+  CLK={at:d.at||Date.now(),secs:anchor,run:st.state==="in"&&!half&&!stop&&anchor!=null};
+  const k=kickoff(f),ko=k?k.toLocaleTimeString("en-GB",{hour:"numeric",minute:"2-digit",hour12:true,timeZone:"Europe/London"}).replace(" ",""):"";
+  const txt=st.state==="pre"?ko:st.state==="post"?"Full-time":half?"Half-time":CLK.run?mmss(anchor+Math.min((Date.now()-CLK.at)/1000,150)):dc.replace(/'/g,"").replace(/\+/," +")+"'";
+  $("lscore").innerHTML=sbHtml(nm(h),nm(a),st.state==="pre"?null:(h.score??"0"),a.score??"0",txt,st.state==="in"&&!half)}
  const ty=t=>/goal|penalty---scored/.test(t)?"goal":/yellow/.test(t)?"yellow":/red/.test(t)?"red":/substitution/.test(t)?"sub":"";
  const ev=(d.keyEvents||[]).map(k=>({m:k.clock?.displayValue||"",t:ty(k.type?.type||""),team:k.team?.displayName||"",x:k.text||k.type?.text||""})).filter(e=>e.t);
  const bs=d.boxscore?.teams||[],sv=x=>{const g=t=>(t?.statistics||[]).find(s=>s.name===x)?.displayValue;const H=bs.find(t=>t.team?.id===h.team?.id)||bs[0],A=bs.find(t=>t.team?.id===a.team?.id)||bs[1];const p=g(H),q=g(A);return p!=null&&q!=null?`${p} v ${q}`:null};
