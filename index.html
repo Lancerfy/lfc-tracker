@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-tKfxwK/qUvVrpZcpIsNrWar5ZeYuAQ849k15q2w0ecY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-hvpiPsTk9rJGDcYOFeJUTKhaILNMxiN+3h1mRUFMPE0='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -212,6 +212,7 @@ th button[data-s]::after{content:" ↓";color:var(--red)}
 .lbadge.idle{background:var(--line);color:var(--ink)}
 .lscore{font:700 clamp(30px,7vw,44px)/1.1 "Barlow Condensed",sans-serif;margin:8px 0}
 .lscore small{font:500 16px Barlow,sans-serif;color:var(--mute);margin-left:8px}
+.lsub{margin:10px 0 2px;font:700 18px "Barlow Condensed",sans-serif}
 .lev{list-style:none;padding:0;margin:6px 0;display:grid;gap:4px}
 .lev li{display:grid;grid-template-columns:3em 1.6em minmax(0,1fr);gap:6px;font-size:15px}
 .lev .m{color:var(--mute);font-weight:600}
@@ -876,7 +877,7 @@ function liveRender(r){
  const luHtml=lu.length>=11?`<p><b>Starting XI:</b> ${lu.map(n=>{const hit=pred.some(p=>p.includes(String(n).toLowerCase())||String(n).toLowerCase().includes(p));return esc(n)+(hit?" ✓":"")}).join(", ")}</p><p class="note">✓ marks the players I predicted would start.</p>`:"";
  const src=Array.isArray(r.sources)?r.sources.filter(x=>x&&/^https:\/\//.test(x.url)).slice(0,4):[];
  $("lbody").innerHTML=(sv.length?`<div class="lstats">${sv.map(([l,v])=>`<div><b>${esc(v)}</b><span>${l}</span></div>`).join("")}</div>`:"")+
-  (ev.length?`<ul class="lev">${ev.map(e=>`<li><span class="m">${esc(e.minute)}</span><span class="ic ${ty(e.type)}" title="${esc(e.type)}"></span><span>${e.team==="Liverpool"?"<b>LFC</b> ":""}${esc(e.text)}</span></li>`).join("")}</ul>`:`<p class="note">No goals, cards or subs reported yet.</p>`)+
+  (ev.length?`<h4 class="lsub">Key moments</h4><ul class="lev">${ev.slice().reverse().map(e=>`<li><span class="m">${esc(e.minute)}</span><span class="ic ${ty(e.type)}" title="${esc(e.type)}"></span><span>${e.team==="Liverpool"?"<b>LFC</b> ":""}${esc(e.text)}</span></li>`).join("")}</ul>`:`<p class="note">No goals, cards or subs reported yet.</p>`)+
   `<p class="note">Checked ${new Date(r.at).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}${src.length?" · "+src.filter(x=>x&&typeof x==="object").map(x=>`<a href="${url(x.url)}">${esc(x.title||"source")}</a>`).join(" · "):""}</p>`;
 }
 // ---- Standalone site: live data straight from ESPN's public JSON feed (no AI, no key) ----
@@ -937,7 +938,7 @@ function espnRender(f,d){
  const pred=f.xi.map(r=>norm(r[0]));
  const com=(d.commentary||[]).filter(x=>x.text).slice(-12).reverse();
  $("lbody").innerHTML=(stats.length&&st.state!=="pre"?`<div class="lstats">${stats.map(([l,v])=>`<div><b>${esc(v)}</b><span>${l}</span></div>`).join("")}</div>`:"")+
-  (ev.length?`<ul class="lev">${ev.map(e=>`<li><span class="m">${esc(e.m)}</span><span class="ic ${e.t}"></span><span>${/Liverpool/.test(e.team)?"<b>LFC</b> ":""}${esc(e.x)}</span></li>`).join("")}</ul>`:st.state!=="pre"?`<p class="note">No goals, cards or subs yet.</p>`:"")+
+  (ev.length?`<h4 class="lsub">Key moments</h4><ul class="lev">${ev.slice().reverse().map(e=>`<li><span class="m">${esc(e.m)}</span><span class="ic ${e.t}"></span><span>${/Liverpool/.test(e.team)?"<b>LFC</b> ":""}${esc(e.x)}</span></li>`).join("")}</ul>`:st.state!=="pre"?`<p class="note">No goals, cards or subs yet.</p>`:"")+
   ""+
   (com.length?`<details class="com"${st.state==="in"?" open":""}><summary>Live commentary</summary><ul class="lev">${com.map(x=>`<li style="grid-template-columns:3em minmax(0,1fr)"><span class="m">${esc(x.time?.displayValue||"")}</span><span>${esc(x.text)}</span></li>`).join("")}</ul></details>`:"")+
   `<p class="note">Checked ${new Date(d.at).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}</p>`;
