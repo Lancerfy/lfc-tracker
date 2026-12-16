@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-kD5rtNin+370o6ZecXWpxhWXMWStSndMmD4gSLxkXQY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-dZogdT/5wfGtngkhywCv3spctfOV8XThDGioSLWcHOw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -111,6 +111,7 @@ ul{padding-left:20px}
 .br em,.cr em{font-style:normal;text-align:right}
 .cr{display:grid;grid-template-columns:7.5em minmax(0,1fr) 6.5em;gap:8px;align-items:center;font-size:15px;margin:4px 0}
 .cr i{display:block;height:14px;border-radius:3px;background:var(--red)}
+.live .mp{border:0;padding:0;margin:0;background:none}
 .mp{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0;background:var(--card)}
 .mp h4{margin:0 0 4px;font:700 18px "Barlow Condensed",sans-serif}
 .mp .sc{font:800 30px "Barlow Condensed",sans-serif;margin:2px 0 8px}
@@ -299,6 +300,8 @@ footer li{margin:4px 0;font-size:15px}
  <div class="wrap">
   <div class="chips" id="fx"></div>
   <div id="livebox" class="live" hidden>
+   <div class="seg" id="mt" role="group" aria-label="Prediction or live" hidden><button type="button" data-v="pred" aria-pressed="true">Prediction</button><button type="button" data-v="live" aria-pressed="false">Live</button></div>
+   <div id="lview">
    <div class="lhead"><span class="lbadge" id="lstate">Live</span><span class="note" id="lwhen"></span></div>
    <div class="lscore" id="lscore"></div>
    <div id="lbody"></div>
@@ -307,6 +310,8 @@ footer li{margin:4px 0;font-size:15px}
     <label class="lauto"><input type="checkbox" id="lauto"> Update every 3 minutes</label>
    </div>
    <p class="note" id="lnote">Found by an AI web search of live match reports, so it can run a few minutes behind and may miss things. Use the official app or TV for anything that matters.</p>
+   </div>
+   <div class="mp" id="mpred" hidden></div>
   </div>
   <div id="md"></div>
   <div class="main">
@@ -330,7 +335,6 @@ footer li{margin:4px 0;font-size:15px}
     </div>
     <p class="note" id="pnote">Percentages are my own estimate of each player starting, not official. Tap a shirt for stats.</p>
     <div class="meta" id="meta"></div>
-    <div class="mp" id="mpred" hidden></div>
     <div class="w2w" id="w2w"></div>
    </div>
    <div class="side">
@@ -568,13 +572,27 @@ const SHIRT=`<svg viewBox="0 0 40 40" aria-hidden="true"><path class="b" d="M13 
 
 function modelFx(f){const M=(D.model&&Array.isArray(D.model.fixtures)?D.model.fixtures:[]).find(x=>x&&x.id===f.id);return M||null}
 function modelXI(f){const M=modelFx(f);if(!M||!Array.isArray(M.xi)||M.xi.length!==11||!M.xi.every(r=>Array.isArray(r)&&r.length===4))return null;return M.xi.map(r=>[String(r[0]),+r[1],+r[2],+r[3]])}
+let mtView=null,mtFx=null;
+function mtabs(f){
+ const box=$("livebox"),k=kickoff(f),n=Date.now(),D3=3*864e5;
+ const liveOK=!!k&&(SITE?!!f.espn&&(eWin(f)||(n<k&&k-n<D3)||(!!eData[f.id]&&n>k)):!!SAMPLE&&!f.result&&(inWindow(f)||(n<k&&k-n<D3)));
+ const predOK=!$("mpred").hidden;
+ box.hidden=!(liveOK||predOK);
+ if(mtFx!==f.id){mtView=null;mtFx=f.id}
+ const started=!!k&&n>=k-5*6e4;
+ const v=!liveOK?"pred":!predOK?"live":(mtView||(started?"live":"pred"));
+ $("mt").hidden=!(liveOK&&predOK);
+ $("mt").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===v)));
+ $("lview").hidden=v!=="live";$("mpred").style.display=v==="pred"?"":"none";
+}
 function mpred(f){
  const P=D.proj&&Array.isArray(D.proj.matches)?D.proj.matches.find(m=>m&&m.id===f.id):null,el=$("mpred");
- if(!P||f.result||![P.win,P.draw,P.loss].every(Number.isFinite)){el.hidden=true;return}
+ if(!P||![P.win,P.draw,P.loss].every(Number.isFinite)){el.hidden=true;return}
  el.hidden=false;
  const opp=f.opponent||f.tab,sc=String(P.score||"").split("-"),[a,b]=f.home===false?[opp,"Liverpool"]:["Liverpool",opp],[x,y]=f.home===false?[sc[1],sc[0]]:[sc[0],sc[1]];
  const seg=(c,v,t)=>v>0?`<span class="${c}" style="width:${+v}%" title="${t}">${v>=9?`${t} ${+v}%`:""}</span>`:"";
- el.innerHTML=`<h4>Stats prediction</h4><div class="sc">${esc(a)} ${esc(x)}–${esc(y)} ${esc(b)}</div><div class="wdl" role="img" aria-label="Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%">${seg("w",P.win,"Win")}${seg("d",P.draw,"Draw")}${seg("l",P.loss,"Loss")}</div><p class="note">Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%. Expected goals ${(+P.xgFor).toFixed(1)} v ${(+P.xgAgainst).toFixed(1)}, from both teams' scoring and conceding this season${f.home===false?"":" and home advantage"}. ${esc(P.note||"")}</p>`;
+ const ed=SITE?eData[f.id]:null,ec=ed?.header?.competitions?.[0],done=f.result?String(f.result.score||""):ec?.status?.type?.completed?(()=>{const c=ec.competitors||[],h=c.find(x=>x.homeAway==="home"),a=c.find(x=>x.homeAway==="away");return h&&a?`${h.team?.shortDisplayName||h.team?.displayName||""} ${h.score??""}–${a.score??""} ${a.team?.shortDisplayName||a.team?.displayName||""}`:""})():"";
+ el.innerHTML=(done?`<p class="note" style="margin:0 0 4px"><b>Final score:</b> ${esc(done)}</p>`:"")+`<h4>${done?"What the stats predicted":"Stats prediction"}</h4><div class="sc">${esc(a)} ${esc(x)}–${esc(y)} ${esc(b)}</div><div class="wdl" role="img" aria-label="Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%">${seg("w",P.win,"Win")}${seg("d",P.draw,"Draw")}${seg("l",P.loss,"Loss")}</div><p class="note">Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%. Expected goals ${(+P.xgFor).toFixed(1)} v ${(+P.xgAgainst).toFixed(1)}, from both teams' scoring and conceding this season${f.home===false?"":" and home advantage"}. ${esc(P.note||"")}</p>`;
 }
 // ---- Confirmed line-up, live ratings and match events (from ESPN on the site; from the saved team sheet otherwise)
 let pview=null,pviewFx=null;
@@ -665,7 +683,7 @@ function lineups(){
  liveSetup(f);
  let rec=Array.isArray(D.record)?D.record:[];$("recsec").hidden=!rec.length;
  rec=rec.filter(r=>r&&Number.isFinite(+r.right)&&+r.of>0).map(r=>({match:r.match,right:+r.right,of:+r.of}));if(rec.length){const t=rec.reduce((a,r)=>a+r.right,0),o=rec.reduce((a,r)=>a+r.of,0),last=rec.slice(-5),lt=last.reduce((a,r)=>a+r.right,0),lo=last.reduce((a,r)=>a+r.of,0);$("recfig").innerHTML=`<div><b>${Math.round(t/o*100)}%</b><span>Starters predicted correctly, all games (${t} of ${o})</span></div>`+(rec.length>5?`<div><b>${Math.round(lt/lo*100)}%</b><span>Last five games</span></div>`:"");$("rec").innerHTML=rec.map(r=>`<div class="cr"><span>${esc(r.match)}</span><i style="width:${(r.right/r.of*100).toFixed(1)}%"></i><em>${r.right} of ${r.of}</em></div>`).join("")}
- mpred(f);$("w2w").innerHTML=`<h4>Where to watch (UK)</h4>${tvHtml(f.date)}<p>${AUDIO}</p>`;
+ mpred(f);mtabs(f);$("w2w").innerHTML=`<h4>Where to watch (UK)</h4>${tvHtml(f.date)}<p>${AUDIO}</p>`;
  $("meta").innerHTML=f.meta.map(m=>`<span>${esc(m)}</span>`).join("");
  $("why").textContent=f.why;
 
@@ -868,6 +886,7 @@ function espnSetup(f){
  else{$("lstate").textContent="Not started";$("lstate").className="lbadge idle";$("lscore").textContent=(f.home===false?f.opponent+" v Liverpool":"Liverpool v "+f.opponent);$("lbody").innerHTML=`<p>Line-ups appear here about an hour before kick-off, then live score, events, stats and commentary.</p>`}
  if(changed&&!eData[f.id]&&!eWin(f)&&n>k&&n-k<4*864e5)espnFetch(f); // finished in the last few days: load the team sheet and ratings once
  if(changed||!eT)espnLoop();
+ mtabs(f);
 }
 function espnLoop(){
  clearTimeout(eT);eT=null;
@@ -926,6 +945,7 @@ function all(){
 
 $("fx").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cur=b.dataset.k;sel=null;save();lineups()}});
 $("pitch").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b)pick(b.dataset.n,+b.dataset.c)});
+$("mt").addEventListener("click",e=>{const b=e.target.closest("button");if(b){mtView=b.dataset.v;mtFx=cur;const f=D.fixtures.find(x=>x.id===cur);if(f)mtabs(f)}});
 $("xit").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pview=b.dataset.v;pviewFx=cur;sel=null;const f=D.fixtures.find(x=>x.id===cur);if(f)drawPitch(f)}});
 $("subsbar").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pick(b.dataset.n,null);$("card").scrollIntoView({block:"nearest",behavior:"smooth"})}});
 $("bench").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pick(b.dataset.n,null);$("card").scrollIntoView({block:"nearest",behavior:"smooth"})}});
