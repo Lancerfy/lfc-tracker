@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool predicted line-ups</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ORvxSB4i+My0D5HEZfI5alHGdVgB81NHxYQMf3j+NQY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool predicted line-ups</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LzyXCp2xxjzAY8c8H5jLGzcRV0xkN4mXCfMKh7wsWSk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -630,7 +630,7 @@ function lineups(){
  drawPitch(f);
  let md="";
  if(f.result)md+=`<div class="banner res"><b>${esc(f.result.score)}</b><p>${esc(f.result.text||"")}</p></div>`;
- if(C){const right=XI.filter(r=>C.includes(r[0])).length,miss=C.filter(n=>!XI.some(r=>r[0]===n));md+=`<div class="banner"><b>Confirmed team: the prediction got ${right} of 11</b><p>${miss.length?"Started instead of the predicted players: "+esc(miss.join(", "))+". ":""}✓ means the pick started, ✗ means they didn't.</p></div>`}
+ if(C){const right=XI.filter(r=>C.includes(r[0])).length,miss=C.filter(n=>!XI.some(r=>r[0]===n));md+=`<div class="banner"><b>Confirmed team: the prediction got ${right} of 11</b><p>${miss.length?"Started instead of the predicted players: "+esc(miss.join(", "))+". ":""}On the Predicted tab, ✓ means the pick started and ✗ means they didn't.</p></div>`}
  $("md").innerHTML=md;
  liveSetup(f);
  let rec=Array.isArray(D.record)?D.record:[];$("recsec").hidden=!rec.length;
