@@ -1561,9 +1561,9 @@
  },
  "ticketBottom": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "push": {
-  "id": "setup-1",
-  "title": "Liverpool FC Tracker alerts are on",
-  "body": "You'll get an alert here when tickets you could buy go on sale or big news breaks.",
+  "id": "test-2026-12-17",
+  "title": "Test alert: it works!",
+  "body": "This is your Liverpool FC Tracker test alert. Real ones come when tickets you could buy go on sale or big news breaks.",
   "url": "#fixtures"
  }
 }
