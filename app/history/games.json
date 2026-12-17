@@ -1,0 +1,3128 @@
+{
+"401878743": {
+"lg": "eng.1",
+"date": "2026-12-12T15:00Z",
+"name": "Leeds United at Liverpool",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Talla Ndiaye",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Luke Chambers",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Federico Chiesa",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401879213": {
+"lg": "eng.1",
+"date": "2026-12-05T12:30Z",
+"name": "Liverpool at Chelsea",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Federico Chiesa",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Luke Chambers",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401879219": {
+"lg": "eng.1",
+"date": "2026-12-02T19:30Z",
+"name": "Sunderland at Liverpool",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Bradley Barcola",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Alexis Mac Allister",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Federico Chiesa",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401879229": {
+"lg": "eng.1",
+"date": "2026-11-29T12:00Z",
+"name": "Liverpool at Everton",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Federico Chiesa",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401878755": {
+"lg": "eng.1",
+"date": "2026-11-22T16:30Z",
+"name": "Manchester United at Liverpool",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Jeremie Frimpong",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Federico Chiesa",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": true
+}
+]
+},
+"401879243": {
+"lg": "eng.1",
+"date": "2026-11-08T14:00Z",
+"name": "Liverpool at Crystal Palace",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Wataru Endo",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Víctor Muñoz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401879246": {
+"lg": "eng.1",
+"date": "2026-11-01T16:30Z",
+"name": "Arsenal at Liverpool",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Víctor Muñoz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Ryan Gravenberch",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Wataru Endo",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": false,
+"pos": "SUB",
+"sub": true
+}
+]
+},
+"401878765": {
+"lg": "eng.1",
+"date": "2026-10-25T14:00Z",
+"name": "Brighton & Hove Albion at Liverpool",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Ryan Gravenberch",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Wataru Endo",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Federico Chiesa",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401879262": {
+"lg": "eng.1",
+"date": "2026-10-17T14:00Z",
+"name": "Liverpool at Brentford",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Jeremie Frimpong",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Wataru Endo",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401879264": {
+"lg": "eng.1",
+"date": "2026-10-11T15:30Z",
+"name": "Manchester City at Liverpool",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Ryan Gravenberch",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Jeremie Frimpong",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Federico Chiesa",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Wataru Endo",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401879276": {
+"lg": "eng.1",
+"date": "2026-09-20T13:00Z",
+"name": "Liverpool at AFC Bournemouth",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Ryan Gravenberch",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Víctor Muñoz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": true
+}
+]
+},
+"401879279": {
+"lg": "eng.1",
+"date": "2026-09-12T14:00Z",
+"name": "Fulham at Liverpool",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Ryan Gravenberch",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Alexis Mac Allister",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Milos Kerkez",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Wataru Endo",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401879288": {
+"lg": "eng.1",
+"date": "2026-09-04T19:00Z",
+"name": "Liverpool at Ipswich Town",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Wataru Endo",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Bradley Barcola",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Ryan Gravenberch",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Jeremie Frimpong",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401879314": {
+"lg": "eng.1",
+"date": "2026-08-29T11:30Z",
+"name": "Nottingham Forest at Liverpool",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Ryan Gravenberch",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Ronald Araujo",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Wataru Endo",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": true
+}
+]
+},
+"401879319": {
+"lg": "eng.1",
+"date": "2026-08-23T15:30Z",
+"name": "Liverpool at Newcastle United",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Ryan Gravenberch",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Wataru Endo",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": false,
+"pos": "SUB",
+"sub": true
+}
+]
+},
+"401915369": {
+"lg": "uefa.champions",
+"date": "2026-12-09T20:00Z",
+"name": "FC Porto at Liverpool",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Luke Chambers",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Cody Gakpo",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Alexander Isak",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Jayden Danns",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Freddie Woodman",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Milos Kerkez",
+"start": false,
+"pos": "SUB",
+"sub": true
+}
+]
+},
+"401915292": {
+"lg": "uefa.champions",
+"date": "2026-11-25T20:00Z",
+"name": "Liverpool at Club Brugge",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Freddie Woodman",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Virgil van Dijk",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Luke Chambers",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Alexis Mac Allister",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Jayden Danns",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401915382": {
+"lg": "uefa.champions",
+"date": "2026-11-04T17:45Z",
+"name": "Liverpool at Fenerbahce",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Luke Chambers",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Freddie Woodman",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Jayden Danns",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Alexander Isak",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Florian Wirtz",
+"start": false,
+"pos": "SUB",
+"sub": true
+}
+]
+},
+"401915397": {
+"lg": "uefa.champions",
+"date": "2026-10-20T19:00Z",
+"name": "Villarreal at Liverpool",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Ryan Gravenberch",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Luke Chambers",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Jayden Danns",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Bradley Barcola",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Freddie Woodman",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Michael Laffey",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401915415": {
+"lg": "uefa.champions",
+"date": "2026-10-14T16:45Z",
+"name": "Liverpool at LASK Linz",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Ryan Gravenberch",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Luke Chambers",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Wellity Lucky",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Alexis Mac Allister",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Jayden Danns",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Freddie Woodman",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Joshua Lambie",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401915446": {
+"lg": "uefa.champions",
+"date": "2026-09-09T19:00Z",
+"name": "Atlético Madrid at Liverpool",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Trey Nyoni",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Víctor Muñoz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Ryan Gravenberch",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Freddie Woodman",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Jayden Danns",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Luke Chambers",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401921842": {
+"lg": "eng.league_cup",
+"date": "2026-10-28T20:00Z",
+"name": "Chelsea at Liverpool",
+"players": [
+{
+"name": "Giorgi Mamardashvili",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Virgil van Dijk",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Ryan Gravenberch",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Florian Wirtz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Wataru Endo",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Alisson Becker",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Luke Chambers",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Alexis Mac Allister",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Federico Chiesa",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401914257": {
+"lg": "eng.league_cup",
+"date": "2026-09-15T19:00Z",
+"name": "Tottenham Hotspur at Liverpool",
+"players": [
+{
+"name": "Giorgi Mamardashvili",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Ryan Gravenberch",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Víctor Muñoz",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Wataru Endo",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Luke Chambers",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Alexander Isak",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Alisson Becker",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+},
+"401932187": {
+"lg": "eng.league_cup",
+"date": "2026-12-16T20:00Z",
+"name": "AFC Bournemouth at Liverpool",
+"players": [
+{
+"name": "Giorgi Mamardashvili",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "CM",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "LF",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "RF",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Luke Chambers",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Florian Wirtz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Jérémy Jacquet",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Alexander Isak",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Alisson Becker",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Federico Chiesa",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
+}
+}

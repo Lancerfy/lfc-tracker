@@ -1,0 +1,670 @@
+{
+ "updated": "2026-12-17T14:40:00Z",
+ "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
+ "how_it_works": {
+  "credits": {
+   "summary": "You earn 1 match credit for each match ticket you buy through an official LFC sale and use yourself. There are 8 separate balances: Premier League, European, FA Cup and League Cup, each home and away. Your balance decides which sale you can enter and how early.",
+   "earns_a_credit": [
+    "Buying and attending a PL home general admission ticket from All Red sales, Additional Members Sales, Ticket Exchange, Local Sales or the Young Adult Area",
+    "Buying a cup or European home ticket in any club sale",
+    "Buying an away ticket (European away also counts if forwarded to a Friends & Family member who attends)"
+   ],
+   "does_not_earn": [
+    "Tickets forwarded to you",
+    "Hospitality",
+    "Season tickets",
+    "Ticket Exchange seats you listed that didn't sell"
+   ],
+   "credits_count_only_if": "You hold All Red Full, Light or Junior membership (or a season ticket).",
+   "check_balance": "LFC Official App > Match Credits, or My Account on liverpoolfc.com",
+   "sources": [
+    "https://www.liverpoolfc.com/tickets/match-credits",
+    "https://www.liverpoolfc.com/news/ticketing-changes-2026-27-season-following-comprehensive-review"
+   ]
+  },
+  "multi_year_loyalty": {
+   "summary": "From 2026/27 credits count over a rolling three seasons instead of one. PL and home cup: 2026/27 uses 2025/26 only; 2027/28 uses 2025/26+2026/27; full three-season window by 2028/29–2029/30. Cup away already uses three seasons.",
+   "why_it_matters": "Any credits you earns in 2026/27 still help him in 2027/28 and 2028/29.",
+   "sources": [
+    "https://www.liverpoolfc.com/info/multi-year-loyalty"
+   ]
+  },
+  "pl_home_thresholds": {
+   "13_plus": "Guaranteed all 19 home games",
+   "4_to_12": "Ballot for all home games",
+   "under_4": "Ballot for most home games, but not Arsenal, Chelsea, Everton, Man City, Man Utd, Spurs or the final home game",
+   "sources": [
+    "https://www.liverpoolfc.com/tickets/match-credits",
+    "https://www.liverpoolfc.com/tickets/members-ticket-sale"
+   ]
+  },
+  "sale_calendar": {
+   "summary": "Home league tickets are sold twice a season: July (Aug–Dec games) and November (Jan–May games). Members register about two weeks before, then 13+ credit holders buy, then ballots run.",
+   "nov_2026_example": "Register 26 Oct–2 Nov; 13+ sale 10–11 Nov; ballots 12–13 Nov.",
+   "next": "Expect registration for the first half of 2027/28 around June 2027 (estimate based on the July pattern).",
+   "sources": [
+    "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+    "https://www.liverpoolfc.com/news/all-red-ticket-sale-details-confirmed-for-remaining-premier-league-home-games"
+   ]
+  },
+  "additional_members_sales": {
+   "summary": "Leftover and Ticket Exchange seats for each home league game, sold 1–2 weeks before at face value to registered All Red members by credit level. For Spurs (19 Dec) it went to 4+ then 3+ credits.",
+   "zero_credit_outlook": "Unlikely to reach 0 for any league game this season.",
+   "sources": [
+    "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
+    "https://www.liverpoolfc.com/tickets/ticket-exchange"
+   ]
+  },
+  "ticket_exchange": {
+   "summary": "The club's official resale. Season ticket holders and members return seats they can't use; those seats are resold at face value inside the Additional Members Sales. It covers Premier League home games only, not cups.",
+   "sources": [
+    "https://www.liverpoolfc.com/tickets/ticket-exchange"
+   ]
+  },
+  "auto_cup_scheme": {
+   "summary": "Once you're in it, you automatically get a ticket for every home European, FA Cup and League Cup game for as long as Liverpool stay in that competition.",
+   "how_to_join": "All Red members (Full, Light, Junior) enter a ballot, usually opening in June. No credit threshold is published.",
+   "best_route_for_rob": true,
+   "sources": [
+    "https://www.liverpoolfc.com/tickets/auto-cup-scheme-information",
+    "https://www.liverpoolfc.com/tickets/auto-cup-ticket-scheme"
+   ]
+  },
+  "local_general_sale": {
+   "summary": "About 500 tickets per cup or European home game at £9, by ballot, for people with an L postcode registered on their account. Up to 4 entries, card charged only if you win.",
+   "sources": [
+    "https://www.liverpoolfc.com/tickets/auto-cup-scheme-information",
+    "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/ticket-info-european-cup-home/porto-home-cl-2627"
+   ]
+  },
+  "young_adult_area": {
+   "summary": "For All Red Full or Light members aged 17–24. 200 seats per PL home game at £25.75, by ballot for anyone under 13 credits, registration about two weeks before each game.",
+   "sources": [
+    "https://www.liverpoolfc.com/info/young-adult-area"
+   ]
+  },
+  "away_games": {
+   "summary": "Sold strictly by away credit balance. League away games this season stopped at 15 credits, so 0 credits has no route.",
+   "sources": [
+    "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/premier-league-away/hull-city-v-liverpool"
+   ]
+  },
+  "avoid": {
+   "summary": "Only buy through liverpoolfc.com or the LFC Official App. Third-party sites (e.g. livefootballtickets, footballticketnet, hellotickets) sell above face value; reselling football tickets without club permission is illegal in the UK, and the club cancels touted tickets and can ban the members involved.",
+   "sources": [
+    "https://www.liverpoolfc.com/news/protecting-fair-access-tickets-important-information-supporters"
+   ]
+  }
+ },
+ "routes_for_zero_credits_ranked": [
+  {
+   "rank": 1,
+   "route": "Auto Cup Scheme ballot",
+   "when": "Around June 2027",
+   "why": "Win it and you get home cup and European tickets all season, each one earning a credit."
+  },
+  {
+   "rank": 2,
+   "route": "Register for the 2027/28 All Red ballot",
+   "when": "Around June 2027",
+   "why": "Under-4 members can ballot for most home league games. Renew All Red membership before the deadline."
+  },
+  {
+   "rank": 3,
+   "route": "Register-interest sales for low-demand cup ties",
+   "when": "After each cup draw",
+   "why": "Sometimes opened to all members if lower credit sales don't sell out (e.g. the Bournemouth QF)."
+  }
+ ],
+ "key_dates_to_alert": [
+  {
+   "date": "2026-12-17",
+   "approx": false,
+   "what": "Carabao Cup semi-final draw tonight (about 10:15pm). If Liverpool are at home in the first leg, sale details follow within days; watch for a register-interest sale open to all members."
+  },
+  {
+   "date": "2027-01-09",
+   "approx": false,
+   "what": "FA Cup 3rd round at Forest; R4 draw follows"
+  },
+  {
+   "date": "2027-06-01",
+   "approx": true,
+   "what": "Auto Cup Scheme ballot and 2027/28 All Red registration usually open in June"
+  }
+ ],
+ "fixtures": [
+  {
+   "date": "2026-12-19",
+   "kickoff_uk": "17:30",
+   "opponent": "Tottenham Hotspur",
+   "venue": "H",
+   "competition": "Premier League",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "none",
+   "sale_status": "Additional Members Sale running: 4+ credits from 11am Mon 14 Dec, 3+ credits from 8:15am Thu 17 Dec. Nothing for 0 credits.",
+   "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
+   "what_to_watch": "0 credits allowed) opens about two weeks before each home league match.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "kickoff_uk": "17:30",
+   "opponent": "Hull City",
+   "venue": "A",
+   "competition": "Premier League",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "none",
+   "sale_status": "Sold out to members with 15+ away credits (sale ended Mon 7 Dec).",
+   "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
+   "what_to_watch": "Nothing to watch at 0 credits.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/premier-league-away/hull-city-v-liverpool"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "kickoff_uk": "20:15",
+   "opponent": "Aston Villa",
+   "venue": "A",
+   "competition": "Premier League",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away credits only.",
+   "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
+   "what_to_watch": "Nothing to watch at 0 credits.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "kickoff_uk": "15:00",
+   "opponent": "Coventry City",
+   "venue": "H",
+   "competition": "Premier League",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "very_low",
+   "sale_status": "Main sale and ballots done in Nov. Additional Members Sale expected around 21–24 Dec (estimate).",
+   "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
+   "what_to_watch": "Watch the Additional Members Sale announcement. 0 credits allowed) opens about two weeks before each home league match.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.liverpoolfc.com/news/all-red-ticket-sale-details-confirmed-for-remaining-premier-league-home-games",
+    "https://www.liverpoolfc.com/info/all-members-tickets"
+   ],
+   "in_under4_ballot_list": true
+  },
+  {
+   "date": "2027-01-05",
+   "kickoff_uk": "20:15",
+   "opponent": "Sunderland",
+   "venue": "A",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away credits only.",
+   "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
+   "what_to_watch": "Nothing to watch at 0 credits.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule"
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "kickoff_uk": "17:15",
+   "opponent": "Nottingham Forest",
+   "venue": "A",
+   "competition": "FA Cup third round",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away cup tickets go by FA Cup away credits from the last three seasons (2023/24 to 2025/26). TNT Sports, BBC One.",
+   "how_tickets_are_sold": "Away cup sales run by FA Cup away credit balance, highest first.",
+   "what_to_watch": "Nothing to watch at 0 credits.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.si.com/soccer/2026-27-fa-cup-third-round-draw-all-fixtures",
+    "https://www.thefa.com/news/2026/dec/11/emiates-fa-cup-third-round-broadcast-selections-20261112",
+    "https://www.liverpoolfc.com/tickets/match-credits"
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "kickoff_uk": "15:00",
+   "opponent": "Crystal Palace",
+   "venue": "H",
+   "competition": "Premier League",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "very_low",
+   "sale_status": "Main sale and ballots done in Nov. Additional Members Sale expected early Jan (estimate).",
+   "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
+   "what_to_watch": "Watch the Additional Members Sale announcement. 0 credits allowed) opens about two weeks before each home league match.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.liverpoolfc.com/news/all-red-ticket-sale-details-confirmed-for-remaining-premier-league-home-games",
+    "https://www.liverpoolfc.com/info/all-members-tickets"
+   ],
+   "in_under4_ballot_list": true
+  },
+  {
+   "date": "2027-01-19",
+   "kickoff_uk": "20:00",
+   "opponent": "Inter Milan",
+   "venue": "A",
+   "competition": "Champions League (league phase MD7)",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "none",
+   "sale_status": "European away credits only.",
+   "how_tickets_are_sold": "European away sales go by European away credit balance.",
+   "what_to_watch": "Nothing to watch at 0 credits.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://bleacherreport.com/articles/25489784-champions-league-draw-2026-27-schedule-dates-league-phase-fixtures"
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "kickoff_uk": "16:30",
+   "opponent": "Manchester United",
+   "venue": "A",
+   "competition": "Premier League",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away credits only. Moved to Sunday for Sky Sports.",
+   "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
+   "what_to_watch": "Nothing to watch at 0 credits.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.liverpoolfc.com/news/liverpool-premier-league-fixture-updates-january-manchester-united-everton"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "kickoff_uk": "20:00",
+   "opponent": "RC Lens",
+   "venue": "H",
+   "competition": "Champions League (league phase MD8)",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "low",
+   "sale_status": "Sale not announced yet. Based on the Porto game (sale opened 3 weeks before), expect it around 5–8 Jan 2027.",
+   "how_tickets_are_sold": "European home: Auto Cup Scheme members first, then Priority Right Holders, then members by European home credit balance, highest first (Porto went down to 3 credits). A Local General Sale ballot (L postcodes only, £9) opens the day after.",
+   "what_to_watch": "Watch for 'Liverpool v Lens ticket details'.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.ents24.com/liverpool-events/anfield-stadium-liverpool-fc/liverpool-v-rc-lens-champions-league-league-phase/7527482",
+    "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/ticket-info-european-cup-home/porto-home-cl-2627",
+    "https://www.liverpoolfc.com/tickets/auto-cup-scheme-information"
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "kickoff_uk": "12:30",
+   "opponent": "Everton",
+   "venue": "H",
+   "competition": "Premier League",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "none",
+   "sale_status": "Not in the under-4 ballot list; Additional Members Sales unlikely to reach low credit levels.",
+   "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
+   "what_to_watch": "0 credits allowed) opens about two weeks before each home league match.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.liverpoolfc.com/news/liverpool-premier-league-fixture-updates-january-manchester-united-everton",
+    "https://www.liverpoolfc.com/info/all-members-tickets"
+   ],
+   "in_under4_ballot_list": false
+  },
+  {
+   "date": "2027-02-06",
+   "kickoff_uk": "15:00",
+   "opponent": "Arsenal",
+   "venue": "A",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away credits only.",
+   "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
+   "what_to_watch": "Nothing to watch.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule"
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "kickoff_uk": "20:00",
+   "opponent": "Coventry City",
+   "venue": "A",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away credits only.",
+   "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
+   "what_to_watch": "Nothing to watch.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule"
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "kickoff_uk": "15:00",
+   "opponent": "Hull City",
+   "venue": "H",
+   "competition": "Premier League",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "very_low",
+   "sale_status": "Main sale and ballots done in Nov. Additional Members Sale expected early Feb (estimate).",
+   "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
+   "what_to_watch": "Watch the Additional Members Sale announcement. 0 credits allowed) opens about two weeks before each home league match.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.liverpoolfc.com/tickets/match/liverpool-v-hull-city-2026-27",
+    "https://www.liverpoolfc.com/info/all-members-tickets"
+   ],
+   "in_under4_ballot_list": true
+  },
+  {
+   "date": "2027-02-27",
+   "kickoff_uk": "15:00",
+   "opponent": "Tottenham Hotspur",
+   "venue": "A",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away credits only.",
+   "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
+   "what_to_watch": "Nothing to watch.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule"
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "kickoff_uk": "20:00",
+   "opponent": "Aston Villa",
+   "venue": "H",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "very_low",
+   "sale_status": "Main sale and ballots done in Nov. Additional Members Sale expected mid Feb (estimate).",
+   "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
+   "what_to_watch": "Watch the Additional Members Sale announcement. 0 credits allowed) opens about two weeks before each home league match.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule",
+    "https://www.liverpoolfc.com/info/all-members-tickets"
+   ],
+   "in_under4_ballot_list": true
+  },
+  {
+   "date": "2027-03-13",
+   "kickoff_uk": "15:00",
+   "opponent": "Ipswich Town",
+   "venue": "H",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "very_low",
+   "sale_status": "Main sale and ballots done in Nov. Additional Members Sale expected late Feb (estimate).",
+   "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
+   "what_to_watch": "Watch the Additional Members Sale announcement. 0 credits allowed) opens about two weeks before each home league match.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule",
+    "https://www.liverpoolfc.com/info/all-members-tickets"
+   ],
+   "in_under4_ballot_list": true
+  },
+  {
+   "date": "2027-03-20",
+   "kickoff_uk": "15:00",
+   "opponent": "Fulham",
+   "venue": "A",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away credits only. May move if Liverpool reach the League Cup final (21 Mar).",
+   "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
+   "what_to_watch": "Nothing to watch.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule",
+    "https://www.si.com/soccer/2026-27-carabao-cup-draw-fixtures-results-guide-each-round"
+   ]
+  },
+  {
+   "date": "2027-04-10",
+   "kickoff_uk": "15:00",
+   "opponent": "Newcastle United",
+   "venue": "H",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "very_low",
+   "sale_status": "Main sale and ballots done in Nov. Additional Members Sale expected late Mar (estimate).",
+   "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
+   "what_to_watch": "Watch the Additional Members Sale announcement. 0 credits allowed) opens about two weeks before each home league match.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule",
+    "https://www.liverpoolfc.com/info/all-members-tickets"
+   ],
+   "in_under4_ballot_list": true
+  },
+  {
+   "date": "2027-04-17",
+   "kickoff_uk": "15:00",
+   "opponent": "Nottingham Forest",
+   "venue": "A",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away credits only.",
+   "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
+   "what_to_watch": "Nothing to watch.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule"
+   ]
+  },
+  {
+   "date": "2027-04-24",
+   "kickoff_uk": "15:00",
+   "opponent": "Leeds United",
+   "venue": "A",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away credits only.",
+   "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
+   "what_to_watch": "Nothing to watch.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule"
+   ]
+  },
+  {
+   "date": "2027-05-01",
+   "kickoff_uk": "15:00",
+   "opponent": "Chelsea",
+   "venue": "H",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "none",
+   "sale_status": "Not in the under-4 ballot list.",
+   "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
+   "what_to_watch": "0 credits allowed) opens about two weeks before each home league match.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule",
+    "https://www.liverpoolfc.com/info/all-members-tickets"
+   ],
+   "in_under4_ballot_list": false
+  },
+  {
+   "date": "2027-05-08",
+   "kickoff_uk": "15:00",
+   "opponent": "Manchester City",
+   "venue": "A",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away credits only.",
+   "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
+   "what_to_watch": "Nothing to watch.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule"
+   ]
+  },
+  {
+   "date": "2027-05-15",
+   "kickoff_uk": "15:00",
+   "opponent": "Brentford",
+   "venue": "H",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "very_low",
+   "sale_status": "Main sale and ballots done in Nov. Additional Members Sale expected early May (estimate).",
+   "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
+   "what_to_watch": "Watch the Additional Members Sale announcement. 0 credits allowed) opens about two weeks before each home league match.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule",
+    "https://www.liverpoolfc.com/info/all-members-tickets"
+   ],
+   "in_under4_ballot_list": true
+  },
+  {
+   "date": "2027-05-23",
+   "kickoff_uk": "15:00",
+   "opponent": "Brighton & Hove Albion",
+   "venue": "A",
+   "competition": "Premier League",
+   "kickoff_confirmed": false,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away credits only.",
+   "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
+   "what_to_watch": "Nothing to watch.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule"
+   ]
+  },
+  {
+   "date": "2027-05-30",
+   "kickoff_uk": "16:00",
+   "opponent": "AFC Bournemouth",
+   "venue": "H",
+   "competition": "Premier League (final day)",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "none",
+   "sale_status": "Last home game is excluded from the under-4 ballot.",
+   "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
+   "what_to_watch": "0 credits allowed) opens about two weeks before each home league match.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule",
+    "https://www.liverpoolfc.com/info/all-members-tickets"
+   ],
+   "in_under4_ballot_list": false
+  }
+ ],
+ "conditional_fixtures": [
+  {
+   "event": "Carabao Cup semi-final (two legs)",
+   "dates": "1st legs w/c 11 Jan 2027, 2nd legs w/c 1 Feb 2027",
+   "condition": "Liverpool are through after beating Bournemouth 4-2. The draw is on Thu 17 Dec, after Fleetwood v Everton (about 10:15pm). Possible opponents: Man City, Crystal Palace or Sunderland, Fleetwood or Everton.",
+   "chance_at_0_credits": "low",
+   "note": "Home leg sold like the Bournemouth QF: Priority Right Holders, then League Cup home credit 2, then 1, then possibly a register-interest sale for all members.",
+   "sources": [
+    "https://www.liverpoolfc.com/news/when-is-the-draw-for-carabao-cup-semi-finals",
+    "https://www.si.com/soccer/2026-27-carabao-cup-draw-fixtures-results-guide-each-round",
+    "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/league-cup-home/bournemouth-home-carabao-cup-2627"
+   ]
+  },
+  {
+   "event": "Carabao Cup final, Wembley",
+   "dates": "Sun 21 Mar 2027",
+   "condition": "If Liverpool reach it",
+   "chance_at_0_credits": "none",
+   "note": "Finals are sold by credit history; 0 credits will not reach.",
+   "sources": [
+    "https://www.si.com/soccer/2026-27-carabao-cup-draw-fixtures-results-guide-each-round"
+   ]
+  },
+  {
+   "event": "FA Cup fourth round",
+   "dates": "TBC (draw after 3rd round)",
+   "condition": "If Liverpool beat Forest on 9 Jan",
+   "chance_at_0_credits": "low_if_home",
+   "note": "Home ties: Auto Cup Scheme, then FA Cup home credit balance. Away ties: away credits only.",
+   "sources": [
+    "https://www.liverpoolfc.com/tickets/auto-cup-scheme-information"
+   ]
+  },
+  {
+   "event": "Champions League knockout play-off",
+   "dates": "16–17 and 23–24 Feb 2027",
+   "condition": "Only if Liverpool finish 9th–24th in the league phase (5th after MD5)",
+   "chance_at_0_credits": "low",
+   "note": "Home leg sold like the league phase.",
+   "sources": [
+    "https://bleacherreport.com/articles/25489784-champions-league-draw-2026-27-schedule-dates-league-phase-fixtures"
+   ]
+  },
+  {
+   "event": "Champions League round of 16",
+   "dates": "9–10 and 16–17 Mar 2027",
+   "condition": "If they qualify",
+   "chance_at_0_credits": "very_low",
+   "sources": [
+    "https://bleacherreport.com/articles/25489784-champions-league-draw-2026-27-schedule-dates-league-phase-fixtures"
+   ]
+  },
+  {
+   "event": "Champions League QF / SF / final",
+   "dates": "QF 6–7 & 13–14 Apr; SF 27–28 Apr & 4–5 May; final 5 Jun 2027",
+   "condition": "If they progress",
+   "chance_at_0_credits": "none",
+   "sources": [
+    "https://bleacherreport.com/articles/25489784-champions-league-draw-2026-27-schedule-dates-league-phase-fixtures"
+   ]
+  }
+ ],
+ "notes": [
+  "Kick-offs after January marked kickoff_confirmed=false can still move for TV.",
+  "Additional Members Sale dates are estimates based on the Spurs sale (opened 5 days before the match). Check the official page.",
+  "Away kick-offs for Sunderland, Arsenal, Coventry, Spurs and later are from the original fixture list."
+ ],
+ "sources": [
+  "https://bleacherreport.com/articles/25489784-champions-league-draw-2026-27-schedule-dates-league-phase-fixtures",
+  "https://www.ents24.com/liverpool-events/anfield-stadium-liverpool-fc/liverpool-v-rc-lens-champions-league-league-phase/7527482",
+  "https://www.liverpoolfc.com/info/all-members-tickets",
+  "https://www.liverpoolfc.com/info/multi-year-loyalty",
+  "https://www.liverpoolfc.com/info/young-adult-area",
+  "https://www.liverpoolfc.com/news/all-red-ticket-sale-details-confirmed-for-remaining-premier-league-home-games",
+  "https://www.liverpoolfc.com/news/liverpool-premier-league-fixture-updates-january-manchester-united-everton",
+  "https://www.liverpoolfc.com/news/ticketing-changes-2026-27-season-following-comprehensive-review",
+  "https://www.liverpoolfc.com/tickets/auto-cup-scheme-information",
+  "https://www.liverpoolfc.com/tickets/auto-cup-ticket-scheme",
+  "https://www.liverpoolfc.com/tickets/match-credits",
+  "https://www.liverpoolfc.com/tickets/match/liverpool-v-hull-city-2026-27",
+  "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
+  "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+  "https://www.liverpoolfc.com/tickets/ticket-exchange",
+  "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/league-cup-home/bournemouth-home-carabao-cup-2627",
+  "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/premier-league-away/hull-city-v-liverpool",
+  "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/ticket-info-european-cup-home/porto-home-cl-2627",
+  "https://www.si.com/soccer/2026-27-carabao-cup-draw-fixtures-results-guide-each-round",
+  "https://www.si.com/soccer/2026-27-fa-cup-third-round-draw-all-fixtures",
+  "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule",
+  "https://www.thefa.com/news/2026/dec/11/emiates-fa-cup-third-round-broadcast-selections-20261112"
+ ]
+}

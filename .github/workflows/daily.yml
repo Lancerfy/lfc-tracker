@@ -1,0 +1,66 @@
+# Keeps Liverpool FC Tracker up to date on its own, with no AI and nobody in the loop.
+# Every hour it checks ESPN for finished games and new fixtures; once a day (05:20 UTC) it does a full
+# refresh. Facts come from ESPN's free feed; the research Claude adds (team news, rumours, tickets)
+# is kept as it is. Nothing is published unless every test passes.
+name: Data refresh
+on:
+  schedule:
+    - cron: "20 5 * * *"
+    - cron: "50 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check ESPN for finished games and new fixtures
+        id: facts
+        working-directory: app
+        run: |
+          set -euo pipefail
+          cp data.json /tmp/before.json
+          python3 -I auto.py results
+          python3 -I auto.py roll
+          if cmp -s <(python3 -c 'import json,sys;d=json.load(open("/tmp/before.json"));[d.pop(k,None) for k in ("updated","updatedLabel")];print(json.dumps(d,sort_keys=True))') \
+                    <(python3 -c 'import json,sys;d=json.load(open("data.json"));[d.pop(k,None) for k in ("updated","updatedLabel")];print(json.dumps(d,sort_keys=True))'); then
+            changed=no; else changed=yes; fi
+          full=no
+          if [ "$changed" = yes ] || [ "${{ github.event_name }}" = workflow_dispatch ] || [ "${{ github.event.schedule }}" = "20 5 * * *" ]; then full=yes; fi
+          if [ "$full" = no ]; then cp /tmp/before.json data.json; fi
+          echo "full=$full" >> "$GITHUB_OUTPUT"; echo "changed=$changed full=$full"
+      - name: Learn from results, predict, project the season, scout opponents
+        if: steps.facts.outputs.full == 'yes'
+        working-directory: app
+        run: |
+          set -euo pipefail
+          python3 -I model.py
+          python3 -I projections.py
+          python3 -I auto.py roll
+          python3 -I model.py
+          python3 -I projections.py
+          python3 -I opponents.py
+      - uses: actions/setup-node@v4
+        if: steps.facts.outputs.full == 'yes'
+        with:
+          node-version: 22
+      - name: Install the test browser
+        if: steps.facts.outputs.full == 'yes'
+        run: |
+          npm install -g playwright@1.63.0
+          npx -y playwright@1.63.0 install --with-deps chromium
+      - name: Test and publish
+        if: steps.facts.outputs.full == 'yes'
+        env:
+          GIT_NAME: github-actions[bot]
+          GIT_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          COMMIT_TRAILER: "Automatic refresh from ESPN's free feed."
+        run: bash app/publish.sh "Automatic data refresh"

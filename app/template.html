@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#c8102e">
+<title>Liverpool FC Tracker</title>
+<script>try{const t=localStorage.getItem("lfc-theme");if(t==="dark"||t==="light")document.documentElement.style.colorScheme=t}catch(e){}</script>
+<meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140c0e);--ink:light-dark(#1b1214,#f6eeef);--mute:light-dark(#6b5d60,#b9a9ac);--red:#c8102e;--deep:light-dark(#8f0b20,#2a0f15);--line:light-dark(#eadfe1,#35242a);--card:light-dark(#fbf6f7,#1e1316);--teal:light-dark(#00857e,#2fd1c6);--grass:#1f7a3a;--grass2:#22853f;--nav:76px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(var(--nav) + env(safe-area-inset-bottom,0px))}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,6vw,48px)}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:14px}
+h3{font-size:22px}
+a{color:inherit}
+.band{padding-block:clamp(20px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--red);color:#fff;padding-top:max(20px,env(safe-area-inset-top,0px));padding-bottom:18px}
+.hrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header p{margin:4px 0 0;opacity:.9;font-size:15px}
+.btn{font:600 15px Barlow,sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+header .btn{color:#fff}
+.hbtns{display:flex;gap:6px;flex:none}.btn.ib{padding:0;width:44px;font-size:20px;line-height:1}
+@media (max-width:430px){header .btn{padding:6px 9px;font-size:14px}header .btn.ib{padding:0;width:34px;border-color:transparent;font-size:19px}.hbtns{gap:2px}header.band .brand svg{width:28px}header.band .brand{gap:7px}header.band .hrow{gap:8px}header .brand h1{font-size:16.5px;letter-spacing:0}}
+@media (max-width:370px){header.band{padding-left:8px;padding-right:8px}header.band .wrap{padding-left:4px;padding-right:4px}header .hbtns .btn:not(.ib){padding:6px 7px}}
+.btn:disabled{opacity:.6;cursor:wait}
+button:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--bg);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(max-width:420px){nav a{font-size:11.5px;letter-spacing:-.1px}nav a svg{width:22px;height:22px}}
+nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:var(--nav);text-decoration:none;font:600 13px Barlow,sans-serif;color:var(--mute)}
+nav a svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav a[aria-current=page]{color:var(--red)}
+@media(min-width:900px){body{padding-bottom:0}nav{position:sticky;top:0;bottom:auto;border-top:0;border-bottom:1px solid var(--line);grid-template-columns:repeat(6,max-content);justify-content:center;gap:8px}nav a{flex-direction:row;gap:8px;min-height:56px;padding:0 18px;font-size:16px}}
+.view{display:none}.view.on{display:block}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:16px}
+.chips button{flex:none;font:600 15px Barlow,sans-serif;min-height:48px;padding:6px 14px;border-radius:12px;border:2px solid var(--red);background:transparent;color:var(--ink);cursor:pointer;text-align:left}
+.chips button small{display:block;font-weight:500;font-size:13px;color:var(--mute)}
+.chips button small.tvs{font-weight:600;white-space:nowrap}
+.chips button[aria-pressed=true]{background:var(--red);color:#fff}
+.chips button[aria-pressed=true] small{color:#fff;opacity:.85}
+.main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:start}
+@media(max-width:820px){.main{grid-template-columns:minmax(0,1fr)}}
+.pitch{position:relative;aspect-ratio:68/88;border-radius:14px;overflow:hidden;background:repeating-linear-gradient(180deg,var(--grass) 0 10%,var(--grass2) 10% 20%);box-shadow:0 10px 30px rgb(0 0 0/.18);max-height:78vh;margin-inline:auto}
+.pitch svg{position:absolute;inset:0;width:100%;height:100%}
+.chip{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;cursor:pointer;color:#fff;font:600 13px Barlow,sans-serif;width:24%;padding:4px 0;min-height:44px}
+.shirt{width:clamp(40px,8vw,54px);aspect-ratio:1;display:grid;place-items:center;position:relative;--kit:var(--red);--trim:#fff;--num:#fff}
+.shirt svg{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 3px 4px rgb(0 0 0/.35))}
+.shirt svg .b{fill:var(--kit);stroke:var(--trim);stroke-width:1.2}
+.shirt svg .c{fill:none;stroke:var(--trim);stroke-width:2}
+.shirt b{position:relative;font:800 clamp(14px,2.6vw,19px) "Barlow Condensed",sans-serif;color:var(--num);margin-top:4px}
+.away .shirt{--kit:#f4f1ec;--trim:var(--red);--num:var(--red)}
+.chip.gk .shirt{--kit:#f2c200;--trim:#1b1214;--num:#1b1214}
+.chip .nm{background:rgb(0 0 0/.55);padding:1px 7px;border-radius:6px;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.chip .cf{position:absolute;right:-8px;top:-6px;background:#fff;color:#1b1214;font:700 11px Barlow,sans-serif;border-radius:999px;padding:0 5px;line-height:17px}
+.chip.lo .cf{background:#ffd34d}
+.chip[aria-pressed=true] .shirt svg .b{stroke:#ffd34d;stroke-width:2.6}
+.meta{display:flex;gap:6px 16px;flex-wrap:wrap;margin:12px 0 0;color:var(--mute);font-size:14px}
+.side h3{margin-bottom:6px}
+.why{margin:0 0 16px}
+.player{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+.player .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.pos{color:var(--mute);font-size:14px}
+.kv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
+.kv div{background:var(--bg);border-radius:8px;padding:8px}
+.kv b{display:block;font:700 24px "Barlow Condensed",sans-serif}
+.kv span{font-size:13px;color:var(--mute)}
+@media(max-width:420px){.kv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dots{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mute);flex-wrap:wrap}
+.dot{width:14px;height:14px;border-radius:50%;border:2px solid var(--red)}
+.dot.on{background:var(--red)}
+.dot.sub{background:linear-gradient(90deg,var(--red) 50%,transparent 50%)}
+.bench{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
+.benchbox{margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.benchbox h3{font-size:20px}
+.benchbox .subs{margin:6px 0 0}
+.benchbox .lab{font-size:13px;color:var(--mute);margin:8px 0 0}
+.bench button{font:500 14px Barlow,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:44px;cursor:pointer}
+.opp{border-left:4px solid var(--teal);padding:4px 0 4px 12px;margin:0;list-style:none}
+.opp li{margin:2px 0}
+ul{padding-left:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
+.box b.t{font:700 20px "Barlow Condensed",sans-serif}
+.box p{margin:4px 0 0;font-size:15px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:999px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.t-out,.t-no{background:var(--red);color:#fff}.t-doubt,.t-watch{background:#ffd34d;color:#1b1214}.t-back,.t-best{background:var(--teal);color:#fff}.t-closed{background:var(--line);color:var(--ink)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:22px}
+@media(max-width:700px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.figs div{border-top:4px solid var(--red);padding-top:8px}
+.figs b{display:block;font:700 clamp(30px,5vw,46px)/1 "Barlow Condensed",sans-serif}
+.figs span{font-size:14px;color:var(--mute)}
+.chart{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;align-items:end;height:200px;border-bottom:1px solid var(--line)}
+.col{display:flex;flex-direction:column;justify-content:flex-end;height:100%;gap:2px;cursor:pointer}
+.col i{display:block;border-radius:3px 3px 0 0}
+.col .f{background:var(--red)}.col .a{background:var(--mute);opacity:.55;border-radius:0 0 3px 3px}
+.col.cup .f{background:var(--teal)}
+.axis{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;color:var(--mute)}
+.axis span{writing-mode:vertical-rl;transform:rotate(180deg);height:56px;text-align:left;white-space:nowrap;overflow:hidden;font-size:12px}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:8px 0 0}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+#tip{min-height:26px;font-size:15px;margin:6px 0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.pr{margin:0 0 14px}
+.pr>b{display:block;font-size:15px;margin-bottom:4px}
+.br{display:grid;grid-template-columns:7em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:14px;margin:2px 0}
+.br i{display:block;height:12px;border-radius:3px;background:var(--mute);opacity:.45}
+.br.now i{background:var(--red);opacity:1}
+.br.now{font-weight:600}
+.br em,.cr em{font-style:normal;text-align:right}
+.cr{display:grid;grid-template-columns:7.5em minmax(0,1fr) 6.5em;gap:8px;align-items:center;font-size:15px;margin:4px 0}
+.cr i{display:block;height:14px;border-radius:3px;background:var(--red)}
+.live .mp{border:0;padding:0;margin:0;background:none}
+.mp{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0;background:var(--card)}
+.mp h4{margin:0 0 4px;font:700 18px "Barlow Condensed",sans-serif}
+.mp .sc{font:800 30px "Barlow Condensed",sans-serif;margin:2px 0 8px}
+.wdl{display:flex;height:26px;border-radius:6px;overflow:hidden;font:600 13px Barlow,sans-serif;color:#fff}
+.wdl span{display:flex;align-items:center;justify-content:center;min-width:2.6em;white-space:nowrap}
+.wdl .w{background:var(--red)}.wdl .d{background:#8a8580}.wdl .l{background:#1b1214}
+.strip{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:8px 0 4px}
+.strip span{display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--mute);text-align:center;line-height:1.2;overflow:hidden}
+.strip b{display:grid;place-items:center;width:100%;height:28px;border-radius:6px;font:700 12px Barlow,sans-serif;color:#fff;background:#d9d4ce;margin-bottom:2px}
+.strip .S b{background:var(--red)}.strip .On b{background:#e98b98}.strip .B b{background:#8a8580}
+.pj td,.pj th{text-align:right}.pj td:first-child,.pj th:first-child{text-align:left}
+.pj tr.me td{font-weight:700;color:var(--red)}
+.fin{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;align-items:end;height:120px;margin:10px 0 2px}
+.fin div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:11px;color:var(--mute)}
+.fin i{display:block;width:100%;background:var(--red);border-radius:3px 3px 0 0;min-height:1px}
+.finx{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;font-size:12px;text-align:center;color:var(--mute)}
+.cr em{color:var(--mute);font-size:14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--bg)}
+th button{font:600 14px Barlow,sans-serif;background:none;border:0;color:var(--ink);cursor:pointer;padding:6px 0;min-height:40px}
+th button[data-s]::after{content:" ↓";color:var(--red)}
+.hl{color:var(--red);font-weight:700}
+.note{font-size:14px;color:var(--mute)}
+.sec{margin-top:32px}
+.news{display:grid;gap:12px}
+.news article{border-bottom:1px solid var(--line);padding-bottom:12px}
+.news h3{font-size:21px;margin:2px 0 4px}
+.news p{margin:0}
+.src{font-size:14px;color:var(--mute);margin-top:4px}
+.tier{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:0 7px;margin-right:6px;vertical-align:1px}
+.tier1{background:var(--teal);color:#fff}.tier2{background:light-dark(#dff3f1,#123b38);color:var(--teal)}.tier3{background:var(--line);color:var(--ink)}
+.rum{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--card)}
+.rum .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.meter{display:flex;gap:4px;align-items:center;font-size:13px;color:var(--mute)}
+.meter i{width:18px;height:8px;border-radius:2px;background:var(--line)}
+.meter i.on{background:var(--red)}
+.rum .v{font-weight:600;margin:6px 0 2px}
+.rum ul{margin:8px 0 0;padding:0;list-style:none}
+.rum li{font-size:14px;margin:4px 0}
+.tiers{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.tiers div{border-top:4px solid var(--teal);padding-top:6px}
+.tiers div.t3{border-color:var(--line)}.tiers div.t4{border-color:var(--red)}
+.tiers p{margin:4px 0 0;font-size:15px}
+.steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:10px}
+.steps li{counter-increment:s;padding-left:44px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 18px "Barlow Condensed",sans-serif}
+.thr{display:grid;gap:6px;margin:10px 0}
+.thr div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;align-items:center}
+.thr b{font:700 22px "Barlow Condensed",sans-serif;color:var(--red)}
+.you{background:var(--red);color:#fff;border-radius:14px;padding:16px 18px;margin-bottom:20px}
+.you h3{font-size:26px}
+.you p{margin:6px 0 0}
+#live{margin-top:12px}
+#live .box{margin-top:10px}
+.fxl{display:grid;gap:0}
+.fxr{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.fxr .d{font:700 18px/1.1 "Barlow Condensed",sans-serif}
+.fxr .d small{display:block;font:500 13px Barlow,sans-serif;color:var(--mute)}
+.fxr .o{font-weight:600}
+.fxr .o small{display:block;font-weight:400;font-size:14px;color:var(--mute)}
+.fxr .tag{margin:0}
+@media(max-width:520px){.fxr{grid-template-columns:5.5em minmax(0,1fr)}.fxr .tk{grid-column:2}}
+.lgr.me td{color:var(--red);font-weight:700}
+.lgr.next td:first-child::after{content:" · next";color:var(--teal);font-weight:600;font-size:13px}
+#lg td:first-child{white-space:nowrap}
+.ub{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2em;gap:8px;align-items:center;font-size:15px;margin:3px 0}
+.ub i{display:block;height:12px;border-radius:3px;background:var(--mute);opacity:.45}
+.ub.me{font-weight:700}.ub.me i{background:var(--red);opacity:1}
+.ub.cut{border-bottom:2px dashed var(--teal);padding-bottom:4px;margin-bottom:6px}
+.banner{border-radius:12px;padding:12px 16px;margin-bottom:14px;background:var(--card);border:1px solid var(--line)}
+.banner.res{background:var(--red);color:#fff;border:0}
+.banner b{font:700 24px "Barlow Condensed",sans-serif}
+.banner p{margin:4px 0 0}
+.chip .ok{position:absolute;left:-8px;top:-6px;border-radius:999px;font:700 11px/17px Barlow,sans-serif;padding:0 5px;background:var(--teal);color:#fff}
+.chip .ok.x{background:#1b1214}
+.chip .rt{font:700 12px/17px Barlow,sans-serif;border-radius:5px;padding:0 6px;color:#fff;background:#5c5853;box-shadow:0 0 0 1.5px #fff}
+.chip .rt.g{background:#1f8a4c}.chip .rt.a{background:#c98a00}.chip .rt.r{background:#b3261e}.chip .rt.t{background:#2f6fd1}
+.chip .cd{position:absolute;left:-5px;top:-4px;width:10px;height:14px;border-radius:2px;background:#ffd400;box-shadow:0 1px 2px rgb(0 0 0/.4)}
+.chip .cd.r{background:#d7191c}.chip .cd.yr{background:linear-gradient(135deg,#ffd400 50%,#d7191c 50%)}
+.chip .so{position:absolute;right:-12px;top:-6px;background:#fff;color:#b3261e;font:700 11px/17px Barlow,sans-serif;border-radius:999px;padding:0 5px;white-space:nowrap}
+.chip .so.inj{color:#fff;background:#b3261e}
+.chip .on{font:600 11px/1.2 Barlow,sans-serif;color:#b9f0c9;background:rgb(0 0 0/.55);border-radius:5px;padding:0 5px;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.chip .evs,.subs .evs{display:flex;gap:3px;flex-wrap:wrap;justify-content:center}
+.evs span{font:700 11px/16px Barlow,sans-serif;border-radius:5px;padding:0 5px;white-space:nowrap;background:#fff;color:#1b1214;box-shadow:0 1px 2px rgb(0 0 0/.35)}
+.evs .as{background:#2f6fd1;color:#fff}
+.subs .evs.in{display:inline-flex}
+.subs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.subs button{display:flex;gap:6px;align-items:center;font:500 14px Barlow,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:44px;cursor:pointer}
+.subs .up{color:#1f8a4c;font-weight:700}.subs .rt{font:700 12px/17px Barlow,sans-serif;border-radius:5px;padding:0 6px;color:#fff;background:#5c5853}
+.subs .rt.g{background:#1f8a4c}.subs .rt.a{background:#c98a00}.subs .rt.r{background:#b3261e}.subs .rt.t{background:#2f6fd1}
+.live{border:2px solid var(--red);border-radius:14px;padding:14px 16px;margin-bottom:16px;background:var(--card)}
+.lhead{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.lbadge{background:var(--red);color:#fff;font-weight:700;font-size:14px;border-radius:999px;padding:2px 10px}
+.lbadge.idle{background:var(--line);color:var(--ink)}
+.lscore{margin:4px 0}
+.lscore small{font:500 16px Barlow,sans-serif;color:var(--mute);margin-left:8px}
+.sb{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;margin:10px 0 6px;text-align:center}
+.sb .tm{font:700 clamp(13px,4vw,18px)/1.15 Barlow,sans-serif;overflow-wrap:normal;word-break:normal;hyphens:none}
+.sb .sc{font:800 clamp(42px,12vw,68px)/1 "Barlow Condensed",sans-serif;letter-spacing:1px;white-space:nowrap}
+.sb .sc.vs{font-size:30px;color:var(--mute)}
+.sb .ck{font:700 16px/1.2 Barlow,sans-serif;color:var(--red);margin-top:4px;font-variant-numeric:tabular-nums}
+.sb .ck.idle{color:var(--mute)}
+.sb .ck.on::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:6px;vertical-align:1px;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.lsub{margin:10px 0 2px;font:700 18px "Barlow Condensed",sans-serif}
+.lev{list-style:none;padding:0;margin:6px 0;display:grid;gap:4px}
+.lev li{display:grid;grid-template-columns:3em 1.6em minmax(0,1fr);gap:6px;font-size:15px}
+.lev .m{color:var(--mute);font-weight:600}
+.ic{display:inline-block;width:12px;height:16px;border-radius:2px;margin-top:3px}
+.ic.yellow{background:#f2c200}.ic.red{background:var(--red)}.ic.goal{width:14px;height:14px;border-radius:50%;border:3px solid var(--ink)}.ic.sub{width:14px;height:3px;background:var(--teal);margin-top:9px}.ic.other{width:8px;height:8px;border-radius:50%;background:var(--mute);margin-top:7px}
+.lstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:8px 0}
+.lstats div{background:var(--bg);border-radius:8px;padding:6px 8px}
+.lstats b{display:block;font:700 20px "Barlow Condensed",sans-serif}
+.lstats span{font-size:13px;color:var(--mute)}
+@media(max-width:420px){.lstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lctl{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:8px 0}
+.lauto{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px}
+.lauto input{width:20px;height:20px;accent-color:var(--red)}
+.ox{margin-top:12px;display:grid;gap:10px}
+.pushbox{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;margin:14px 0}.pushbox h2{margin:0 0 4px}.pushbox p{margin:0 0 10px}.pbtn{font:600 16px Barlow,sans-serif;background:var(--red);color:#fff;border:0;border-radius:10px;padding:10px 16px;min-height:44px}.pbtn:disabled{opacity:.6}
+.oxi{margin-top:12px}.oxi h4,.pat h4{margin:0 0 6px;font:700 18px "Barlow Condensed",sans-serif}
+.opitch{position:relative;aspect-ratio:3/3.4;max-width:340px;border-radius:12px;background:repeating-linear-gradient(180deg,var(--grass) 0 10%,var(--grass2) 10% 20%);overflow:hidden}
+.opitch::before{content:"";position:absolute;inset:6px;border:2px solid #ffffff55;border-radius:6px}
+.opitch .od{position:absolute;transform:translate(-50%,-50%);text-align:center;color:#fff;font:600 12px Barlow,sans-serif;line-height:1.15;width:22%}
+.opitch .od i{display:block;margin:0 auto 2px;width:20px;height:20px;border-radius:50%;background:#e8e2e3;border:2px solid #333}
+.opitch .od.gk i{background:#7a7a7a}.opitch .od em{display:block;font-style:normal;font-size:11px;opacity:.85}
+.oxi .note{margin:6px 0 0}
+.pat{margin-top:14px}.pat table{width:100%;border-collapse:collapse;font-size:14px;table-layout:fixed}.pat td,.pat th{overflow-wrap:anywhere;white-space:normal}.pat th,.pat td{padding:5px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.pat th{font-weight:600;color:var(--mute)}.pat td:first-child,.pat th:first-child{color:var(--mute);width:34%}
+.ox h4{margin:0;font:700 18px "Barlow Condensed",sans-serif}
+.ox p{margin:2px 0 0;font-size:15px}
+.form{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
+.form span{font:700 13px Barlow,sans-serif;border-radius:6px;padding:2px 7px;color:#fff;background:var(--mute)}
+.form .W{background:#1f7a3a}.form .L{background:var(--red)}.form .D{background:#8a7f81}
+.ox ul{margin:4px 0 0;padding-left:18px;font-size:15px}
+.srcs{font-size:13px;color:var(--mute)}
+.srcs a{color:var(--mute)}
+.rtog{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px;margin:10px 0}
+.rtog input{width:20px;height:20px;accent-color:var(--red)}
+.st{font-size:13px;font-weight:600;border-radius:999px;padding:1px 8px;background:var(--line);color:var(--ink)}
+.st.confirmed,.st.on_record{background:var(--teal);color:#fff}.st.denied{background:#1b1214;color:#fff}
+.rum.dn{opacity:.8}
+details.allsrc summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+.srow{display:grid;grid-template-columns:minmax(0,1fr) 3em;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.srow b{font-weight:600}.srow em{font-style:normal;text-align:right;font-weight:700}
+.t-none{background:var(--red);color:#fff}.t-very_low{background:#ffd34d;color:#1b1214}.t-low{background:var(--teal);color:#fff}
+.fxr .ws{grid-column:2/-1;font-size:14px;color:var(--mute)}
+.alerts{display:grid;gap:6px;margin:0 0 20px;padding:0;list-style:none}
+.alerts li{display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px;font-size:15px}
+.alerts b{color:var(--red)}
+.w2w{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--card)}
+.w2w h4{margin:0 0 4px;font:700 18px "Barlow Condensed",sans-serif}
+.tv{display:inline-block;font:700 15px Barlow,sans-serif;border-radius:8px;padding:3px 10px;margin:2px 6px 2px 0;background:#1b1214;color:#fff}
+.tv.u{background:var(--line);color:var(--ink)}
+.w2w p{margin:4px 0 0;font-size:14px;color:var(--mute)}
+.fxr .tvl{grid-column:2/-1;font-size:14px}
+details.com summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+[hidden]{display:none!important}
+.seg{display:inline-flex;border:2px solid var(--red);border-radius:999px;padding:2px;margin-bottom:10px}
+.seg button{font:600 15px Barlow,sans-serif;border:0;border-radius:999px;min-height:40px;padding:6px 16px;background:transparent;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--red);color:#fff}
+.brand{display:flex;gap:14px;align-items:center}
+.brand svg{width:clamp(46px,9vw,64px);height:auto;flex:none;filter:drop-shadow(0 3px 6px rgb(0 0 0/.25))}
+header.band{background:linear-gradient(135deg,rgb(255 255 255/.07) 25%,transparent 25% 50%,rgb(255 255 255/.07) 50% 75%,transparent 75%) 0 0/28px 28px,var(--red)}
+h1{font-weight:800;letter-spacing:.2px}
+header.band{background:var(--red);padding-top:max(10px,env(safe-area-inset-top,0px));padding-bottom:10px;padding-block-start:max(10px,env(safe-area-inset-top,0px))}
+header .hrow{flex-wrap:nowrap}
+header .brand{gap:10px}
+header .brand svg{width:34px;filter:none}
+header h1{font-size:clamp(17px,4.7vw,30px);line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header .brand{flex:1;min-width:0}header .brand>div{min-width:0}
+header p{margin:1px 0 0;font-size:13px;opacity:.85}
+header .btn{min-height:36px;padding:4px 11px;font-size:13px;border-width:1.5px;flex:none}
+footer.band{background:var(--deep);color:#fff}
+footer a{color:#fff}
+footer li{margin:4px 0;font-size:15px}
+@media(prefers-reduced-motion:no-preference){.chip{transition:transform .25s}.chip:hover{transform:translate(-50%,-50%) scale(1.06)}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap hrow">
+  <div class="brand">
+   <svg viewBox="0 0 64 72" aria-hidden="true"><path d="M32 2 60 10v24c0 18-12 30-28 36C16 64 4 52 4 34V10Z" fill="#fff"/><path d="M32 7 55 14v20c0 15-10 25-23 30C19 59 9 49 9 34V14Z" fill="#c8102e"/><circle cx="32" cy="34" r="12" fill="#fff"/><path d="M32 26l5 3.6-1.9 5.9h-6.2L27 29.6Z" fill="#1b1214"/><path d="M32 22v4M44 34h-4M20 34h4M26 44l3-3.5M38 44l-3-3.5" stroke="#1b1214" stroke-width="1.6"/><path d="M14 58h36" stroke="#fff" stroke-width="2"/></svg>
+   <div>
+    <h1>Liverpool FC Tracker</h1>
+    <p>Unofficial fan app · <span id="upd">Updated</span></p>
+   </div>
+  </div>
+  <div class="hbtns"><button class="btn ib" id="theme" type="button" aria-label="Switch to dark mode">☾</button><button class="btn" id="refresh" type="button">Refresh</button></div>
+ </div>
+</header>
+
+<nav id="nav">
+ <a href="#lineups" data-v="lineups"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="12" cy="12" r="2.5"/></svg>Line-ups</a>
+ <a href="#injuries" data-v="injuries"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>Injuries</a>
+ <a href="#stats" data-v="stats"><svg viewBox="0 0 24 24"><line x1="6" y1="20" x2="6" y2="11"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="18" y1="20" x2="18" y2="14"/></svg>Stats</a>
+ <a href="#news" data-v="news"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="13" x2="17" y2="13"/><line x1="7" y1="17" x2="12" y2="17"/></svg>News</a>
+ <a href="#rumours" data-v="rumours"><svg viewBox="0 0 24 24"><path d="M4 12h4l3-7 4 14 3-7h2"/></svg>Rumours</a>
+ <a href="#fixtures" data-v="fixtures"><svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 0 4v0a2 2 0 0 1 0 4v2h18v-2a2 2 0 0 1 0-4 2 2 0 0 0 0-4V6H3z"/><line x1="14" y1="6" x2="14" y2="18" stroke-dasharray="2 2"/></svg>Fixtures</a>
+</nav>
+
+<main>
+<section class="view band" id="v-lineups">
+ <div class="wrap">
+  <div class="chips" id="fx"></div>
+  <div id="livebox" class="live" hidden>
+   <div class="seg" id="mt" role="group" aria-label="Prediction or live" hidden><button type="button" data-v="pred" aria-pressed="true">Prediction</button><button type="button" data-v="live" aria-pressed="false">Live</button></div>
+   <div id="lview">
+   <div class="lhead"><span class="lbadge" id="lstate">Live</span><span class="note" id="lwhen"></span></div>
+   <div class="lscore" id="lscore"></div>
+   <div id="lbody"></div>
+   <div class="lctl">
+    <button class="btn" id="lnow" type="button">Update now</button>
+    <label class="lauto"><input type="checkbox" id="lauto"> Update every 3 minutes</label>
+   </div>
+   <p class="note" id="lnote">Found by an AI web search of live match reports, so it can run a few minutes behind and may miss things. Use the official app or TV for anything that matters.</p>
+   </div>
+   <div class="mp" id="mpred" hidden></div>
+  </div>
+  <div id="md"></div>
+  <div class="main">
+   <div>
+    <div class="seg" id="xit" role="group" aria-label="Which line-up" hidden><button type="button" data-v="pred" aria-pressed="true">Predicted</button><button type="button" data-v="conf" aria-pressed="false">Confirmed</button></div>
+    <p class="note" id="xvdiff" hidden></p>
+    <div class="pitch" id="pitch" aria-live="polite">
+     <svg viewBox="0 0 68 88" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width=".35">
+       <rect x="2" y="2" width="64" height="84"/><line x1="2" y1="44" x2="66" y2="44"/><circle cx="34" cy="44" r="7"/>
+       <rect x="16" y="2" width="36" height="13"/><rect x="25" y="2" width="18" height="5"/>
+       <rect x="16" y="73" width="36" height="13"/><rect x="25" y="81" width="18" height="5"/>
+      </g>
+     </svg>
+    </div>
+    <p class="note" id="ticknote" style="margin:6px 0 0" hidden>✓ started the game, ✗ didn't start.</p>
+    <div class="benchbox">
+     <h3 id="benchH">Bench and alternatives</h3>
+     <div class="subs" id="subsbar" hidden></div>
+     <div class="bench" id="bench"></div>
+    </div>
+    <p class="note" id="pnote">Percentages are my own estimate of each player starting, not official. Tap a shirt for stats.</p>
+    <div class="meta" id="meta"></div>
+   </div>
+   <div class="side">
+    <div class="player" id="card"></div>
+    <h3>Why this XI</h3>
+    <p class="why" id="why"></p>
+    <h3 id="oppH"></h3>
+    <ul class="opp" id="opp"></ul>
+    <div id="oppauto"></div>
+    <div id="oppx"></div>
+   </div>
+  </div>
+  <div class="sec" id="recsec" hidden>
+   <h2>Prediction accuracy, game by game</h2>
+   <div class="figs" id="recfig"></div>
+   <div id="rec"></div>
+   <p class="note">How many of the predicted 11 actually started, for each game since the prediction started learning.</p>
+  </div>
+ </div>
+</section>
+
+<section class="view band" id="v-injuries">
+ <div class="wrap">
+  <h2>Injuries and suspensions</h2>
+  <div class="grid" id="out"></div>
+ </div>
+</section>
+
+<section class="view band" id="v-stats">
+ <div class="wrap">
+  <h2>Creating plenty, finishing little</h2>
+  <div class="figs">
+   <div><b>4th</b><span>Premier League, 26 pts from 15 (W7 D5 L3)</span></div>
+   <div><b>1.73</b><span>xG per league game, 6th in the division</span></div>
+   <div><b>+1.7</b><span>Points above the xG table (26 actual v 24.3 expected)</span></div>
+   <div><b>1 in 5</b><span>Wins in the last five games, all competitions</span></div>
+  </div>
+  <h3>Expected goals, every game this season</h3>
+  <p id="tip" class="note">Tap a bar for the match.</p>
+  <div class="chart" id="chart"></div>
+  <div class="axis" id="axis"></div>
+  <div class="key"><span><i style="background:var(--red)"></i>Liverpool xG, league and Europe</span><span><i style="background:var(--teal)"></i>Liverpool xG, Carabao Cup</span><span><i style="background:var(--mute);opacity:.55"></i>Opponent xG (below the line)</span></div>
+
+  <div class="sec">
+   <h3>Form: five-game rolling average</h3>
+   <p class="note" id="formnote"></p>
+   <svg id="form" width="100%" height="180" role="img" aria-label="Rolling five-game average of xG for and against"></svg>
+   <div class="key"><span><i style="background:var(--red)"></i>xG for</span><span><i style="background:var(--mute)"></i>xG against</span></div>
+  </div>
+
+  <div class="sec two">
+   <div>
+    <h2>Premier League</h2>
+    <div class="scroll"><table id="lg"><thead><tr><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th></tr></thead><tbody></tbody></table></div>
+    <p class="note" id="lgnote"></p>
+   </div>
+   <div>
+    <h2>Champions League</h2>
+    <p id="ucltext"></p>
+    <div id="ucl"></div>
+   </div>
+  </div>
+
+  <div class="sec" id="projsec" hidden>
+   <h2>Season projection</h2>
+   <p class="note" id="projnote"></p>
+   <h3>Where Liverpool finish</h3>
+   <div class="fin" id="fin"></div><div class="finx"><span>1st</span><span>2nd</span><span>3rd</span><span>4th</span><span>5th</span><span>6th</span><span>7th</span><span>8th</span><span>9th</span><span>10th</span></div>
+   <div class="scroll"><table class="pj" id="pj"><thead><tr><th>Team</th><th>Pts now</th><th>Projected</th><th>Title</th><th>Top 4</th><th>Down</th></tr></thead><tbody></tbody></table></div>
+   <div id="mrec"></div>
+  </div>
+
+  <div class="sec" id="modelsec" hidden>
+   <h2>How the prediction learns</h2>
+   <div class="figs" id="mfigs"></div>
+   <div class="two"><div><h3>What it has learned about Iraola</h3><ul id="mlearn"></ul></div><div><h3>League starts this season</h3><div id="mstarts"></div></div></div>
+  </div>
+
+  <div class="sec">
+   <h2>Iraola's side presses harder and goes direct</h2>
+   <div class="figs">
+    <div><b>130</b><span>Sprints per game, up from 123 last season</span></div>
+    <div><b>9.7</b><span>Opponent passes per defensive action (PPDA). Lower means harder pressing; 11.5 last season</span></div>
+    <div><b>35</b><span>Direct attacks, the most in the league (Brentford next on about 29)</span></div>
+    <div><b>52.9%</b><span>Possession, down from 59.3% under Slot</span></div>
+   </div>
+   <div class="two">
+    <div>
+     <h3>Three seasons compared, per game</h3>
+     <p class="note">Klopp's last season, Slot's last season and Iraola's first 10 league games. The longest bar in each row is the biggest number.</p>
+     <div id="press"></div>
+    </div>
+    <div>
+     <h3>Who carries the ball forward</h3>
+     <p class="note">Total league progressive carry distance in metres, with each player's rank among all league players.</p>
+     <div id="carry"></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="sec">
+   <h2>Squad numbers and workload</h2>
+   <p class="note">Tap a heading to sort. Apps and goals are all competitions to 5 December; league goals and assists are Premier League; xG is all competitions, rounded by the source. Starts counts the last three games.</p>
+   <div class="scroll"><table id="tbl"><thead><tr></tr></thead><tbody></tbody></table></div>
+  </div>
+ </div>
+</section>
+
+<section class="view band" id="v-news">
+ <div class="wrap">
+  <div class="hrow"><h2>Latest news</h2><button class="btn" id="websearch" type="button" hidden>Search the web now</button></div>
+  <div id="live"></div>
+  <div class="news" id="newslist"></div>
+ </div>
+</section>
+
+<section class="view band" id="v-rumours">
+ <div class="wrap">
+  <h2>Transfer rumours, ranked by credibility</h2>
+  <p class="note">Each rumour is traced back to the journalist who first reported it and scored out of 100: how reliable that reporter is, plus points when other top reporters back it up. Only rumours scoring 60 or more are shown unless you ask for more.</p>
+  <div class="grid" id="rumlist"></div>
+  <div id="filtered"></div>
+  <div class="sec">
+   <h2>Who to trust</h2>
+   <div class="tiers">
+    <div><h3>Tier 1: as good as confirmed</h3><p>Liverpool FC and Iraola's press conferences. David Ornstein (The Athletic). Fabrizio Romano, especially "here we go". Paul Joyce (The Times) and James Pearce (The Athletic), who cover Liverpool full time and have close club contacts.</p></div>
+    <div><h3>Tier 2: usually right</h3><p>Sky Sports news, BBC Sport, Matt Law and Simon Johnson. For deals abroad: Florian Plettenberg (Germany) and Gianluca Di Marzio (Italy).</p></div>
+    <div class="t3"><h3>Tier 3: only a pointer</h3><p>Fan sites and aggregators such as Anfield Index, Empire of the Kop, Rousing the Kop, Liverpool World, FootballTransfers, CaughtOffside and TeamTalk. They repackage other people's reports, so check who they are quoting.</p></div>
+    <div class="t4"><h3>Ignore</h3><p>The Daily Star, Sun "exclusives", anonymous "in the know" accounts, and foreign reports with no named journalist.</p></div>
+   </div>
+   <p class="note">Tiers are my judgement from journalists' track records and long-running Liverpool fan reliability guides.</p>
+   <div id="allsrc"></div>
+  </div>
+ </div>
+</section>
+
+<section class="view band" id="v-fixtures">
+ <div class="wrap">
+  <h2>Fixtures, TV and tickets</h2>
+  <div class="fxl" id="fxlist"></div>
+  <p class="note">Times are UK. Ticket notes are for an All Red member with 0 credits.</p>
+  <div class="sec"></div>
+  <div class="you">
+   <h3>Your situation at 0 credits</h3>
+   <p id="bottom">Big league games at Anfield go to members with credits first. Each game you attend through an official sale earns a credit.</p>
+  </div>
+  <div id="tixold"><h2>Next sales</h2>
+  <div class="grid" id="tix"></div></div>
+  <div class="pushbox" id="pushbox" hidden><h2>Alerts on this phone</h2><p id="pushst"></p><button type="button" class="pbtn" id="pushbtn" hidden>Turn on alerts</button></div>
+  <div id="alerts"></div>
+
+  <div class="sec two">
+   <div>
+    <h2>How credits work</h2>
+    <p>A credit is a record that you bought a ticket through an official Liverpool sale <b>and went to the game</b>. There are eight separate counts: Premier League, Europe, FA Cup and League Cup, each home and away. From this season they add up over a rolling three seasons, so anything you earn now still helps in 2027/28 and 2028/29.</p><p>Check your balance in the Liverpool FC app under Match Credits, or in My Account on liverpoolfc.com.</p>
+    <p>Forwarded tickets, season-ticket seats bought on the Ticket Exchange, hospitality, and tickets you didn't use don't earn credits.</p>
+    <h3 style="margin-top:16px">Home league credits this season</h3>
+    <div class="thr">
+     <div><b>13+</b><span>A ticket for every home league game</span></div>
+     <div><b>4–12</b><span>Can enter the ballot for every home league game</span></div>
+     <div><b>0–3</b><span>Ballot for some games only, not Arsenal, Chelsea, Everton, the Manchester clubs, Spurs or the last home game. <b>This is you.</b></span></div>
+    </div>
+    <p class="note">The club is moving to a new loyalty system that counts several seasons, so these limits may change.</p>
+   </div>
+   <div>
+    <h2>Getting your first ticket</h2>
+    <ol class="steps" id="routes">
+     <li><b>Register for every ballot you can.</b> Home league ballots open twice a season: in July for games up to 31 December, and late October for games from January. The next window is likely summer 2027.</li>
+     <li><b>Go for cup ties.</b> Watch for the FA Cup third-round draw. Early home rounds against lower-league teams are often the easiest tickets to get.</li>
+     <li><b>Check the Additional Members Sales.</b> Leftover home tickets go on sale before each game. Most need credits, but check each game's page.</li>
+     <li><b>Add a card and link friends.</b> Ballots need a saved payment card. Up to 18 friends and family can be linked so you can apply together.</li>
+     <li><b>Check your balance</b> in your Liverpool ticketing account, and only buy from liverpoolfc.com or the official Ticket Exchange.</li>
+    </ol>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <h2>Sources</h2>
+  <ul>
+   <li><a href="https://www.liverpoolfc.com/news/liverpool-v-bournemouth-carabao-cup-team-news">Liverpool FC: Bournemouth team news</a> and <a href="https://www.liverpoolfc.com/news/andoni-iraola-press-conference-carabao-cup-afc-bournemouth">Iraola press conference</a></li>
+   <li><a href="https://www.liverpoolfc.com/news/match-report-chelsea-liverpool-premier-league-dec-2026">Chelsea 3-0 Liverpool</a>, <a href="https://www.liverpoolfc.com/news/champions-league-match-report-porto-anfield">Liverpool 1-2 Porto</a>, <a href="https://www.espn.co.uk/football/match/_/gameId/401878743">Liverpool 0-0 Leeds (ESPN)</a></li>
+   <li><a href="https://www.espn.com/soccer/team/stats/_/id/364/liverpool">ESPN season stats</a>, <a href="https://statz.ai/team/liverpool/expected-goals">Statz xG</a>, <a href="https://statz.ai/competitions/premier-league/stats/players/progressive-carry-distance">Statz carries</a>, <a href="https://theanalyst.com/articles/liverpool-vs-porto-stats-champions-league-december-2026">Opta Analyst</a></li>
+   <li><a href="https://www.skysports.com/football/news/13613875/andoni-iraolas-liverpool-start-assessed-creating-chaos-going-direct-and-fixing-leaky-defence">Sky Sports: pressing figures to 19 Nov</a>, <a href="https://tacticalfootballanalysis.com/andoni-iraola-tactics-liverpool-2026-2027-data-analysis/">direct attacks</a></li>
+   <li><a href="https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/">Squawka</a> and <a href="https://www.rotowire.com/soccer/article/liverpool-vs-tottenham-prediction-predicted-lineups-team-news-151842">RotoWire</a> Spurs previews, <a href="https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule">SI festive schedule</a></li>
+   <li><a href="https://www.liverpoolfc.com/tickets/members-ticket-sale">Liverpool FC members' ticket sale</a>, <a href="https://accessanfield.com/liverpool-match-credits-explained/">Access Anfield credits guide</a> (unofficial), <a href="https://illfc.net/how-to-get-liverpool-tickets-2026/">ILLFC ticket guide</a> (unofficial)</li>
+  </ul>
+  <p class="note" style="color:#f0dadd">Squawka lists Barcola as suspended for Spurs, but the club says his ban was served against Leeds.</p>
+  <p class="note" style="color:#f0dadd">Liverpool FC Tracker is an unofficial fan app. It isn't made by or connected to Liverpool Football Club.</p>
+ </div>
+</footer>
+
+<script id="seed" type="application/json">__SEED__</script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const url=u=>/^https:\/\//.test(u)?esc(u):"#";
+let D=JSON.parse($("seed").textContent);
+let CLK={at:0,secs:null,txt:"",run:false};
+// Newer data (data.json or the saved feed) only replaces fields of the same kind; if the page can't draw it, keep the old data
+const kindOf=v=>Array.isArray(v)?"a":v===null?"n":typeof v;
+function take(nd){
+ if(!nd||kindOf(nd)!=="object"||typeof nd.updated!=="string"||!(nd.updated>D.updated))return false;
+ const nx={...D};
+ for(const k of Object.keys(nd)){if(k==="__proto__"||k==="constructor"||k==="prototype")continue;if(k in D&&kindOf(D[k])!==kindOf(nd[k]))continue;nx[k]=nd[k]}
+ const old=D;D=nx;
+ try{all();return true}catch(e){D=old;try{all()}catch(_){}return false}
+}
+const TO=ms=>typeof AbortSignal!=="undefined"&&AbortSignal.timeout?AbortSignal.timeout(ms):undefined;
+let cur=null,sel=null,sk="g";
+let saved={};try{saved=JSON.parse(localStorage.getItem("lfc")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("lfc",JSON.stringify({fx:cur}))}catch(e){}};
+
+function ab(o){o=String(o||"");const m={"Man City":"MCI","Man Utd":"MUN","Crystal Palace":"CRY","Club Brugge":"BRU","Aston Villa":"AVL","Nottingham Forest":"NFO","Forest":"NFO","West Ham":"WHU","Real Madrid":"RMA","Inter Milan":"INT"};return m[o]||o.replace(/[^A-Za-z]/g,"").slice(0,3).toUpperCase()}
+function loadHtml(name){
+ const L=D.model&&D.model.load&&D.model.load[name];
+ if(!Array.isArray(L)||!L.length)return "";
+ const ok=["S","On","B","-"],lab={S:"XI",On:"Sub",B:"Bench","-":"Out"};
+ const rows=L.filter(r=>Array.isArray(r)&&ok.includes(r[2]));
+ const st=rows.filter(r=>r[2]==="S").length,last=rows[rows.length-1],cut=last?new Date(new Date(last[0]+"T12:00:00Z")-10*864e5):null;
+ const recent=cut?rows.filter(r=>r[2]==="S"&&new Date(r[0]+"T12:00:00Z")>cut).length:0;
+ return `<h4 style="margin:12px 0 0">Last ${rows.length} games</h4><p class="note" style="margin:0">XI started · Sub came on · Bench unused · Out not in the squad</p><div class="strip">${rows.map(r=>`<span class="${r[2]==="-"?"":esc(r[2])}" title="${esc(r[0])}"><b>${lab[r[2]]}</b>${esc(ab(r[1]))}</span>`).join("")}</div><p class="note">Started ${st} of ${rows.length}${recent>=3?`, and ${recent} of the last 10 days' games: a heavy load, so a rest is more likely`:""}.</p>`;
+}
+function card(name,conf){
+ const p=D.players[name]||{pos:"",st:[0,0,0]};
+ const lab=["Chelsea","Porto","Leeds"];
+ const dots=(p.st||[0,0,0]).map((v,i)=>`<span class="dot ${v===1?"on":v?"sub":""}" title="${lab[i]}"></span>`).join("");
+ $("card").innerHTML=`<div class="top"><h3>${p.n?esc(p.n)+" · ":""}${esc(name)}</h3><span class="pos">${esc(p.pos)}${conf?` · ${conf}% to start`:""}</span></div>
+ <div class="kv"><div><b>${esc(p.apps??"—")}</b><span>Apps, all comps</span></div><div><b>${esc(p.g??0)}</b><span>Goals, all comps</span></div><div><b>${esc(p.pg??0)}+${esc(p.pa??0)}</b><span>League G+A</span></div><div><b>${p.xg==null?"—":(+p.xg).toFixed(1)}</b><span>xG, all comps</span></div></div>
+ ${loadHtml(name)||`<div class="dots">Last three: ${dots} <span>start · sub · none (Chelsea, Porto, Leeds)</span></div>`}
+ <p style="margin:10px 0 0">${esc(p.note)}</p>`;
+}
+function pick(n,c){sel=n;document.querySelectorAll(".chip").forEach(ch=>ch.setAttribute("aria-pressed",ch.dataset.n===n));card(n,c)}
+
+function norm(x){return String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()}
+const SHIRT=`<svg viewBox="0 0 40 40" aria-hidden="true"><path class="b" d="M13 4 4 10l4 8 3-2v20h18V16l3 2 4-8-9-6q-7 5-14 0Z"/><path class="c" d="M15 4.6q5 4 10 0"/></svg>`;
+
+function modelFx(f){const M=(D.model&&Array.isArray(D.model.fixtures)?D.model.fixtures:[]).find(x=>x&&x.id===f.id);return M||null}
+function modelXI(f){const M=modelFx(f);if(!M||!Array.isArray(M.xi)||M.xi.length!==11||!M.xi.every(r=>Array.isArray(r)&&r.length===4))return null;return M.xi.map(r=>[String(r[0]),+r[1],+r[2],+r[3]])}
+let mtView=null,mtFx=null;
+function mtabs(f){
+ const box=$("livebox"),k=kickoff(f),n=Date.now(),D3=3*864e5;
+ const liveOK=!!k&&(SITE?!!f.espn&&(eWin(f)||(n<k&&k-n<D3)||(!!eData[f.id]&&n>k)):!!SAMPLE&&!f.result&&(inWindow(f)||(n<k&&k-n<D3)));
+ const predOK=!$("mpred").hidden;
+ box.hidden=!(liveOK||predOK);
+ if(mtFx!==f.id){mtView=null;mtFx=f.id}
+ const started=!!k&&n>=k-5*6e4;
+ const v=!liveOK?"pred":!predOK?"live":(mtView||(started?"live":"pred"));
+ $("mt").hidden=!(liveOK&&predOK);
+ $("mt").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===v)));
+ $("lview").hidden=v!=="live";$("mpred").style.display=v==="pred"?"":"none";
+}
+function mpred(f){
+ const P=D.proj&&Array.isArray(D.proj.matches)?D.proj.matches.find(m=>m&&m.id===f.id):null,el=$("mpred");
+ if(!P||![P.win,P.draw,P.loss].every(Number.isFinite)){el.hidden=true;return}
+ el.hidden=false;
+ const opp=f.opponent||f.tab,sc=String(P.score||"").split("-"),[a,b]=f.home===false?[opp,"Liverpool"]:["Liverpool",opp],[x,y]=f.home===false?[sc[1],sc[0]]:[sc[0],sc[1]];
+ const seg=(c,v,t)=>v>0?`<span class="${c}" style="width:${+v}%" title="${t}">${v>=9?`${t} ${+v}%`:""}</span>`:"";
+ const ed=SITE?eData[f.id]:null,ec=ed?.header?.competitions?.[0],done=f.result?String(f.result.score||""):ec?.status?.type?.completed?(()=>{const c=ec.competitors||[],h=c.find(x=>x.homeAway==="home"),a=c.find(x=>x.homeAway==="away");return h&&a?`${h.team?.shortDisplayName||h.team?.displayName||""} ${h.score??""}–${a.score??""} ${a.team?.shortDisplayName||a.team?.displayName||""}`:""})():"";
+ el.innerHTML=(done?`<p class="note" style="margin:0 0 4px"><b>Final score:</b> ${esc(done)}</p>`:"")+`<h4>${done?"What the stats predicted":"Stats prediction"}</h4><div class="sc">${esc(a)} ${esc(x)}–${esc(y)} ${esc(b)}</div><div class="wdl" role="img" aria-label="Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%">${seg("w",P.win,"Win")}${seg("d",P.draw,"Draw")}${seg("l",P.loss,"Loss")}</div><p class="note">Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%. Expected goals ${(+P.xgFor).toFixed(1)} v ${(+P.xgAgainst).toFixed(1)}, from both teams' scoring and conceding this season${f.home===false?"":" and home advantage"}. ${esc(P.note||"")}</p>`;
+}
+// ---- Confirmed line-up, live ratings and match events (from ESPN on the site; from the saved team sheet otherwise)
+let pview=null,pviewFx=null;
+function slotOf(ab){ab=String(ab||"").toUpperCase();
+ const row=ab==="G"||ab==="GK"?"GK":/^(LB|RB|LWB|RWB|CB|CD|SW)/.test(ab)?"DEF":/^(DM|CDM)/.test(ab)?"DM":/^(AM|CAM)/.test(ab)?"AM":/^(F|CF|LF|RF|ST|SS|LW|RW)/.test(ab)?"FWD":"MID";
+ const side=/-L$/.test(ab)?1:/-R$/.test(ab)?3:/^L/.test(ab)?0:/^R/.test(ab)?4:2;return{row,side}}
+function placeXI(list){const Y={GK:91,DEF:74,DM:62,MID:51,AM:38,FWD:22},g={};
+ list.forEach(p=>{const s=slotOf(p.pos);(g[s.row]=g[s.row]||[]).push(Object.assign(p,{_s:s.side}))});
+ for(const r in g){const a=g[r].sort((x,y)=>x._s-y._s||(x.fp||0)-(y.fp||0)),n=a.length;a.forEach((p,i)=>{p.x=n===1?50:10+80*(i+.5)/n;p.y=Y[r]})}
+ return list}
+function shortName(full){const nf=norm(full);return Object.keys(D.players).find(n=>nf.includes(norm(n)))||String(full).split(" ").slice(-1)[0]}
+function rating(st,row,lead){const v=k=>Number.isFinite(+st[k])?+st[k]:0;
+ let r=6+v("totalGoals")+.7*v("goalAssists")+.15*v("shotsOnTarget")+.05*(v("totalShots")-v("shotsOnTarget"))+.1*v("foulsSuffered")-.1*v("foulsCommitted")-.05*v("offsides")-.3*v("yellowCards")-1.5*v("redCards")-v("ownGoals");
+ if(row==="GK")r+=.25*v("saves")-.3*v("goalsConceded");else if(row==="DEF")r-=.15*v("goalsConceded");
+ r+=lead>0?.3:lead<0?-.3:0;return Math.max(3,Math.min(10,Math.round(r*10)/10))}
+function rcls(r){return r>=8.5?"t":r>=7?"g":r>=6?"a":"r"}
+function liveLineup(f){
+ const d=SITE?eData[f.id]:null;
+ if(d){const c=d.header?.competitions?.[0]||{},state=c.status?.type?.state||"pre";
+  const T=(d.rosters||[]).find(t=>/Liverpool/.test(t.team?.displayName||""));const R=Array.isArray(T?.roster)?T.roster:[];
+  if(R.filter(p=>p&&p.starter).length<11)return null;
+  const me=(c.competitors||[]).find(x=>/Liverpool/.test(x.team?.displayName||"")),them=(c.competitors||[]).find(x=>x!==me);
+  const lead=me&&them?(+me.score||0)-(+them.score||0):0;
+  const KE=Array.isArray(d.keyEvents)?d.keyEvents:[],minOf=k=>String(k?.clock?.displayValue||"").replace(/[^0-9+']/g,"");
+  const injAt={};KE.forEach(k=>{const t=String(k?.text||"");const m=t.match(/because of an injury (.+?) \(Liverpool\)/);if(m)injAt[norm(m[1])]=parseInt(minOf(k))||0});
+  const subs=KE.filter(k=>k?.type?.type==="substitution"&&/Liverpool/.test(String(k?.text||k?.team?.displayName||""))).map(k=>{const t=String(k.text||""),m=t.match(/\. (.+?) replaces (.+?)(?: because of an injury)?\.?$/),pa=Array.isArray(k.participants)?k.participants.map(x=>x?.athlete?.displayName||""):[];
+   const on=pa[0]||(m&&m[1])||"",off=pa[1]||(m&&m[2])||"",mi=minOf(k),im=parseInt(mi)||0,inj=/injur/i.test(t)||(injAt[norm(off)]!=null&&im-injAt[norm(off)]<=8);return{on,off,min:mi,inj}});
+  const goals=KE.filter(k=>{const t=String(k?.type?.type||""),x=String(k?.text||"");return (/goal/.test(t)||/penalty---scored/.test(t))&&!/missed|saved|disallowed/.test(t)}).map(k=>{const x=String(k.text||""),pa=Array.isArray(k.participants)?k.participants.map(q=>q?.athlete?.displayName||""):[];
+   return{min:minOf(k),by:norm(pa[0]||""),as:/Assisted by/i.test(x)?norm(pa[1]||(x.match(/Assisted by (.+?)\./)||[])[1]||""):"",og:/own-goal/.test(String(k.type.type))||/own goal/i.test(x),pen:/penalty/.test(String(k.type.type))||/penalty/i.test(x)}});
+  const cards=KE.filter(k=>/card/.test(k?.type?.type||"")).map(k=>({t:k.type.type,min:minOf(k),who:norm((Array.isArray(k.participants)&&k.participants[0]?.athlete?.displayName)||String(k.text||"").split(" (")[0])}));
+  const mk=p=>{const full=p.athlete?.displayName||"",st={};(p.stats||[]).forEach(x=>{if(x&&x.name)st[x.name]=x.value});const s=slotOf(p.position?.abbreviation);
+   const played=p.starter||p.subbedIn===true||(+st.subIns>0);const ycs=+st.yellowCards||0,rcs=+st.redCards||0;
+   return{full,n:shortName(full),no:p.jersey||"",pos:p.position?.abbreviation||"",fp:+p.formationPlace||0,gk:s.row==="GK",
+    rating:played&&state!=="pre"?rating(st,s.row,lead):null,
+    goals:goals.filter(g=>g.by&&g.by===norm(full)),assists:goals.filter(g=>g.as&&g.as===norm(full)&&!g.og),card:rcs&&ycs?"yr":rcs?"r":ycs?"y":"",
+    off:subs.find(x=>norm(x.off)===norm(full)),on:subs.find(x=>norm(x.on)===norm(full))}};
+  const xi=placeXI(R.filter(p=>p&&p.starter).slice(0,11).map(mk));
+  const all=R.filter(p=>p&&!p.starter).map(mk),bench=all.filter(p=>p.on),unused=all.filter(p=>!p.on).map(p=>p.n);
+  return{xi,bench,unused,state,src:"ESPN",formation:T.formation||""}}
+ const C=Array.isArray(f.confirmed)&&f.confirmed.length===11?f.confirmed:null;if(!C)return null;
+ const pr=Object.fromEntries((modelXI(f)||f.xi).map(r=>[r[0],r]));
+ const grp=n=>{const t=((D.players[n]||{}).pos||"").toLowerCase();return /goalkeeper/.test(t)?"G":/left-back/.test(t)?"LB":/right-back/.test(t)?"RB":/back|defender/.test(t)?"CD":/left wing/.test(t)?"LF":/right wing/.test(t)?"RF":/wing|striker|forward/.test(t)?"F":/number 10/.test(t)?"AM":"CM"};
+ const xi=placeXI(C.map(n=>({full:n,n,no:(D.players[n]||{}).n||"",pos:grp(n),gk:grp(n)==="G",rating:null,card:"",off:null,on:null})));
+ const pb=(modelFx(f)&&Array.isArray(modelFx(f).bench)?modelFx(f).bench:f.bench||[]).concat((modelXI(f)||f.xi).map(r=>r[0])).filter(n=>!C.includes(n));
+ return{xi,bench:[],unused:[...new Set(pb)],state:"post",src:"team sheet",formation:"",guess:true}}
+function evl(p,inline){const g=Array.isArray(p.goals)?p.goals:[],a=Array.isArray(p.assists)?p.assists:[];if(!g.length&&!a.length)return "";
+ const parts=g.map(x=>`<span class="gl" title="${x.og?"Own goal":x.pen?"Penalty":"Goal"} ${esc(x.min)}">⚽${x.og?"OG ":x.pen?"P ":""}${esc(x.min)}</span>`).concat(a.map(x=>`<span class="as" title="Assist ${esc(x.min)}">A ${esc(x.min)}</span>`));
+ return `<span class="evs${inline?" in":""}">${parts.join("")}</span>`}
+function drawPitch(f){
+ const pitch=$("pitch");pitch.querySelectorAll(".chip").forEach(c=>c.remove());
+ if(pviewFx!==f.id){pview=null;pviewFx=f.id}
+ const LL=liveLineup(f),view=LL?(pview||"conf"):"pred";
+ $("xit").hidden=!LL;$("xit").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===view)));
+ const sb=$("subsbar");
+ $("ticknote").hidden=true;
+ if(view==="conf"){
+  const rt=r=>r==null?"":`<span class="rt ${rcls(r)}">${r.toFixed(1)}</span>`;
+  pitch.insertAdjacentHTML("beforeend",LL.xi.map(p=>`<button type="button" class="chip ${p.gk?"gk":""}" style="left:${(+p.x).toFixed(1)}%;top:${(+p.y).toFixed(1)}%" data-n="${esc(p.n)}" aria-pressed="false" aria-label="${esc(p.full)}${p.rating!=null?", rated "+p.rating.toFixed(1):""}${p.card?", booked":""}${p.off?", subbed off "+esc(p.off.min):""}"><span class="shirt">${SHIRT}<b>${esc(p.no)}</b>${p.card?`<span class="cd ${p.card==="y"?"":esc(p.card)}"></span>`:""}${p.off?`<span class="so ${p.off.inj?"inj":""}">${p.off.inj?"✚ ":"↓ "}${esc(p.off.min)}</span>`:""}</span><span class="nm">${esc(p.n)}</span>${rt(p.rating)}${evl(p)}${p.off?`<span class="on">↑ ${esc(shortName(p.off.on))}</span>`:""}</button>`).join(""));
+  sb.hidden=!LL.bench.length;
+  sb.innerHTML=LL.bench.length?`<p class="lab" style="width:100%;margin:0">Came on</p>`+LL.bench.map(p=>`<button type="button" data-n="${esc(p.n)}"><span class="up">↑ ${esc(p.on.min)}</span> ${esc(p.n)} <span class="note">for ${esc(shortName(p.on.off))}${p.on.inj?" (injury)":""}</span>${p.card?" 🟨":""}${rt(p.rating)}${evl(p,1)}</button>`).join(""):"";
+  $("benchH").textContent="Bench";
+  $("bench").innerHTML=(LL.unused.length?`<p class="lab" style="width:100%">${LL.guess?"Likely on the bench (the full bench list comes from the live feed on the website)":LL.bench.length?"Unused":"Substitutes"}</p>`:"")+LL.unused.map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join("");
+  $("pnote").textContent=LL.src==="ESPN"?`The confirmed line-up${LL.formation?" ("+LL.formation+")":""} from ESPN's match feed. Ratings are the app's own, worked out live from match stats (goals, assists, shots, saves, fouls, cards and the score), not official ratings. ⚽ is a goal and A an assist, with the minute. ↓ shows a substitution, ✚ an injury substitution, and the coloured tab a booking.`:"The confirmed line-up from the official team sheet. Live ratings, subs and cards appear here during the game on the website version.";
+ }else{
+  sb.hidden=true;sb.innerHTML="";
+  {const MM=modelFx(f),B=MM&&Array.isArray(MM.bench)?MM.bench:f.bench||[];$("benchH").textContent="Bench and alternatives";$("bench").innerHTML=B.map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join("")}
+  const MX=modelXI(f),XI=MX||f.xi,C=f.confirmed||f._live||null;
+  pitch.insertAdjacentHTML("beforeend",XI.map(([n,x,y,c])=>`<button type="button" class="chip ${(D.players[n]||{}).pos==="Goalkeeper"?"gk":""} ${c<65?"lo":""}" style="left:${+x}%;top:${+y}%" data-n="${esc(n)}" data-c="${+c}" aria-pressed="false" aria-label="${esc(n)}, ${+c}% to start"><span class="shirt">${SHIRT}<b>${esc((D.players[n]||{}).n??"")}</b><span class="cf">${+c}%</span>${C?`<span class="ok ${C.includes(n)?"":"x"}">${C.includes(n)?"✓":"✗"}</span>`:""}</span><span class="nm">${esc(n)}</span></button>`).join(""));
+  $("ticknote").hidden=!C;
+  $("pnote").textContent="Percentages are the chance of each player starting. They combine the latest team news (injuries, bans, what Iraola has said) with what he has actually done this season, and the mix is re-tuned after every game. Not official. Tap a shirt for stats.";
+ }
+ if(sel)pitch.querySelectorAll(".chip").forEach(ch=>ch.setAttribute("aria-pressed",String(ch.dataset.n===sel)));
+}
+function tvShort(d){const w=D.watch&&D.watch[d];if(!w||!Array.isArray(w.tv))return "TV to be confirmed";if(!w.tv.length)return /blacked out/i.test(w.note||"")?"Not on UK TV (3pm blackout)":"Not on UK TV";return w.tv.join(" / ")+(w.ok?"":" (expected)")}
+let liveChecked=null;
+function updLabel(){const t=liveChecked?new Date(liveChecked).toLocaleTimeString("en-GB",{hour:"numeric",minute:"2-digit",hour12:true,timeZone:"Europe/London"}).replace(" ",""):"";
+ $("upd").textContent="Updated "+D.updatedLabel+(t?" · Live, checked "+t:"")}
+function lineups(){
+ const F=D.fixtures;
+ if(!F.find(f=>f.id===cur))cur=F.find(f=>f.id===saved.fx)?.id||F[0].id;
+ const f=F.find(x=>x.id===cur);
+ const C=f.confirmed||f._live||null;
+ const MM=modelFx(f),MX=modelXI(f);
+ const XI=MX||f.xi,BENCH=MM&&Array.isArray(MM.bench)?MM.bench:f.bench;
+ {const d=$("xvdiff"),ins=MM&&Array.isArray(MM.ins)?MM.ins:[],outs=MM&&Array.isArray(MM.outs)?MM.outs:[];d.hidden=!(MX&&ins.length);d.textContent=MX&&ins.length?`What it has learned changed this from the team news alone: ${ins.join(", ")} in for ${outs.join(", ")}.`:""}
+ $("pitch").classList.toggle("away",f.home===false);
+ $("fx").innerHTML=F.map(x=>`<button type="button" data-k="${esc(x.id)}" aria-pressed="${x.id===cur}">${esc(x.tab)}<small>${esc(x.sub)}</small><small class="tvs">${esc(tvShort(x.date))}</small></button>`).join("");
+ drawPitch(f);
+ let md="";
+ if(f.result)md+=`<div class="banner res"><b>${esc(f.result.score)}</b><p>${esc(f.result.text||"")}</p></div>`;
+ $("md").innerHTML=md;
+ liveSetup(f);
+ let rec=Array.isArray(D.record)?D.record:[];$("recsec").hidden=!rec.length;
+ rec=rec.filter(r=>r&&Number.isFinite(+r.right)&&+r.of>0).map(r=>({match:r.match,right:+r.right,of:+r.of}));if(rec.length){const t=rec.reduce((a,r)=>a+r.right,0),o=rec.reduce((a,r)=>a+r.of,0),last=rec.slice(-5),lt=last.reduce((a,r)=>a+r.right,0),lo=last.reduce((a,r)=>a+r.of,0);$("recfig").innerHTML=`<div><b>${Math.round(t/o*100)}%</b><span>Starters predicted correctly, all games (${t} of ${o})</span></div>`+(rec.length>5?`<div><b>${Math.round(lt/lo*100)}%</b><span>Last five games</span></div>`:"");$("rec").innerHTML=rec.map(r=>`<div class="cr"><span>${esc(r.match)}</span><i style="width:${(r.right/r.of*100).toFixed(1)}%"></i><em>${r.right} of ${r.of}</em></div>`).join("")}
+ mpred(f);mtabs(f);
+ $("meta").innerHTML=f.meta.map(m=>`<span>${esc(m)}</span>`).join("");
+ $("why").textContent=f.why;
+
+ $("oppH").textContent=f.oppH;
+ oppAuto(f);
+ const O=(D.opponents&&D.opponents.opponents||[]).find(o=>o.kickoff_utc===f.ko);
+ const SR=(D.opponents&&D.opponents.sources)||{};
+ if(O){
+  $("oppH").textContent=`${O.opponent}${O.manager?" ("+O.manager+")":""}`;
+  $("opp").innerHTML=`<li>${esc(O.league_position&&O.league_position.text)}</li>`;
+  const ids=new Set();const tag=x=>{(x&&x.src||[]).forEach(i=>ids.add(i));return x};
+  const fm=tag(O.form)||{},xg=tag(O.xg),sty=tag(O.style),h2h=tag(O.h2h);(O.key_players||[]).forEach(tag);(O.injuries||[]).forEach(tag);
+  $("oppx").innerHTML=`<div class="ox">
+   ${fm.last5?`<div><h4>Form</h4><div class="form">${fm.last5.map(r=>`<span class="${esc(r.res)}" title="${esc(r.opp)} ${esc(r.score||"")}">${esc(r.res)}</span>`).join("")}</div><p>${esc(fm.summary)}</p></div>`:""}
+   ${sty?`<div><h4>How they play</h4><p>${esc(sty.summary)}</p></div>`:""}
+   ${xg?`<div><h4>Expected goals</h4><p>${esc(xg.summary)}</p></div>`:""}
+   ${(O.key_players||[]).length?`<div><h4>Players to watch</h4><ul>${O.key_players.map(k=>`<li><b>${esc(k.name)}</b> (${esc(k.pos)}): ${esc(k.note)}</li>`).join("")}</ul></div>`:""}
+   ${(O.injuries||[]).length?`<div><h4>Their injuries</h4><ul>${O.injuries.map(k=>`<li><b>${esc(k.name)}</b>, ${esc(k.status)}${k.detail?": "+esc(k.detail):""}</li>`).join("")}</ul></div>`:""}
+   ${h2h?`<div><h4>Head to head</h4><p>${esc(h2h.summary)}</p></div>`:""}
+   ${O.angle?`<div><h4>What to expect</h4><p>${esc(O.angle)}</p></div>`:""}
+   ${(O.caveats||[]).length?`<p class="note">Caveats: ${esc(O.caveats.join("; "))}.</p>`:""}
+   <p class="srcs">Sources: ${[...ids].map(i=>SR[i]).filter(Boolean).map(s=>/^https:\/\//.test(s.url)?`<a href="${esc(s.url)}">${esc(s.name)}</a>`:esc(s.name)).join(" · ")}</p>
+  </div>`;
+ }else{$("opp").innerHTML=f.opp.map(o=>`<li>${esc(o)}</li>`).join("");$("oppx").innerHTML=""}
+ const first=XI.find(r=>r[0]===sel)||XI[10];
+ pick(first[0],first[3]);
+ $("out").innerHTML=D.out.map(([n,t,d])=>`<div class="box"><b class="t">${esc(n)}</b><span class="tag t-${esc(t)}">${t==="out"?"Out":t==="doubt"?"Doubt":"Back"}</span><p>${esc(d)}</p></div>`).join("");
+}
+
+function oppAuto(f){
+ const A=D.oppAuto&&D.oppAuto.fixtures&&D.oppAuto.fixtures[f.id],box=$("oppauto");
+ if(!A||kindOf(A)!=="object"){box.innerHTML="";return}
+ const sur=n=>{const p=String(n).split(" ");let i=p.length-1;while(i>1&&/^(van|de|der|den|di|da|le|el|dos)$/i.test(p[i-1]))i--;return p.slice(i).join(" ")};
+ let h="";const X=A.xi;
+ if(X&&Array.isArray(X.xi)&&X.xi.length===11){
+  const L=placeXI(X.xi.map(p=>({name:String(p.name),pos:p.pos,fp:+p.fp||0,conf:+p.conf||0})));
+  h+=`<div class="oxi"><h4>Their likely XI${X.formation?" ("+esc(X.formation)+")":""}</h4><div class="opitch">${L.map(p=>`<div class="od ${slotOf(p.pos).row==="GK"?"gk":""}" style="left:${(+p.x).toFixed(1)}%;top:${(+p.y).toFixed(1)}%"><i></i>${esc(sur(p.name))}<em>${Math.round(p.conf)}%</em></div>`).join("")}</div>`;
+  const sw=(Array.isArray(X.swaps)?X.swaps:[]).map(s=>`${esc(sur(s[1]))} for ${esc(sur(s[0]))} (${esc(s[2])})`);
+  h+=`<p class="note">Built from their last team sheet, ${esc(X.from)}${sw.length?", with "+sw.join(", "):""}. Percentages show how regularly each player has started their last five games.</p></div>`;
+ }
+ const hasR=(D.opponents&&D.opponents.opponents||[]).some(o=>o.kickoff_utc===f.ko);
+ if(!hasR&&Array.isArray(A.recent)&&A.recent.length){const res=r=>{const m=String(r[3]).match(/^(\d+)-(\d+)$/);return m?(+m[1]>+m[2]?"W":+m[1]<+m[2]?"L":"D"):"?"};
+  h=`<div class="ox"><div><h4>Form</h4><div class="form">${A.recent.map(r=>`<span class="${res(r)}" title="${esc(r[1])} ${esc(r[3])}">${res(r)}</span>`).join("")}</div><p>${A.recent.slice().reverse().map(r=>`${esc(r[1])} (${esc(String(r[2]).slice(0,1).toUpperCase())}) ${esc(r[3])}`).join(", ")}</p></div></div>`+h}
+ const P=A.patterns,M=D.oppAuto.liverpool;
+ if(P&&kindOf(P)==="object"){
+  const n=v=>Number.isFinite(+v)?+v:"–",kinds=k=>Array.isArray(k)&&k.length?" ("+k.map(x=>esc(x[0]).toLowerCase()+(x[1]>1?" ×"+n(x[1]):"")).join(", ")+")":"";
+  const sp=(t,a,b)=>`${n(t[a])} of ${n(t[a==="spFor"?"goalsFor":"goalsAgainst"])}${kinds(t[b])}`;
+  const sw=t=>Array.isArray(t.topSwap)?`${esc(sur(t.topSwap[1]))} on for ${esc(sur(t.topSwap[0]))} (${n(t.topSwap[2])}×)`:"No regular swap";
+  const off=t=>Array.isArray(t.mostOff)&&t.mostOff.length?t.mostOff.map(x=>`${esc(sur(x[0]))} (${n(x[1])} of ${n(t.games)})`).join(", "):"–";
+  const rows=[["Set-piece goals scored",t=>sp(t,"spFor","spForKinds")],["Set-piece goals conceded",t=>sp(t,"spAgainst","spAgainstKinds")],["First sub, on average",t=>t.firstSub!=null?n(t.firstSub)+"'":"–"],["Subs per game",t=>n(t.subsPerGame)],["Most often taken off",off],["Most common change",sw]];
+  const tn=esc(A.team||"Them");
+  h+=`<div class="pat"><h4>Set pieces and subs, last five games</h4><table><thead><tr><th></th><th>Liverpool</th><th>${tn}</th></tr></thead><tbody>${rows.map(([l,g])=>`<tr><td>${l}</td><td>${M?g(M):"–"}</td><td>${g(P)}</td></tr>`).join("")}</tbody></table><p class="note">Counted from ESPN's match events. Set pieces include penalties, corners, free kicks and long throws.</p></div>`;
+ }
+ box.innerHTML=h;
+}
+function proj(){
+ const J=D.proj;const ok=J&&Array.isArray(J.season)&&J.season.length;$("projsec").hidden=!ok;if(!ok)return;
+ $("projnote").textContent=`${(+J.sims).toLocaleString("en-GB")} simulations of the ${+J.remaining} league games left, using each team's goals for and against so far (Liverpool's are blended with their expected goals). Treat it as a guide to the odds, not a certainty.`;
+ const F=Array.isArray(J.lfcFinish)?J.lfcFinish.slice(0,10).map(v=>+v||0):[],mx=Math.max(...F,1);
+ $("fin").innerHTML=F.map(v=>`<div>${v>=1?Math.round(v)+"%":v>0?"<1%":""}<i style="height:${(v/mx*85).toFixed(1)}%"></i></div>`).join("");
+ const pc=v=>{v=+v;return !Number.isFinite(v)?"—":v===0?"–":v<1?"<1%":Math.round(v)+"%"};
+ $("pj").tBodies[0].innerHTML=J.season.map(r=>`<tr class="${r.lfc?"me":""}"><td>${esc(r.team)}</td><td>${+r.pts}</td><td>${+r.proj}</td><td>${pc(r.title)}</td><td>${pc(r.top4)}</td><td>${pc(r.releg)}</td></tr>`).join("");
+ const R=Array.isArray(J.record)?J.record:[];
+ $("mrec").innerHTML=R.length?`<h3>How the score predictions have done</h3><p>${R.filter(r=>r.right).length} of ${R.length} results called right, ${R.filter(r=>r.exact).length} exact scores.</p><ul>${R.map(r=>`<li>${esc(r.match)}: predicted ${esc(r.pred)}, finished ${esc(r.actual)} ${r.right?"✓":"✗"}</li>`).join("")}</ul>`:"";
+}
+function stats(){
+ proj();
+ const M=D.xg,mx=Math.max(4.5,...M.map(m=>m[3]));
+ $("chart").innerHTML=M.map((m,i)=>`<div class="col ${m[5]==="EFL"?"cup":""}" data-i="${i}" tabindex="0"><i class="f" style="height:${m[3]/mx*60}%"></i><i class="a" style="height:${m[4]/mx*40}%"></i></div>`).join("");
+ $("axis").innerHTML=M.map(m=>`<span>${esc(m[1])}</span>`).join("");
+ tip(M.length-1);
+ form();formRO.observe($("form"));
+ const rows=Object.entries(D.players).map(([name,p])=>({name,pos:String(p.pos).split(" /")[0],apps:p.apps,g:p.g,pg:p.pg,pa:p.pa,xg:p.xg,d:p.xg?+(p.g-p.xg).toFixed(1):null,s3:(p.st||[]).filter(v=>v===1).length}));
+ table(rows);
+ const MD=D.model;$("modelsec").hidden=!MD;
+ if(MD){
+  $("mfigs").innerHTML=`<div><b>${+MD.games}</b><span>Team sheets learned from this season</span></div><div><b>${+MD.accuracy}%</b><span>Starters his selection patterns alone would have got right, tested on past games</span></div><div><b>${Math.round((+MD.newsWeight||0)*100)}%</b><span>How much the latest team news counts against his patterns, re-tuned after each game</span></div><div><b>${esc(MD.cupChanges)}</b><span>Average changes from the league XI to a cup or European XI</span></div>`;
+  const p=MD.params||{};
+  $("mlearn").innerHTML=[`Recent games count most: a game ${p.half_life_games} matches ago counts half as much as the latest one.`,p.rest_penalty?`In cups and Europe, a player who started in the last four days is about ${Math.round(p.rest_penalty*100)}% less likely to start again.`:`Recent starts don't stop a player starting again.`,p.big_game_next_penalty?`Regulars are rested in cup games when a league game is three days away or less.`:`A league game coming up soon doesn't change cup selection on its own.`,`Form in other competitions counts at ${Math.round((p.other_comp_weight||0)*100)}% of the same competition.`,`The keeper is picked per competition: one for the league and Europe, another for the domestic cups.`,`After every game it compares the prediction with the real team sheet and re-tunes all of the above, plus how much weight the team news gets.`].map(x=>`<li>${esc(x)}</li>`).join("");
+  const mx=Math.max(...MD.leagueStarts.map(x=>x[1]),1);
+  $("mstarts").innerHTML=MD.leagueStarts.map(([n,c])=>`<div class="cr"><span>${esc(n.split(" ").slice(-1)[0])}</span><i style="width:${c/mx*100}%"></i><em>${+c} of ${+MD.leagueGames}</em></div>`).join("");
+ }
+ const nx=new Set(D.fixtures.map(f=>f.oppTable).filter(Boolean));
+ $("lg").tBodies[0].innerHTML=(D.table||[]).map((r,i)=>`<tr class="lgr ${r[0]==="Liverpool"?"me":""} ${nx.has(r[0])?"next":""}"><td>${i+1} ${esc(r[0])}</td><td>${+r[1]}</td><td>${+r[2]}</td><td>${+r[3]}</td><td>${+r[4]}</td><td>${r[5]>0?"+":""}${+r[5]}</td><td><b>${+r[6]}</b></td></tr>`).join("");
+ $("lgnote").textContent=D.tableNote||"";
+ const U=D.ucl||{rows:[]};$("ucltext").textContent=U.text||"";
+ const um=Math.max(...U.rows.map(r=>r[1]),1);
+ $("ucl").innerHTML=U.rows.map((r,i)=>`<div class="ub ${r[0]==="Liverpool"?"me":""} ${i===7?"cut":""}"><span>${i+1} ${esc(r[0])}</span><i style="width:${r[1]/um*100}%"></i><em style="font-style:normal">${+r[1]}</em></div>`).join("")+`<p class="note">Dashed line: the top-8 cut for the last 16.</p>`;
+}
+function form(){
+ const svg=$("form"),M=D.xg,W=svg.clientWidth||600,H=180,P=28;
+ const roll=k=>M.map((_,i)=>i<4?null:M.slice(i-4,i+1).reduce((a,m)=>a+m[k],0)/5);
+ const f=roll(3),a=roll(4),mx=3,x=i=>P+(W-P-8)*(i/(M.length-1)),y=v=>H-22-(H-34)*(v/mx);
+ const line=(arr,c)=>`<polyline fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round" points="${arr.map((v,i)=>v==null?"":x(i).toFixed(1)+","+y(v).toFixed(1)).filter(Boolean).join(" ")}"/>`;
+ const grid=[0,1,2,3].map(v=>`<line x1="${P}" x2="${W-8}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${P-6}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${v}</text>`).join("");
+ const lab=[4,Math.floor((M.length+3)/2),M.length-1].map(i=>`<text x="${x(i)}" y="${H-4}" text-anchor="middle" font-size="12" fill="var(--mute)">${esc(M[i][0])}</text>`).join("");
+ svg.innerHTML=grid+line(a,"var(--mute)")+line(f,"var(--red)")+lab;
+ const lf=f[f.length-1],la=a[a.length-1];
+ $("formnote").textContent=`Last five games: ${lf.toFixed(2)} xG for and ${la.toFixed(2)} against per game.`;
+}
+const formRO=new ResizeObserver(()=>form());
+function tip(i){const m=D.xg[i];$("tip").innerHTML=`<b>${esc(m[0])}, ${esc(m[1])} (${esc(m[2])}), ${esc(m[5])}${m[6]?", "+esc(m[6]):""}</b>: Liverpool ${(+m[3]).toFixed(2)} xG, opponent ${(+m[4]).toFixed(2)}`}
+const cols=[["Player","name"],["Pos","pos"],["Apps","apps"],["Goals","g"],["League G","pg"],["League A","pa"],["xG","xg"],["Goals − xG","d"],["Starts (last 3)","s3"]];
+let R=[];
+function table(rows){
+ if(rows)R=rows;
+ const t=$("tbl");
+ t.tHead.rows[0].innerHTML=cols.map(([l,k])=>`<th><button type="button" data-k="${k}" ${k===sk?"data-s":""}>${l}</button></th>`).join("");
+ const v=x=>typeof x==="number"?x:-1;
+ const r=[...R].sort((a,b)=>sk==="name"||sk==="pos"?String(a[sk]).localeCompare(b[sk]):v(b[sk])-v(a[sk]));
+ t.tBodies[0].innerHTML=r.map(o=>`<tr>${cols.map(([,k])=>{let x=o[k];if(x==null)x="—";if(k==="xg"&&typeof x==="number")x=x.toFixed(1);if(k==="d"&&typeof x==="number")x=(x>0?"+":"")+x;return `<td${k==="s3"&&o.s3===3?' class="hl"':""}>${esc(x)}</td>`}).join("")}</tr>`).join("");
+}
+
+const tierName=["","Tier 1","Tier 2","Tier 3"];
+function news(){
+ $("newslist").innerHTML=D.news.map(n=>`<article><div class="src">${esc(n.date)}</div><h3>${esc(n.title)}</h3><p>${esc(n.body)}</p><div class="src"><span class="tier tier${+n.tier}">${tierName[n.tier]||""}</span><a href="${url(n.url)}">${esc(n.src)}</a></div></article>`).join("");
+}
+let weak=false;
+function rumours(){
+ const RM=D.rumourModule;
+ if(RM&&Array.isArray(RM.rumours)){
+  const S={};(RM.sources||[]).forEach(x=>S[x.id]=x);
+  const SL={confirmed:"Confirmed",on_record:"On record",interest:"Interest",single_source:"One source",unsourced:"No source",denied:"Debunked"};
+  const list=[...RM.rumours].sort((a,b)=>(b.score||0)-(a.score||0)).filter(r=>weak||r.show_in_app);
+  const hidden=RM.rumours.filter(r=>!r.show_in_app).length;
+  $("rumlist").innerHTML=list.map(r=>{const o=S[r.original_source]||{};const seg=Math.round((r.score||0)/20);return `<div class="rum ${r.status==="denied"?"dn":""}"><div class="top"><b style="font:700 22px 'Barlow Condensed',sans-serif">${esc(r.player||"The club")}</b><span class="meter" aria-label="Credibility ${+r.score} out of 100">${[1,2,3,4,5].map(i=>`<i class="${i<=seg?"on":""}"></i>`).join("")} ${+r.score}/100</span></div><div class="pos">${esc([r.position,r.from_club||r.to_club,r.direction==="in"?"Incoming":r.direction==="out"?"Outgoing":r.direction==="contract"?"Contract":""].filter(Boolean).join(" · "))} <span class="st ${esc(r.status)}">${SL[r.status]||esc(r.status)}</span></div><p style="margin:6px 0 0;font-size:15px">${esc(r.headline)}</p>${r.quote?`<p style="margin:4px 0 0;font-size:15px">"${esc(r.quote)}"</p>`:""}<p class="v">${esc(r.verdict)}</p><ul><li>First reported by <b>${esc(o.name||r.original_source)}</b>${o.tier?` (tier ${+o.tier}, ${+o.score}/100)`:""}${r.date?", "+esc(r.date):""}</li>${(r.backed_by||[]).map(b=>`<li>Backed by ${esc(b)}</li>`).join("")}${r.denied_by?`<li>Denied by ${esc(r.denied_by)}</li>`:""}${r.fee?`<li>Fee: ${esc(r.fee)}</li>`:""}${(r.links||[]).filter(l=>/^https:\/\//.test(l.url)).map(l=>`<li><a href="${esc(l.url)}">${esc(l.title)}</a></li>`).join("")}</ul></div>`}).join("");
+  $("filtered").innerHTML=`<label class="rtog"><input type="checkbox" id="weak" ${weak?"checked":""}> Show weaker rumours (${hidden} hidden, scoring under 60)</label>`;
+  $("allsrc").innerHTML=`<details class="allsrc"><summary>All ${(RM.sources||[]).length} sources and their scores</summary>${[...(RM.sources||[])].sort((a,b)=>b.score-a.score).map(x=>`<div class="srow"><span><b>${esc(x.name)}</b>${x.outlet?", "+esc(x.outlet):""}<br><span class="note">${esc(x.notes)}</span></span><em>${+x.score}</em></div>`).join("")}<p class="note">${esc(RM.method&&RM.method.summary)}</p></details>`;
+  return;
+ }
+ $("rumlist").innerHTML=[...D.rumours].sort((a,b)=>b.cred-a.cred).map(r=>`<div class="rum"><div class="top"><b class="t" style="font:700 22px 'Barlow Condensed',sans-serif">${esc(r.who)}</b><span class="meter" aria-label="Credibility ${+r.cred} out of 5">${[1,2,3,4,5].map(i=>`<i class="${i<=r.cred?"on":""}"></i>`).join("")} ${+r.cred}/5</span></div><div class="pos">${esc(r.what)}</div><p class="v">${esc(r.verdict)}</p><p style="margin:0;font-size:15px">${esc(r.detail)}</p><ul>${r.srcs.map(([who,where,claim,u,t])=>`<li><span class="tier tier${+t}">${tierName[t]}</span><a href="${url(u)}">${esc(who)}</a>, ${esc(where)}: ${esc(claim)}</li>`).join("")}</ul></div>`).join("");
+ $("filtered").textContent=D.filtered||"";
+}
+function tickets(){
+ const L={no:"Not for you yet",watch:"Watch",best:"Best chance",closed:"Closed"};
+ $("tix").innerHTML=D.tickets.map(t=>`<div class="box"><div class="pos">${esc(t.date)}</div><b class="t">${esc(t.match)}</b><span class="tag t-${esc(t.state)}">${L[t.state]||esc(t.state)}</span><p>${esc(t.text)}</p><p><a href="${url(t.url)}">Official sale page</a></p></div>`).join("");
+}
+const AUDIO="Free live audio commentary in the official Liverpool app and the Match Centre on liverpoolfc.com, with LFCTV's Matchday Live build-up before kick-off.";
+function tvHtml(date,short){
+ const w=(D.watch||{})[date];if(!w)return short?"":`<span class="tv u">TV channel to be confirmed</span>`;
+ const b=w.tv.length?w.tv.map(c=>`<span class="tv ${w.ok?"":"u"}">${esc(c)}</span>`).join(""):`<span class="tv u">Not on UK TV</span>`;
+ const n=w.note?(short?" "+esc(w.note):`<p>${esc(w.note)}</p>`):"";
+ return short?b+n:b+n+(w.ok&&w.tv.length?`<p>Confirmed${w.src&&/^https:\/\//.test(w.src)?` · <a href="${esc(w.src)}">source</a>`:""}.</p>`:"");
+}
+function fixtures(){
+ const TM=D.ticketModule;
+ const today0=new Date().toLocaleDateString("en-CA",{timeZone:"Europe/London"});
+ if(TM&&Array.isArray(TM.fixtures)&&TM.fixtures.some(x=>x&&x.date>=today0)){
+  const CH={none:"No chance at 0 credits",very_low:"Very low chance",low:"Low chance"};
+  const fd=x=>{const dt=new Date(x+"T12:00:00Z");return isNaN(dt)?esc(x):dt.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",timeZone:"Europe/London"})};
+  const today=new Date().toLocaleDateString("en-CA",{timeZone:"Europe/London"});
+  $("fxlist").innerHTML=TM.fixtures.filter(x=>x.date>=today).map(x=>`<div class="fxr"><div class="d">${fd(x.date)}<small>${esc(x.kickoff_uk||"TBC")}${x.kickoff_confirmed===false?" (TBC)":""}</small></div><div class="o">${esc(x.opponent)} (${esc(x.venue)})<small>${esc(x.competition)}</small></div><div class="tk"><span class="tag t-${esc(x.chance_at_0_credits)}">${CH[x.chance_at_0_credits]||esc(x.chance_at_0_credits)}</span></div><div class="tvl">${tvHtml(x.date,1)}</div><div class="ws">${esc(x.sale_status)}${x.what_to_watch&&!/^Nothing/.test(x.what_to_watch)?" <b>Watch:</b> "+esc(x.what_to_watch):""}${x.buy_url&&/^https:\/\//.test(x.buy_url)?` <a href="${esc(x.buy_url)}">Sale page</a>`:""}</div></div>`).join("")+
+   ((TM.conditional_fixtures||[]).length?`<h3 style="margin-top:20px">If Liverpool get there</h3>`+TM.conditional_fixtures.map(c=>`<div class="fxr"><div class="d">${esc(c.dates)}</div><div class="o">${esc(c.event)}<small>${esc(c.condition)}</small></div><div class="tk"><span class="tag t-${esc(c.chance_at_0_credits)}">${CH[c.chance_at_0_credits]||esc(c.chance_at_0_credits)}</span></div><div class="ws">${esc(c.note)}</div></div>`).join(""):"");
+  if(TM.bottom_line)$("bottom").textContent=TM.bottom_line;
+  $("tixold").hidden=true;
+  $("alerts").innerHTML=(TM.key_dates_to_alert||[]).length?`<h2>Dates to watch</h2><ul class="alerts">${TM.key_dates_to_alert.map(a=>`<li><b>${a.approx?"About ":""}${fd(a.date)}</b><span>${esc(a.what)}</span></li>`).join("")}</ul>`:"";
+  if((TM.routes_for_zero_credits_ranked||[]).length)$("routes").innerHTML=TM.routes_for_zero_credits_ranked.map(r=>`<li><b>${esc(r.route)}</b> (${esc(r.when)}). ${esc(r.why)}</li>`).join("");
+  return;
+ }
+ const L={no:"Not for you yet",watch:"Watch",best:"Best chance",closed:"Closed"};
+ $("fxlist").innerHTML=(D.fixtureList||[]).map(x=>`<div class="fxr"><div class="d">${esc(x.date)}<small>${esc(x.time)}</small></div><div class="o">${esc(x.opp)}${x.ha?` (${esc(x.ha)})`:""}<small>${esc(x.comp)}${x.tv?" · "+esc(x.tv):""}</small></div><div class="tk"><span class="tag t-${esc(x.tix)}">${L[x.tix]||esc(x.tix)}</span><div class="note">${esc(x.tixText)}</div></div></div>`).join("");
+}
+const SITE=!window.claude;
+let SAMPLE=null,liveF=null,liveT=null,liveBusy=false,liveLast={};
+const kickoff=f=>f.ko?new Date(f.ko):null;
+const inWindow=f=>{const k=kickoff(f);if(!k)return false;const n=Date.now();return n>k-20*60e3&&n<+k+150*60e3};
+function liveSetup(f){
+ if(SITE)return espnSetup(f);
+ liveF=f;const box=$("livebox"),k=kickoff(f);
+ if(!SAMPLE||!k||f.result){box.hidden=true;return}
+ const n=Date.now();
+ box.hidden=!(inWindow(f)||n<k&&k-n<3*864e5);
+ $("lwhen").textContent=k.toLocaleString("en-GB",{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit",timeZone:"Europe/London"})+" UK";
+ const L=liveLast[f.id];
+ if(L)liveRender(L);else{$("lstate").textContent=inWindow(f)?"Live":"Not started";$("lstate").className="lbadge"+(inWindow(f)?"":" idle");CLK.run=false;$("lscore").innerHTML=f.home===false?sbHtml(f.opponent||f.tab,"Liverpool",null,null,"",false):sbHtml("Liverpool",f.opponent||f.tab,null,null,"",false);$("lbody").innerHTML=inWindow(f)?`<p>Tap Update now for the latest.</p>`:`<p>The live panel switches on 20 minutes before kick-off.</p>`}
+ liveSchedule();
+}
+function liveSchedule(){
+ clearTimeout(liveT);
+ if(liveF&&inWindow(liveF)&&$("lauto").checked&&!document.hidden){
+  if(!liveLast[liveF.id]||Date.now()-liveLast[liveF.id].at>170e3)liveFetch();
+  liveT=setTimeout(liveSchedule,180e3);
+ }
+}
+async function liveFetch(){
+ if(!SAMPLE||!liveF||liveBusy)return;
+ liveBusy=true;const f=liveF,b=$("lnow");b.disabled=true;b.textContent="Checking…";
+ const k=kickoff(f),day=k.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Europe/London"});
+ const home=f.home===false?`${f.opponent} v Liverpool`:`Liverpool v ${f.opponent}`;
+ try{
+  const r=await SAMPLE.json(`Search the web now for the live or latest score and match events of ${home} (${f.comp}) on ${day}, kick-off ${k.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/London"})} UK time. Use live text commentaries and match centres such as BBC Sport, Sky Sports, ESPN, liverpoolfc.com, Flashscore, FotMob or SofaScore. Report only what a source states; never guess. Return JSON only, in this shape: {"status":"not started|live|half-time|full-time|unknown","minute":"e.g. 63'","liverpool":0,"opponent":0,"events":[{"minute":"23'","team":"Liverpool|Opponent","type":"goal|yellow|red|sub|other","text":"short description with player names"}],"stats":{"possession":"e.g. 58% v 42%","shots":"e.g. 12 v 5","onTarget":"e.g. 5 v 1","xg":"e.g. 1.4 v 0.3"},"lineup":["Liverpool starting XI surnames if published"],"sources":[{"title":"","url":"https://..."}]}. Use null for anything you couldn't find. List events oldest first.`,{webSearch:true,modelTier:"quick"});
+  if(r&&typeof r==="object"){r.at=Date.now();liveLast[f.id]=r;if(liveF===f)liveRender(r)}
+ }catch(e){$("lbody").insertAdjacentHTML("afterbegin",`<p class="note">${e&&e.code==="rate_limited"?"Hit the search limit; trying again in a few minutes.":"Couldn't get an update this time."}</p>`)}
+ liveBusy=false;b.disabled=false;b.textContent="Update now";
+}
+function liveRender(r){
+ const f=liveF,st=String(r.status||"unknown");
+ $("lstate").textContent={"live":"Live","half-time":"Half-time","full-time":"Full-time","not started":"Not started"}[st]||"No live data";
+ $("lstate").className="lbadge"+(st==="live"||st==="half-time"?"":" idle");
+ const num=v=>Number.isFinite(+v)&&v!==null?+v:"–";
+ const lh=f.home===false?[f.opponent,num(r.opponent),num(r.liverpool),"Liverpool"]:["Liverpool",num(r.liverpool),num(r.opponent),f.opponent];
+ CLK.run=false;$("lscore").innerHTML=sbHtml(lh[0],lh[3],lh[1],lh[2],r.minute||({"full-time":"Full-time","half-time":"Half-time"}[st]||""),st==="live");
+ const ty=t=>["goal","yellow","red","sub"].includes(t)?t:"other";
+ const ev=Array.isArray(r.events)?r.events:[];
+ const s=r.stats||{};const sv=[["Possession",s.possession],["Shots",s.shots],["On target",s.onTarget],["xG",s.xg]].filter(x=>x[1]);
+ const lu=Array.isArray(r.lineup)?r.lineup.filter(Boolean):[];
+ const pred=f.xi.map(x=>x[0].toLowerCase());
+ const luHtml=lu.length>=11?`<p><b>Starting XI:</b> ${lu.map(n=>{const hit=pred.some(p=>p.includes(String(n).toLowerCase())||String(n).toLowerCase().includes(p));return esc(n)+(hit?" ✓":"")}).join(", ")}</p><p class="note">✓ marks the players I predicted would start.</p>`:"";
+ const src=Array.isArray(r.sources)?r.sources.filter(x=>x&&/^https:\/\//.test(x.url)).slice(0,4):[];
+ $("lbody").innerHTML=(sv.length?`<div class="lstats">${sv.map(([l,v])=>`<div><b>${esc(v)}</b><span>${l}</span></div>`).join("")}</div>`:"")+
+  (ev.length?`<h4 class="lsub">Key moments</h4><ul class="lev">${ev.slice().reverse().map(e=>`<li><span class="m">${esc(e.minute)}</span><span class="ic ${ty(e.type)}" title="${esc(e.type)}"></span><span>${e.team==="Liverpool"?"<b>LFC</b> ":""}${esc(e.text)}</span></li>`).join("")}</ul>`:`<p class="note">No goals, cards or subs reported yet.</p>`)+
+  `<p class="note">Checked ${new Date(r.at).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}${src.length?" · "+src.filter(x=>x&&typeof x==="object").map(x=>`<a href="${url(x.url)}">${esc(x.title||"source")}</a>`).join(" · "):""}</p>`;
+}
+// ---- Standalone site: live data straight from ESPN's public JSON feed (no AI, no key) ----
+const ESPN="https://site.api.espn.com/apis/site/v2/sports/soccer/";
+let eF=null,eT=null,eData={},eBusy=false;
+
+const eWin=f=>{const k=kickoff(f);if(!k)return 0;const n=Date.now();return n>k-75*60e3&&n<+k+6*36e5?(n<+k+150*60e3?2:1):0};
+function espnSetup(f){
+ const box=$("livebox"),k=kickoff(f);
+ if(!f.espn||!k){box.hidden=true;eF=null;return}
+ const changed=eF!==f;eF=f;
+ const n=Date.now();box.hidden=!(eWin(f)||(n<k&&k-n<3*864e5));
+ $("lwhen").textContent=k.toLocaleString("en-GB",{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit",timeZone:"Europe/London"})+" UK";
+ $("lauto").parentElement.hidden=true;
+ $("lnote").textContent="Live data from ESPN's free match feed, updated every minute while the game is on. It can lag the TV by a minute or so.";
+ if(eData[f.id])espnRender(f,eData[f.id]);
+ else{$("lstate").textContent="Not started";$("lstate").className="lbadge idle";{const k=kickoff(f),ko=k?k.toLocaleTimeString("en-GB",{hour:"numeric",minute:"2-digit",hour12:true,timeZone:"Europe/London"}).replace(" ",""):"";CLK.run=false;$("lscore").innerHTML=f.home===false?sbHtml(f.opponent,"Liverpool",null,null,ko,false):sbHtml("Liverpool",f.opponent,null,null,ko,false)}$("lbody").innerHTML=`<p>Line-ups appear here about an hour before kick-off, then live score, events, stats and commentary.</p>`}
+ if(changed&&!eData[f.id]&&!eWin(f)&&n>k&&n-k<4*864e5)espnFetch(f); // finished in the last few days: load the team sheet and ratings once
+ if(changed||!eT)espnLoop();
+ mtabs(f);
+}
+function espnLoop(){
+ clearTimeout(eT);eT=null;
+ if(!eF||document.hidden)return;
+ const w=eWin(eF),d=eData[eF.id],done=d&&d.header?.competitions?.[0]?.status?.type?.completed;
+ if(w&&!(done&&d.at&&Date.now()-d.at<30*60e3))espnFetch(eF);
+ if(w===2&&!done)eT=setTimeout(espnLoop,60e3);else eT=setTimeout(espnLoop,10*60e3);
+}
+async function espnFetch(f){
+ if(eBusy)return;eBusy=true;const b=$("lnow");b.disabled=true;b.textContent="Checking…";
+ try{
+  const r=await fetch(`${ESPN}${encodeURIComponent(f.espn.league)}/summary?event=${encodeURIComponent(f.espn.id)}`,{cache:"no-store",signal:TO(10000)});
+  if(!r.ok)throw 0;const d=await r.json();d.at=Date.now();
+  try{const sr=await fetch(`${ESPN}${encodeURIComponent(f.espn.league)}/scoreboard`,{cache:"no-store",signal:TO(8000)});if(sr.ok){const sj=await sr.json();const ev=(sj.events||[]).find(x=>String(x?.id)===String(f.espn.id));const v=+ev?.status?.clock;if(Number.isFinite(v))d._clock=v}}catch(_){}
+  eData[f.id]=d;{const st=d.header?.competitions?.[0]?.status?.type?.state;liveChecked=st==="in"?d.at:null;updLabel()}
+  const lfc=(d.rosters||[]).find(t=>/Liverpool/.test(t.team?.displayName||""));
+  const st=(lfc?.roster||[]).filter(p=>p.starter).map(p=>p.athlete?.displayName||"");
+  if(st.length>=11&&!f._live){
+   f._live=st.map(full=>{const nf=norm(full);const mine=Object.keys(D.players).find(n=>nf.includes(norm(n)));return mine||full.split(" ").slice(-1)[0]});
+   if(eF===f){lineups();eBusy=false;b.disabled=false;b.textContent="Update now";return}
+  }
+  if(eF===f){espnRender(f,d);if(cur===f.id)drawPitch(f)}
+ }catch(e){$("lbody").insertAdjacentHTML("afterbegin",`<p class="note">Couldn't reach the live feed just now; trying again shortly.</p>`)}
+ eBusy=false;b.disabled=false;b.textContent="Update now";
+}
+function sbHtml(home,away,hs,as,txt,on){return `<div class="sb"><div class="tm">${esc(home)}</div><div><div class="sc${hs==null?" vs":""}">${hs==null?"v":esc(hs)+"–"+esc(as)}</div><div class="ck ${on?"on":"idle"}" id="lclock">${esc(txt)}</div></div><div class="tm">${esc(away)}</div></div>`}
+function mmss(x){x=Math.max(0,Math.floor(x));return String(Math.floor(x/60)).padStart(2,"0")+":"+String(x%60).padStart(2,"0")}
+setInterval(()=>{const el=$("lclock");if(!el||!CLK.run||CLK.secs==null)return;const e=(Date.now()-CLK.at)/1000;el.textContent=mmss(CLK.secs+Math.min(e,150))},1000);
+function espnRender(f,d){
+ const c=d.header?.competitions?.[0]||{},st=c.status?.type||{};
+ const state=st.state==="in"?(st.name==="STATUS_HALFTIME"?"Half-time":"Live"):st.state==="post"?"Full-time":"Not started";
+ $("lstate").textContent=state;$("lstate").className="lbadge"+(st.state==="in"?"":" idle");
+ const cs=c.competitors||[],h=cs.find(x=>x.homeAway==="home")||cs[0]||{},a=cs.find(x=>x.homeAway==="away")||cs[1]||{};
+ const nm=x=>x.team?.shortDisplayName||x.team?.displayName||"";
+ {const dc=String(c.status?.displayClock||st.shortDetail||""),half=st.name==="STATUS_HALFTIME",stop=/\+/.test(dc);
+  const sb=Number.isFinite(+d._clock)?+d._clock:null,ev=Math.max(0,...(d.commentary||[]).map(x=>+x?.time?.value||0),...(d.keyEvents||[]).map(x=>+x?.clock?.value||0));
+  const anchor=sb!=null?Math.max(sb,ev):ev||null;
+  CLK={at:d.at||Date.now(),secs:anchor,run:st.state==="in"&&!half&&!stop&&anchor!=null};
+  const k=kickoff(f),ko=k?k.toLocaleTimeString("en-GB",{hour:"numeric",minute:"2-digit",hour12:true,timeZone:"Europe/London"}).replace(" ",""):"";
+  const txt=st.state==="pre"?ko:st.state==="post"?"Full-time":half?"Half-time":CLK.run?mmss(anchor+Math.min((Date.now()-CLK.at)/1000,150)):dc.replace(/'/g,"").replace(/\+/," +")+"'";
+  $("lscore").innerHTML=sbHtml(nm(h),nm(a),st.state==="pre"?null:(h.score??"0"),a.score??"0",txt,st.state==="in"&&!half)}
+ const ty=t=>/goal|penalty---scored/.test(t)?"goal":/yellow/.test(t)?"yellow":/red/.test(t)?"red":/substitution/.test(t)?"sub":"";
+ const ev=(d.keyEvents||[]).map(k=>({m:k.clock?.displayValue||"",t:ty(k.type?.type||""),team:k.team?.displayName||"",x:k.text||k.type?.text||""})).filter(e=>e.t);
+ const bs=d.boxscore?.teams||[],sv=x=>{const g=t=>(t?.statistics||[]).find(s=>s.name===x)?.displayValue;const H=bs.find(t=>t.team?.id===h.team?.id)||bs[0],A=bs.find(t=>t.team?.id===a.team?.id)||bs[1];const p=g(H),q=g(A);return p!=null&&q!=null?`${p} v ${q}`:null};
+ const stats=[["Possession %",sv("possessionPct")],["Shots",sv("totalShots")],["On target",sv("shotsOnTarget")],["Corners",sv("wonCorners")]].filter(x=>x[1]);
+ const lfc=(d.rosters||[]).find(t=>/Liverpool/.test(t.team?.displayName||""));
+ const xi=(lfc?.roster||[]).filter(p=>p.starter).map(p=>p.athlete?.displayName||"");
+ const pred=f.xi.map(r=>norm(r[0]));
+ const com=(d.commentary||[]).filter(x=>x.text).slice(-12).reverse();
+ $("lbody").innerHTML=(stats.length&&st.state!=="pre"?`<div class="lstats">${stats.map(([l,v])=>`<div><b>${esc(v)}</b><span>${l}</span></div>`).join("")}</div>`:"")+
+  (ev.length?`<h4 class="lsub">Key moments</h4><ul class="lev">${ev.slice().reverse().map(e=>`<li><span class="m">${esc(e.m)}</span><span class="ic ${e.t}"></span><span>${/Liverpool/.test(e.team)?"<b>LFC</b> ":""}${esc(e.x)}</span></li>`).join("")}</ul>`:st.state!=="pre"?`<p class="note">No goals, cards or subs yet.</p>`:"")+
+  ""+
+  (com.length?`<details class="com"${st.state==="in"?" open":""}><summary>Live commentary</summary><ul class="lev">${com.map(x=>`<li style="grid-template-columns:3em minmax(0,1fr)"><span class="m">${esc(x.time?.displayValue||"")}</span><span>${esc(x.text)}</span></li>`).join("")}</ul></details>`:"")+
+  `<p class="note">Checked ${new Date(d.at).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}</p>`;
+}
+// Site mode: daily data comes from data.json next to the page
+async function siteData(){
+ try{const r=await fetch("data.json",{cache:"no-store",signal:TO(10000)});if(!r.ok)return false;const nd=await r.json();return take(nd)}catch(e){}
+ return false;
+}
+function all(){
+ updLabel();
+ lineups();stats();news();rumours();tickets();fixtures();
+}
+
+
+$("fx").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cur=b.dataset.k;sel=null;save();lineups()}});
+$("pitch").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b)pick(b.dataset.n,+b.dataset.c)});
+$("mt").addEventListener("click",e=>{const b=e.target.closest("button");if(b){mtView=b.dataset.v;mtFx=cur;const f=D.fixtures.find(x=>x.id===cur);if(f)mtabs(f)}});
+$("xit").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pview=b.dataset.v;pviewFx=cur;sel=null;const f=D.fixtures.find(x=>x.id===cur);if(f)drawPitch(f)}});
+$("subsbar").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pick(b.dataset.n,null);$("card").scrollIntoView({block:"nearest",behavior:"smooth"})}});
+$("bench").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pick(b.dataset.n,null);$("card").scrollIntoView({block:"nearest",behavior:"smooth"})}});
+$("chart").addEventListener("click",e=>{const c=e.target.closest(".col");if(c)tip(+c.dataset.i)});
+$("chart").addEventListener("focusin",e=>{const c=e.target.closest(".col");if(c)tip(+c.dataset.i)});
+$("filtered").addEventListener("change",e=>{if(e.target.id==="weak"){weak=e.target.checked;rumours()}});
+$("tbl").addEventListener("click",e=>{const b=e.target.closest("th button");if(b){sk=b.dataset.k;table()}});
+
+const PR=[["Sprints",124.1,123.2,130.1],["PPDA (lower = harder press)",8.9,11.5,9.7],["High turnovers",10.3,7.5,7.8],["Shots from high turnovers",1.9,1.4,1.2],["Tackles",17.8,13,15.6],["Interceptions",7.7,6.9,10.1],["Possession %",61.6,59.3,52.9],["Distance (km)",115.1,111.7,111.2]];
+const SE=["Klopp 23/24","Slot 25/26","Iraola 26/27"];
+$("press").innerHTML=PR.map(([l,...v])=>{const m=Math.max(...v),lo=/^(Distance|Possession|Sprints)/.test(l)?Math.min(...v)*.9:0;return `<div class="pr"><b>${l}</b>${v.map((x,i)=>`<div class="br ${i===2?"now":""}"><span>${SE[i]}</span><i style="width:${((x-lo)/(m-lo)*100).toFixed(1)}%"></i><em>${x}</em></div>`).join("")}</div>`}).join("");
+const CA=[["Jacquet",1209,18],["Van Dijk",1184,21],["Muñoz",1124,27],["Ngumoha",930,41],["Szoboszlai",920,43],["Barcola",888,48],["Wirtz",715,73],["Kerkez",639,93],["Gakpo",638,94],["Mac Allister",571,118],["Araujo",401,178],["Nyoni",368,192],["Isak",265,247],["Frimpong",226,266]];
+$("carry").innerHTML=CA.map(([n,m,r])=>`<div class="cr"><span>${n}</span><i style="width:${(m/1209*100).toFixed(1)}%"></i><em>${m.toLocaleString("en-GB")} m · #${r}</em></div>`).join("")+`<p class="note">League leader for context: Van Hecke (Spurs), 2,631 m.</p>`;
+
+const views=["lineups","injuries","stats","news","rumours","fixtures"];
+function route(){
+ let h=location.hash.slice(1);if(h==="tickets")h="fixtures";const v=views.includes(h)?h:"lineups";
+ views.forEach(x=>$("v-"+x).classList.toggle("on",x===v));
+ document.querySelectorAll("#nav a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+}
+addEventListener("hashchange",()=>{route();scrollTo(0,0)});
+
+all();route();
+
+let docRef=null;
+function apply(snap){
+ if(!snap||!snap.exists)return false;
+ const d=snap.data();
+ try{const nd=JSON.parse(d.json);return take(nd)}catch(e){}
+ return false;
+}
+(async()=>{
+ const db=await window.claude?.use?.("db").catch(()=>null);
+ if(!db)return;
+ docRef=db.doc("feed/latest");
+ try{docRef.onSnapshot(apply,()=>{})}catch(e){}
+})();
+$("refresh").addEventListener("click",async()=>{
+ const b=$("refresh");b.disabled=true;b.textContent="Checking…";
+ let msg="Up to date";
+ if(SITE){if(await siteData())msg="Updated";if(eF)espnFetch(eF);b.textContent=msg;setTimeout(()=>{b.textContent="Refresh";b.disabled=false},2000);return}
+ try{if(docRef){const s=await docRef.get();if(apply(s))msg="Updated"}}catch(e){msg="Couldn't check"}
+ b.textContent=msg;setTimeout(()=>{b.textContent="Refresh";b.disabled=false},2000);
+});
+$("lnow").addEventListener("click",()=>SITE?(eF&&espnFetch(eF)):liveFetch());
+$("lauto").addEventListener("change",liveSchedule);
+document.addEventListener("visibilitychange",()=>{if(SITE){if(!document.hidden){siteData();espnLoop()}}else liveSchedule()});
+if(SITE&&"serviceWorker" in navigator&&window.isSecureContext)navigator.serviceWorker.register("sw.js").catch(()=>{});
+const PUSH=SITE&&typeof D.pushService==="string"&&/^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)*\.workers\.dev$/.test(D.pushService)?D.pushService:null;
+function setPush(on){const b=$("pushbtn");b.hidden=false;b.textContent=on?"Turn off alerts":"Turn on alerts";b.dataset.on=on?"1":"";
+ $("pushst").textContent=on?"Alerts are on for this device. You'll get one when tickets you could buy go on sale or big news breaks.":Notification.permission==="denied"?"Notifications are blocked for this site. Allow them in your phone's settings, then come back here.":"Get a notification when tickets you could buy go on sale or big news breaks. Nothing else is sent, and you can turn it off here any time."}
+function pushUI(){const box=$("pushbox");if(!PUSH){box.hidden=true;return}box.hidden=false;
+ const ios=/iPhone|iPad|iPod/.test(navigator.userAgent),standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+ if(!window.isSecureContext||!("serviceWorker" in navigator)||!("PushManager" in window)||!("Notification" in window)){$("pushbtn").hidden=true;
+  $("pushst").textContent=ios&&!standalone?"On iPhone, add the app to your Home Screen first (tap Share, then Add to Home Screen). Open it from there and turn alerts on.":"This browser can't show alerts. Try Chrome or Safari, or the app on your Home Screen.";return}
+ setPush(false);navigator.serviceWorker.ready.then(r=>r.pushManager.getSubscription()).then(s=>setPush(!!s)).catch(()=>{})}
+async function pushToggle(){const b=$("pushbtn");b.disabled=true;
+ try{const reg=await navigator.serviceWorker.ready;let s=await reg.pushManager.getSubscription();const post=(p,ep)=>fetch(PUSH+p,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({endpoint:ep})});
+  if(b.dataset.on){if(s){await post("/unsubscribe",s.endpoint).catch(()=>{});await s.unsubscribe()}setPush(false);return}
+  if(await Notification.requestPermission()!=="granted"){setPush(false);return}
+  const k=String((await (await fetch(PUSH+"/vapid")).json()).key||"");if(!/^[A-Za-z0-9_-]{80,100}$/.test(k))throw 0;
+  const key=Uint8Array.from(atob(k.replace(/-/g,"+").replace(/_/g,"/")+"==".slice(0,(4-k.length%4)%4)),c=>c.charCodeAt(0));
+  s=s||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:key});
+  if(!(await post("/subscribe",s.endpoint)).ok)throw 0;setPush(true)}
+ catch(e){$("pushst").textContent="Couldn't change alerts just now. Check your signal and try again."}
+ finally{b.disabled=false}}
+$("pushbtn").addEventListener("click",pushToggle);pushUI();
+const themeNow=()=>{const c=document.documentElement.style.colorScheme;return c==="dark"||c==="light"?c:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"};
+function themeBtn(){const d=themeNow()==="dark",b=$("theme");b.textContent=d?"☀":"☾";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=b.getAttribute("aria-label")}
+$("theme").addEventListener("click",()=>{const t=themeNow()==="dark"?"light":"dark";document.documentElement.style.colorScheme=t;try{localStorage.setItem("lfc-theme",t)}catch(e){}themeBtn();try{form()}catch(e){}});
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",themeBtn);themeBtn();
+if(SITE){siteData();setInterval(siteData,15*60e3);setInterval(()=>{if(eF)espnSetup(eF)},60e3)}
+setInterval(()=>{if(liveF&&SAMPLE)liveSetup(liveF)},60e3);
+document.addEventListener("visibilitychange",async()=>{if(!document.hidden&&docRef){try{apply(await docRef.get())}catch(e){}}});
+
+(async()=>{
+ const sample=await window.claude?.use?.("sample").catch(()=>null);
+ if(!sample)return;
+ let lim={};try{lim=await sample.limits()}catch(e){}
+ if(!lim.webSearch)return;
+ SAMPLE=sample;if(liveF)liveSetup(liveF);
+ const b=$("websearch");b.hidden=false;
+ b.addEventListener("click",async()=>{
+  b.disabled=true;b.textContent="Searching…";
+  $("live").innerHTML=`<p class="note">Searching trusted sources for the last 48 hours of Liverpool news…</p>`;
+  const today=new Date().toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  try{
+   const r=await sample.json(`Today is ${today}. Search the web for Liverpool FC men's team news from the last 48 hours: team news, injuries, confirmed line-ups, results, and transfer stories. Prefer liverpoolfc.com, BBC Sport, Sky Sports, The Athletic (David Ornstein, James Pearce), The Times (Paul Joyce), Fabrizio Romano, ESPN. Ignore tabloids, anonymous accounts and fan aggregators unless they name the original journalist. Return JSON only: {"items":[{"title":"short headline","summary":"one or two sentences","source":"outlet or journalist","url":"https://...","date":"e.g. 16 Dec","tier":1}]} with up to 6 items, newest first. tier is 1 for the club, Ornstein, Romano, Pearce or Joyce; 2 for BBC, Sky, ESPN and other national outlets; 3 for anything else.`,{webSearch:true,modelTier:"quick"});
+   const items=(r&&r.items)||[];
+   $("live").innerHTML=`<div class="box"><b class="t">Just now from the web</b><p class="note">Found by an AI web search, not yet checked by me.</p>${items.length?items.map(n=>`<article style="margin-top:10px"><div class="src">${esc(n.date)}</div><b>${esc(n.title)}</b><p>${esc(n.summary)}</p><div class="src"><span class="tier tier${Math.min(3,Math.max(1,+n.tier||3))}">${tierName[Math.min(3,Math.max(1,+n.tier||3))]}</span><a href="${url(n.url)}">${esc(n.source)}</a></div></article>`).join(""):`<p>Nothing new found.</p>`}</div>`;
+  }catch(e){$("live").innerHTML=`<p class="note">${e&&e.code==="rate_limited"?"Too many searches, try again in a few minutes.":"The web search didn't work this time."}</p>`}
+  b.disabled=false;b.textContent="Search the web now";
+ });
+})();
+}
+</script>
+</body>
+</html>

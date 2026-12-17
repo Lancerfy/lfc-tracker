@@ -1,0 +1,59 @@
+[
+{
+"id": "bournemouth",
+"espn": {
+"league": "eng.league_cup",
+"id": "401932187"
+},
+"match": "Bournemouth",
+"ko": "2026-12-16T20:00:00Z",
+"win": 49,
+"draw": 25,
+"loss": 26,
+"score": "1-1",
+"actual": "4-2",
+"result": "win",
+"right": true,
+"exact": false,
+"brier": 0.39
+},
+{
+"id": "tottenham",
+"espn": {
+"league": "eng.1",
+"id": "401879200"
+},
+"match": "Tottenham",
+"ko": "2026-12-19T17:30:00Z",
+"win": 47,
+"draw": 28,
+"loss": 25,
+"score": "1-0"
+},
+{
+"id": "hull",
+"espn": {
+"league": "eng.1",
+"id": "401878733"
+},
+"match": "Hull",
+"ko": "2026-12-26T17:30:00Z",
+"win": 29,
+"draw": 27,
+"loss": 44,
+"score": "1-1"
+},
+{
+"id": "villa",
+"espn": {
+"league": "eng.1",
+"id": "401879194"
+},
+"match": "Aston Villa",
+"ko": "2026-12-30T20:15:00Z",
+"win": 34,
+"draw": 24,
+"loss": 42,
+"score": "1-1"
+}
+]

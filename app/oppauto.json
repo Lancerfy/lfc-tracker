@@ -1,0 +1,539 @@
+{
+ "updated": "2026-12-17T14:39:40Z",
+ "fixtures": {
+  "tottenham": {
+   "team": "Tottenham Hotspur",
+   "xi": {
+    "formation": "4-2-3-1",
+    "from": "Hull City (A), 0-2",
+    "date": "2026-12-14",
+    "xi": [
+     {
+      "name": "Antonín Kinsky",
+      "pos": "G",
+      "fp": 1,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Micky van de Ven",
+      "pos": "CD-L",
+      "fp": 6,
+      "starts": 4,
+      "conf": 89
+     },
+     {
+      "name": "Jan Paul van Hecke",
+      "pos": "CD-R",
+      "fp": 5,
+      "starts": 4,
+      "conf": 69
+     },
+     {
+      "name": "Andy Robertson",
+      "pos": "LB",
+      "fp": 3,
+      "starts": 3,
+      "conf": 70
+     },
+     {
+      "name": "Pedro Porro",
+      "pos": "RB",
+      "fp": 2,
+      "starts": 4,
+      "conf": 86
+     },
+     {
+      "name": "James Maddison",
+      "pos": "AM",
+      "fp": 10,
+      "starts": 4,
+      "conf": 81
+     },
+     {
+      "name": "Rodrigo Bentancur",
+      "pos": "LM",
+      "fp": 4,
+      "starts": 3,
+      "conf": 70
+     },
+     {
+      "name": "Archie Gray",
+      "pos": "RM",
+      "fp": 8,
+      "starts": 3,
+      "conf": 64
+     },
+     {
+      "name": "Dominic Solanke",
+      "pos": "F",
+      "fp": 9,
+      "starts": 4,
+      "conf": 81
+     },
+     {
+      "name": "Luca Williams-Barnett",
+      "pos": "AM-L",
+      "fp": 11,
+      "starts": 4,
+      "conf": 86
+     },
+     {
+      "name": "Mohammed Kudus",
+      "pos": "AM-R",
+      "fp": 7,
+      "starts": 4,
+      "conf": 81
+     }
+    ],
+    "swaps": [
+     [
+      "Tosin Adarabioyo",
+      "Jan Paul van Hecke",
+      "injured last game"
+     ]
+    ]
+   },
+   "patterns": {
+    "games": 5,
+    "goalsFor": 7,
+    "goalsAgainst": 3,
+    "spFor": 1,
+    "spAgainst": 2,
+    "spForKinds": [
+     [
+      "Corner",
+      1
+     ]
+    ],
+    "spAgainstKinds": [
+     [
+      "Free kick",
+      1
+     ],
+     [
+      "Penalty",
+      1
+     ]
+    ],
+    "firstSub": 59,
+    "subsPerGame": 4.8,
+    "mostOff": [
+     [
+      "James Maddison",
+      4
+     ],
+     [
+      "Luca Williams-Barnett",
+      3
+     ]
+    ],
+    "topSwap": [
+     "James Maddison",
+     "Lucas Bergvall",
+     2
+    ]
+   },
+   "recent": [
+    [
+     "2026-11-21",
+     "Ipswich Town",
+     "home",
+     "2-0"
+    ],
+    [
+     "2026-11-29",
+     "Sunderland",
+     "away",
+     "2-0"
+    ],
+    [
+     "2026-12-03",
+     "Fulham",
+     "home",
+     "1-1"
+    ],
+    [
+     "2026-12-06",
+     "Arsenal",
+     "home",
+     "1-1"
+    ],
+    [
+     "2026-12-14",
+     "Hull City",
+     "away",
+     "0-2"
+    ]
+   ]
+  },
+  "hull": {
+   "team": "Hull City",
+   "xi": {
+    "formation": "5-3-2",
+    "from": "Tottenham Hotspur (H), 2-0",
+    "date": "2026-12-14",
+    "xi": [
+     {
+      "name": "Konstantinos Tzolakis",
+      "pos": "G",
+      "fp": 1,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "John Egan",
+      "pos": "CD",
+      "fp": 5,
+      "starts": 3,
+      "conf": 70
+     },
+     {
+      "name": "Nobel Mendy",
+      "pos": "CD-L",
+      "fp": 4,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Semi Ajayi",
+      "pos": "CD-R",
+      "fp": 6,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Ryan Giles",
+      "pos": "LB",
+      "fp": 3,
+      "starts": 2,
+      "conf": 56
+     },
+     {
+      "name": "Lewie Coyle",
+      "pos": "RB",
+      "fp": 2,
+      "starts": 3,
+      "conf": 61
+     },
+     {
+      "name": "Lucas Gourna-Douath",
+      "pos": "CM",
+      "fp": 8,
+      "starts": 3,
+      "conf": 70
+     },
+     {
+      "name": "Regan Slater",
+      "pos": "CM-L",
+      "fp": 11,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Matt Crooks",
+      "pos": "CM-R",
+      "fp": 7,
+      "starts": 4,
+      "conf": 86
+     },
+     {
+      "name": "Sorba Thomas",
+      "pos": "CF-L",
+      "fp": 9,
+      "starts": 4,
+      "conf": 89
+     },
+     {
+      "name": "Mohamed-Ali Cho",
+      "pos": "CF-R",
+      "fp": 10,
+      "starts": 2,
+      "conf": 36
+     }
+    ],
+    "swaps": [
+     [
+      "Oliver McBurnie",
+      "Mohamed-Ali Cho",
+      "injured last game"
+     ]
+    ]
+   },
+   "patterns": {
+    "games": 5,
+    "goalsFor": 10,
+    "goalsAgainst": 3,
+    "spFor": 3,
+    "spAgainst": 1,
+    "spForKinds": [
+     [
+      "Penalty",
+      2
+     ],
+     [
+      "Corner",
+      1
+     ]
+    ],
+    "spAgainstKinds": [
+     [
+      "Corner",
+      1
+     ]
+    ],
+    "firstSub": 57,
+    "subsPerGame": 4.8,
+    "mostOff": [
+     [
+      "Matt Crooks",
+      3
+     ],
+     [
+      "Lewie Coyle",
+      3
+     ]
+    ],
+    "topSwap": [
+     "Elliot Stroud",
+     "Ryan Giles",
+     2
+    ]
+   },
+   "recent": [
+    [
+     "2026-11-22",
+     "Brighton & Hove Albion",
+     "home",
+     "2-0"
+    ],
+    [
+     "2026-11-29",
+     "Crystal Palace",
+     "away",
+     "3-2"
+    ],
+    [
+     "2026-12-02",
+     "Nottingham Forest",
+     "home",
+     "1-1"
+    ],
+    [
+     "2026-12-05",
+     "AFC Bournemouth",
+     "away",
+     "2-0"
+    ],
+    [
+     "2026-12-14",
+     "Tottenham Hotspur",
+     "home",
+     "2-0"
+    ]
+   ]
+  },
+  "villa": {
+   "team": "Aston Villa",
+   "xi": {
+    "formation": "4-2-3-1",
+    "from": "Coventry City (A), 6-0",
+    "date": "2026-12-13",
+    "xi": [
+     {
+      "name": "Zion Suzuki",
+      "pos": "G",
+      "fp": 1,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Tyrone Mings",
+      "pos": "CD-L",
+      "fp": 6,
+      "starts": 1,
+      "conf": 31
+     },
+     {
+      "name": "Pau Torres",
+      "pos": "CD-R",
+      "fp": 5,
+      "starts": 4,
+      "conf": 69
+     },
+     {
+      "name": "Ian Maatsen",
+      "pos": "LB",
+      "fp": 3,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Taylor Harwood-Bellis",
+      "pos": "RB",
+      "fp": 2,
+      "starts": 4,
+      "conf": 86
+     },
+     {
+      "name": "John McGinn",
+      "pos": "AM",
+      "fp": 10,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "João Gomes",
+      "pos": "LM",
+      "fp": 4,
+      "starts": 3,
+      "conf": 44
+     },
+     {
+      "name": "Boubacar Kamara",
+      "pos": "RM",
+      "fp": 8,
+      "starts": 4,
+      "conf": 81
+     },
+     {
+      "name": "Nicolas Jackson",
+      "pos": "F",
+      "fp": 9,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Johan Manzambi",
+      "pos": "AM-L",
+      "fp": 11,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Ibrahim Mbaye",
+      "pos": "AM-R",
+      "fp": 7,
+      "starts": 2,
+      "conf": 56
+     }
+    ],
+    "swaps": [
+     [
+      "Victor Lindelöf",
+      "Pau Torres",
+      "injured last game"
+     ],
+     [
+      "Leon Goretzka",
+      "João Gomes",
+      "injured last game"
+     ]
+    ]
+   },
+   "patterns": {
+    "games": 5,
+    "goalsFor": 14,
+    "goalsAgainst": 7,
+    "spFor": 4,
+    "spAgainst": 3,
+    "spForKinds": [
+     [
+      "Corner",
+      4
+     ]
+    ],
+    "spAgainstKinds": [
+     [
+      "Corner",
+      2
+     ],
+     [
+      "Free kick",
+      1
+     ]
+    ],
+    "firstSub": 47,
+    "subsPerGame": 4.8,
+    "mostOff": [
+     [
+      "Johan Manzambi",
+      4
+     ],
+     [
+      "John McGinn",
+      3
+     ]
+    ],
+    "topSwap": [
+     "Nicolas Jackson",
+     "Brian Madjo",
+     3
+    ]
+   },
+   "recent": [
+    [
+     "2026-11-28",
+     "Ipswich Town",
+     "away",
+     "2-2"
+    ],
+    [
+     "2026-12-02",
+     "Everton",
+     "home",
+     "2-1"
+    ],
+    [
+     "2026-12-05",
+     "Crystal Palace",
+     "home",
+     "3-3"
+    ],
+    [
+     "2026-12-08",
+     "Paris Saint-Germain",
+     "home",
+     "1-1"
+    ],
+    [
+     "2026-12-13",
+     "Coventry City",
+     "away",
+     "6-0"
+    ]
+   ]
+  }
+ },
+ "liverpool": {
+  "games": 5,
+  "goalsFor": 7,
+  "goalsAgainst": 8,
+  "spFor": 0,
+  "spAgainst": 2,
+  "spForKinds": [],
+  "spAgainstKinds": [
+   [
+    "Corner",
+    2
+   ]
+  ],
+  "firstSub": 63,
+  "subsPerGame": 4.6,
+  "mostOff": [
+   [
+    "Rio Ngumoha",
+    3
+   ],
+   [
+    "Víctor Muñoz",
+    3
+   ]
+  ],
+  "topSwap": [
+   "Kostas Tsimikas",
+   "Milos Kerkez",
+   2
+  ]
+ }
+}

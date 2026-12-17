@@ -1,0 +1,635 @@
+{
+ "updated": "2026-12-16T18:45:00Z",
+ "module": "rumours",
+ "method": {
+  "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
+  "tiers": {
+   "1": "90-100: official club statements, or reporters with close club access and a near-spotless record. Treat as near-certain.",
+   "2": "75-89: very reliable, occasionally early or wrong on fees and timing.",
+   "3": "55-74: decent, often right in their own league or niche, but single-source stories need backing.",
+   "4": "30-54: mixed. Sometimes right, often recycled or exaggerated. Wait for a Tier 1-2 source.",
+   "5": "0-29: unreliable, aggregator or clickbait. Ignore unless a higher tier confirms."
+  },
+  "rumour_score": "Rumour score = original source score, +5 for each independent Tier 1-2 source backing it (max 100), and marked 'denied' when a Tier 1-2 source contradicts it. The app should show rumours scoring 60+ by default (only the most accurate ones) and hide the rest behind a 'show weaker rumours' toggle.",
+  "language_guide": [
+   "Romano 'here we go' or Ornstein 'agreement reached' = deal is basically done.",
+   "'Advanced talks' / 'bid submitted' from Tier 1-2 = real, but can still collapse.",
+   "'Interest', 'monitoring', 'on the list', 'made calls' = early stage; most of these never happen.",
+   "A headline saying 'Romano confirms' or 'journalist confirms' on a fan site often overstates what was actually said. Check the quote."
+  ]
+ },
+ "sources": [
+  {
+   "id": "lfc_official",
+   "name": "Liverpool FC (official site, manager press conferences)",
+   "type": "official",
+   "score": 100,
+   "tier": 1,
+   "beat": "Liverpool",
+   "notes": "Only confirms done deals and what the manager says on record. Never speculates.",
+   "evidence": [
+    {
+     "title": "Iraola press conference, 1 Dec 2026",
+     "url": "https://www.liverpoolfc.com/news/press-conference-andoni-iraola-liverpool-sunderland-busy-december-transfers"
+    }
+   ]
+  },
+  {
+   "id": "ornstein",
+   "name": "David Ornstein",
+   "outlet": "The Athletic",
+   "type": "journalist",
+   "score": 95,
+   "tier": 1,
+   "beat": "Premier League, all clubs",
+   "notes": "Widely rated the most reliable transfer reporter in England. Posts rarely and only when a story is solid. Beat Romano to Hincapie's move to Arsenal in 2025. Also good at saying when a move will NOT happen (Camara this January).",
+   "evidence": [
+    {
+     "title": "Free Transfer reliability guide: Tier 1 'oracle'",
+     "url": "https://thefreetransfer.beehiiv.com/p/transfer-reliability-guide"
+    },
+    {
+     "title": "Daily Sabah (Sep 2025): Ornstein beat Romano on Hincapie",
+     "url": "https://www.dailysabah.com/sports/football/here-we-go-oops-is-transfer-oracle-fabrizio-romano-losing-his-edge/amp"
+    }
+   ]
+  },
+  {
+   "id": "joyce",
+   "name": "Paul Joyce",
+   "outlet": "The Times",
+   "type": "journalist",
+   "score": 92,
+   "tier": 1,
+   "beat": "Liverpool (club-linked)",
+   "notes": "The Times' northern football correspondent with the closest access to Liverpool's hierarchy. Reported the club-record Isak deal and the payment structures of the Wirtz and Isak fees. Writes rarely about rumours; when he does, it usually reflects the club's own position.",
+   "evidence": [
+    {
+     "title": "Joyce reports Liverpool strike record Isak deal (Sep 2025)",
+     "url": "https://www.empireofthekop.com/2025/09/01/paul-joyce-alexander-isak-deal/"
+    },
+    {
+     "title": "Joyce reveals Wirtz/Isak payment structure (Sep 2025)",
+     "url": "https://www.empireofthekop.com/2025/09/11/wirtz-isak-liverpool-payment-structure/"
+    }
+   ]
+  },
+  {
+   "id": "pearce",
+   "name": "James Pearce",
+   "outlet": "The Athletic",
+   "type": "journalist",
+   "score": 90,
+   "tier": 1,
+   "beat": "Liverpool (club-linked)",
+   "notes": "The Athletic's Liverpool correspondent, formerly Liverpool Echo. Very good on the club's thinking and on what will not happen; he is cautious and rarely names targets before talks are real.",
+   "evidence": [
+    {
+     "title": "Pearce on Liverpool's January approach (Jan 2026)",
+     "url": "https://www.liverpoolworld.uk/sport/football/liverpool/liverpool-january-transfer-update-james-pearce-journalist-5477898"
+    }
+   ]
+  },
+  {
+   "id": "romano",
+   "name": "Fabrizio Romano",
+   "outlet": "Independent (X, YouTube, DAZN, Guardian columns)",
+   "type": "journalist",
+   "score": 85,
+   "tier": 2,
+   "beat": "Worldwide",
+   "notes": "His 'here we go' is close to certain (95+). Below that he scores lower: he posts very often about interest and early talks, many of which never happen, and some fee figures have run high. Documented 2025 misses: Gibbs-White to Spurs, Emerson Royal to Besiktas, Boniface to Milan, Eze to Spurs. you rates him, and he is right to on done deals.",
+   "evidence": [
+    {
+     "title": "Daily Sabah (Sep 2025): Romano's failed 'here we go's",
+     "url": "https://www.dailysabah.com/sports/football/here-we-go-oops-is-transfer-oracle-fabrizio-romano-losing-his-edge/amp"
+    },
+    {
+     "title": "Free Transfer reliability guide",
+     "url": "https://thefreetransfer.beehiiv.com/p/transfer-reliability-guide"
+    }
+   ],
+   "score_here_we_go": 96,
+   "score_interest_posts": 70
+  },
+  {
+   "id": "doyle",
+   "name": "Ian Doyle",
+   "outlet": "Liverpool Echo",
+   "type": "journalist",
+   "score": 75,
+   "tier": 2,
+   "beat": "Liverpool",
+   "notes": "Long-serving Echo Liverpool writer. Reliable on club mood and squad news; the Echo website as a whole also runs lower-grade aggregated rumour pieces, so check the byline.",
+   "evidence": []
+  },
+  {
+   "id": "bascombe",
+   "name": "Chris Bascombe",
+   "outlet": "The Telegraph",
+   "type": "journalist",
+   "score": 80,
+   "tier": 2,
+   "beat": "Liverpool / Premier League",
+   "notes": "Telegraph's Liverpool-focused chief writer with good boardroom sources. Strong on club strategy.",
+   "evidence": []
+  },
+  {
+   "id": "law",
+   "name": "Matt Law",
+   "outlet": "The Telegraph",
+   "type": "journalist",
+   "score": 80,
+   "tier": 2,
+   "beat": "Premier League (Chelsea specialist)",
+   "notes": "Useful when a Liverpool target is also wanted by Chelsea.",
+   "evidence": [
+    {
+     "title": "Free Transfer reliability guide: Tier 2",
+     "url": "https://thefreetransfer.beehiiv.com/p/transfer-reliability-guide"
+    }
+   ]
+  },
+  {
+   "id": "sheth",
+   "name": "Dharmesh Sheth",
+   "outlet": "Sky Sports News",
+   "type": "journalist",
+   "score": 78,
+   "tier": 2,
+   "beat": "Premier League",
+   "notes": "Reliable on bids and deadline-day deals.",
+   "evidence": [
+    {
+     "title": "Free Transfer reliability guide: Tier 2",
+     "url": "https://thefreetransfer.beehiiv.com/p/transfer-reliability-guide"
+    }
+   ]
+  },
+  {
+   "id": "dimarzio",
+   "name": "Gianluca Di Marzio",
+   "outlet": "Sky Sport Italia",
+   "type": "journalist",
+   "score": 82,
+   "tier": 2,
+   "beat": "Serie A",
+   "notes": "Best source for Italian deals: Chiesa, Kone (Roma), De Winter (Milan).",
+   "evidence": [
+    {
+     "title": "Free Transfer reliability guide: Tier 2",
+     "url": "https://thefreetransfer.beehiiv.com/p/transfer-reliability-guide"
+    }
+   ]
+  },
+  {
+   "id": "plettenberg",
+   "name": "Florian Plettenberg",
+   "outlet": "Sky Sport Germany",
+   "type": "journalist",
+   "score": 75,
+   "tier": 2,
+   "beat": "Bundesliga",
+   "notes": "Good on German deals, sometimes early on timing.",
+   "evidence": [
+    {
+     "title": "Free Transfer reliability guide: Tier 2",
+     "url": "https://thefreetransfer.beehiiv.com/p/transfer-reliability-guide"
+    }
+   ]
+  },
+  {
+   "id": "falk",
+   "name": "Christian Falk",
+   "outlet": "Bild",
+   "type": "journalist",
+   "score": 75,
+   "tier": 2,
+   "beat": "Bundesliga",
+   "notes": "Reliable for German clubs; Bild as a paper is lower.",
+   "evidence": [
+    {
+     "title": "Free Transfer reliability guide: Tier 2",
+     "url": "https://thefreetransfer.beehiiv.com/p/transfer-reliability-guide"
+    }
+   ]
+  },
+  {
+   "id": "hawkins",
+   "name": "Fabrice Hawkins",
+   "outlet": "RMC Sport",
+   "type": "journalist",
+   "score": 75,
+   "tier": 2,
+   "beat": "Ligue 1 (incl. Monaco)",
+   "notes": "Strong on French clubs. Relevant for Lamine Camara at Monaco.",
+   "evidence": []
+  },
+  {
+   "id": "mokbel",
+   "name": "Sami Mokbel",
+   "outlet": "BBC Sport (formerly Daily Mail)",
+   "type": "journalist",
+   "score": 70,
+   "tier": 3,
+   "beat": "Premier League",
+   "notes": "Good contacts, occasional misses on timing.",
+   "evidence": []
+  },
+  {
+   "id": "arevalo",
+   "name": "Martín Arévalo",
+   "outlet": "ESPN (Argentina)",
+   "type": "journalist",
+   "score": 65,
+   "tier": 3,
+   "beat": "Argentine players",
+   "notes": "Close to the Argentine national-team camp. Useful on Mac Allister, but a single-source contract story.",
+   "evidence": [
+    {
+     "title": "FootballTransfers, 12 Dec 2026",
+     "url": "https://www.footballtransfers.com/us/transfer-news/uk-premier-league/2026/12/alex-scott-moves-towards-liverpool-deal-after-mac-allister-bombshell-70174"
+    }
+   ]
+  },
+  {
+   "id": "nieuwsblad",
+   "name": "Het Nieuwsblad",
+   "outlet": "Belgian newspaper",
+   "type": "outlet",
+   "score": 60,
+   "tier": 3,
+   "beat": "Belgian players",
+   "notes": "Serious paper, good on Belgian players' camps. One-paper stories still need backing.",
+   "evidence": [
+    {
+     "title": "CaughtOffside crediting Nieuwsblad, 13 Dec 2026",
+     "url": "https://caughtoffside.com/2026/12/13/liverpool-contact-representatives-of-e40m-rated-belgian-on-tottenham-radar"
+    }
+   ]
+  },
+  {
+   "id": "jacobs",
+   "name": "Ben Jacobs",
+   "outlet": "Independent / CBS",
+   "type": "journalist",
+   "score": 60,
+   "tier": 3,
+   "beat": "Premier League, Saudi",
+   "notes": "Has real contacts but posts a lot of speculative 'could' stories.",
+   "evidence": []
+  },
+  {
+   "id": "the_sun",
+   "name": "The Sun",
+   "outlet": "Tabloid",
+   "type": "outlet",
+   "score": 40,
+   "tier": 4,
+   "beat": "General",
+   "notes": "Flagged as historically clickbait by reliability guides. Occasionally gets 'contact made' stories right.",
+   "evidence": [
+    {
+     "title": "Free Transfer reliability guide: outlets to avoid",
+     "url": "https://thefreetransfer.beehiiv.com/p/transfer-reliability-guide"
+    }
+   ]
+  },
+  {
+   "id": "football_insider",
+   "name": "Football Insider / Pete O'Rourke",
+   "outlet": "Football Insider",
+   "type": "outlet",
+   "score": 45,
+   "tier": 4,
+   "beat": "Premier League",
+   "notes": "Mixed record; relies on unnamed 'sources' and podcast opinion.",
+   "evidence": []
+  },
+  {
+   "id": "teamtalk",
+   "name": "TEAMtalk",
+   "outlet": "Website",
+   "type": "outlet",
+   "score": 35,
+   "tier": 4,
+   "beat": "Premier League",
+   "notes": "Its own 'understands' claims (e.g. Camara fee) are weak. Useful only as a pointer to the original source it quotes.",
+   "evidence": []
+  },
+  {
+   "id": "footballtransfers",
+   "name": "FootballTransfers.com",
+   "outlet": "Website",
+   "type": "outlet",
+   "score": 35,
+   "tier": 4,
+   "beat": "General",
+   "notes": "Mostly aggregation; often reports moves without naming a source.",
+   "evidence": []
+  },
+  {
+   "id": "metro",
+   "name": "Metro",
+   "outlet": "Newspaper (online)",
+   "type": "outlet",
+   "score": 35,
+   "tier": 4,
+   "beat": "General",
+   "notes": "Mostly recycles other papers' stories.",
+   "evidence": []
+  },
+  {
+   "id": "italian_regional",
+   "name": "Napoli Magazine and similar Italian club-focused sites",
+   "type": "outlet",
+   "score": 30,
+   "tier": 4,
+   "beat": "Serie A",
+   "notes": "Wait for Di Marzio or Romano to confirm.",
+   "evidence": []
+  },
+  {
+   "id": "caughtoffside",
+   "name": "CaughtOffside",
+   "outlet": "Website",
+   "type": "outlet",
+   "score": 25,
+   "tier": 5,
+   "beat": "General",
+   "notes": "Aggregator; its own 'sources' exclusives have a poor record. Follow its links to the original instead.",
+   "evidence": []
+  },
+  {
+   "id": "fan_sites",
+   "name": "Empire of the Kop, Anfield Watch, Rousing the Kop, Anfield Index",
+   "type": "outlet",
+   "score": 15,
+   "tier": 5,
+   "beat": "Liverpool fan sites",
+   "notes": "Headlines like 'Romano confirms' often overstate the quote (e.g. Romano actually DENIED a Trent return). Their own 'exclusives' are unverified.",
+   "evidence": [
+    {
+     "title": "Anfield Watch headline vs Romano's actual quote on Trent",
+     "url": "https://livescore.com/en/news/football/premier-league/england-star-joining-liverpool-fabrizio-romano-confirms-surprise-news-anfieldwatch"
+    }
+   ]
+  },
+  {
+   "id": "daily_star",
+   "name": "Daily Star",
+   "type": "outlet",
+   "score": 10,
+   "tier": 5,
+   "beat": "General",
+   "notes": "Clickbait.",
+   "evidence": [
+    {
+     "title": "Free Transfer reliability guide: outlets to avoid",
+     "url": "https://thefreetransfer.beehiiv.com/p/transfer-reliability-guide"
+    }
+   ]
+  },
+  {
+   "id": "itk_accounts",
+   "name": "Anonymous 'ITK' X accounts",
+   "type": "social",
+   "score": 5,
+   "tier": 5,
+   "beat": "Any",
+   "notes": "Often copy top reporters after the fact, or invent. Ignore.",
+   "evidence": [
+    {
+     "title": "Free Transfer reliability guide",
+     "url": "https://thefreetransfer.beehiiv.com/p/transfer-reliability-guide"
+    }
+   ]
+  }
+ ],
+ "rumours": [
+  {
+   "id": "nguessan",
+   "player": "Djylian N'Guessan",
+   "direction": "in",
+   "from_club": "Saint-Etienne (on loan at Brest)",
+   "position": "Striker",
+   "age": 18,
+   "headline": "Joins Liverpool permanently in January after loan at Brest",
+   "status": "confirmed",
+   "original_source": "lfc_official",
+   "first_reported_by": "The Athletic (4 Sep 2026)",
+   "date": "2026-09-04",
+   "fee": "about £4.3m (The Athletic)",
+   "score": 100,
+   "show_in_app": true,
+   "verdict": "Done deal. Arrives in January.",
+   "links": [
+    {
+     "title": "SI: Liverpool's first January signing",
+     "url": "https://www.si.com/soccer/liverpool-first-january-signing-ignores-team-biggest-problem-positions"
+    }
+   ]
+  },
+  {
+   "id": "january_plan",
+   "player": null,
+   "direction": "club",
+   "headline": "Iraola: people at the club are 'definitely' working on the January market",
+   "status": "on_record",
+   "original_source": "lfc_official",
+   "date": "2026-12-01",
+   "score": 100,
+   "show_in_app": true,
+   "verdict": "Expect activity in January, probably midfield. Gravenberch is injured and Mac Allister's contract is unresolved.",
+   "links": [
+    {
+     "title": "LFC press conference",
+     "url": "https://www.liverpoolfc.com/news/press-conference-andoni-iraola-liverpool-sunderland-busy-december-transfers"
+    }
+   ]
+  },
+  {
+   "id": "camara",
+   "player": "Lamine Camara",
+   "direction": "in",
+   "from_club": "Monaco",
+   "position": "Midfielder",
+   "age": 22,
+   "headline": "Liverpool and Chelsea both 'really like him'; a summer 2027 deal is more likely than January",
+   "status": "interest",
+   "original_source": "ornstein",
+   "date": "2026-12-11",
+   "backed_by": [
+    "romano (DAZN, Dec 2026: 'still a player on Liverpool's list', talks with his camp on terms for 2027)",
+    "hawkins (RMC, 2 Dec 2026: Liverpool 'keeping a close eye')"
+   ],
+   "fee": "Unconfirmed. TEAMtalk says at least £47m (low credibility).",
+   "score": 95,
+   "show_in_app": true,
+   "verdict": "Real interest, confirmed by the best sources. Don't expect it in January.",
+   "links": [
+    {
+     "title": "Football365 on Ornstein, 11 Dec",
+     "url": "https://www.football365.com/news/liverpool-chelsea-ornstein-latest-camara-winter-transfer"
+    },
+    {
+     "title": "TEAMtalk on Romano",
+     "url": "https://www.teamtalk.com/liverpool/lamine-camara-liverpool-as-monaco-fabrizio-romano-transfer-update"
+    }
+   ]
+  },
+  {
+   "id": "scott",
+   "player": "Alex Scott",
+   "direction": "in",
+   "from_club": "Bournemouth",
+   "position": "Midfielder",
+   "age": 23,
+   "headline": "Liverpool have made calls about Scott; Bournemouth want around £80m",
+   "status": "interest",
+   "original_source": "romano",
+   "date": "2026-10",
+   "fee": "£80m asking price (Metro, Jun 2026, low credibility)",
+   "score": 70,
+   "show_in_app": true,
+   "verdict": "Genuine early interest; Iraola managed him at Bournemouth. December stories of a 'stepped-up pursuit' name no source. Unlikely in January.",
+   "links": [
+    {
+     "title": "Football365 quoting Romano (Oct)",
+     "url": "https://www.football365.com/news/liverpool-chelsea-ornstein-latest-camara-winter-transfer"
+    },
+    {
+     "title": "LFC media watch on Metro (Jun 2026)",
+     "url": "https://www.liverpoolfc.com/news/liverpool-face-competition-arsenal-and-manchester-united-ps80m-target"
+    }
+   ]
+  },
+  {
+   "id": "mac_allister",
+   "player": "Alexis Mac Allister",
+   "direction": "contract",
+   "position": "Midfielder",
+   "headline": "Contract renewal talks have gone cold, with about 18 months left on his deal",
+   "status": "single_source",
+   "original_source": "arevalo",
+   "date": "2026-12-12",
+   "quote": "the renewal is cold. At this point, I do not see it happening.",
+   "score": 65,
+   "show_in_app": true,
+   "verdict": "Worth watching. One credible Argentine reporter so far; wait for Pearce or Joyce.",
+   "links": [
+    {
+     "title": "FootballTransfers, 12 Dec",
+     "url": "https://www.footballtransfers.com/us/transfer-news/uk-premier-league/2026/12/alex-scott-moves-towards-liverpool-deal-after-mac-allister-bombshell-70174"
+    }
+   ]
+  },
+  {
+   "id": "de_winter",
+   "player": "Koni De Winter",
+   "direction": "in",
+   "from_club": "AC Milan",
+   "position": "Centre-back",
+   "age": 24,
+   "headline": "Liverpool have contacted his representatives; Milan want about €40m. Tottenham also interested.",
+   "status": "single_source",
+   "original_source": "nieuwsblad",
+   "date": "2026-12-13",
+   "fee": "about €40m",
+   "score": 60,
+   "show_in_app": true,
+   "verdict": "Plausible with Van Dijk and Gomez out of contract in 2027, but only one Belgian paper so far. Wait for Di Marzio or Ornstein.",
+   "links": [
+    {
+     "title": "CaughtOffside crediting Nieuwsblad",
+     "url": "https://caughtoffside.com/2026/12/13/liverpool-contact-representatives-of-e40m-rated-belgian-on-tottenham-radar"
+    }
+   ]
+  },
+  {
+   "id": "gravenberch_stays",
+   "player": "Ryan Gravenberch",
+   "direction": "contract",
+   "position": "Midfielder",
+   "headline": "Liverpool will keep him in January rather than sell",
+   "status": "single_source",
+   "original_source": "football_insider",
+   "date": "2026-12-14",
+   "score": 45,
+   "show_in_app": false,
+   "verdict": "Probably true (he signed to 2032 in March and is injured), but the source is weak.",
+   "links": [
+    {
+     "title": "CaughtOffside on Football Insider",
+     "url": "https://www.caughtoffside.com/2026/12/14/iraola-wants-midfield-reinforcements-liverpool-plan-player/"
+    }
+   ]
+  },
+  {
+   "id": "chiesa_out",
+   "player": "Federico Chiesa",
+   "direction": "out",
+   "to_club": "Serie A return (Napoli or Juventus linked)",
+   "position": "Winger",
+   "headline": "Heavily linked with a January return to Italy",
+   "status": "unsourced",
+   "original_source": "footballtransfers",
+   "date": "2026-12-15",
+   "score": 35,
+   "show_in_app": false,
+   "verdict": "Same story has run every window since 2025. No named source this month. Wait for Di Marzio.",
+   "links": [
+    {
+     "title": "FootballTransfers, 15 Dec",
+     "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/andoni-iraola-liverpool-january-transfer-window"
+    }
+   ]
+  },
+  {
+   "id": "kone",
+   "player": "Manu Kone",
+   "direction": "in",
+   "from_club": "Roma",
+   "position": "Midfielder",
+   "age": 25,
+   "headline": "On a list of midfield options alongside Scott and Camara",
+   "status": "interest",
+   "original_source": "teamtalk",
+   "date": "2026-10-15",
+   "score": 35,
+   "show_in_app": false,
+   "verdict": "Weak sourcing; no Tier 1-2 reporter has linked him.",
+   "links": [
+    {
+     "title": "TheHardTackle",
+     "url": "https://thehardtackle.com/transfer-news/2026/10/16/liverpool-eyeing-manu-kone-as-alex-scott-alternative/"
+    }
+   ]
+  },
+  {
+   "id": "trent_return",
+   "player": "Trent Alexander-Arnold",
+   "direction": "in",
+   "from_club": "Real Madrid",
+   "position": "Right-back",
+   "headline": "Talk of a January return to Liverpool",
+   "status": "denied",
+   "original_source": "fan_sites",
+   "denied_by": "romano (DAZN): 'there is a lot of transfer talk about Liverpool comeback, but there is nothing.'",
+   "score": 5,
+   "show_in_app": true,
+   "verdict": "Not happening. Shown so you can see it debunked.",
+   "links": [
+    {
+     "title": "Romano's denial",
+     "url": "https://livescore.com/en/news/football/premier-league/england-star-joining-liverpool-fabrizio-romano-confirms-surprise-news-anfieldwatch"
+    }
+   ]
+  }
+ ],
+ "caveats": [
+  "No public study gives transfer hit rates per journalist; scores are a judgement from documented hits, misses and reliability guides.",
+  "thisisanfield.com could not be fetched from here, so its reporting was not checked directly.",
+  "Re-check rumours daily: a single-source story should move up or be dropped once a Tier 1-2 reporter speaks."
+ ]
+}

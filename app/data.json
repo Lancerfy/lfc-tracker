@@ -1,0 +1,1543 @@
+{
+ "updated": "2026-12-17T07:34:43Z",
+ "updatedLabel": "Thu 17 Dec, 7:34am",
+ "fixtures": [
+  {
+   "id": "tottenham",
+   "tab": "Tottenham",
+   "sub": "Sat 19 Dec, 5:30pm · PL",
+   "meta": [
+    "Anfield",
+    "Premier League",
+    "Saturday 19 December, 5:30pm UK",
+    "4-2-3-1"
+   ],
+   "xi": [
+    [
+     "Alisson",
+     50,
+     92,
+     95
+    ],
+    [
+     "Gomez",
+     86,
+     72,
+     60
+    ],
+    [
+     "Araujo",
+     62,
+     77,
+     80
+    ],
+    [
+     "Jacquet",
+     38,
+     77,
+     90
+    ],
+    [
+     "Kerkez",
+     14,
+     72,
+     90
+    ],
+    [
+     "Szoboszlai",
+     35,
+     55,
+     85
+    ],
+    [
+     "Mac Allister",
+     65,
+     55,
+     75
+    ],
+    [
+     "Muñoz",
+     84,
+     34,
+     75
+    ],
+    [
+     "Wirtz",
+     50,
+     36,
+     95
+    ],
+    [
+     "Barcola",
+     16,
+     34,
+     60
+    ],
+    [
+     "Isak",
+     50,
+     14,
+     95
+    ]
+   ],
+   "bench": [
+    "Mamardashvili",
+    "Van Dijk",
+    "Frimpong",
+    "Tsimikas",
+    "Nyoni",
+    "McConnell",
+    "Gakpo",
+    "Ngumoha",
+    "Koumas"
+   ],
+   "why": "The league side that drew with Leeds, with Mac Allister back for Nyoni and Barcola back for Gakpo. Gomez, Araujo, Mac Allister, Muñoz and Barcola all played big minutes in the 4-2 cup win, so one or two could be rested; Muñoz's two goals make him hard to drop. Wirtz, Szoboszlai and Isak were kept fresh. Van Dijk's knee decides the back four: Iraola said \"let's see after Bournemouth\".",
+   "oppH": "Tottenham (12th, 20 pts)",
+   "opp": [
+    "Out: Xavi Simons, Odobert, Savio, Mudryk",
+    "Doubtful: Tonali, van Hecke, Tel",
+    "Andy Robertson likely at left-back against his old club",
+    "Liverpool unbeaten in the last five meetings (W4 D1)",
+    "Spurs form: L D D W W"
+   ],
+   "oppTable": "Tottenham",
+   "ko": "2026-12-19T17:30:00Z",
+   "comp": "Premier League",
+   "opponent": "Tottenham Hotspur",
+   "date": "2026-12-19",
+   "espn": {
+    "league": "eng.1",
+    "id": "401879200"
+   },
+   "unavailable": []
+  },
+  {
+   "id": "hull",
+   "tab": "Hull",
+   "sub": "Sat 26 Dec, 5:30pm · PL",
+   "meta": [
+    "Away, Hull City",
+    "Premier League, Boxing Day",
+    "Saturday 26 December, 5:30pm UK",
+    "4-2-3-1"
+   ],
+   "xi": [
+    [
+     "Alisson",
+     50,
+     92,
+     90
+    ],
+    [
+     "Gomez",
+     86,
+     72,
+     55
+    ],
+    [
+     "Araujo",
+     62,
+     77,
+     75
+    ],
+    [
+     "Jacquet",
+     38,
+     77,
+     80
+    ],
+    [
+     "Kerkez",
+     14,
+     72,
+     80
+    ],
+    [
+     "Szoboszlai",
+     35,
+     55,
+     75
+    ],
+    [
+     "Mac Allister",
+     65,
+     55,
+     70
+    ],
+    [
+     "Muñoz",
+     84,
+     34,
+     60
+    ],
+    [
+     "Wirtz",
+     50,
+     36,
+     85
+    ],
+    [
+     "Barcola",
+     16,
+     34,
+     60
+    ],
+    [
+     "Isak",
+     50,
+     14,
+     85
+    ]
+   ],
+   "bench": [
+    "Mamardashvili",
+    "Van Dijk",
+    "Frimpong",
+    "Tsimikas",
+    "Nyoni",
+    "McConnell",
+    "Gakpo",
+    "Ngumoha",
+    "Koumas"
+   ],
+   "why": "Ten days away, so this is an early guess: the strongest league side again, because Hull is followed by Aston Villa away on 30 December and Coventry at home on 2 January. Van Dijk's fitness is the big unknown, and anyone tired after Spurs could be rested. I'll sharpen this after the Spurs game.",
+   "oppH": "Hull City (6th in the league)",
+   "opp": [
+    "Beat Tottenham 2-0 in their most recent league game",
+    "Kick-off and venue from the published festive schedule; times can still change"
+   ],
+   "oppTable": "Hull City",
+   "ko": "2026-12-26T17:30:00Z",
+   "comp": "Premier League",
+   "opponent": "Hull City",
+   "home": false,
+   "date": "2026-12-26",
+   "espn": {
+    "league": "eng.1",
+    "id": "401878733"
+   }
+  },
+  {
+   "id": "villa",
+   "tab": "Aston Villa",
+   "sub": "Wed 30 Dec, 8:15pm · PL",
+   "meta": [
+    "Away, Villa Park",
+    "Premier League",
+    "Wednesday 30 December, 8:15pm UK",
+    "4-2-3-1"
+   ],
+   "xi": [
+    [
+     "Alisson",
+     50,
+     92,
+     85
+    ],
+    [
+     "Gomez",
+     86,
+     72,
+     50
+    ],
+    [
+     "Araujo",
+     62,
+     77,
+     60
+    ],
+    [
+     "Jacquet",
+     38,
+     77,
+     75
+    ],
+    [
+     "Kerkez",
+     14,
+     72,
+     65
+    ],
+    [
+     "Szoboszlai",
+     35,
+     55,
+     60
+    ],
+    [
+     "Mac Allister",
+     65,
+     55,
+     55
+    ],
+    [
+     "Muñoz",
+     84,
+     34,
+     55
+    ],
+    [
+     "Wirtz",
+     50,
+     36,
+     80
+    ],
+    [
+     "Barcola",
+     16,
+     34,
+     55
+    ],
+    [
+     "Isak",
+     50,
+     14,
+     80
+    ]
+   ],
+   "bench": [
+    "Mamardashvili",
+    "Van Dijk",
+    "Frimpong",
+    "Tsimikas",
+    "Nyoni",
+    "McConnell",
+    "Gakpo",
+    "Ngumoha",
+    "Koumas"
+   ],
+   "why": "Two weeks away, so this is a very early guess. It's the second away game in four days after Hull, so expect some rotation: Gomez, Nyoni and McConnell are the likeliest to come in. I'll sharpen it after Hull.",
+   "oppH": "Aston Villa (9th in the league)",
+   "opp": [
+    "Kick-off and venue from the published festive schedule; times can still change",
+    "Live on Sky Sports in the UK"
+   ],
+   "oppTable": "Aston Villa",
+   "ko": "2026-12-30T20:15:00Z",
+   "comp": "Premier League",
+   "opponent": "Aston Villa",
+   "home": false,
+   "date": "2026-12-30",
+   "espn": {
+    "league": "eng.1",
+    "id": "401879194"
+   },
+   "tv": "Sky Sports"
+  }
+ ],
+ "players": {
+  "Alisson": {
+   "n": 1,
+   "pos": "Goalkeeper",
+   "apps": "—",
+   "g": 0,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    1,
+    1,
+    1
+   ],
+   "note": "6 clean sheets (5 league, 1 Europe). Started every league game. Contract ends June 2027."
+  },
+  "Mamardashvili": {
+   "n": 25,
+   "pos": "Goalkeeper",
+   "apps": "—",
+   "g": 0,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    0,
+    0,
+    0
+   ],
+   "note": "Iraola confirmed he starts the Carabao Cup quarter-final."
+  },
+  "Gomez": {
+   "n": 2,
+   "pos": "Right-back / centre-back",
+   "apps": "—",
+   "g": 0,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    0.5,
+    1,
+    1
+   ],
+   "note": "Captained the side against Porto. First choice at right-back while Bradley recovers."
+  },
+  "Araujo": {
+   "n": 33,
+   "pos": "Centre-back / right-back",
+   "apps": 20,
+   "g": 2,
+   "pg": 0,
+   "pa": 0,
+   "xg": 1,
+   "st": [
+    1,
+    1,
+    1
+   ],
+   "note": "On loan from Barcelona. Booked against Bournemouth, so suspended for the cup semi-final first leg."
+  },
+  "Jacquet": {
+   "n": 5,
+   "pos": "Centre-back",
+   "apps": "—",
+   "g": 0,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    1,
+    1,
+    1
+   ],
+   "note": "£55m from Rennes. Started all 15 league games; 270 of the last 270 minutes. Carries the ball forward further than any teammate."
+  },
+  "Kerkez": {
+   "n": 6,
+   "pos": "Left-back",
+   "apps": "—",
+   "g": 0,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    1,
+    0.5,
+    1
+   ],
+   "note": "Started every league game. One yellow from a cup semi-final ban."
+  },
+  "Tsimikas": {
+   "n": 21,
+   "pos": "Left-back",
+   "apps": "—",
+   "g": 0,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    0,
+    1,
+    0
+   ],
+   "note": "The cup and Europe left-back; started against Porto."
+  },
+  "Frimpong": {
+   "n": 30,
+   "pos": "Right-back / wing-back",
+   "apps": 12,
+   "g": 1,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    0,
+    0,
+    0.5
+   ],
+   "note": "Late sub against Leeds. One yellow from a cup semi-final ban."
+  },
+  "Chambers": {
+   "n": 44,
+   "pos": "Defender",
+   "apps": "—",
+   "g": 0,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    0,
+    0,
+    0
+   ],
+   "note": "Unused sub in the last two league games."
+  },
+  "Szoboszlai": {
+   "n": 8,
+   "pos": "Midfield",
+   "apps": 16,
+   "g": 5,
+   "pg": 3,
+   "pa": 1,
+   "xg": 1,
+   "st": [
+    1,
+    0.5,
+    1
+   ],
+   "note": "Scored in the 4-0 over Man Utd. Played 90 at Chelsea and against Leeds."
+  },
+  "Mac Allister": {
+   "n": 10,
+   "pos": "Midfield",
+   "apps": 21,
+   "g": 5,
+   "pg": 1,
+   "pa": 0,
+   "xg": 1,
+   "st": [
+    1,
+    1,
+    0
+   ],
+   "note": "Back from a one-match league ban, so fresh legs. Two goals against Villarreal."
+  },
+  "Nyoni": {
+   "n": 42,
+   "pos": "Midfield",
+   "apps": 18,
+   "g": 2,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    0.5,
+    1,
+    1
+   ],
+   "note": "Scored against Bournemouth; three straight starts while Gravenberch is out."
+  },
+  "McConnell": {
+   "n": 53,
+   "pos": "Midfield",
+   "apps": "—",
+   "g": 1,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    0.5,
+    0,
+    0
+   ],
+   "note": "Scored and assisted against Bournemouth. Booked, so suspended for the cup semi-final first leg."
+  },
+  "Wirtz": {
+   "n": 7,
+   "pos": "Number 10",
+   "apps": 20,
+   "g": 5,
+   "pg": 3,
+   "pa": 5,
+   "xg": 4,
+   "st": [
+    1,
+    1,
+    1
+   ],
+   "note": "8 goal involvements in his last 7 games, the most of any league player since 8 Nov (Opta). 47 chances created in the league."
+  },
+  "Barcola": {
+   "n": 29,
+   "pos": "Left wing",
+   "apps": 19,
+   "g": 4,
+   "pg": 1,
+   "pa": 4,
+   "xg": 3,
+   "st": [
+    1,
+    1,
+    0
+   ],
+   "note": "£106m from PSG. Sent off at Chelsea; the ban was served against Leeds. Second for league assists."
+  },
+  "Gakpo": {
+   "n": 18,
+   "pos": "Left wing",
+   "apps": 12,
+   "g": 3,
+   "pg": 1,
+   "pa": 3,
+   "xg": 2,
+   "st": [
+    0,
+    0.5,
+    1
+   ],
+   "note": "Started against Leeds with Barcola banned. 3 league assists in 8 games."
+  },
+  "Muñoz": {
+   "n": 23,
+   "pos": "Right wing",
+   "apps": 17,
+   "g": 5,
+   "pg": 3,
+   "pa": 1,
+   "xg": null,
+   "st": [
+    1,
+    0.5,
+    1
+   ],
+   "note": "Two goals and an assist against Bournemouth (4-2). Joint second top league scorer with 3."
+  },
+  "Isak": {
+   "n": 9,
+   "pos": "Striker",
+   "apps": 19,
+   "g": 10,
+   "pg": 7,
+   "pa": 0,
+   "xg": 11,
+   "st": [
+    1,
+    0.5,
+    1
+   ],
+   "note": "0.52 xG per game. 38 league shots, 15 on target. 10 goals from 11.0 xG: a slight underperformance."
+  },
+  "Koumas": {
+   "n": 67,
+   "pos": "Forward",
+   "apps": 19,
+   "g": 1,
+   "pg": 0,
+   "pa": 0,
+   "xg": 2,
+   "st": [
+    0.5,
+    1,
+    0.5
+   ],
+   "note": "Iraola picks him ahead of Chiesa. One yellow from a cup semi-final ban."
+  },
+  "Ngumoha": {
+   "n": 73,
+   "pos": "Left wing",
+   "apps": 19,
+   "g": 1,
+   "pg": 1,
+   "pa": 1,
+   "xg": 1,
+   "st": [
+    0.5,
+    1,
+    0.5
+   ],
+   "note": "Youngest player in club history to 50 appearances. Scored against Man Utd. Romano says he is staying, with a new contract being pushed."
+  },
+  "Chiesa": {
+   "n": 14,
+   "pos": "Forward",
+   "apps": 1,
+   "g": 0,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    0,
+    0,
+    0
+   ],
+   "note": "Behind Koumas in the pecking order, per Iraola. Linked with a move back to Italy."
+  },
+  "Danns": {
+   "n": 76,
+   "pos": "Striker",
+   "apps": "—",
+   "g": 0,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    0,
+    0,
+    0
+   ],
+   "note": "Fit again. Iraola: \"available and ready to go\"."
+  },
+  "Van Dijk": {
+   "n": 4,
+   "pos": "Centre-back",
+   "apps": "—",
+   "g": 0,
+   "pg": 0,
+   "pa": 0,
+   "xg": 0,
+   "st": [
+    1,
+    0,
+    0
+   ],
+   "note": "Knee. Out tonight; Spurs is a doubt. Contract ends June 2027."
+  }
+ },
+ "out": [
+  [
+   "Virgil van Dijk",
+   "doubt",
+   "Knee. Missed the last two games and out tonight. Iraola: \"let's see after Bournemouth\"."
+  ],
+  [
+   "Ryan Gravenberch",
+   "out",
+   "Heel. Not played since late October, training alone, \"progressing\". No date."
+  ],
+  [
+   "Wataru Endo",
+   "out",
+   "Soleus (calf). Club plan is early January plus about two weeks; FPL estimates 30 January."
+  ],
+  [
+   "Conor Bradley",
+   "out",
+   "Recovering from knee surgery. Second in the return queue; late December or early January."
+  ],
+  [
+   "Giovanni Leoni",
+   "out",
+   "ACL. Two U21 games played; needs at least one more before the first team."
+  ],
+  [
+   "Hugo Ekitike",
+   "out",
+   "Ruptured Achilles in April. Last in the return queue."
+  ],
+  [
+   "Bradley Barcola",
+   "back",
+   "Red-card ban served against Leeds. Available again."
+  ],
+  [
+   "Alexis Mac Allister",
+   "back",
+   "League ban served against Leeds. Available again."
+  ],
+  [
+   "Jayden Danns",
+   "back",
+   "Fit after an early-season injury."
+  ]
+ ],
+ "xg": [
+  [
+   "23 Aug",
+   "Newcastle",
+   "A",
+   2.23,
+   1.42,
+   "PL"
+  ],
+  [
+   "29 Aug",
+   "Forest",
+   "H",
+   1.61,
+   2.43,
+   "PL",
+   "2-2"
+  ],
+  [
+   "4 Sep",
+   "Ipswich",
+   "A",
+   0.66,
+   0.73,
+   "PL"
+  ],
+  [
+   "9 Sep",
+   "Atlético",
+   "H",
+   1.69,
+   0.81,
+   "UCL"
+  ],
+  [
+   "12 Sep",
+   "Fulham",
+   "H",
+   1.13,
+   0.71,
+   "PL",
+   "0-0"
+  ],
+  [
+   "15 Sep",
+   "Spurs",
+   "H",
+   1.41,
+   2.45,
+   "EFL"
+  ],
+  [
+   "20 Sep",
+   "Bournemouth",
+   "A",
+   1.57,
+   0.76,
+   "PL"
+  ],
+  [
+   "11 Oct",
+   "Man City",
+   "H",
+   0.86,
+   1.3,
+   "PL",
+   "0-3"
+  ],
+  [
+   "14 Oct",
+   "LASK",
+   "A",
+   3.34,
+   2.02,
+   "UCL"
+  ],
+  [
+   "17 Oct",
+   "Brentford",
+   "A",
+   1.51,
+   0.85,
+   "PL"
+  ],
+  [
+   "20 Oct",
+   "Villarreal",
+   "H",
+   2.37,
+   1.58,
+   "UCL"
+  ],
+  [
+   "25 Oct",
+   "Brighton",
+   "H",
+   0.87,
+   1.35,
+   "PL",
+   "2-0"
+  ],
+  [
+   "28 Oct",
+   "Chelsea",
+   "H",
+   2.35,
+   1.92,
+   "EFL"
+  ],
+  [
+   "1 Nov",
+   "Arsenal",
+   "H",
+   1.15,
+   0.96,
+   "PL",
+   "0-1"
+  ],
+  [
+   "4 Nov",
+   "Fenerbahçe",
+   "A",
+   1.57,
+   1.7,
+   "UCL"
+  ],
+  [
+   "8 Nov",
+   "Palace",
+   "A",
+   2.65,
+   2.38,
+   "PL"
+  ],
+  [
+   "22 Nov",
+   "Man Utd",
+   "H",
+   4.38,
+   0.63,
+   "PL",
+   "4-0"
+  ],
+  [
+   "25 Nov",
+   "Club Brugge",
+   "A",
+   1.97,
+   1.15,
+   "UCL",
+   "3-0"
+  ],
+  [
+   "29 Nov",
+   "Everton",
+   "A",
+   1.49,
+   0.71,
+   "PL",
+   "1-1"
+  ],
+  [
+   "2 Dec",
+   "Sunderland",
+   "H",
+   2.79,
+   0.76,
+   "PL",
+   "2-1"
+  ],
+  [
+   "5 Dec",
+   "Chelsea",
+   "A",
+   0.65,
+   2.73,
+   "PL",
+   "0-3"
+  ],
+  [
+   "9 Dec",
+   "Porto",
+   "H",
+   2.13,
+   1.44,
+   "UCL",
+   "1-2"
+  ],
+  [
+   "12 Dec",
+   "Leeds",
+   "H",
+   2.35,
+   1.1,
+   "PL",
+   "0-0"
+  ],
+  [
+   "16 Dec",
+   "Bournemouth",
+   "H",
+   1.8,
+   2.92,
+   "EFL",
+   "4-2"
+  ]
+ ],
+ "news": [
+  {
+   "date": "17 Dec",
+   "title": "Bournemouth xG: Liverpool 1.80, Bournemouth 2.92",
+   "body": "Liverpool won 4-2 but Bournemouth created more: 22 shots to 17 and 58% of the ball. Liverpool were clinical, with four goals from five shots on target. Muñoz played centrally and scored twice, which gives Iraola another option up front over a busy festive run.",
+   "src": "Yahoo Sports (EPL Index)",
+   "url": "https://sports.yahoo.com/soccer/articles/liverpool-4-2-bournemouth-iraola-221800376.html"
+  },
+  {
+   "date": "16 Dec",
+   "title": "Liverpool 4-2 Bournemouth: into the Carabao Cup semi-finals",
+   "body": "McConnell scored and set one up, Muñoz scored twice and Nyoni added a fourth before Bournemouth pulled two back. Araujo (4') and McConnell (52') were booked, their second cup yellows, so both miss the semi-final first leg. Mac Allister was also booked. Wirtz, Szoboszlai, Gakpo and Koumas came off the bench with Spurs on Saturday.",
+   "src": "ESPN match centre",
+   "url": "https://www.espn.co.uk/football/match/_/gameId/401932187",
+   "tier": 2
+  },
+  {
+   "date": "16 Dec",
+   "title": "Confirmed: Mamardashvili starts, Wirtz and Isak rested",
+   "body": "Iraola's cup XI: Mamardashvili; Frimpong, Gomez, Araujo, Tsimikas; McConnell, Mac Allister, Nyoni; Muñoz, Barcola, Ngumoha. Wirtz, Isak, Jacquet and Kerkez are rested with Spurs on Saturday.",
+   "src": "ESPN match centre",
+   "url": "https://www.espn.co.uk/football/match/_/gameId/401932187",
+   "tier": 2
+  },
+  {
+   "date": "16 Dec",
+   "title": "Van Dijk misses the Bournemouth tie",
+   "body": "Knee problem; he has missed the last two games. Iraola: \"let's see after Bournemouth if he feels comfortable again to go.\" Mamardashvili starts in goal, Danns is fit, and Barcola and Mac Allister are back from bans.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-v-bournemouth-carabao-cup-team-news",
+   "tier": 1
+  },
+  {
+   "date": "16 Dec",
+   "title": "Alisson and Van Dijk enter the last six months of their deals",
+   "body": "Both are out of contract in June 2027. Sky also lists centre-back, full-back and goalkeeper as 2027 priorities, with most of that work expected in the summer.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+   "tier": 2
+  },
+  {
+   "date": "15 Dec",
+   "title": "Iraola: the club is \"definitely\" working on January",
+   "body": "\"It's not easy because no team wants to lose players in January, but definitely the club is working on the market.\" He also said picking the team is \"one of my most difficult jobs\" and that Koumas is ahead of Chiesa.",
+   "src": "Liverpool FC press conference",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-carabao-cup-afc-bournemouth",
+   "tier": 1
+  },
+  {
+   "date": "15 Dec",
+   "title": "Gravenberch \"progressing\", Endo aiming for late January",
+   "body": "Gravenberch (heel) is training alone with no return date. Endo's soleus injury means early January plus about two weeks. Leoni needs one more U21 game.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
+   "tier": 1
+  },
+  {
+   "date": "12 Dec",
+   "title": "Liverpool 0-0 Leeds: 2.35 xG and no goal",
+   "body": "Fourth goalless home league game of the season, and one win in five in all competitions. Liverpool are 4th on 26 points.",
+   "src": "ESPN",
+   "url": "https://www.espn.co.uk/football/match/_/gameId/401878743",
+   "tier": 2
+  },
+  {
+   "date": "9 Dec",
+   "title": "Porto come from behind to win at Anfield",
+   "body": "Wirtz scored, then Porto struck twice late. Liverpool are 7th in the Champions League table with two games left, one point clear of 9th.",
+   "src": "Opta Analyst",
+   "url": "https://theanalyst.com/articles/liverpool-vs-porto-stats-champions-league-december-2026",
+   "tier": 2
+  }
+ ],
+ "rumours": [
+  {
+   "who": "Lamine Camara",
+   "what": "Monaco midfielder, 22",
+   "cred": 4,
+   "verdict": "Real interest, but a summer move is more likely than January.",
+   "detail": "Monaco want to keep him until the summer and have raised their valuation to about €70m. Liverpool would likely need to sell first.",
+   "srcs": [
+    [
+     "David Ornstein",
+     "The Athletic, via Anfield Index, 10 Dec",
+     "Doesn't see him moving in the winter window",
+     "https://sports.yahoo.com/soccer/articles/liverpool-dealt-january-transfer-blow-195000551.html",
+     1
+    ],
+    [
+     "Sky Sports",
+     "16 Dec",
+     "Liverpool interested and may speed up their interest",
+     "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+     2
+    ]
+   ]
+  },
+  {
+   "who": "Rio Ngumoha",
+   "what": "Staying, new contract",
+   "cred": 5,
+   "verdict": "Staying in January; Liverpool pushing for a new deal.",
+   "detail": "\"In January, he's staying at Liverpool for sure. Liverpool are pushing to get a new contract done as soon as possible.\"",
+   "srcs": [
+    [
+     "Fabrizio Romano",
+     "DAZN, 8 Dec",
+     "Staying for sure",
+     "https://anfieldindex.com/104069/fabrizio-romano-provides-update-on-rio-ngumohas-future-at-liverpool.html",
+     1
+    ]
+   ]
+  },
+  {
+   "who": "Virgil van Dijk",
+   "what": "Future, contract ends June 2027",
+   "cred": 4,
+   "verdict": "Not for sale in January despite Barcelona talk. The bigger story is whether he signs again.",
+   "detail": "Romano says he won't be offered to any club until he decides on his future.",
+   "srcs": [
+    [
+     "Fabrizio Romano",
+     "YouTube, 3 Dec",
+     "Won't be offered to clubs",
+     "https://anfieldindex.com/103927/fabrizio-romano-confirms-liverpool-remain-in-conversations-over-stars-future.html",
+     1
+    ]
+   ]
+  },
+  {
+   "who": "Alex Scott",
+   "what": "Bournemouth midfielder",
+   "cred": 3,
+   "verdict": "Iraola rates him, but £80m+ and a crowded race make January very unlikely.",
+   "detail": "Iraola coached him at Bournemouth.",
+   "srcs": [
+    [
+     "Sky Sports",
+     "16 Dec",
+     "Iraola favours him; fee could reach £80m+",
+     "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+     2
+    ]
+   ]
+  },
+  {
+   "who": "Koni De Winter",
+   "what": "AC Milan centre-back",
+   "cred": 2,
+   "verdict": "Weak: one unnamed Belgian report of early talks.",
+   "detail": "About €40m. Milan won't sell without a replacement lined up. No reliable journalist has confirmed it.",
+   "srcs": [
+    [
+     "FootballTransfers",
+     "15 Dec, citing unnamed Belgian reports",
+     "Exploratory talks",
+     "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/andoni-iraola-liverpool-january-transfer-window",
+     3
+    ]
+   ]
+  },
+  {
+   "who": "Federico Chiesa",
+   "what": "Exit to Italy",
+   "cred": 2,
+   "verdict": "Plausible because he's barely playing, but nobody reliable has reported talks.",
+   "detail": "One league appearance this season; Iraola has publicly picked Koumas ahead of him.",
+   "srcs": [
+    [
+     "FootballTransfers",
+     "15 Dec, no named source",
+     "Heavily linked with a return to Italy",
+     "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/andoni-iraola-liverpool-january-transfer-window",
+     3
+    ]
+   ]
+  }
+ ],
+ "filtered": "Left out: Manu Koné (no named source anywhere), and anything from anonymous \"in the know\" accounts.",
+ "tickets": [
+  {
+   "match": "Bournemouth (H), Carabao Cup",
+   "date": "Wed 16 Dec",
+   "state": "closed",
+   "text": "Sold to season ticket holders and All Red members. It's matchday, so the sale is over.",
+   "url": "https://www.liverpoolfc.com/tickets/members-ticket-sale"
+  },
+  {
+   "match": "Tottenham (H), Premier League",
+   "date": "Sat 19 Dec",
+   "state": "no",
+   "text": "Additional Members Sale opened 11am Mon 14 Dec, but only for All Red members with 4+ home league credits who registered. Not open to you at 0 credits.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219"
+  },
+  {
+   "match": "Hull (A), Premier League",
+   "date": "Sat 26 Dec",
+   "state": "no",
+   "text": "Away tickets go to members with away-game credits, and Boxing Day trips are in high demand. Realistically not available at 0 credits.",
+   "url": "https://www.liverpoolfc.com/tickets/members-ticket-sale"
+  },
+  {
+   "match": "Coventry (H), Premier League",
+   "date": "Sat 2 Jan",
+   "state": "watch",
+   "text": "Registration for January-onwards home ballots closed on 2 Nov. Watch for leftover tickets in the Additional Members Sales before the game.",
+   "url": "https://www.liverpoolfc.com/tickets/members-ticket-sale"
+  }
+ ],
+ "fixtureList": [
+  {
+   "date": "Sat 19 Dec",
+   "time": "5:30pm",
+   "opp": "Tottenham",
+   "ha": "H",
+   "comp": "Premier League",
+   "tv": "Sky Sports",
+   "tix": "no",
+   "tixText": "Additional Members Sale, 4+ credits only"
+  },
+  {
+   "date": "Sat 26 Dec",
+   "time": "5:30pm",
+   "opp": "Hull City",
+   "ha": "A",
+   "comp": "Premier League",
+   "tv": "Sky Sports",
+   "tix": "no",
+   "tixText": "Away credits needed"
+  },
+  {
+   "date": "Wed 30 Dec",
+   "time": "8:15pm",
+   "opp": "Aston Villa",
+   "ha": "A",
+   "comp": "Premier League",
+   "tv": "Sky Sports",
+   "tix": "no",
+   "tixText": "Away credits needed"
+  },
+  {
+   "date": "Sat 2 Jan",
+   "time": "3pm",
+   "opp": "Coventry City",
+   "ha": "H",
+   "comp": "Premier League",
+   "tv": "",
+   "tix": "watch",
+   "tixText": "Watch the Additional Members Sales"
+  },
+  {
+   "date": "Tue 5 Jan",
+   "time": "8:15pm",
+   "opp": "Sunderland",
+   "ha": "A",
+   "comp": "Premier League",
+   "tv": "Sky Sports",
+   "tix": "no",
+   "tixText": "Away credits needed"
+  },
+  {
+   "date": "Sat 9 Jan",
+   "time": "5:15pm",
+   "opp": "Nottingham Forest",
+   "ha": "A",
+   "comp": "FA Cup third round",
+   "tv": "TNT Sports, BBC One",
+   "tix": "no",
+   "tixText": "FA Cup away credits needed"
+  },
+  {
+   "date": "Tue 19 Jan",
+   "time": "8pm",
+   "opp": "Inter Milan",
+   "ha": "A",
+   "comp": "Champions League",
+   "tv": "",
+   "tix": "no",
+   "tixText": "European away credits needed"
+  },
+  {
+   "date": "Wed 27 Jan",
+   "time": "8pm",
+   "opp": "Lens",
+   "ha": "H",
+   "comp": "Champions League",
+   "tv": "",
+   "tix": "watch",
+   "tixText": "Check the members' sale; Europe has its own credits"
+  }
+ ],
+ "table": [
+  [
+   "Arsenal",
+   15,
+   10,
+   4,
+   1,
+   13,
+   34
+  ],
+  [
+   "Man City",
+   15,
+   8,
+   4,
+   3,
+   10,
+   28
+  ],
+  [
+   "Brighton",
+   15,
+   8,
+   3,
+   4,
+   17,
+   27
+  ],
+  [
+   "Liverpool",
+   15,
+   7,
+   5,
+   3,
+   6,
+   26
+  ],
+  [
+   "Brentford",
+   15,
+   6,
+   7,
+   2,
+   15,
+   25
+  ],
+  [
+   "Hull City",
+   15,
+   6,
+   6,
+   3,
+   7,
+   24
+  ],
+  [
+   "Leeds",
+   15,
+   6,
+   6,
+   3,
+   7,
+   24
+  ],
+  [
+   "Chelsea",
+   15,
+   7,
+   2,
+   6,
+   3,
+   23
+  ],
+  [
+   "Aston Villa",
+   15,
+   5,
+   7,
+   3,
+   4,
+   22
+  ],
+  [
+   "Newcastle",
+   15,
+   6,
+   4,
+   5,
+   1,
+   22
+  ],
+  [
+   "Bournemouth",
+   15,
+   6,
+   4,
+   5,
+   0,
+   22
+  ],
+  [
+   "Tottenham",
+   15,
+   5,
+   5,
+   5,
+   1,
+   20
+  ],
+  [
+   "Everton",
+   15,
+   4,
+   6,
+   5,
+   -4,
+   18
+  ],
+  [
+   "Nottm Forest",
+   15,
+   3,
+   6,
+   6,
+   -5,
+   15
+  ],
+  [
+   "Coventry",
+   15,
+   5,
+   0,
+   10,
+   -17,
+   15
+  ],
+  [
+   "Fulham",
+   15,
+   2,
+   7,
+   6,
+   -5,
+   13
+  ],
+  [
+   "Sunderland",
+   15,
+   3,
+   4,
+   8,
+   -11,
+   13
+  ],
+  [
+   "Ipswich",
+   15,
+   3,
+   3,
+   9,
+   -13,
+   12
+  ],
+  [
+   "Man Utd",
+   15,
+   2,
+   5,
+   8,
+   -13,
+   11
+  ],
+  [
+   "Crystal Palace",
+   15,
+   3,
+   2,
+   10,
+   -16,
+   11
+  ]
+ ],
+ "tableNote": "After 15 games, 16 Dec.",
+ "ucl": {
+  "pts": 12,
+  "pos": "6th or 7th",
+  "text": "12 points from 6 games (W4 L2). Sources differ on whether Liverpool are 6th or 7th. The top 8 go straight to the last 16 and 9th to 24th go into a play-off. Two games left: Inter away on 19 Jan and Lens at home on 27 Jan.",
+  "rows": [
+   [
+    "Real Madrid",
+    18
+   ],
+   [
+    "Barcelona",
+    15
+   ],
+   [
+    "PSG",
+    14
+   ],
+   [
+    "Como",
+    13
+   ],
+   [
+    "Real Betis",
+    13
+   ],
+   [
+    "Liverpool",
+    12
+   ],
+   [
+    "Sporting CP",
+    11
+   ],
+   [
+    "Arsenal",
+    11
+   ],
+   [
+    "Dortmund",
+    11
+   ],
+   [
+    "Aston Villa",
+    10
+   ]
+  ]
+ },
+ "record": [
+  {
+   "match": "Bournemouth (Cup QF)",
+   "right": 8,
+   "of": 11
+  }
+ ],
+ "watch": {
+  "2026-12-16": {
+   "tv": [
+    "ITV",
+    "Sky Sports"
+   ],
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/news/liverpool-bournemouth-carabao-cup-quarter-final-fixture-details"
+  },
+  "2026-12-19": {
+   "tv": [
+    "Sky Sports"
+   ],
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-confirmed-for-liverpool-in-december"
+  },
+  "2026-12-26": {
+   "tv": [
+    "Sky Sports"
+   ],
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/news/festive-fixtures-updates-three-liverpools-premier-league-games"
+  },
+  "2026-12-30": {
+   "tv": [
+    "Sky Sports"
+   ],
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/news/festive-fixtures-updates-three-liverpools-premier-league-games"
+  },
+  "2027-01-02": {
+   "tv": [],
+   "ok": true,
+   "note": "3pm Saturday games are blacked out in the UK"
+  },
+  "2027-01-05": {
+   "tv": [
+    "Sky Sports"
+   ],
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/news/festive-fixtures-updates-three-liverpools-premier-league-games"
+  },
+  "2027-01-09": {
+   "tv": [
+    "TNT Sports",
+    "BBC One"
+   ],
+   "ok": true
+  },
+  "2027-01-16": {
+   "tv": [],
+   "ok": true,
+   "note": "3pm Saturday games are blacked out in the UK"
+  },
+  "2027-01-19": {
+   "tv": [
+    "Amazon Prime Video"
+   ],
+   "ok": true,
+   "src": "https://www.advanced-television.com/2026/12/10/inter-v-liverpool-champions-league-clash-to-stream-on-prime-video/"
+  },
+  "2027-01-24": {
+   "tv": [
+    "Sky Sports"
+   ],
+   "ok": true
+  },
+  "2027-01-27": {
+   "tv": [
+    "TNT Sports"
+   ],
+   "ok": false,
+   "note": "Expected: TNT holds the UK Champions League rights; not yet confirmed"
+  },
+  "2027-01-30": {
+   "tv": [],
+   "ok": false,
+   "note": "12:30 kick-off, so it'll be televised; channel to be confirmed"
+  },
+  "2027-02-06": {
+   "tv": [],
+   "ok": false,
+   "note": "Not on UK TV unless it's moved for broadcast"
+  }
+ },
+ "ticketBottom": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons."
+}

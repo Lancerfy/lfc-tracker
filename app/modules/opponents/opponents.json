@@ -1,0 +1,576 @@
+{
+ "updated": "2026-12-16T18:45:00Z",
+ "notes": "Opponent analysis for Liverpool's next three games. Each fact is tagged with a source id from `sources`. Where sources disagree, the conflict is shown in `caveats`. xG coverage is patchy: FBref and thisisanfield could not be fetched, so xG comes from Opta Analyst and ESPN only.",
+ "opponents": [
+  {
+   "id": "bournemouth-2026-12-16",
+   "opponent": "AFC Bournemouth",
+   "short": "Bournemouth",
+   "competition": "Carabao Cup quarter-final",
+   "venue": "Anfield (home)",
+   "kickoff_utc": "2026-12-16T20:00:00Z",
+   "kickoff_uk": "Wed 16 Dec, 8pm",
+   "tv_uk": "ITV / Sky Sports (per dave.sport; check listings)",
+   "manager": "Marco Rose",
+   "league_position": {
+    "text": "Mid-table; sources disagree (5th on 21 pts after 12 games per dave.sport table, 11th per LFC Globe)",
+    "src": [
+     "dave",
+     "lfcglobe"
+    ]
+   },
+   "form": {
+    "last5": [
+     {
+      "date": "2026-12-13",
+      "opp": "Arsenal (A)",
+      "score": "1-4",
+      "res": "L",
+      "comp": "PL"
+     },
+     {
+      "date": "2026-12",
+      "opp": "Viktoria Plzen",
+      "score": null,
+      "res": "L",
+      "comp": "UEL"
+     },
+     {
+      "date": "2026-12",
+      "opp": "Hull City (H)",
+      "score": "0-2",
+      "res": "L",
+      "comp": "PL"
+     },
+     {
+      "date": "2026-12-02",
+      "opp": "Brighton",
+      "score": "0-0",
+      "res": "D",
+      "comp": "PL"
+     }
+    ],
+    "summary": "Three straight defeats in all competitions (first such run since April 2025), conceding nine. Before that, an 11-game unbeaten run that started after a 5-1 loss at Chelsea in October.",
+    "src": [
+     "dave",
+     "analyst_ars",
+     "newsbreak_hull"
+    ]
+   },
+   "xg": {
+    "summary": "During their autumn surge, 16 goals from 16.4 xG and only 0.81 xG conceded per match. In early November they ranked 4th in the league on expected points (15.4).",
+    "as_of": "2026-11-04",
+    "src": [
+     "analyst_bou"
+    ]
+   },
+   "style": {
+    "summary": "Positive and attacking. Opta rated their underlying numbers well above their early results. They create good-quality chances (Tavernier and Evanilson are among the league's best for xG per shot) and are dangerous from set pieces: Hill scored from a Kluivert free kick at Arsenal. Under Rose, expect intensity and a willingness to commit bodies forward. That can leave gaps, which Arsenal exploited with two quick goals.",
+    "src": [
+     "analyst_bou",
+     "analyst_ars"
+    ]
+   },
+   "key_players": [
+    {
+     "name": "Evanilson",
+     "pos": "ST",
+     "note": "6 goals; scored in four straight league games in October and November (4 goals from 2.8 xG)",
+     "src": [
+      "lfcglobe",
+      "analyst_bou"
+     ]
+    },
+    {
+     "name": "Marcus Tavernier",
+     "pos": "AM/W",
+     "note": "6 goals; led the league for non-penalty xG per shot (0.34) in the autumn",
+     "src": [
+      "lfcglobe",
+      "analyst_bou"
+     ]
+    },
+    {
+     "name": "Rayan",
+     "pos": "W",
+     "note": "1.62 npxG over four games in the autumn",
+     "src": [
+      "analyst_bou"
+     ]
+    },
+    {
+     "name": "Justin Kluivert",
+     "pos": "W/AM",
+     "note": "Set-piece delivery; assisted Hill at Arsenal",
+     "src": [
+      "analyst_ars"
+     ]
+    },
+    {
+     "name": "Alex Scott",
+     "pos": "CM",
+     "note": "Hit the post at Arsenal; fitness to be assessed",
+     "src": [
+      "analyst_ars",
+      "dave"
+     ]
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Alex Toth",
+     "status": "Out",
+     "detail": "Hamstring",
+     "src": [
+      "lfc_bou"
+     ]
+    },
+    {
+     "name": "Juanlu Sanchez",
+     "status": "Out",
+     "detail": "Ankle; not played since the Villa win in round four",
+     "src": [
+      "lfc_bou",
+      "dave"
+     ]
+    },
+    {
+     "name": "Julian Araujo",
+     "status": "Doubt",
+     "detail": "",
+     "src": [
+      "dave"
+     ]
+    },
+    {
+     "name": "Alex Scott",
+     "status": "Doubt",
+     "detail": "To be assessed",
+     "src": [
+      "dave"
+     ]
+    }
+   ],
+   "h2h": {
+    "summary": "Liverpool have won all three League Cup meetings. Bournemouth have lost 11 of 12 visits to Anfield and never kept a clean sheet there. Liverpool won 8 of the last 10 meetings. Last meeting: Bournemouth 0-1 Liverpool (20 Sep 2026, Isak). Bournemouth's last win was 3-2 on 24 Jan 2026.",
+    "src": [
+     "dave",
+     "lfcglobe"
+    ]
+   },
+   "angle": "Bournemouth are low on confidence and short of full-backs, but Rose rotated heavily in earlier rounds and still won. This is their first chance at a major semi-final, so expect them to go for it.",
+   "caveats": [
+    "League position differs between sources",
+    "No up-to-date season xG available"
+   ]
+  },
+  {
+   "id": "tottenham-2026-12-19",
+   "opponent": "Tottenham Hotspur",
+   "short": "Spurs",
+   "competition": "Premier League",
+   "venue": "Anfield (home)",
+   "kickoff_utc": "2026-12-19T17:30:00Z",
+   "kickoff_uk": "Sat 19 Dec, 5.30pm",
+   "manager": "Roberto De Zerbi",
+   "league_position": {
+    "text": "12th, 20 pts from 15 games (W5 D5 L5, GF 16, GA 15). Liverpool are 4th on 26.",
+    "src": [
+     "squawka"
+    ]
+   },
+   "form": {
+    "last5": [
+     {
+      "date": "2026-12-14",
+      "opp": "Hull City (A)",
+      "score": "0-2",
+      "res": "L",
+      "comp": "PL"
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Arsenal (H)",
+      "score": "1-1",
+      "res": "D",
+      "comp": "PL"
+     },
+     {
+      "date": "2026-12-03",
+      "opp": "Fulham (H)",
+      "score": "1-1",
+      "res": "D",
+      "comp": "PL"
+     },
+     {
+      "date": "2026-11-29",
+      "opp": "Sunderland (A)",
+      "score": "2-0",
+      "res": "W",
+      "comp": "PL"
+     },
+     {
+      "date": "2026-11-21",
+      "opp": "Ipswich Town (H)",
+      "score": "2-0",
+      "res": "W",
+      "comp": "PL"
+     }
+    ],
+    "summary": "One win in four. Their 16 goals in 15 league games is one of the lowest totals in the top half. They often lack firepower away from home.",
+    "src": [
+     "squawka",
+     "rotowire"
+    ]
+   },
+   "xg": {
+    "summary": "No reliable 2026-27 xG figure was found. Before De Zerbi arrived, Spurs were 15th for open-play xG and relied on set pieces for 35% of their goals.",
+    "as_of": "2026-04-04",
+    "src": [
+     "analyst_spurs"
+    ]
+   },
+   "style": {
+    "summary": "De Zerbi's teams build patiently from the back, baiting the press with short passes in their own third, then breaking through the lines. His Brighton side pressed hard (PPDA 10.5, second only to Liverpool) but conceded the most counter-attack goals in the league. Expect a 4-2-3-1 with Solanke offering a more direct outlet. Spurs can struggle when pressed hard, and their high back four leaves space for wide runners.",
+    "src": [
+     "analyst_spurs",
+     "rotowire"
+    ]
+   },
+   "key_players": [
+    {
+     "name": "Dominic Solanke",
+     "pos": "ST",
+     "note": "Focal point and direct route forward",
+     "src": [
+      "rotowire"
+     ]
+    },
+    {
+     "name": "James Maddison",
+     "pos": "AM",
+     "note": "3 league goals (16 shots, 7 on target)",
+     "src": [
+      "squawka"
+     ]
+    },
+    {
+     "name": "Mohammed Kudus",
+     "pos": "RW",
+     "note": "3 assists; main dribbling threat",
+     "src": [
+      "squawka",
+      "rotowire"
+     ]
+    },
+    {
+     "name": "Omar Marmoush",
+     "pos": "LW",
+     "note": "Predicted starter on the left",
+     "src": [
+      "rotowire"
+     ]
+    },
+    {
+     "name": "Lucas Bergvall",
+     "pos": "CM/AM",
+     "note": "Predicted in the 10 role",
+     "src": [
+      "rotowire"
+     ]
+    },
+    {
+     "name": "Andrew Robertson",
+     "pos": "LB",
+     "note": "Former Liverpool captain; predicted to start at left-back on his Anfield return",
+     "src": [
+      "rotowire"
+     ]
+    }
+   ],
+   "predicted_xi": {
+    "shape": "4-2-3-1",
+    "players": "Kinsky; Porro, van de Ven, van Hecke, Robertson; Bentancur, Tonali; Kudus, Bergvall, Marmoush; Solanke",
+    "src": [
+     "rotowire"
+    ]
+   },
+   "injuries": [
+    {
+     "name": "Xavi Simons",
+     "status": "Out",
+     "detail": "",
+     "src": [
+      "rotowire",
+      "squawka"
+     ]
+    },
+    {
+     "name": "Wilson Odobert",
+     "status": "Out",
+     "detail": "",
+     "src": [
+      "rotowire",
+      "squawka"
+     ]
+    },
+    {
+     "name": "Savio",
+     "status": "Out",
+     "detail": "",
+     "src": [
+      "rotowire",
+      "squawka"
+     ]
+    },
+    {
+     "name": "Mykhailo Mudryk",
+     "status": "Doubt",
+     "detail": "Squawka lists him out; Rotowire says he faces a fitness test",
+     "src": [
+      "rotowire",
+      "squawka"
+     ]
+    },
+    {
+     "name": "Sandro Tonali",
+     "status": "Doubt",
+     "detail": "",
+     "src": [
+      "rotowire",
+      "squawka"
+     ]
+    },
+    {
+     "name": "Jan Paul van Hecke",
+     "status": "Doubt",
+     "detail": "",
+     "src": [
+      "rotowire",
+      "squawka"
+     ]
+    },
+    {
+     "name": "Tosin Adarabioyo",
+     "status": "Doubt",
+     "detail": "",
+     "src": [
+      "rotowire"
+     ]
+    },
+    {
+     "name": "Mathys Tel",
+     "status": "Doubt",
+     "detail": "",
+     "src": [
+      "squawka"
+     ]
+    }
+   ],
+   "h2h": {
+    "summary": "Liverpool are unbeaten in the last five meetings (W4 D1), outscoring Spurs 15-4. The only draw was 1-1 in March 2026.",
+    "src": [
+     "rotowire"
+    ]
+   },
+   "angle": "Liverpool's press against De Zerbi's patient build-up is the key battle. If Liverpool win the ball high they can exploit Spurs' counter-attack weakness. Spurs lost 2-0 at Hull last time out and have scored only 16 league goals.",
+   "caveats": [
+    "No current-season xG found",
+    "Injury lists differ slightly between Rotowire and Squawka"
+   ]
+  },
+  {
+   "id": "hull-2026-12-26",
+   "opponent": "Hull City",
+   "short": "Hull",
+   "competition": "Premier League",
+   "venue": "MKM Stadium, Hull (away)",
+   "kickoff_utc": "2026-12-26T17:30:00Z",
+   "kickoff_uk": "Sat 26 Dec (Boxing Day), 5.30pm",
+   "tv_uk": "Sky Sports",
+   "manager": "Sergej Jakirovic",
+   "league_position": {
+    "text": "6th, 24 pts from 15 games (after beating Spurs 2-0 on 14 Dec). The promoted side's next three games are Man City, Liverpool and Leeds.",
+    "src": [
+     "timenews",
+     "espn_hull"
+    ]
+   },
+   "form": {
+    "last5": [
+     {
+      "date": "2026-12-14",
+      "opp": "Tottenham (H)",
+      "score": "2-0",
+      "res": "W",
+      "comp": "PL"
+     },
+     {
+      "date": "2026-12",
+      "opp": "Bournemouth (A)",
+      "score": "2-0",
+      "res": "W",
+      "comp": "PL"
+     },
+     {
+      "date": "2026-12",
+      "opp": "Nottingham Forest",
+      "score": "1-1",
+      "res": "D",
+      "comp": "PL"
+     },
+     {
+      "date": "2026-12",
+      "opp": "Crystal Palace (A)",
+      "score": null,
+      "res": "W",
+      "comp": "PL"
+     }
+    ],
+    "summary": "Unbeaten in four, with 10 of 12 points before the Spurs win. They have lost once in seven since October. They are unbeaten at home in the league (W3 D5; 12 scored, 6 conceded). Their three league defeats have each been by one goal. This run followed eight games without a win earlier in the season.",
+    "src": [
+     "newsbreak_hull",
+     "espn_hull",
+     "timenews"
+    ]
+   },
+   "xg": {
+    "summary": "16.74 xG for the season, the second-lowest in the league (only Coventry are lower). They are well above their xG under Jakirovic, which ESPN says is unlikely to last. They average 32.1% possession, the lowest in the league.",
+    "as_of": "2026-12-15",
+    "src": [
+     "espn_hull"
+    ]
+   },
+   "style": {
+    "summary": "A compact, low-possession 5-4-1. They press selectively, win the ball, then move it quickly wide for the wing-backs to cross. They are organised and hard to beat, especially at home, and are clinical with few chances. Expect Liverpool to have most of the ball and need patience against a deep block, while staying alert to crosses and set pieces.",
+    "src": [
+     "espn_hull",
+     "newsbreak_hull"
+    ]
+   },
+   "key_players": [
+    {
+     "name": "Oli McBurnie",
+     "pos": "ST",
+     "note": "7 league goals, his Premier League career best; missed the Bournemouth game",
+     "src": [
+      "espn_hull",
+      "newsbreak_hull"
+     ]
+    },
+    {
+     "name": "Haji Wright",
+     "pos": "FW",
+     "note": "Scored 17 for Coventry in last season's Championship",
+     "src": [
+      "espn_hull"
+     ]
+    },
+    {
+     "name": "Joe Gelhardt",
+     "pos": "FW",
+     "note": "Clinical finisher last season",
+     "src": [
+      "espn_hull"
+     ]
+    },
+    {
+     "name": "Ajayi",
+     "pos": "CB",
+     "note": "Named among players to watch",
+     "src": [
+      "newsbreak_hull"
+     ]
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Oli McBurnie",
+     "status": "Monitor",
+     "detail": "Missed the Bournemouth win; fitness for Boxing Day unconfirmed",
+     "src": [
+      "newsbreak_hull"
+     ]
+    }
+   ],
+   "h2h": {
+    "summary": "Liverpool lead the all-time record W14 D5 L3 in 22 games. The last meeting was in February 2017, a 2-0 Hull win at the KCOM. Liverpool have lost on both of their last two visits to Hull (2015 and 2017).",
+    "src": [
+     "11v11"
+    ]
+   },
+   "angle": "The underlying numbers say Hull are due to regress, but they are unbeaten at home and full of belief. Liverpool will need to break down a 5-4-1 low block on the road, two days before the next festive game.",
+   "caveats": [
+    "Hull's full injury list is not yet published; this will be refreshed nearer the game",
+    "Exact dates of Hull's Palace, Forest and Bournemouth results are not confirmed"
+   ]
+  }
+ ],
+ "sources": {
+  "lfc_bou": {
+   "name": "Liverpool FC official: Carabao Cup team news",
+   "url": "https://www.liverpoolfc.com/news/liverpool-v-bournemouth-carabao-cup-team-news",
+   "trust": "official"
+  },
+  "dave": {
+   "name": "dave.sport preview",
+   "url": "https://dave.sport/news/liverpool-bournemouth-carabao-cup-preview/",
+   "trust": "medium"
+  },
+  "lfcglobe": {
+   "name": "LFC Globe preview",
+   "url": "https://lfcglobe.co.uk/liverpool-vs-bournemouth-preview-16-december-2026/",
+   "trust": "low (fan site, internal inconsistencies)"
+  },
+  "analyst_bou": {
+   "name": "Opta Analyst: Bournemouth blossoming under Rose (4 Nov 2026)",
+   "url": "https://theanalyst.com/articles/bournemouth-marco-rose-blossoming-stats",
+   "trust": "high"
+  },
+  "analyst_ars": {
+   "name": "Opta Analyst: Arsenal 4-1 Bournemouth stats",
+   "url": "https://theanalyst.com/articles/arsenal-vs-bournemouth-stats-premier-league-12-2026",
+   "trust": "high"
+  },
+  "rotowire": {
+   "name": "RotoWire: Liverpool vs Tottenham preview",
+   "url": "https://www.rotowire.com/soccer/article/liverpool-vs-tottenham-prediction-predicted-lineups-team-news-151842",
+   "trust": "medium-high"
+  },
+  "squawka": {
+   "name": "Squawka: Liverpool vs Tottenham preview",
+   "url": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
+   "trust": "medium-high"
+  },
+  "analyst_spurs": {
+   "name": "Opta Analyst: De Zerbi's Tottenham style (Apr 2026)",
+   "url": "https://theanalyst.com/articles/roberto-de-zerbi-tottenham-style-of-play-tactics-stats",
+   "trust": "high"
+  },
+  "espn_hull": {
+   "name": "ESPN: Hull City defying the odds (15 Dec 2026)",
+   "url": "https://www.espn.co.uk/football/story/_/id/50787864/hull-city-premier-league-oli-mcburnie",
+   "trust": "high"
+  },
+  "timenews": {
+   "name": "Time News: Hull 2-0 Tottenham",
+   "url": "https://time.news/hull-city-beat-tottenham-2-0-to-climb-sixth-in-premier-league/",
+   "trust": "medium"
+  },
+  "newsbreak_hull": {
+   "name": "All Out Soccer via NewsBreak: Hull's Christmas schedule",
+   "url": "https://www.newsbreak.com/all-out-soccer-377396611/5071425214986-hull-city-eyeing-premier-league-statement-wins-in-tough-christmas-fixture-schedule",
+   "trust": "medium"
+  },
+  "11v11": {
+   "name": "11v11: Liverpool v Hull head-to-head",
+   "url": "https://www.11v11.com/teams/liverpool/tab/opposingTeams/opposition/Hull City/",
+   "trust": "high"
+  },
+  "lfc_festive": {
+   "name": "Liverpool FC official: festive fixture changes",
+   "url": "https://www.liverpoolfc.com/news/festive-fixtures-updates-three-liverpools-premier-league-games",
+   "trust": "official"
+  }
+ }
+}
