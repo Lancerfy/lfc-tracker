@@ -1,0 +1,2504 @@
+{
+"401878743": {
+"date": "2026-12-12",
+"opp": "Leeds United",
+"ha": "H",
+"gf": 0,
+"ga": 0,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 5.6,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 6.0,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401879213": {
+"date": "2026-12-05",
+"opp": "Chelsea",
+"ha": "A",
+"gf": 0,
+"ga": 3,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 6.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 5.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 5.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 5.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 5.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 5.7,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 5.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 4.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 5.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 5.8,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"James McConnell": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 5.8,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401879219": {
+"date": "2026-12-02",
+"opp": "Sunderland",
+"ha": "H",
+"gf": 2,
+"ga": 1,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Kostas Tsimikas": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 7.8,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 7.1,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Lewis Koumas": {
+"r": 6.4,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 7.6,
+"s": 0,
+"g": 1,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 6.4,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 6.5,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401879229": {
+"date": "2026-11-29",
+"opp": "Everton",
+"ha": "A",
+"gf": 1,
+"ga": 1,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 4.7,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 7.2,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Alexis Mac Allister": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 7.5,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Alexander Isak": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.0,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 6.1,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401878755": {
+"date": "2026-11-22",
+"opp": "Manchester United",
+"ha": "H",
+"gf": 4,
+"ga": 0,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 7.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 8.1,
+"s": 1,
+"g": 1,
+"a": 1
+},
+"Alexis Mac Allister": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 8.0,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Alexander Isak": {
+"r": 6.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 8.2,
+"s": 1,
+"g": 1,
+"a": 1
+},
+"Bradley Barcola": {
+"r": 6.7,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Víctor Muñoz": {
+"r": 7.5,
+"s": 0,
+"g": 1,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 6.4,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.4,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401879243": {
+"date": "2026-11-08",
+"opp": "Crystal Palace",
+"ha": "A",
+"gf": 3,
+"ga": 1,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 7.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 8.2,
+"s": 1,
+"g": 1,
+"a": 1
+},
+"Alexis Mac Allister": {
+"r": 7.5,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 7.2,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Alexander Isak": {
+"r": 7.8,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.7,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Cody Gakpo": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 5.9,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 6.5,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401879246": {
+"date": "2026-11-01",
+"opp": "Arsenal",
+"ha": "H",
+"gf": 0,
+"ga": 1,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 5.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 5.7,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 5.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 5.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 5.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 5.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 5.8,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Kostas Tsimikas": {
+"r": 5.6,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 5.8,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 5.9,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 5.6,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401878765": {
+"date": "2026-10-25",
+"opp": "Brighton & Hove Albion",
+"ha": "H",
+"gf": 2,
+"ga": 0,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 6.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ryan Gravenberch": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 7.5,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 6.8,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.9,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Rio Ngumoha": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Kostas Tsimikas": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401879262": {
+"date": "2026-10-17",
+"opp": "Brentford",
+"ha": "A",
+"gf": 2,
+"ga": 1,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 6.7,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Dominik Szoboszlai": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 7.5,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.7,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Víctor Muñoz": {
+"r": 7.6,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 6.5,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.4,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.5,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401879264": {
+"date": "2026-10-11",
+"opp": "Manchester City",
+"ha": "H",
+"gf": 0,
+"ga": 3,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 5.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 5.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 5.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 5.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 5.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 5.8,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 5.7,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ryan Gravenberch": {
+"r": 4.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 5.6,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Federico Chiesa": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401879276": {
+"date": "2026-09-20",
+"opp": "AFC Bournemouth",
+"ha": "A",
+"gf": 1,
+"ga": 0,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 6.8,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 7.2,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.7,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Ryan Gravenberch": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 6.4,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401879279": {
+"date": "2026-09-12",
+"opp": "Fulham",
+"ha": "H",
+"gf": 0,
+"ga": 0,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 6.8,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Kostas Tsimikas": {
+"r": 5.7,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ryan Gravenberch": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 6.0,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 6.1,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 6.1,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 6.1,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401879288": {
+"date": "2026-09-04",
+"opp": "Ipswich Town",
+"ha": "A",
+"gf": 2,
+"ga": 0,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 7.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 6.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 8.6,
+"s": 1,
+"g": 2,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 7.9,
+"s": 1,
+"g": 0,
+"a": 2
+},
+"Víctor Muñoz": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Ryan Gravenberch": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401879314": {
+"date": "2026-08-29",
+"opp": "Nottingham Forest",
+"ha": "H",
+"gf": 2,
+"ga": 2,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 5.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 5.7,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 5.8,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 5.8,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Alexis Mac Allister": {
+"r": 5.8,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 7.1,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 6.9,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 6.7,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Kostas Tsimikas": {
+"r": 6.1,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 6.0,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Ryan Gravenberch": {
+"r": 6.1,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 5.6,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.0,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401879319": {
+"date": "2026-08-23",
+"opp": "Newcastle United",
+"ha": "A",
+"gf": 2,
+"ga": 2,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 5.7,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 5.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 5.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ryan Gravenberch": {
+"r": 7.0,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Dominik Szoboszlai": {
+"r": 7.2,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Alexander Isak": {
+"r": 6.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 7.3,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.1,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 5.9,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401915369": {
+"date": "2026-12-09",
+"opp": "FC Porto",
+"ha": "H",
+"gf": 1,
+"ga": 2,
+"comp": "UEFA Champions League",
+"players": {
+"Alisson Becker": {
+"r": 5.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 5.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 5.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Kostas Tsimikas": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 5.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 7.1,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 5.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.9,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Rio Ngumoha": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 5.8,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 5.8,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 5.6,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 5.6,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401915292": {
+"date": "2026-11-25",
+"opp": "Club Brugge",
+"ha": "A",
+"gf": 3,
+"ga": 0,
+"comp": "UEFA Champions League",
+"players": {
+"Alisson Becker": {
+"r": 8.3,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Jérémy Jacquet": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 7.7,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 7.0,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Alexander Isak": {
+"r": 8.9,
+"s": 1,
+"g": 2,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Luke Chambers": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 7.2,
+"s": 0,
+"g": 0,
+"a": 1
+}
+}
+},
+"401915382": {
+"date": "2026-11-04",
+"opp": "Fenerbahce",
+"ha": "A",
+"gf": 2,
+"ga": 3,
+"comp": "UEFA Champions League",
+"players": {
+"Alisson Becker": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 5.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 5.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Kostas Tsimikas": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 5.7,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 5.7,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 5.7,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.8,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 5.8,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 5.8,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 6.5,
+"s": 0,
+"g": 0,
+"a": 1
+},
+"Lewis Koumas": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 7.0,
+"s": 0,
+"g": 1,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 5.7,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401915397": {
+"date": "2026-10-20",
+"opp": "Villarreal",
+"ha": "H",
+"gf": 4,
+"ga": 3,
+"comp": "UEFA Champions League",
+"players": {
+"Alisson Becker": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Kostas Tsimikas": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Ronald Araujo": {
+"r": 7.2,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Ryan Gravenberch": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 8.8,
+"s": 1,
+"g": 2,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 7.3,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Rio Ngumoha": {
+"r": 7.9,
+"s": 1,
+"g": 0,
+"a": 2
+},
+"Florian Wirtz": {
+"r": 7.8,
+"s": 0,
+"g": 1,
+"a": 0
+},
+"Alexander Isak": {
+"r": 6.4,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"James McConnell": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401915415": {
+"date": "2026-10-14",
+"opp": "LASK Linz",
+"ha": "A",
+"gf": 6,
+"ga": 3,
+"comp": "UEFA Champions League",
+"players": {
+"Alisson Becker": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 7.6,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Kostas Tsimikas": {
+"r": 7.5,
+"s": 1,
+"g": 0,
+"a": 2
+},
+"Jeremie Frimpong": {
+"r": 8.5,
+"s": 1,
+"g": 1,
+"a": 2
+},
+"Florian Wirtz": {
+"r": 7.6,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Trey Nyoni": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ryan Gravenberch": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 8.0,
+"s": 1,
+"g": 1,
+"a": 1
+},
+"Bradley Barcola": {
+"r": 9.9,
+"s": 1,
+"g": 3,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Luke Chambers": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 6.4,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 6.4,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401915446": {
+"date": "2026-09-09",
+"opp": "Atlético Madrid",
+"ha": "H",
+"gf": 2,
+"ga": 1,
+"comp": "UEFA Champions League",
+"players": {
+"Alisson Becker": {
+"r": 6.8,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 7.0,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Florian Wirtz": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 7.2,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 7.4,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Alexander Isak": {
+"r": 7.0,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Rio Ngumoha": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.4,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Kostas Tsimikas": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 6.6,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Ryan Gravenberch": {
+"r": 6.4,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401921842": {
+"date": "2026-10-28",
+"opp": "Chelsea",
+"ha": "H",
+"gf": 1,
+"ga": 1,
+"comp": "Carabao Cup",
+"players": {
+"Giorgi Mamardashvili": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Virgil van Dijk": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Kostas Tsimikas": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"James McConnell": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ryan Gravenberch": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 7.2,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 5.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 5.9,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 6.0,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.1,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Alexander Isak": {
+"r": 6.0,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 6.0,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401914257": {
+"date": "2026-09-15",
+"opp": "Tottenham Hotspur",
+"ha": "H",
+"gf": 3,
+"ga": 1,
+"comp": "Carabao Cup",
+"players": {
+"Giorgi Mamardashvili": {
+"r": 7.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 5.8,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"James McConnell": {
+"r": 6.3,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 8.2,
+"s": 1,
+"g": 1,
+"a": 1
+},
+"Trey Nyoni": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 8.4,
+"s": 1,
+"g": 1,
+"a": 1
+},
+"Rio Ngumoha": {
+"r": 6.4,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Ryan Gravenberch": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 7.5,
+"s": 0,
+"g": 1,
+"a": 0
+},
+"Alexander Isak": {
+"r": 6.4,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+},
+"401932187": {
+"date": "2026-12-16",
+"opp": "AFC Bournemouth",
+"ha": "H",
+"gf": 4,
+"ga": 2,
+"comp": "Carabao Cup",
+"players": {
+"Giorgi Mamardashvili": {
+"r": 7.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Ronald Araujo": {
+"r": 5.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Kostas Tsimikas": {
+"r": 6.0,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 7.5,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"James McConnell": {
+"r": 7.9,
+"s": 1,
+"g": 1,
+"a": 1
+},
+"Alexis Mac Allister": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Víctor Muñoz": {
+"r": 9.3,
+"s": 1,
+"g": 2,
+"a": 1
+},
+"Rio Ngumoha": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Bradley Barcola": {
+"r": 6.5,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Cody Gakpo": {
+"r": 6.2,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Luke Chambers": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 6.5,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.3,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
+}
+}

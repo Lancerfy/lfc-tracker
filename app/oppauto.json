@@ -1,8 +1,151 @@
 {
- "updated": "2026-12-17T15:25:33Z",
+ "updated": "2026-12-17T19:33:22Z",
  "fixtures": {
   "tottenham": {
    "team": "Tottenham Hotspur",
+   "h2h": [
+    {
+     "date": "2026-09-15",
+     "comp": "Carabao Cup, Third Round",
+     "ha": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W",
+     "note": ""
+    },
+    {
+     "date": "2026-03-15",
+     "comp": "Premier League",
+     "ha": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D",
+     "note": ""
+    },
+    {
+     "date": "2025-12-20",
+     "comp": "Premier League",
+     "ha": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W",
+     "note": ""
+    },
+    {
+     "date": "2025-04-27",
+     "comp": "Premier League",
+     "ha": "H",
+     "gf": 5,
+     "ga": 1,
+     "res": "W",
+     "note": ""
+    },
+    {
+     "date": "2025-02-06",
+     "comp": "Carabao Cup, Semifinals",
+     "ha": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W",
+     "note": "2nd Leg - Liverpool advance 4-1 on aggregate"
+    }
+   ],
+   "form": {
+    "liverpool": [
+     {
+      "date": "2026-12-02",
+      "opp": "Sunderland",
+      "ha": "H",
+      "gf": 2,
+      "ga": 1,
+      "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Chelsea",
+      "ha": "A",
+      "gf": 0,
+      "ga": 3,
+      "res": "L",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-09",
+      "opp": "FC Porto",
+      "ha": "H",
+      "gf": 1,
+      "ga": 2,
+      "res": "L",
+      "comp": "UEFA Champions League"
+     },
+     {
+      "date": "2026-12-12",
+      "opp": "Leeds United",
+      "ha": "H",
+      "gf": 0,
+      "ga": 0,
+      "res": "D",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-16",
+      "opp": "AFC Bournemouth",
+      "ha": "H",
+      "gf": 4,
+      "ga": 2,
+      "res": "W",
+      "comp": "Carabao Cup"
+     }
+    ],
+    "opp": [
+     {
+      "date": "2026-11-21",
+      "opp": "Ipswich Town",
+      "ha": "H",
+      "gf": 2,
+      "ga": 0,
+      "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-11-29",
+      "opp": "Sunderland",
+      "ha": "A",
+      "gf": 2,
+      "ga": 0,
+      "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-03",
+      "opp": "Fulham",
+      "ha": "H",
+      "gf": 1,
+      "ga": 1,
+      "res": "D",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-06",
+      "opp": "Arsenal",
+      "ha": "H",
+      "gf": 1,
+      "ga": 1,
+      "res": "D",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-14",
+      "opp": "Hull City",
+      "ha": "A",
+      "gf": 0,
+      "ga": 2,
+      "res": "L",
+      "comp": "Premier League"
+     }
+    ]
+   },
    "xi": {
     "formation": "4-2-3-1",
     "from": "Hull City (A), 0-2",
@@ -169,6 +312,149 @@
   },
   "hull": {
    "team": "Hull City",
+   "h2h": [
+    {
+     "date": "2017-02-04",
+     "comp": "Premier League",
+     "ha": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L",
+     "note": ""
+    },
+    {
+     "date": "2016-09-24",
+     "comp": "Premier League",
+     "ha": "H",
+     "gf": 5,
+     "ga": 1,
+     "res": "W",
+     "note": ""
+    },
+    {
+     "date": "2015-04-28",
+     "comp": "Premier League",
+     "ha": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L",
+     "note": ""
+    },
+    {
+     "date": "2014-10-25",
+     "comp": "Premier League",
+     "ha": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D",
+     "note": ""
+    },
+    {
+     "date": "2014-01-01",
+     "comp": "Premier League",
+     "ha": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W",
+     "note": ""
+    }
+   ],
+   "form": {
+    "liverpool": [
+     {
+      "date": "2026-12-02",
+      "opp": "Sunderland",
+      "ha": "H",
+      "gf": 2,
+      "ga": 1,
+      "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Chelsea",
+      "ha": "A",
+      "gf": 0,
+      "ga": 3,
+      "res": "L",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-09",
+      "opp": "FC Porto",
+      "ha": "H",
+      "gf": 1,
+      "ga": 2,
+      "res": "L",
+      "comp": "UEFA Champions League"
+     },
+     {
+      "date": "2026-12-12",
+      "opp": "Leeds United",
+      "ha": "H",
+      "gf": 0,
+      "ga": 0,
+      "res": "D",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-16",
+      "opp": "AFC Bournemouth",
+      "ha": "H",
+      "gf": 4,
+      "ga": 2,
+      "res": "W",
+      "comp": "Carabao Cup"
+     }
+    ],
+    "opp": [
+     {
+      "date": "2026-11-22",
+      "opp": "Brighton & Hove Albion",
+      "ha": "H",
+      "gf": 2,
+      "ga": 0,
+      "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-11-29",
+      "opp": "Crystal Palace",
+      "ha": "A",
+      "gf": 3,
+      "ga": 2,
+      "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-02",
+      "opp": "Nottingham Forest",
+      "ha": "H",
+      "gf": 1,
+      "ga": 1,
+      "res": "D",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "AFC Bournemouth",
+      "ha": "A",
+      "gf": 2,
+      "ga": 0,
+      "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-14",
+      "opp": "Tottenham Hotspur",
+      "ha": "H",
+      "gf": 2,
+      "ga": 0,
+      "res": "W",
+      "comp": "Premier League"
+     }
+    ]
+   },
    "xi": {
     "formation": "5-3-2",
     "from": "Tottenham Hotspur (H), 2-0",
@@ -335,6 +621,149 @@
   },
   "villa": {
    "team": "Aston Villa",
+   "h2h": [
+    {
+     "date": "2026-05-15",
+     "comp": "Premier League",
+     "ha": "A",
+     "gf": 2,
+     "ga": 4,
+     "res": "L",
+     "note": ""
+    },
+    {
+     "date": "2025-11-01",
+     "comp": "Premier League",
+     "ha": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W",
+     "note": ""
+    },
+    {
+     "date": "2025-02-19",
+     "comp": "Premier League",
+     "ha": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D",
+     "note": ""
+    },
+    {
+     "date": "2024-11-09",
+     "comp": "Premier League",
+     "ha": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W",
+     "note": ""
+    },
+    {
+     "date": "2024-05-13",
+     "comp": "Premier League",
+     "ha": "A",
+     "gf": 3,
+     "ga": 3,
+     "res": "D",
+     "note": ""
+    }
+   ],
+   "form": {
+    "liverpool": [
+     {
+      "date": "2026-12-02",
+      "opp": "Sunderland",
+      "ha": "H",
+      "gf": 2,
+      "ga": 1,
+      "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Chelsea",
+      "ha": "A",
+      "gf": 0,
+      "ga": 3,
+      "res": "L",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-09",
+      "opp": "FC Porto",
+      "ha": "H",
+      "gf": 1,
+      "ga": 2,
+      "res": "L",
+      "comp": "UEFA Champions League"
+     },
+     {
+      "date": "2026-12-12",
+      "opp": "Leeds United",
+      "ha": "H",
+      "gf": 0,
+      "ga": 0,
+      "res": "D",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-16",
+      "opp": "AFC Bournemouth",
+      "ha": "H",
+      "gf": 4,
+      "ga": 2,
+      "res": "W",
+      "comp": "Carabao Cup"
+     }
+    ],
+    "opp": [
+     {
+      "date": "2026-11-28",
+      "opp": "Ipswich Town",
+      "ha": "A",
+      "gf": 2,
+      "ga": 2,
+      "res": "D",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-02",
+      "opp": "Everton",
+      "ha": "H",
+      "gf": 2,
+      "ga": 1,
+      "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Crystal Palace",
+      "ha": "H",
+      "gf": 3,
+      "ga": 3,
+      "res": "D",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-08",
+      "opp": "Paris Saint-Germain",
+      "ha": "H",
+      "gf": 1,
+      "ga": 1,
+      "res": "D",
+      "comp": "UEFA Champions League"
+     },
+     {
+      "date": "2026-12-13",
+      "opp": "Coventry City",
+      "ha": "A",
+      "gf": 6,
+      "ga": 0,
+      "res": "W",
+      "comp": "Premier League"
+     }
+    ]
+   },
    "xi": {
     "formation": "4-2-3-1",
     "from": "Coventry City (A), 6-0",

@@ -30,7 +30,7 @@ srv.listen(0,"127.0.0.1",async()=>{const port=srv.address().port,origin=`http://
  ok(await p.evaluate(()=>window.__key)===65,"public key decoded to 65 bytes");
  const sb=calls.filter(c=>c[1]==="/subscribe").map(c=>JSON.parse(c[2])).pop()||{};
  ok(sb.endpoint&&sb.endpoint.startsWith("https://fcm.")&&sb.keys&&sb.keys.auth&&JSON.stringify(Object.keys(sb).sort())==='["endpoint","keys","prefs"]',"sends the endpoint, its keys and the choices only "+JSON.stringify(sb));
- ok(await p.locator("#pprefs input[type=checkbox]").count()===5,"five alert switches");
+ ok(await p.locator("#pprefs input[type=checkbox]").count()===6,"six alert switches");
  await p.locator('#pprefs input[data-k="goals"]').uncheck();await p.waitForTimeout(400);
  const sb2=calls.filter(c=>c[1]==="/subscribe").map(c=>JSON.parse(c[2])).pop()||{};ok(sb2.prefs&&sb2.prefs.goals===false&&sb2.prefs.ft===true,"switching goals off is saved "+JSON.stringify(sb2.prefs));
  await p.reload();await p.waitForTimeout(800);ok(!(await p.locator('#pprefs input[data-k="goals"]').isChecked()),"choice remembered after reopening");

@@ -9,6 +9,8 @@ pf = d / "projections.json"
 if pf.exists(): data["proj"] = json.loads(pf.read_text())
 of_ = d / "oppauto.json"
 if of_.exists(): data["oppAuto"] = json.loads(of_.read_text())
+rf = d / "ratings.json"
+if rf.exists(): data["ratings"] = json.loads(rf.read_text())
 mods = d / "modules" if (d / "modules").exists() else d.parent / "liverpool-modules"
 # "Updated" = when any data in the app last changed (team news, model, projections or helper research)
 import datetime as _dt
@@ -59,6 +61,21 @@ if tm:
     data["ticketModule"] = clean({k: tm[k] for k in ("updated", "bottom_line", "routes_for_zero_credits_ranked", "key_dates_to_alert", "fixtures", "conditional_fixtures") if k in tm})
 if data.get("rumourModule"):
     data["rumourModule"] = clean(data["rumourModule"])
+# Ticket sales a member with 0 credits can get into, for the sale alerts (Worker) and the Fixtures tab
+_sales = []
+_tf = mods / "tickets/tickets.json"
+if _tf.exists():
+    _now = _dt.datetime.now(_dt.timezone.utc)
+    for x in json.loads(_tf.read_text()).get("sales", []) or []:
+        if not isinstance(x, dict) or x.get("zero_credits") is not True: continue
+        o = _t(x.get("opens"))
+        if not o or not re.fullmatch(r"[a-z0-9-]{1,60}", str(x.get("id", ""))) or not str(x.get("match", "")).strip(): continue
+        if o < _now - _dt.timedelta(days=1): continue
+        u = str(x.get("url", ""))
+        _sales.append({"id": x["id"], "match": str(x["match"])[:80], "opens": o.astimezone(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                       "who": clean(str(x.get("who", "")))[:120], "note": clean(str(x.get("note", "")))[:160],
+                       "url": u if re.fullmatch(r"https://www\.liverpoolfc\.com/[^\s\"<>]*", u) else ""})
+data["ticketSales"] = sorted(_sales, key=lambda x: x["opens"])
 seed = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 html = (d / "template.html").read_text().replace("__SEED__", seed)
 html = html.replace("__BUILD__", _dt.datetime.now(_dt.timezone.utc).astimezone(_Z("Europe/London")).strftime("%-d %b %H:%M"))

@@ -1,6 +1,8 @@
 // Liverpool FC Tracker alerts (Cloudflare Worker, free plan).
 // - Stores browser push sign-ups (endpoint, encryption keys, and which alerts the person wants).
-// - Every 15 minutes: checks the site's data.json; a "push" item with a new id goes to everyone (ticket and news alerts).
+// - Every 15 minutes: checks the site's data.json; a "push" item with a new id goes to everyone (news alerts).
+// - Every 5 minutes: ticket sales open to members with 0 credits (data.json "ticketSales"): a heads-up in the
+//   24 hours before a sale opens, then "on sale now" when it opens.
 // - Every minute while Liverpool are playing: checks ESPN's free match feed and sends team news, goals,
 //   red cards and the full-time score to those who want them.
 // Alert text is encrypted for each phone (RFC 8291), so only that phone can read it. Nothing personal is stored.
@@ -10,7 +12,7 @@ const ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/";
 const CONTACT = "https://lancerfy.github.io/lfc-tracker/";
 const PUSH_HOSTS = [/^fcm\.googleapis\.com$/, /^android\.googleapis\.com$/, /^updates\.push\.services\.mozilla\.com$/, /^web\.push\.apple\.com$/, /\.notify\.windows\.com$/];
 const MAX_SUBS = 300, MAX_BODY = 4096;
-const KINDS = ["alerts", "lineups", "goals", "reds", "ft"];   // alerts = ticket sales and big news
+const KINDS = ["alerts", "tickets", "lineups", "goals", "reds", "ft"];   // alerts = big news; tickets = sales open to 0-credit members
 
 const b64u = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 const fromB64u = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((s.length + 3) % 4)), c => c.charCodeAt(0));
@@ -111,7 +113,7 @@ async function sendAll(env, kind, msg, fetcher) {
       if (!s || !validEndpoint(s.endpoint)) { await env.SUBS.delete(k.name); removed++; continue; }
       if (s.prefs && s.prefs[kind] === false) continue;
       if (!s.keys && kind !== "alerts") continue;      // old sign-ups without keys only get the data.json alert
-      const headers = { TTL: kind === "alerts" ? "86400" : "900", Urgency: "high", Authorization: await vapidHeader(env, s.endpoint) };
+      const headers = { TTL: kind === "alerts" || kind === "tickets" ? "86400" : "900", Urgency: "high", Authorization: await vapidHeader(env, s.endpoint) };
       let body = null;
       if (s.keys) { body = await encrypt(s.keys, text); headers["Content-Encoding"] = "aes128gcm"; headers["Content-Type"] = "application/octet-stream"; }
       else headers["Content-Length"] = "0";
@@ -141,6 +143,35 @@ async function check(env, fetcher = fetch, d = null) {
   const s = v => typeof v === "string" ? v : "";
   const r = await sendAll(env, "alerts", { title: s(p.title).slice(0, 80), body: s(p.body).slice(0, 200), url: /^#[a-z]+$/.test(s(p.url)) ? p.url : "", tag: s(p.id).slice(0, 40) }, fetcher);
   return { ...r, id: p.id };
+}
+
+// ---- ticket sale alerts (sales a member with 0 credits can get into) ----
+const ukTime = t => new Date(t).toLocaleString("en-GB", { weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit", hour12: true, timeZone: "Europe/London" }).replace(/\s?([ap])\.?m\.?$/i, (m, x) => x.toLowerCase() + "m");
+function saleOk(x) {
+  return x && typeof x === "object" && typeof x.id === "string" && /^[a-z0-9-]{1,60}$/.test(x.id) && typeof x.match === "string" && x.match.length > 0
+    && typeof x.opens === "string" && !isNaN(Date.parse(x.opens));
+}
+async function tickets(env, fetcher = fetch, d = null, now = Date.now()) {
+  d = d || await siteData(fetcher, 60);
+  const S = Array.isArray(d && d.ticketSales) ? d.ticketSales.filter(saleOk).slice(0, 20) : [];
+  if (!S.length) return { skipped: "no sales" };
+  const s = v => typeof v === "string" ? v : "";
+  let sent = 0; const done = [];
+  for (const x of S) {
+    const t = Date.parse(x.opens);
+    const stage = now >= t && now < t + 6 * 36e5 ? "open" : now >= t - 24 * 36e5 && now < t ? "soon" : null;
+    if (!stage) continue;
+    const key = `t:${x.id}:${stage}`;
+    if (await env.SUBS.get(key)) continue;
+    if (stage === "soon" && await env.SUBS.get(`t:${x.id}:open`)) continue;
+    await env.SUBS.put(key, "1", { expirationTtl: 40 * 86400 });
+    const who = s(x.who).slice(0, 90), note = s(x.note).slice(0, 90);
+    const msg = stage === "open"
+      ? { title: `Tickets on sale now: ${x.match}`.slice(0, 80), body: [who, note].filter(Boolean).join(". ").slice(0, 200) || "Open to members with 0 credits.", url: "#fixtures", tag: ("tix-" + x.id).slice(0, 40) }
+      : { title: `Ticket sale opens ${ukTime(t)}`.slice(0, 80), body: [x.match, who, note].filter(Boolean).join(". ").slice(0, 200), url: "#fixtures", tag: ("tix-" + x.id).slice(0, 40) };
+    sent += (await sendAll(env, "tickets", msg, fetcher)).sent; done.push(key);
+  }
+  return { sent, done };
 }
 
 // ---- live match alerts ----
@@ -215,7 +246,8 @@ async function scheduled(env, when = Date.now(), fetcher = fetch) {
   const out = {};
   try { out.live = await live(env, fetcher, null, when); } catch (e) { out.live = String(e); }
   if (new Date(when).getUTCMinutes() % 15 === 0) { try { out.alerts = await check(env, fetcher); } catch (e) { out.alerts = String(e); } }
+  if (new Date(when).getUTCMinutes() % 5 === 0) { try { out.tickets = await tickets(env, fetcher, null, when); } catch (e) { out.tickets = String(e); } }
   return out;
 }
 
-export { handle, check, live, scheduled, matchEvents, encrypt, validEndpoint, cleanSub, json, cors };
+export { handle, check, live, tickets, scheduled, matchEvents, encrypt, validEndpoint, cleanSub, json, cors };

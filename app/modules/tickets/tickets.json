@@ -666,5 +666,7 @@
   "https://www.si.com/soccer/2026-27-fa-cup-third-round-draw-all-fixtures",
   "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule",
   "https://www.thefa.com/news/2026/dec/11/emiates-fa-cup-third-round-broadcast-selections-20261112"
- ]
+ ],
+ "sales": [],
+ "sales_help": "Sales a member with 0 credits can enter (register-interest, general sale, Auto Cup Scheme ballot, All Red registration). One entry each: id (lower-case-with-dashes), match, opens (ISO UTC, exact time from liverpoolfc.com), who, note, url (liverpoolfc.com), zero_credits true. Alerts go out 24h before and when it opens."
 }

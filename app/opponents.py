@@ -135,6 +135,45 @@ def likely_xi(games, out_names):
         xi.append({"name": name, "pos": p["pos"], "fp": p["fp"], "starts": sum(1 for g in games if any(q["name"] == name for q in g["xi"])), "conf": max(conf, 30)})
     return {"formation": latest["formation"], "from": f'{latest["opp"]} ({latest["ha"][:1].upper()}), {latest["score"]}', "date": latest["date"], "xi": xi, "swaps": swaps}
 
+def comp_name(c):
+    c = re.sub(r"^\d{4}([-/]\d{2,4})?\s+", "", str(c or ""))
+    c = re.sub(r"\b(English|Barclays|Emirates)\s+", "", c)
+    return c.strip()
+
+def head_to_head(s, opp_id):
+    """Last meetings from ESPN's season series block, from Liverpool's side."""
+    out = []
+    for ser in s.get("seasonseries") or []:
+        if ser.get("type") != "head-to-head": continue
+        for ev in ser.get("events") or []:
+            if (ev.get("statusType") or {}).get("completed") is not True: continue
+            cs = ev.get("competitors") or []
+            me = next((c for c in cs if (c.get("team") or {}).get("id") == "364"), None)
+            them = next((c for c in cs if c is not me), None)
+            if not me or not them: continue
+            try: gf, ga = int(me.get("score")), int(them.get("score"))
+            except (TypeError, ValueError): continue
+            res = "W" if gf > ga else "L" if gf < ga else "D"
+            comp = comp_name(ev.get("competitionName"))
+            if ev.get("roundName"): comp += ", " + str(ev["roundName"])
+            out.append({"date": str(ev.get("date", ""))[:10], "comp": comp[:60], "ha": "N" if ev.get("neutralSite") else ("H" if me.get("homeAway") == "home" else "A"),
+                        "gf": gf, "ga": ga, "res": res, "note": str(ev.get("aggregate") or "")[:80]})
+    out.sort(key=lambda r: r["date"], reverse=True)
+    return out[:5]
+
+def form(events, tid):
+    """A team's last five results from ESPN's lastFiveGames, newest last."""
+    out = []
+    for ev in sorted(events or [], key=lambda x: x.get("gameDate", "")):
+        try: hs, as_ = int(ev["homeTeamScore"]), int(ev["awayTeamScore"])
+        except (KeyError, TypeError, ValueError): continue
+        home = str(ev.get("homeTeamId")) == str(tid)
+        gf, ga = (hs, as_) if home else (as_, hs)
+        res = ev.get("gameResult") if ev.get("gameResult") in ("W", "D", "L") else ("W" if gf > ga else "L" if gf < ga else "D")
+        out.append({"date": str(ev.get("gameDate", ""))[:10], "opp": str((ev.get("opponent") or {}).get("displayName") or "")[:40],
+                    "ha": "H" if home else "A", "gf": gf, "ga": ga, "res": res, "comp": comp_name(ev.get("leagueAbbreviation") or ev.get("competitionName"))[:40]})
+    return out[-5:]
+
 def main():
     data = json.loads((D / "data.json").read_text())
     mod = (D / "modules" if (D / "modules").exists() else D.parent / "liverpool-modules") / "opponents" / "opponents.json"
@@ -157,6 +196,9 @@ def main():
                     if g: gs.append(g)
                 except Exception as ex: print("game fail", ev["id"], ex)
             return gs
+        h2h = head_to_head(s, opp["team"]["id"])
+        fm = {"liverpool": form(lf.get("364"), "364"), "opp": form(lf.get(opp["team"]["id"]), opp["team"]["id"])}
+        out["fixtures"][f["id"]] = {"team": opp["team"]["displayName"], "h2h": h2h, "form": fm}
         og = games_for(opp["team"]["id"])
         if out["liverpool"] is None:
             lg = games_for("364")
@@ -164,8 +206,8 @@ def main():
         if not og: continue
         R = next((o for o in research.get("opponents", []) if o.get("kickoff_utc") == f.get("ko")), {})
         out_names = [i.get("name", "") for i in R.get("injuries", []) if re.search(r"out|ruled|injur|suspend", str(i.get("status", "")), re.I)]
-        out["fixtures"][f["id"]] = {"team": opp["team"]["displayName"], "xi": likely_xi(og, out_names), "patterns": patterns(og),
-                                    "recent": [[g["date"], g["opp"], g["ha"], g["score"]] for g in og]}
+        out["fixtures"][f["id"]].update({"xi": likely_xi(og, out_names), "patterns": patterns(og),
+                                    "recent": [[g["date"], g["opp"], g["ha"], g["score"]] for g in og]})
         print(f["id"], opp["team"]["displayName"], out["fixtures"][f["id"]]["xi"]["formation"], [p["name"] for p in out["fixtures"][f["id"]]["xi"]["xi"]], out["fixtures"][f["id"]]["xi"]["swaps"])
     (D / "oppauto.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
     print("liverpool", out["liverpool"])

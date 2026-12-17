@@ -239,6 +239,28 @@ th button[data-s]::after{content:" ↓";color:var(--red)}
 .lauto{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px}
 .lauto input{width:20px;height:20px;accent-color:var(--red)}
 .ox{margin-top:12px;display:grid;gap:10px}
+.rp{border-top:1px solid var(--line)}.rp:last-child{border-bottom:1px solid var(--line)}
+.rp summary{display:grid;grid-template-columns:minmax(0,1fr) 44px 46px 96px;gap:8px;align-items:center;padding:8px 2px;cursor:pointer;list-style:none;font-size:15px}
+.rp summary::-webkit-details-marker{display:none}
+.rp summary b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rp .av{font:700 19px "Barlow Condensed",sans-serif;text-align:right}.rp .gm{color:var(--mute);font-size:13px;text-align:right}
+.rp .tr{font-size:12px;font-weight:600}.rp .tr.up{color:#1f7a3a}.rp .tr.dn{color:var(--red)}
+.spk{display:flex;align-items:flex-end;gap:2px;height:26px}.spk i{flex:1;min-width:3px;border-radius:2px 2px 0 0;background:var(--mute)}
+.spk i.t{background:#0f5f2c}.spk i.g{background:#1f7a3a}.spk i.a{background:#b28a1e}.spk i.r{background:var(--red)}
+.rp ol{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:4px}
+.rp li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:8px;font-size:14px;align-items:baseline}
+.rp li .rv{font:700 16px "Barlow Condensed",sans-serif;text-align:center;border-radius:6px;color:#fff;padding:0 4px}
+.rv.t{background:#0f5f2c}.rv.g{background:#1f7a3a}.rv.a{background:#b28a1e}.rv.r{background:var(--red)}
+.rp li em{font-style:normal;color:var(--mute);font-size:13px}
+.rhd{display:grid;grid-template-columns:minmax(0,1fr) 44px 46px 96px;gap:8px;font-size:12px;color:var(--mute);padding:0 2px 4px}.rhd span{text-align:right}.rhd span:last-child{text-align:left}
+
+.h2h ul{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:6px}
+.h2h li{display:grid;grid-template-columns:30px 42px 1fr;gap:8px;align-items:baseline;font-size:15px}
+.h2h li b{font:700 17px "Barlow Condensed",sans-serif}
+.h2h li em{display:block;font-style:normal;font-size:13px;color:var(--mute)}
+.h2h .fr{display:flex;gap:10px;align-items:center;margin-top:6px}.h2h .fr b{width:112px;flex:none;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.h2h details{margin-top:6px;font-size:15px}.h2h summary{cursor:pointer;color:var(--red);font-weight:600}
+
 .pushbox{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;margin:14px 0}.pushbox h2{margin:0 0 4px}.pushbox p{margin:0 0 10px}.pbtn{font:600 16px Barlow,sans-serif;background:var(--red);color:#fff;border:0;border-radius:10px;padding:10px 16px;min-height:44px}.pbtn:disabled{opacity:.6}.pprefs{display:grid;gap:8px;margin-top:12px}.pprefs label{display:flex;gap:10px;align-items:center;font-size:16px;min-height:36px}.pprefs input{width:22px;height:22px;accent-color:var(--red)}
 .oxi{margin-top:12px}.oxi h4,.pat h4{margin:0 0 6px;font:700 18px "Barlow Condensed",sans-serif}
 .opitch{position:relative;aspect-ratio:3/3.4;max-width:340px;border-radius:12px;background:repeating-linear-gradient(180deg,var(--grass) 0 10%,var(--grass2) 10% 20%);overflow:hidden}
@@ -410,6 +432,13 @@ footer li{margin:4px 0;font-size:15px}
    <div class="key"><span><i style="background:var(--red)"></i>xG for</span><span><i style="background:var(--mute)"></i>xG against</span></div>
   </div>
 
+  <div class="sec" id="ratsec" hidden>
+   <h2>Player ratings this season</h2>
+   <p class="note" id="ratnote"></p>
+   <div class="seg" id="ratsort" role="group" aria-label="Sort ratings"><button type="button" data-k="avg" aria-pressed="true">Average</button><button type="button" data-k="form" aria-pressed="false">Last five</button><button type="button" data-k="apps" aria-pressed="false">Games</button></div>
+   <div id="rat"></div>
+  </div>
+
   <div class="sec two">
    <div>
     <h2>Premier League</h2>
@@ -518,6 +547,7 @@ footer li{margin:4px 0;font-size:15px}
   </div>
   <div id="tixold"><h2>Next sales</h2>
   <div class="grid" id="tix"></div></div>
+  <div id="sales"></div>
   <div id="alerts"></div>
 
   <div class="sec two">
@@ -742,7 +772,7 @@ function lineups(){
   const ids=new Set();const tag=x=>{(x&&x.src||[]).forEach(i=>ids.add(i));return x};
   const fm=tag(O.form)||{},xg=tag(O.xg),sty=tag(O.style),h2h=tag(O.h2h);(O.key_players||[]).forEach(tag);(O.injuries||[]).forEach(tag);
   $("oppx").innerHTML=`<div class="ox">
-   ${fm.last5?`<div><h4>Form</h4><div class="form">${fm.last5.map(r=>`<span class="${esc(r.res)}" title="${esc(r.opp)} ${esc(r.score||"")}">${esc(r.res)}</span>`).join("")}</div><p>${esc(fm.summary)}</p></div>`:""}
+   ${fm.last5&&!(D.oppAuto&&D.oppAuto.fixtures&&D.oppAuto.fixtures[f.id]&&D.oppAuto.fixtures[f.id].form)?`<div><h4>Form</h4><div class="form">${fm.last5.map(r=>`<span class="${esc(r.res)}" title="${esc(r.opp)} ${esc(r.score||"")}">${esc(r.res)}</span>`).join("")}</div><p>${esc(fm.summary)}</p></div>`:""}
    ${sty?`<div><h4>How they play</h4><p>${esc(sty.summary)}</p></div>`:""}
    ${xg?`<div><h4>Expected goals</h4><p>${esc(xg.summary)}</p></div>`:""}
    ${(O.key_players||[]).length?`<div><h4>Players to watch</h4><ul>${O.key_players.map(k=>`<li><b>${esc(k.name)}</b> (${esc(k.pos)}): ${esc(k.note)}</li>`).join("")}</ul></div>`:""}
@@ -758,6 +788,17 @@ function lineups(){
  $("out").innerHTML=D.out.map(([n,t,d])=>`<div class="box"><b class="t">${esc(n)}</b><span class="tag t-${esc(t)}">${t==="out"?"Out":t==="doubt"?"Doubt":"Back"}</span><p>${esc(d)}</p></div>`).join("");
 }
 
+function h2hForm(A){
+ const R=x=>["W","D","L"].includes(x)?x:"",num=v=>Number.isFinite(+v)?+v:"–",day=d=>{const t=new Date(String(d)+"T12:00:00Z");return isNaN(t)?"":t.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"Europe/London"})};
+ const tn=esc(A.team||"them"),ha=x=>x==="H"?"home":x==="A"?"away":"neutral";
+ let h="";const H=Array.isArray(A.h2h)?A.h2h.filter(r=>r&&R(r.res)):[];
+ if(H.length){const c=k=>H.filter(r=>r.res===k).length;
+  h+=`<div class="h2h"><h4>Head to head</h4><p>Liverpool won ${c("W")}, drew ${c("D")} and lost ${c("L")} of the last ${H.length} meeting${H.length>1?"s":""}.</p><ul>${H.map(r=>`<li><span class="form"><span class="${R(r.res)}">${R(r.res)}</span></span><b>${num(r.gf)}–${num(r.ga)}</b><span>${r.ha==="A"?"Away":r.ha==="H"?"Home":"Neutral"} · ${esc(r.comp)}${r.note?" · "+esc(r.note):""}<em>${esc(day(r.date))}</em></span></li>`).join("")}</ul></div>`}
+ const F=A.form&&kindOf(A.form)==="object"?A.form:null;
+ const row=(name,L)=>Array.isArray(L)&&L.length?`<div class="fr"><b>${name}</b><div class="form">${L.filter(r=>r&&R(r.res)).map(r=>`<span class="${R(r.res)}" title="${esc(r.opp)} (${r.ha==="H"?"H":"A"}) ${num(r.gf)}–${num(r.ga)}">${R(r.res)}</span>`).join("")}</div></div>`:"";
+ const list=(name,L)=>Array.isArray(L)&&L.length?`<p><b>${name}:</b> ${L.slice().reverse().filter(r=>r&&R(r.res)).map(r=>`${esc(r.opp)} (${r.ha==="H"?"H":"A"}) ${num(r.gf)}–${num(r.ga)}`).join(", ")}</p>`:"";
+ if(F&&(row("Liverpool",F.liverpool)||row(tn,F.opp)))h+=`<div class="h2h"><h4>Form, last five games</h4>${row("Liverpool",F.liverpool)}${row(tn,F.opp)}<details><summary>Show the results</summary>${list("Liverpool",F.liverpool)}${list(tn,F.opp)}<p class="note">Newest first here; the coloured results run oldest to newest, left to right. All competitions, from ESPN.</p></details></div>`;
+ return h?`<div class="ox">${h}</div>`:""}
 function oppAuto(f){
  const A=D.oppAuto&&D.oppAuto.fixtures&&D.oppAuto.fixtures[f.id],box=$("oppauto");
  if(!A||kindOf(A)!=="object"){box.innerHTML="";return}
@@ -769,9 +810,7 @@ function oppAuto(f){
   const sw=(Array.isArray(X.swaps)?X.swaps:[]).map(s=>`${esc(sur(s[1]))} for ${esc(sur(s[0]))} (${esc(s[2])})`);
   h+=`<p class="note">Built from their last team sheet, ${esc(X.from)}${sw.length?", with "+sw.join(", "):""}. Percentages show how regularly each player has started their last five games.</p></div>`;
  }
- const hasR=(D.opponents&&D.opponents.opponents||[]).some(o=>o.kickoff_utc===f.ko);
- if(!hasR&&Array.isArray(A.recent)&&A.recent.length){const res=r=>{const m=String(r[3]).match(/^(\d+)-(\d+)$/);return m?(+m[1]>+m[2]?"W":+m[1]<+m[2]?"L":"D"):"?"};
-  h=`<div class="ox"><div><h4>Form</h4><div class="form">${A.recent.map(r=>`<span class="${res(r)}" title="${esc(r[1])} ${esc(r[3])}">${res(r)}</span>`).join("")}</div><p>${A.recent.slice().reverse().map(r=>`${esc(r[1])} (${esc(String(r[2]).slice(0,1).toUpperCase())}) ${esc(r[3])}`).join(", ")}</p></div></div>`+h}
+ h=h2hForm(A)+h;
  const P=A.patterns,M=D.oppAuto.liverpool;
  if(P&&kindOf(P)==="object"){
   const n=v=>Number.isFinite(+v)?+v:"–",kinds=k=>Array.isArray(k)&&k.length?" ("+k.map(x=>esc(x[0]).toLowerCase()+(x[1]>1?" ×"+n(x[1]):"")).join(", ")+")":"";
@@ -794,7 +833,21 @@ function proj(){
  const R=Array.isArray(J.record)?J.record:[];
  $("mrec").innerHTML=R.length?`<h3>How the score predictions have done</h3><p>${R.filter(r=>r.right).length} of ${R.length} results called right, ${R.filter(r=>r.exact).length} exact scores.</p><ul>${R.map(r=>`<li>${esc(r.match)}: predicted ${esc(r.pred)}, finished ${esc(r.actual)} ${r.right?"✓":"✗"}</li>`).join("")}</ul>`:"";
 }
+function ratings(){
+ const Rt=D.ratings,ok=Rt&&Array.isArray(Rt.games)&&Rt.games.length&&Rt.players&&kindOf(Rt.players)==="object";$("ratsec").hidden=!ok;if(!ok)return;
+ const G=Rt.games,num=v=>Number.isFinite(+v)?+v:0,day=d=>{const t=new Date(String(d)+"T12:00:00Z");return isNaN(t)?"":t.toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"Europe/London"})};
+ const P=Object.entries(Rt.players).filter(([n,v])=>Array.isArray(v)&&v.length).map(([n,v])=>{const L=v.filter(x=>Array.isArray(x)&&G[x[0]]&&Number.isFinite(+x[1])).map(x=>({g:G[x[0]],i:+x[0],r:+x[1],s:!!x[2],gl:num(x[3]),as:num(x[4])})).sort((a,b)=>a.i-b.i);
+  const avg=L.reduce((a,x)=>a+x.r,0)/(L.length||1),l5=L.slice(-5),f5=l5.reduce((a,x)=>a+x.r,0)/(l5.length||1);return{n,L,avg,f5,apps:L.length,st:L.filter(x=>x.s).length}}).filter(p=>p.L.length);
+ const k=($("ratsort").querySelector('[aria-pressed="true"]')||{}).dataset?.k||"avg";
+ const key={avg:p=>p.avg,form:p=>p.f5,apps:p=>p.apps}[k]||(p=>p.avg);
+ P.sort((a,b)=>(k!=="apps"?((b.apps>=3)-(a.apps>=3)):0)||key(b)-key(a)||b.apps-a.apps);
+ $("ratnote").textContent=`The app's own rating for every player in all ${G.length} games so far, worked out from ESPN's match stats (goals, assists, shots, fouls, cards, saves and goals conceded, plus the result). 6.0 is an average game. Games shows starts in brackets when a player also came off the bench. Bars show the last ten games, oldest on the left. Tap a player for every game.${k!=="apps"?" Players with fewer than three games are listed last.":""}`;
+ $("rat").innerHTML=`<div class="rhd"><b></b><span>Avg</span><span>Games</span><span>Last ten</span></div>`+P.map(p=>{const d=p.f5-p.avg,tr=p.L.length>=6&&Math.abs(d)>=.15?`<span class="tr ${d>0?"up":"dn"}">${d>0?"▲":"▼"} ${p.f5.toFixed(1)}</span>`:"";
+  return `<details class="rp"><summary><b>${esc(p.n)} ${tr}</b><span class="av">${p.avg.toFixed(1)}</span><span class="gm">${p.apps}${p.apps!==p.st?` <small>(${p.st})</small>`:""}</span><span class="spk" aria-hidden="true">${p.L.slice(-10).map(x=>`<i class="${rcls(x.r)}" style="height:${Math.max(8,Math.min(100,(x.r-3)/7*100)).toFixed(0)}%"></i>`).join("")}</span></summary>
+  <ol>${p.L.slice().reverse().map(x=>`<li><span class="rv ${rcls(x.r)}">${x.r.toFixed(1)}</span><span>${esc(x.g.opp)} (${x.g.ha==="H"?"H":"A"}) ${num(x.g.gf)}–${num(x.g.ga)}${x.s?"":" · came on"}${x.gl?" · "+"⚽".repeat(Math.min(x.gl,5)):""}${x.as?" · "+x.as+" assist"+(x.as>1?"s":""):""}</span><em>${esc(day(x.g.date))}</em></li>`).join("")}</ol></details>`}).join("");
+}
 function stats(){
+ ratings();
  proj();
  const M=D.xg,mx=Math.max(4.5,...M.map(m=>m[3]));
  $("chart").innerHTML=M.map((m,i)=>`<div class="col ${m[5]==="EFL"?"cup":""}" data-i="${i}" tabindex="0"><i class="f" style="height:${m[3]/mx*60}%"></i><i class="a" style="height:${m[4]/mx*40}%"></i></div>`).join("");
@@ -873,7 +926,14 @@ function tvHtml(date,short){
  const n=w.note?(short?" "+esc(w.note):`<p>${esc(w.note)}</p>`):"";
  return short?b+n:b+n+(w.ok&&w.tv.length?`<p>Confirmed${w.src&&/^https:\/\//.test(w.src)?` · <a href="${esc(w.src)}">source</a>`:""}.</p>`:"");
 }
+function sales(){
+ const S=Array.isArray(D.ticketSales)?D.ticketSales.filter(x=>x&&typeof x.match==="string"&&!isNaN(Date.parse(x.opens))):[];
+ const now=Date.now(),fmt=t=>new Date(t).toLocaleString("en-GB",{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit",hour12:true,timeZone:"Europe/London"}).replace(/\s?([ap])\.?m\.?$/i,(m,x)=>x.toLowerCase()+"m");
+ const L=S.filter(x=>Date.parse(x.opens)>now-6*36e5).sort((a,b)=>Date.parse(a.opens)-Date.parse(b.opens));
+ $("sales").innerHTML=`<h2>Sales you can get into</h2>`+(L.length?`<ul class="alerts">${L.map(x=>{const t=Date.parse(x.opens),open=t<=now;return `<li><b>${open?"On sale now":"Opens "+esc(fmt(t))}</b><span>${esc(x.match)}${x.who?". "+esc(x.who):""}${x.note?". "+esc(x.note):""}${/^https:\/\/www\.liverpoolfc\.com\//.test(x.url||"")?` <a href="${esc(x.url)}">Details</a>`:""}</span></li>`}).join("")}</ul>`:`<p>None announced right now for members with 0 credits.</p>`)+`<p class="note">Turn on <a href="#settings">ticket alerts in Settings</a> to get a push the day before one opens and again the moment it does.</p>`;
+}
 function fixtures(){
+ sales();
  const TM=D.ticketModule;
  const today0=new Date().toLocaleDateString("en-CA",{timeZone:"Europe/London"});
  if(TM&&Array.isArray(TM.fixtures)&&TM.fixtures.some(x=>x&&x.date>=today0)){
@@ -1081,7 +1141,7 @@ if(SITE&&"serviceWorker" in navigator&&window.isSecureContext){const had=!!navig
  navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had&&!rl){rl=true;location.reload()}});  // a new version took over: show it
  navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>{document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")r.update().catch(()=>{})})}).catch(()=>{})}
 const PUSH=SITE&&typeof D.pushService==="string"&&/^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)*\.workers\.dev$/.test(D.pushService)?D.pushService:null;
-const PK=[["alerts","Ticket sales you could use and big news"],["lineups","Team news, about an hour before kick-off"],["goals","Goals, with the score"],["reds","Red cards"],["ft","Full-time result"]];
+const PK=[["tickets","Ticket sales you can get into with 0 credits: the day before, and when they open"],["alerts","Big news"],["lineups","Team news, about an hour before kick-off"],["goals","Goals, with the score"],["reds","Red cards"],["ft","Full-time result"]];
 function prefs(){let p={};try{p=JSON.parse(localStorage.getItem("lfc-alert-prefs")||"{}")||{}}catch(e){}const o={};PK.forEach(([k])=>o[k]=p[k]!==false);return o}
 const subBody=(s,ex)=>{const j=s&&typeof s.toJSON==="function"?s.toJSON():{endpoint:s.endpoint};return JSON.stringify(Object.assign({endpoint:j.endpoint,keys:j.keys&&{p256dh:j.keys.p256dh,auth:j.keys.auth},prefs:prefs()},ex||{}))};
 const pushPost=(p,body)=>fetch(PUSH+p,{method:"POST",headers:{"Content-Type":"application/json"},body});
@@ -1111,6 +1171,7 @@ function themeBtn(){const d=themeNow()==="dark",b=$("theme");b.textContent=d?"�
  const c=document.documentElement.style.colorScheme,cur=c==="dark"||c==="light"?c:"auto";document.querySelectorAll("#themeseg button").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.t===cur)))}
 function setTheme(t){if(t==="auto"){document.documentElement.style.colorScheme="";try{localStorage.removeItem("lfc-theme")}catch(e){}}else{document.documentElement.style.colorScheme=t;try{localStorage.setItem("lfc-theme",t)}catch(e){}}themeBtn();try{form()}catch(e){}}
 document.querySelectorAll("#themeseg button").forEach(x=>x.addEventListener("click",()=>setTheme(x.dataset.t)));
+document.querySelectorAll("#ratsort button").forEach(x=>x.addEventListener("click",()=>{document.querySelectorAll("#ratsort button").forEach(y=>y.setAttribute("aria-pressed",String(y===x)));ratings()}));
 $("theme").addEventListener("click",()=>setTheme(themeNow()==="dark"?"light":"dark"));
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",themeBtn);themeBtn();
 if(SITE){siteData();setInterval(siteData,15*60e3);setInterval(()=>{if(eF)espnSetup(eF)},60e3)}

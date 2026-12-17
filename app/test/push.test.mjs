@@ -1,5 +1,5 @@
 // Unit and security tests for the alert service (push/lib.js). Run: node test/push.test.mjs
-import { handle, check, live, scheduled, matchEvents, validEndpoint, cleanSub } from "../push/lib.js";
+import { handle, check, live, tickets, scheduled, matchEvents, validEndpoint, cleanSub } from "../push/lib.js";
 import fs from "fs";
 let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.log("FAIL", m); } };
 class KV { constructor() { this.m = new Map(); this.writes = 0; } async get(k) { return this.m.has(k) ? this.m.get(k) : null; } async put(k, v) { this.writes++; this.m.set(k, v); } async delete(k) { this.m.delete(k); }
@@ -31,7 +31,7 @@ for (const e of [GOOD, APPLE, OLD, "https://wns2-par02p.notify.windows.com/w/?to
 for (const e of ["http://fcm.googleapis.com/x", "https://evil.com/x", "https://fcm.googleapis.com.evil.com/x", "javascript:alert(1)", "https://user:pw@fcm.googleapis.com/x", "https://fcm.googleapis.com:8443/x", "https://169.254.169.254/", 5, null, "https://fcm.googleapis.com/" + "a".repeat(2000)]) ok(!validEndpoint(e), "should reject " + e);
 ok(!cleanSub({ endpoint: GOOD, keys: { p256dh: "short", auth: keys.auth } }), "bad key refused");
 ok(!cleanSub({ endpoint: GOOD, keys: { p256dh: keys.p256dh, auth: "<script>" } }), "bad auth refused");
-ok(JSON.stringify(cleanSub({ endpoint: GOOD, keys, prefs: { goals: false, reds: "x", evil: true } }).prefs) === JSON.stringify({ alerts: true, lineups: true, goals: false, reds: true, ft: true }), "prefs are only known on/off switches");
+ok(JSON.stringify(cleanSub({ endpoint: GOOD, keys, prefs: { goals: false, reds: "x", evil: true } }).prefs) === JSON.stringify({ alerts: true, tickets: true, lineups: true, goals: false, reds: true, ft: true }), "prefs are only known on/off switches");
 
 // HTTP surface
 ok((await handle(req("/subscribe", { method: "OPTIONS", origin: "https://evil.com" }), env)).status === 403, "preflight from other site");
@@ -106,5 +106,30 @@ ok(!(await live(env, fetcher, null, ko + 2 * 36e5)).error, "odd league name does
 data = { push: { id: "a3", title: "x" } };
 r = await scheduled(env, Date.parse("2026-12-19T17:07:00Z"), fetcher); ok(!r.alerts, "no data alert check at :07");
 r = await scheduled(env, Date.parse("2026-12-19T17:15:00Z"), fetcher); ok(r.alerts && r.alerts.id === "a3", "data alert check at :15 " + JSON.stringify(r));
+// ticket sale alerts: a heads-up in the 24 hours before, then "on sale now", once each, only to phones that want them
+const WIN = "https://fcm.googleapis.com/fcm/send/notix";
+ok((await handle(req("/subscribe", { body: JSON.stringify({ endpoint: WIN, keys, prefs: { tickets: false } }) }), env)).status === 200, "sign-up with ticket alerts off");
+const opens = Date.parse("2026-12-21T08:15:00Z");
+data = { ticketSales: [{ id: "cup-semi", match: "Carabao Cup semi-final v Man City", opens: "2026-12-21T08:15:00Z", who: "Register-interest sale for all members", note: "<b>x</b>".repeat(60) },
+  { id: "BAD ID", match: "x", opens: "2026-12-21T08:15:00Z" }, { id: "no-match", match: "", opens: "2026-12-21T08:15:00Z" }, { id: "bad-date", match: "m", opens: "soon" }, null, "x"] };
+sent = []; r = await tickets(env, fetcher, null, opens - 30 * 36e5); ok(!sent.length && r.sent === 0, "nothing 30 hours before " + JSON.stringify(r));
+sent = []; r = await tickets(env, fetcher, null, opens - 20 * 36e5); let tx = await Promise.all(sent.map(s => decrypt(s[1].body)));
+ok(r.sent >= 1 && tx.length === r.sent && tx.every(x => x.title === "Ticket sale opens Mon 21 Dec, 8:15am" && x.url === "#fixtures" && x.body.length <= 200), "heads-up the day before " + JSON.stringify(tx.map(x => x.title)));
+ok(!sent.some(s => s[0] === WIN), "ticket alerts off means no ticket alert");
+ok(!sent.some(s => s[0] === OLD), "old sign-ups without keys don't get an empty ticket ping");
+ok(r.done.length === 1 && r.done[0] === "t:cup-semi:soon", "bad sale entries ignored " + JSON.stringify(r.done));
+sent = []; r = await tickets(env, fetcher, null, opens - 19 * 36e5); ok(!sent.length, "heads-up only once");
+sent = []; r = await tickets(env, fetcher, null, opens + 2 * 60e3); tx = await Promise.all(sent.map(s => decrypt(s[1].body)));
+ok(r.sent >= 1 && tx.every(x => x.title === "Tickets on sale now: Carabao Cup semi-final v Man City" && /^Register-interest sale/.test(x.body)), "on sale now " + JSON.stringify(tx.map(x => x.title)));
+sent = []; r = await tickets(env, fetcher, null, opens + 10 * 60e3); ok(!sent.length, "on-sale alert only once");
+sent = []; r = await tickets(env, fetcher, null, opens + 7 * 36e5); ok(!sent.length, "nothing for a sale opened hours ago");
+// a sale first seen after it opened: straight to "on sale now", and no late heads-up afterwards
+data = { ticketSales: [{ id: "fa-cup-r4", match: "FA Cup R4", opens: "2027-01-12T09:00:00Z", who: "General sale" }] };
+sent = []; r = await tickets(env, fetcher, null, Date.parse("2027-01-12T10:00:00Z")); tx = await Promise.all(sent.map(s => decrypt(s[1].body)));
+ok(tx.length && tx.every(x => x.title === "Tickets on sale now: FA Cup R4"), "late find goes straight to on sale now");
+// the minute timer runs the ticket check every 5 minutes
+data = { ticketSales: [] };
+r = await scheduled(env, Date.parse("2026-12-19T17:07:00Z"), fetcher); ok(!r.tickets, "no ticket check at :07");
+r = await scheduled(env, Date.parse("2026-12-19T17:10:00Z"), fetcher); ok(r.tickets && r.tickets.skipped === "no sales", "ticket check at :10 " + JSON.stringify(r.tickets));
 console.log("KV writes in this whole test:", env.SUBS.writes);
 console.log(fail ? "PUSH FAIL " + fail : "PUSH PASS"); process.exit(fail ? 1 : 0);

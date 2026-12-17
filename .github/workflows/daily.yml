@@ -48,6 +48,7 @@ jobs:
           python3 -I model.py
           python3 -I projections.py
           python3 -I opponents.py
+          python3 -I ratings.py
       - uses: actions/setup-node@v4
         if: steps.facts.outputs.full == 'yes'
         with:

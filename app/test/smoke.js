@@ -10,7 +10,7 @@ function evil(){const d=JSON.parse(good);d.updated="2099-01-01T00:00:00Z";d.upda
  d.out="not an array";d.record=[{match:X,right:X,of:11,model:X}];d["__proto__"]={polluted:1};
  if(d.model){d.model.games=X;d.model.leagueStarts=[[X,X]];if(d.model.load){const k=Object.keys(d.model.load)[0];d.model.load[k]=[[X,X,"S"],[X,X,X]];}}
  if(d.proj){d.proj.season[0].team=X;d.proj.season[0].pts=X;d.proj.matches[0].score=X;d.proj.matches[0].note=X;d.proj.lfcFinish=[X,50];d.proj.record=[{match:X,pred:X,actual:X,right:true}]}
- if(d.oppAuto&&d.oppAuto.fixtures){const k=Object.keys(d.oppAuto.fixtures)[0];const A=d.oppAuto.fixtures[k];A.team=X;A.xi.xi[0].name=X;A.xi.xi[1].pos=X;A.xi.xi[2].conf=X;A.xi.from=X;A.xi.formation=X;A.xi.swaps=[[X,X,X]];A.patterns.topSwap=[X,X,X];A.patterns.mostOff=[[X,X]];A.patterns.spForKinds=[[X,X]];A.patterns.firstSub=X;A.recent=[[X,X,X,X]];}
+ if(d.oppAuto&&d.oppAuto.fixtures){const k=Object.keys(d.oppAuto.fixtures)[0];const A=d.oppAuto.fixtures[k];A.team=X;A.xi.xi[0].name=X;A.xi.xi[1].pos=X;A.xi.xi[2].conf=X;A.xi.from=X;A.xi.formation=X;A.xi.swaps=[[X,X,X]];A.patterns.topSwap=[X,X,X];A.patterns.mostOff=[[X,X]];A.patterns.spForKinds=[[X,X]];A.patterns.firstSub=X;A.recent=[[X,X,X,X]];if(d.ratings){d.ratings.games[0].opp=X;d.ratings.games[0].date=X;d.ratings.games[1].gf=X;const k1=Object.keys(d.ratings.players)[0];d.ratings.players[k1][0]=[0,X,X,X,X];d.ratings.players[X]=[[1,7,1,1,1],[99,7,1,0,0],X];}A.h2h=[{date:X,comp:X,ha:X,gf:X,ga:X,res:X,note:X},{date:"2026-01-01",comp:X,ha:"H",gf:X,ga:X,res:"W",note:X}];A.form={liverpool:[{date:X,opp:X,ha:X,gf:X,ga:X,res:"L",comp:X}],opp:X};}
  return JSON.stringify(d).replace('"__proto__":{"polluted":1}','"__proto__":{"polluted":1}');}
 function broken(){const d=JSON.parse(good);d.updated="2099-01-01T00:00:00Z";d.fixtures=[{}];return JSON.stringify(d)}
 const cases={good,evil:evil(),broken:broken(),garbage:"{not json"};
@@ -55,7 +55,7 @@ const cases={good,evil:evil(),broken:broken(),garbage:"{not json"};
   out.mtLive=await p.locator('#mt button[data-v="live"]').getAttribute("aria-pressed");if(name!=="evil"&&out.mtLive!=="true")errs.push("JS: match panel not on Live during the game");
   if(await p.locator("#mt").isVisible()){await p.locator('#mt button[data-v="pred"]').click();await p.waitForTimeout(100)}
   out.mpred=(await p.locator("#mpred").isVisible())?(await p.locator("#mpred .sc").innerText()):"";
-  out.oppXI=await p.locator("#oppauto .opitch .od").count();out.oppPat=await p.locator("#oppauto .pat tbody tr").count();if(name!=="evil"&&(out.oppXI!==11||out.oppPat!==6))errs.push("JS: opponent XI or patterns missing");
+  out.oppXI=await p.locator("#oppauto .opitch .od").count();out.oppPat=await p.locator("#oppauto .pat tbody tr").count();out.h2h=await p.locator("#oppauto .h2h li").count();out.ratRows=await p.locator("#rat details").count();if(name!=="evil"&&out.ratRows<11)errs.push("JS: ratings history missing");out.formChips=await p.locator("#oppauto .h2h .fr .form span").count();if(name!=="evil"&&(out.h2h<1||out.formChips<2))errs.push("JS: head to head or form missing");if(name!=="evil"&&(out.oppXI!==11||out.oppPat!==6))errs.push("JS: opponent XI or patterns missing");
   await p.locator(".pitch .chip").nth(3).click({timeout:3000});await p.waitForTimeout(100);out.strip=await p.locator("#card .strip span").count();
   await p.evaluate(()=>location.hash="stats");await p.waitForTimeout(150);
   out.projRows=await p.locator("#pj tbody tr").count();out.finBars=await p.locator("#fin div").count();
