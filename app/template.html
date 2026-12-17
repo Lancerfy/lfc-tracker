@@ -281,6 +281,7 @@ th button[data-s]::after{content:" ↓";color:var(--red)}
 .sc2{display:flex;align-items:center;gap:6px}.sc2 input{width:48px;font:700 20px "Barlow Condensed",sans-serif;text-align:center;padding:6px 0;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}.sc2 .btn{min-height:40px;padding:4px 14px;font-size:14px}
 .pdt{width:100%;border-collapse:collapse;margin:4px 0 18px;font-size:15px}.pdt th{font-size:12px;color:var(--mute);font-weight:600;text-align:right;padding:4px 6px}.pdt th:first-child,.pdt td:first-child{text-align:left}.pdt td{padding:8px 6px;border-top:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}.pdt tr.me td{font-weight:700}.pdt tr.app td:first-child{color:var(--mute)}
 .pdp{border-top:1px solid var(--line);padding:10px 0}.pdp h4{margin:0 0 6px;font-size:15px}.pdp ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}.pdp li{font-size:14px;border:1px solid var(--line);border-radius:999px;padding:2px 10px}.pdp li.p3{border-color:#1f7a3a;background:#1f7a3a;color:#fff}.pdp li.p1{border-color:#b28a1e}
+.pdcode span{font-size:14px}.pdcode strong,.pdc{font:700 24px "Barlow Condensed",sans-serif;letter-spacing:1px;user-select:all;-webkit-user-select:all}.pdc{font-size:19px}
 .pdinv{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}
 .h2h ul{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:6px}
 .h2h li{display:grid;grid-template-columns:30px 42px 1fr;gap:8px;align-items:baseline;font-size:15px}
@@ -561,7 +562,7 @@ footer li{margin:4px 0;font-size:15px}
   <a class="back" href="#more">‹ More</a>
   <h2>Predictor</h2>
   <div id="pdbody"></div>
-  <p class="note">3 points for the exact score, 1 for the right result. Picks lock at kick-off and stay hidden from everyone else until then. "The app" is the tracker's own prediction. There are no accounts: your place in a league is saved on this device only.</p>
+  <p class="note">3 points for the exact score, 1 for the right result. Picks lock at kick-off and stay hidden from everyone else until then. "The app" is the tracker's own prediction. There are no accounts: your place in a league is saved on this device only, and the Home Screen app counts as its own device, so join from inside it with the league code.</p>
  </div>
 </section>
 
@@ -997,6 +998,8 @@ const pdGet=()=>{try{const x=JSON.parse(localStorage.getItem(PDK)||"null");retur
 const pdSet=x=>{try{x?localStorage.setItem(PDK,JSON.stringify(x)):localStorage.removeItem(PDK)}catch(e){}};
 let pdView=null,pdBusy=false;
 async function pdApi(path,body){const r=await fetch(PUSH+path,body?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}:{cache:"no-store"});let j={};try{j=await r.json()}catch(e){}if(!r.ok)throw new Error(typeof j.error==="string"?j.error.slice(0,120):"Something went wrong ("+r.status+")");return j}
+const pdCode=id=>String(id||"").toUpperCase().replace(/(.{4})(?=.)/g,"$1-");
+const pdStandalone=()=>{try{return matchMedia("(display-mode: standalone)").matches||navigator.standalone===true}catch(e){return false}};
 function pdJoinId(){const m=/[?&]join=([a-z0-9]{12})\b/.exec(location.hash);return m?m[1]:null}
 async function predictor(force){
  const box=$("pdbody");if(!box)return;
@@ -1006,8 +1009,12 @@ async function predictor(force){
  if(!me||join&&join!==me.league){
   let nm="";if(join){try{nm=(await pdApi("/league?id="+join)).name||""}catch(e){box.innerHTML=`<p>That league link doesn't work. Check you copied all of it.</p>`;return}}
   box.innerHTML=(me&&join?`<p>You're already in <b>${esc(me.name||"a league")}</b> on this device. Joining this one will leave it here.</p>`:"")+
+   (join&&!pdStandalone()?`<div class="pdf pdcode"><b>Got the app on your Home Screen?</b><span>Join from there instead, so your picks are in the app: open it, tap More, then Predictor, then Join with a code, and enter</span><strong id="pdcodeshow">${esc(pdCode(join))}</strong></div><p class="note">Or join here in the browser:</p>`:"")+
    (join?`<form class="pdf" id="pdjoin"><b>Join ${esc(nm)}</b><label>Your nickname<input type="text" id="pdnick" maxlength="16" autocomplete="nickname" required></label><p class="err" id="pderr"></p><button class="btn" type="submit">Join league</button></form>`:
-   `<p>Start a private league, then send the link to family. Everyone picks the score for each Liverpool game, and the app plays along with its own prediction.</p><form class="pdf" id="pdnew"><label>League name<input type="text" id="pdname" maxlength="30" placeholder="e.g. The Family" required></label><label>Your nickname<input type="text" id="pdnick" maxlength="16" autocomplete="nickname" required></label><p class="err" id="pderr"></p><button class="btn" type="submit">Start league</button></form><p class="note">Someone already started one? Open the link they sent you.</p>`);
+   `<p>Start a private league, then invite family with its link or code. Everyone picks the score for each Liverpool game, and the app plays along with its own prediction.</p><form class="pdf" id="pdnew"><label>League name<input type="text" id="pdname" maxlength="30" placeholder="e.g. The Family" required></label><label>Your nickname<input type="text" id="pdnick" maxlength="16" autocomplete="nickname" required></label><p class="err" id="pderr"></p><button class="btn" type="submit">Start league</button></form>
+   <form class="pdf" id="pdcodeform"><b>Someone already started one?</b><label>Enter the league code they sent you<input type="text" id="pdcodein" maxlength="20" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="ABCD-EFGH-JKLM" required></label><p class="err" id="pdcodeerr"></p><button class="btn" type="submit">Join with a code</button></form>`);
+  const cf=$("pdcodeform");if(cf)cf.addEventListener("submit",e=>{e.preventDefault();const c=$("pdcodein").value.toLowerCase().replace(/[^a-z0-9]/g,"");
+   if(!/^[a-z0-9]{12}$/.test(c)){$("pdcodeerr").textContent="League codes have 12 letters and numbers, like ABCD-EFGH-JKLM.";return}location.hash="#predictor?join="+c});
   const f=$("pdjoin")||$("pdnew");f.addEventListener("submit",async e=>{e.preventDefault();if(pdBusy)return;pdBusy=true;$("pderr").textContent="";
    try{const j=join?await pdApi("/league/join",{league:join,nick:$("pdnick").value.trim()}):await pdApi("/league/new",{name:$("pdname").value.trim(),nick:$("pdnick").value.trim()});
     pdSet({league:j.league,player:j.player,token:j.token,name:String(j.name||"").slice(0,30),nick:$("pdnick").value.trim().slice(0,16),picks:{}});history.replaceState(null,"","#predictor");predictor(true)}
@@ -1022,7 +1029,7 @@ async function predictor(force){
  const pts=(p,r)=>!Array.isArray(p)||!Array.isArray(r)?0:p[0]===r[0]&&p[1]===r[1]?3:Math.sign(p[0]-p[1])===Math.sign(r[0]-r[1])?1:0;
  const link=`https://lancerfy.github.io/lfc-tracker/#predictor?join=${me.league}`;
  box.innerHTML=`<p><b>${esc(V.name||me.name||"")}</b> · you're ${esc(me.nick||P[me.player]||"")}</p>
- <div class="pdinv"><button class="btn" type="button" id="pdshare">Invite someone</button><span class="note" id="pdshared"></span></div>
+ <div class="pdinv"><button class="btn" type="button" id="pdshare">Invite someone</button><span>League code <strong class="pdc">${esc(pdCode(me.league))}</strong></span><span class="note" id="pdshared"></span></div>
  <h3>Your picks</h3>${open.length?open.map(f=>{const id=String(f.espn.id),mine=(me.picks||{})[id],cal=(D.calendar||[]).find(c=>c&&String(c.id)===id),opp=esc(f.tab||"");
   return `<div class="pdm" data-id="${esc(id)}"><div><b>Liverpool v ${opp}</b>${cal&&cal.ha==="A"?" <small>(away)</small>":""}<div class="w">${esc(when(f.ko))}</div>${Array.isArray(mine)?`<div class="lk">Saved: Liverpool ${sc(mine)} ${opp}</div>`:""}</div>
   <form class="sc2"><input type="number" inputmode="numeric" min="0" max="15" aria-label="Liverpool goals" value="${Array.isArray(mine)?n(mine[0]):""}" required><span>–</span><input type="number" inputmode="numeric" min="0" max="15" aria-label="${opp} goals" value="${Array.isArray(mine)?n(mine[1]):""}" required><button class="btn" type="submit">${Array.isArray(mine)?"Change":"Save"}</button></form></div>`}).join(""):"<p>No games open for picks right now.</p>"}
@@ -1035,7 +1042,7 @@ async function predictor(force){
   const btn=f.querySelector("button");btn.disabled=true;btn.textContent="Saving…";
   try{await pdApi("/pick",{league:me.league,player:me.player,token:me.token,match:id,score:[a,b]});const x=pdGet();x.picks=x.picks||{};x.picks[id]=[a,b];const ks=Object.keys(x.picks);if(ks.length>60)delete x.picks[ks[0]];pdSet(x);predictor()}
   catch(err){alert(err.message);btn.disabled=false;btn.textContent="Save"}}));
- $("pdshare").onclick=async()=>{const t=`Join my Liverpool predictor league "${V.name||""}"`;try{if(navigator.share){await navigator.share({title:"LFC Tracker predictor",text:t,url:link});return}await navigator.clipboard.writeText(link);$("pdshared").textContent="Link copied. Send it to whoever you want to play."}catch(e){if(e&&e.name==="AbortError")return;prompt("Send this link",link)}};
+ $("pdshare").onclick=async()=>{const t=`Join my Liverpool predictor league "${V.name||""}". In the LFC Tracker app tap More, then Predictor, then Join with a code, and enter ${pdCode(me.league)}. No app yet? Open this link:`;try{if(navigator.share){await navigator.share({title:"LFC Tracker predictor",text:t,url:link});return}await navigator.clipboard.writeText(t+" "+link);$("pdshared").textContent="Link copied. Send it to whoever you want to play."}catch(e){if(e&&e.name==="AbortError")return;prompt("Send this link",link)}};
  $("pdleave").onclick=()=>{if(confirm("Leave this league on this device? You can't get back in as the same player, though you can rejoin with a new nickname using the invite link.")){pdSet(null);pdView=null;predictor()}};
 }
 function stats(){

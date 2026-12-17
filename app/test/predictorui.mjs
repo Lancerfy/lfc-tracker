@@ -35,8 +35,19 @@ srv.listen(0, "127.0.0.1", async () => {
   ok(st && st.league && st.token && st.nick === "Dad", "league saved on the device");
   await dad.fill(`.pdm[data-id="${EID}"] input >> nth=0`, "2"); await dad.fill(`.pdm[data-id="${EID}"] input >> nth=1`, "1"); await dad.click(`.pdm[data-id="${EID}"] button`); await dad.waitForTimeout(400);
   ok(/Saved: Liverpool 2–1/.test(await dad.locator(`.pdm[data-id="${EID}"]`).innerText()), "pick saved and shown");
-  await mum.goto(origin + "/#predictor?join=" + st.league); await mum.waitForSelector("#pdjoin");
-  ok(/Join The Family/.test(await mum.locator("#pdjoin").innerText()), "invite link shows the league name");
+  const CODE = st.league.toUpperCase().replace(/(.{4})(?=.)/g, "$1-");
+  ok((await dad.locator(".pdc").innerText()) === CODE, "league code shown in the league: " + CODE);
+  // a phone opening the invite link in Safari is told the code to type in the Home Screen app
+  const safari = await phone(); await safari.goto(origin + "/#predictor?join=" + st.league); await safari.waitForSelector("#pdjoin");
+  ok((await safari.locator("#pdcodeshow").innerText()) === CODE && /Home Screen/.test(await safari.locator(".pdcode").innerText()), "browser invite page shows the code for the app");
+  // Mum joins inside the Home Screen app by typing the code
+  await mum.addInitScript(() => { const m = window.matchMedia.bind(window); window.matchMedia = q => /standalone/.test(q) ? { matches: true, addEventListener() {}, removeEventListener() {} } : m(q); });
+  await mum.goto(origin + "/#predictor"); await mum.waitForSelector("#pdcodeform");
+  await mum.fill("#pdcodein", "ABC"); await mum.click("#pdcodeform button"); ok(/12 letters/.test(await mum.locator("#pdcodeerr").innerText()), "short code refused");
+  await mum.fill("#pdcodein", "<b>x</b>" + "z".repeat(4)); await mum.click("#pdcodeform button"); ok(/12 letters/.test(await mum.locator("#pdcodeerr").innerText()), "junk code refused");
+  await mum.fill("#pdcodein", " " + CODE.toLowerCase().replace(/-/g, " ") + " "); await mum.click("#pdcodeform button"); await mum.waitForSelector("#pdjoin");
+  ok(/Join The Family/.test(await mum.locator("#pdjoin").innerText()), "code (any case, spaces) opens the league");
+  ok(!(await mum.locator(".pdcode").count()), "no 'use the app' box inside the app");
   await mum.fill("#pdnick", "dad"); await mum.click("#pdjoin button"); await mum.waitForTimeout(300);
   ok(/already uses/.test(await mum.locator("#pderr").innerText()), "taken nickname refused");
   await mum.fill("#pdnick", "Mum"); await mum.click("#pdjoin button"); await mum.waitForSelector(".pdm");
@@ -52,7 +63,7 @@ srv.listen(0, "127.0.0.1", async () => {
   NOW = KO - 60e3; await mum.fill(`.pdm[data-id="${EID}"] input >> nth=0`, "20"); await mum.click(`.pdm[data-id="${EID}"] button`); await mum.waitForTimeout(200);
   NOW = KO + 60e3; await mum.fill(`.pdm[data-id="${EID}"] input >> nth=0`, "3"); await mum.click(`.pdm[data-id="${EID}"] button`); await mum.waitForTimeout(400);
   ok(/kicked off/.test(mum.lastDialog || ""), "late pick refused with a message: " + mum.lastDialog);
-  for (const p of [dad, mum]) { ok(!(await p.evaluate(() => window.pwned)), "no script ran"); ok(!(await p.evaluate(() => window.__csp.length)), "no CSP violations"); }
+  for (const p of [dad, mum, safari]) { ok(!(await p.evaluate(() => window.pwned)), "no script ran"); ok(!(await p.evaluate(() => window.__csp.length)), "no CSP violations"); }
   await dad.evaluate(() => { location.hash = "more"; }); ok(await dad.locator('#morel a[href="#predictor"]').isVisible(), "Predictor is listed under More");
   await dad.screenshot({ path: path.join(os.tmpdir(), "pred-more.png") }); await dad.evaluate(() => { location.hash = "predictor"; }); await dad.waitForSelector(".pdp"); await dad.screenshot({ path: path.join(os.tmpdir(), "pred.png"), fullPage: true });
   ok(!errs.length, "page errors: " + errs.join("; "));
