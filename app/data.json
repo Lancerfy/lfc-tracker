@@ -1539,5 +1539,11 @@
    "note": "Not on UK TV unless it's moved for broadcast"
   }
  },
- "ticketBottom": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons."
+ "ticketBottom": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
+ "push": {
+  "id": "setup-1",
+  "title": "Liverpool FC Tracker alerts are on",
+  "body": "You'll get an alert here when tickets you could buy go on sale or big news breaks.",
+  "url": "#fixtures"
+ }
 }

@@ -44,7 +44,7 @@ jobs:
           fi
           URL=$(grep -o 'https://[a-z0-9.-]*\.workers\.dev' deploy.log | head -1)
           [ -n "$URL" ] || { echo "No workers.dev address. Open Workers & Pages in the Cloudflare dashboard once to pick one, then re-run."; exit 1; }
-          curl -fsS "$URL/vapid" >/dev/null
+          for i in $(seq 1 12); do curl -fsS "$URL/vapid" >/dev/null && break; [ "$i" = 12 ] && { echo "Service not answering yet"; exit 1; }; sleep 10; done   # a new workers.dev address can take a minute to go live
           printf '{"url":"%s"}\n' "$URL" > config.json
       - name: Save the service address for the app
         if: steps.ready.outputs.go == 'yes'
