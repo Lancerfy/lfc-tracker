@@ -1,0 +1,55 @@
+# Sets up (or updates) the free Cloudflare alert service for Liverpool FC Tracker.
+# Needs two repository secrets: CLOUDFLARE_API_TOKEN ("Edit Cloudflare Workers" template) and CLOUDFLARE_ACCOUNT_ID.
+# Until they're added, this does nothing.
+name: Alerts service
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["push/worker.js", "push/lib.js", "push/wrangler.toml", ".github/workflows/alerts.yml"]
+permissions:
+  contents: write
+concurrency: alerts
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Check Cloudflare is connected
+        id: ready
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then echo "Cloudflare secrets not added yet, nothing to do."; echo "go=no" >> "$GITHUB_OUTPUT"; else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        if: steps.ready.outputs.go == 'yes'
+      - uses: actions/setup-node@v4
+        if: steps.ready.outputs.go == 'yes'
+        with:
+          node-version: 22
+      - name: Deploy the alert service
+        if: steps.ready.outputs.go == 'yes'
+        working-directory: push
+        run: |
+          set -euo pipefail
+          W="npx --yes wrangler@4"
+          kvid() { $W kv namespace list | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const a=JSON.parse(s.slice(s.indexOf("[")));const n=a.find(x=>/lfc-alerts-subs/.test(x.title));console.log(n?n.id:"")})'; }
+          ID=$(kvid)
+          if [ -z "$ID" ]; then $W kv namespace create lfc-alerts-subs; ID=$(kvid); fi
+          [ -n "$ID" ] || { echo "Couldn't create the storage"; exit 1; }
+          sed -i "s/__KV_ID__/$ID/" wrangler.toml
+          $W deploy | tee deploy.log
+          if ! $W secret list 2>/dev/null | grep -q VAPID_JWK; then
+            node -e 'crypto.subtle.generateKey({name:"ECDSA",namedCurve:"P-256"},true,["sign"]).then(k=>crypto.subtle.exportKey("jwk",k.privateKey)).then(j=>process.stdout.write(JSON.stringify(j)))' | $W secret put VAPID_JWK
+          fi
+          URL=$(grep -o 'https://[a-z0-9.-]*\.workers\.dev' deploy.log | head -1)
+          [ -n "$URL" ] || { echo "No workers.dev address. Open Workers & Pages in the Cloudflare dashboard once to pick one, then re-run."; exit 1; }
+          curl -fsS "$URL/vapid" >/dev/null
+          printf '{"url":"%s"}\n' "$URL" > config.json
+      - name: Save the service address for the app
+        if: steps.ready.outputs.go == 'yes'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add push/config.json
+          git diff --cached --quiet || { git commit -m "Alerts service address"; git push; }

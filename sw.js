@@ -1,5 +1,5 @@
 // LFC Tracker offline cache. Only same-origin files are cached; live match data from ESPN is never stored.
-const CACHE = "lfc-b6681a123f";
+const CACHE = "lfc-831a6bd29a";
 const SHELL = ["./", "index.html", "data.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -15,4 +15,23 @@ self.addEventListener("fetch", e => {
     if (r.ok && r.type === "basic") { const c = r.clone(); caches.open(CACHE).then(x => x.put(e.request, c)); }
     return r;
   }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(r => r || caches.match("index.html"))));
+});
+// Alerts: the alert service sends an empty ping; the alert text comes from our own data.json.
+self.addEventListener("push", e => {
+  e.waitUntil(fetch("data.json?alert=" + Date.now(), { cache: "no-store" }).then(r => r.json()).catch(() => null).then(d => {
+    const p = d && d.push && typeof d.push === "object" ? d.push : {};
+    const s = (v, n) => typeof v === "string" ? v.slice(0, n) : "";
+    const link = typeof p.url === "string" && /^#[a-z]+$/.test(p.url) ? "./" + p.url : "./";
+    return self.registration.showNotification(s(p.title, 80) || "Liverpool FC Tracker", {
+      body: s(p.body, 200) || "There's a new update in the app.", tag: s(p.id, 40) || "lfc", icon: "icon-192.png", badge: "icon-192.png", data: { url: link }
+    });
+  }));
+});
+self.addEventListener("notificationclick", e => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || "./", self.registration.scope).href;
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(cs => {
+    const c = cs.find(x => x.url.startsWith(self.registration.scope));
+    return c ? c.navigate(url).then(w => (w || c).focus()) : self.clients.openWindow(url);
+  }));
 });
