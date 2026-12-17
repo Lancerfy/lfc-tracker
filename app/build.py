@@ -39,7 +39,7 @@ if _pc.exists():
     if re.fullmatch(r"https://[a-z0-9-]+(\.[a-z0-9-]+)*\.workers\.dev", _u): _push = data["pushService"] = _u
 base = json.loads(json.dumps(data))
 
-for key, rel in [("opponents", "opponents/opponents.json"), ("rumourModule", "rumours/rumours.json"), ("ticketModule", "tickets/tickets.json")]:
+for key, rel in [("opponents", "opponents/opponents.json"), ("rumourModule", "rumours/rumours.json"), ("ticketModule", "tickets/tickets.json"), ("transferModule", "transfers/transfers.json")]:
     f = mods / rel
     if f.exists():
         data[key] = json.loads(f.read_text())

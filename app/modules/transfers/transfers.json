@@ -1,0 +1,225 @@
+{
+ "updated": "2026-12-17T20:45:00Z",
+ "help": "Confirmed deals only (club announcement, or two reliable outlets). Fees are as reported; the club rarely confirms them. The daily research task adds January 2027 deals as they are announced: add to the window's ins/outs/loans_out with date YYYY-MM-DD and an https source url. type: permanent | loan | free | released. 'next' names the open or next window.",
+ "next": {
+  "name": "January 2027",
+  "opens": "2027-01-01",
+  "closes": "2027-02-01",
+  "note": "The Premier League's January window. Deals can be agreed before it opens but are only registered once it does."
+ },
+ "windows": [
+  {
+   "name": "January 2027",
+   "ins": [],
+   "outs": [],
+   "loans_out": []
+  },
+  {
+   "name": "Summer 2026",
+   "ins": [
+    {
+     "player": "Jeremy Jacquet",
+     "pos": "Centre-back",
+     "club": "Rennes",
+     "type": "permanent",
+     "fee": "£55m–£60m (reported)",
+     "date": "2026-06-30",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/feature/liverpool-summer-transfers-all-confirmed-ins-and-outs-for-2026_599112.html"
+    },
+    {
+     "player": "Víctor Muñoz",
+     "pos": "Winger",
+     "club": "Osasuna",
+     "type": "permanent",
+     "fee": "£34.5m (reported)",
+     "date": "2026-06-30",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/feature/liverpool-summer-transfers-all-confirmed-ins-and-outs-for-2026_599112.html"
+    },
+    {
+     "player": "Ifeanyi Ndukwe",
+     "pos": "Centre-back",
+     "club": "Austria Vienna",
+     "type": "permanent",
+     "fee": "£2.6m (reported)",
+     "date": "2026-07-19",
+     "note": "Loaned straight out to Levante",
+     "url": "https://uk.sports.yahoo.com/news/full-confirmed-list-liverpool-ins-040000133.html"
+    },
+    {
+     "player": "Ronald Araujo",
+     "pos": "Centre-back",
+     "club": "Barcelona",
+     "type": "loan",
+     "fee": "Season loan",
+     "date": "2026-08-09",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/feature/liverpool-summer-transfers-all-confirmed-ins-and-outs-for-2026_599112.html"
+    },
+    {
+     "player": "Bradley Barcola",
+     "pos": "Forward",
+     "club": "Paris Saint-Germain",
+     "type": "permanent",
+     "fee": "£110m–£123m (reports vary)",
+     "date": "2026-08-30",
+     "url": "https://www.liverpoolfc.com/news/bradley-barcola-factfile-eight-things-know-about-liverpools-new-forward"
+    },
+    {
+     "player": "Lucca Brughmans",
+     "pos": "Goalkeeper",
+     "club": "Genk",
+     "type": "permanent",
+     "fee": "Up to £30m",
+     "date": "2026-08-31",
+     "note": "Loaned back to Genk for the season",
+     "url": "https://www.liverpoolfc.com/news/liverpool-agree-deal-sign-goalkeeper-lucca-brughmans"
+    }
+   ],
+   "outs": [
+    {
+     "player": "Andy Robertson",
+     "club": "Tottenham Hotspur",
+     "type": "free",
+     "fee": "Free (contract ended)",
+     "date": "2026-06-30",
+     "url": "https://twentyclubs.com/liverpool/transfers"
+    },
+    {
+     "player": "Ibrahima Konaté",
+     "club": "Real Madrid",
+     "type": "free",
+     "fee": "Free (contract ended)",
+     "date": "2026-06-30",
+     "url": "https://twentyclubs.com/liverpool/transfers"
+    },
+    {
+     "player": "Luca Stephenson",
+     "club": "Bolton Wanderers",
+     "type": "permanent",
+     "fee": "£700k (reported)",
+     "date": "2026-07-01",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/feature/liverpool-summer-transfers-all-confirmed-ins-and-outs-for-2026_599112.html"
+    },
+    {
+     "player": "Mohamed Salah",
+     "club": "Trabzonspor",
+     "type": "free",
+     "fee": "Free (contract ended)",
+     "date": "2026-08-03",
+     "url": "https://uk.sports.yahoo.com/news/full-confirmed-list-liverpool-ins-040000133.html"
+    },
+    {
+     "player": "Curtis Jones",
+     "club": "Inter Milan",
+     "type": "permanent",
+     "fee": "£26m–£30m (reported)",
+     "date": "2026-08-20",
+     "url": "https://uk.sports.yahoo.com/news/full-confirmed-list-liverpool-ins-040000133.html"
+    },
+    {
+     "player": "Stefan Bajcetic",
+     "club": "Celta Vigo",
+     "type": "permanent",
+     "fee": "Undisclosed",
+     "date": "2026-08-30",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/feature/liverpool-summer-transfers-all-confirmed-ins-and-outs-for-2026_599112.html"
+    },
+    {
+     "player": "Rhys Williams",
+     "club": "",
+     "type": "released",
+     "fee": "Released",
+     "date": "",
+     "url": "https://uk.sports.yahoo.com/news/full-confirmed-list-liverpool-ins-040000133.html"
+    },
+    {
+     "player": "James Balagizi",
+     "club": "",
+     "type": "released",
+     "fee": "Released",
+     "date": "",
+     "url": "https://uk.sports.yahoo.com/news/full-confirmed-list-liverpool-ins-040000133.html"
+    }
+   ],
+   "loans_out": [
+    {
+     "player": "Harvey Elliott",
+     "pos": "Attacking midfielder",
+     "club": "Valencia",
+     "date": "2026-08-31",
+     "url": "https://www.liverpoolfc.com/news/harvey-elliott-joins-valencia-loan-2026-27"
+    },
+    {
+     "player": "Lucca Brughmans",
+     "pos": "Goalkeeper",
+     "club": "Genk",
+     "date": "2026-08-31",
+     "url": "https://www.liverpoolfc.com/news/liverpool-agree-deal-sign-goalkeeper-lucca-brughmans"
+    },
+    {
+     "player": "Ifeanyi Ndukwe",
+     "pos": "Centre-back",
+     "club": "Levante",
+     "date": "2026-08-21",
+     "url": "https://twentyclubs.com/liverpool/transfers"
+    },
+    {
+     "player": "Calvin Ramsay",
+     "pos": "Right-back",
+     "club": "St Mirren",
+     "date": "2026-08-24",
+     "url": "https://twentyclubs.com/liverpool/transfers"
+    },
+    {
+     "player": "Kieran Morrison",
+     "pos": "Winger",
+     "club": "Sheffield Wednesday",
+     "date": "2026-08-19",
+     "url": "https://www.liverpoolfc.com/news/kieran-morrison-joins-sheffield-wednesday-loan"
+    },
+    {
+     "player": "Calum Scanlon",
+     "pos": "Left-back",
+     "club": "Cardiff City",
+     "date": "2026-08-14",
+     "url": "https://twentyclubs.com/liverpool/transfers"
+    },
+    {
+     "player": "Keyrol Figueroa",
+     "pos": "Striker",
+     "club": "Port Vale",
+     "date": "2026-08-31",
+     "url": "https://twentyclubs.com/liverpool/transfers"
+    },
+    {
+     "player": "Ármin Pécsi",
+     "pos": "Goalkeeper",
+     "club": "TSV Hartberg",
+     "date": "2026-07-22",
+     "url": "https://twentyclubs.com/liverpool/transfers"
+    },
+    {
+     "player": "Kyle Kelly",
+     "pos": "Goalkeeper",
+     "club": "Forest Green Rovers",
+     "date": "",
+     "url": "https://uk.sports.yahoo.com/news/full-confirmed-list-liverpool-ins-040000133.html"
+    },
+    {
+     "player": "Kornel Miściur",
+     "pos": "Goalkeeper",
+     "club": "Leek Town",
+     "date": "2026-08-28",
+     "url": "https://twentyclubs.com/liverpool/transfers"
+    },
+    {
+     "player": "Amara Nallo",
+     "pos": "Centre-back",
+     "club": "HJK Helsinki",
+     "date": "2026-07-23",
+     "ended": "2026-10-04",
+     "url": "https://twentyclubs.com/liverpool/transfers"
+    }
+   ]
+  }
+ ]
+}

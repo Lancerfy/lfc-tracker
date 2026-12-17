@@ -267,6 +267,10 @@ th button[data-s]::after{content:" ↓";color:var(--red)}
 .mst{display:grid;gap:5px;font-size:14px}.mst div{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:8px;align-items:center}.mst b{font-variant-numeric:tabular-nums}.mst b:last-child{text-align:right}.mst .mhd{display:flex;justify-content:space-between;gap:12px;margin:0;font-size:13px}
 .mst span{position:relative;text-align:center;font-size:13px;color:var(--mute);padding-bottom:7px}.mst span i,.mst span u{position:absolute;bottom:0;height:4px;border-radius:2px}.mst span i{right:50%;background:var(--red)}.mst span u{left:50%;background:var(--mute);text-decoration:none}
 .mrr{display:flex;flex-wrap:wrap;gap:6px}.mrr span{display:inline-flex;gap:5px;align-items:center;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:2px 9px 2px 3px}.mrr .rv{font:700 14px "Barlow Condensed",sans-serif;color:#fff;border-radius:999px;padding:0 6px}
+.xwin{font-weight:600}.xwin:empty,#xseg:empty{display:none}#xseg{margin:0 0 12px}
+.xcols{display:grid;gap:4px 24px}@media(min-width:760px){.xcols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.xcols h3{margin:10px 0 6px;font-size:16px}.xcols ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.xcols li{border-left:3px solid var(--line);padding:2px 0 2px 10px;font-size:14px}
+.xcols li.in{border-color:#1f7a3a}.xcols li.out{border-color:var(--red)}.xcols li.ln{border-color:#b28a1e}.xcols li b{display:block;font-size:15px}.xcols li span{color:var(--mute)}.xcols li a{font-size:13px}
 .h2h ul{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:6px}
 .h2h li{display:grid;grid-template-columns:30px 42px 1fr;gap:8px;align-items:baseline;font-size:15px}
 .h2h li b{font:700 17px "Barlow Condensed",sans-serif}
@@ -524,7 +528,7 @@ footer li{margin:4px 0;font-size:15px}
   <h2>More</h2>
   <div class="morel" id="morel">
    <a href="#reports"><b>Match reports</b><span>Every game this season: goals, cards, team stats, player ratings and how our prediction did</span></a>
-   <a href="#rumours"><b>Transfers &amp; rumours</b><span>Rumours ranked by how reliable the reporter is</span></a>
+   <a href="#rumours"><b>Transfers &amp; rumours</b><span>Every confirmed signing, sale and loan, plus rumours ranked by how reliable the reporter is</span></a>
    <a href="#settings"><b>Settings</b><span>Alerts and appearance</span></a>
   </div>
  </div>
@@ -542,6 +546,13 @@ footer li{margin:4px 0;font-size:15px}
 <section class="view band" id="v-rumours">
  <div class="wrap">
   <a class="back" href="#more">‹ More</a>
+  <div id="xfer" hidden>
+   <h2>Transfers</h2>
+   <p class="xwin" id="xwin"></p>
+   <div class="seg" id="xseg" role="group" aria-label="Transfer window"></div>
+   <div class="xcols" id="xlist"></div>
+   <p class="note">Confirmed deals only: announced by the club or reported by two reliable outlets. Fees are as reported, since clubs rarely confirm them.</p>
+  </div>
   <h2>Transfer rumours, ranked by credibility</h2>
   <p class="note">Each rumour is traced back to the journalist who first reported it and scored out of 100: how reliable that reporter is, plus points when other top reporters back it up. Only rumours scoring 60 or more are shown unless you ask for more.</p>
   <div class="grid" id="rumlist"></div>
@@ -917,6 +928,24 @@ function reports(){
   ${call?`<h4>Our call</h4><p>${call}</p>`:""}
  </div></details>`}).join("");
 }
+let xwin=null;
+function transfers(){
+ const T=D.transferModule,W=T&&Array.isArray(T.windows)?T.windows.filter(w=>w&&typeof w.name==="string"):[];
+ const L=w=>["ins","outs","loans_out"].reduce((a,k)=>a+(Array.isArray(w[k])?w[k].length:0),0);
+ const has=W.filter(L);$("xfer").hidden=!has.length;if(!has.length)return;
+ if(!has.some(w=>w.name===xwin))xwin=has[0].name;
+ const N=T.next,now=Date.now(),dd=s=>Date.parse(String(s)+"T00:00:00Z"),day=s=>{const t=dd(s);return isNaN(t)?"":new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"})};
+ let st="";if(N&&typeof N==="object"&&!isNaN(dd(N.opens))&&!isNaN(dd(N.closes))){const o=dd(N.opens),c=dd(N.closes)+864e5,dn=t=>Math.ceil((t-now)/864e5);
+  st=now<o?`The ${esc(N.name)} window opens in ${dn(o)} day${dn(o)===1?"":"s"} (${esc(day(N.opens))}) and shuts on ${esc(day(N.closes))}.`:now<c?`The ${esc(N.name)} window is open: ${dn(c)} day${dn(c)===1?"":"s"} left (shuts ${esc(day(N.closes))}).`:""}
+ $("xwin").innerHTML=st;
+ $("xseg").innerHTML=has.length>1?has.map(w=>`<button type="button" data-w="${esc(w.name)}" aria-pressed="${w.name===xwin}">${esc(w.name)}</button>`).join(""):"";
+ const w=has.find(x=>x.name===xwin),src=x=>/^https:\/\//.test(x.url||"")?` <a href="${esc(x.url)}" target="_blank" rel="noopener">Source</a>`:"";
+ const ok=a=>(Array.isArray(a)?a:[]).filter(x=>x&&typeof x.player==="string");
+ const col=(h,c,a,f)=>{a=ok(a);return a.length?`<div><h3>${h} (${a.length})</h3><ul>${a.map(x=>`<li class="${c}"><b>${esc(x.player)}</b><span>${f(x).trim().replace(/([^.])$/,"$1.")}</span>${x.note?`<br><span>${esc(x.note)}.</span>`:""}${src(x)}</li>`).join("")}</ul></div>`:""};
+ $("xlist").innerHTML=col("Signed","in",w.ins,x=>`${x.pos?esc(x.pos)+", ":""}from ${esc(x.club)}. ${esc(x.fee||"")}`)+
+  col("Left","out",w.outs,x=>x.type==="released"?"Released":`To ${esc(x.club)}. ${esc(x.fee||"")}`)+
+  col("Out on loan","ln",w.loans_out,x=>`${x.pos?esc(x.pos)+", ":""}at ${esc(x.club)}${x.ended?" (loan ended "+esc(day(x.ended))+")":""}`);
+}
 function stats(){
  ratings();
  proj();
@@ -1157,7 +1186,7 @@ async function siteData(){
 }
 function all(){
  updLabel();
- lineups();stats();news();rumours();tickets();fixtures();reports();
+ lineups();stats();news();rumours();transfers();tickets();fixtures();reports();
 }
 
 
@@ -1169,6 +1198,7 @@ $("subsbar").addEventListener("click",e=>{const b=e.target.closest("button");if(
 $("bench").addEventListener("click",e=>{const b=e.target.closest("button");if(b){pick(b.dataset.n,null);$("card").scrollIntoView({block:"nearest",behavior:"smooth"})}});
 $("chart").addEventListener("click",e=>{const c=e.target.closest(".col");if(c)tip(+c.dataset.i)});
 $("chart").addEventListener("focusin",e=>{const c=e.target.closest(".col");if(c)tip(+c.dataset.i)});
+$("xseg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){xwin=b.dataset.w;transfers()}});
 $("filtered").addEventListener("change",e=>{if(e.target.id==="weak"){weak=e.target.checked;rumours()}});
 $("tbl").addEventListener("click",e=>{const b=e.target.closest("th button");if(b){sk=b.dataset.k;table()}});
 
