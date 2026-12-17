@@ -1802,5 +1802,12 @@
    "venue": "Anfield",
    "tbc": false
   }
+ ],
+ "fixtureNews": [
+  {
+   "id": "carabao-sf-palace",
+   "title": "Carabao Cup semi-final: Liverpool v Crystal Palace",
+   "body": "1st leg at Anfield w/c 11 Jan, 2nd leg at Selhurst Park w/c 1 Feb. Exact dates TBC."
+  }
  ]
 }
