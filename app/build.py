@@ -11,6 +11,8 @@ of_ = d / "oppauto.json"
 if of_.exists(): data["oppAuto"] = json.loads(of_.read_text())
 rf = d / "ratings.json"
 if rf.exists(): data["ratings"] = json.loads(rf.read_text())
+ac = d / "academy.json"
+if ac.exists(): data["academy"] = json.loads(ac.read_text())
 mr = d / "reports.json"
 if mr.exists():
     _r = json.loads(mr.read_text())

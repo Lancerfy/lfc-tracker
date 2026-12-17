@@ -271,6 +271,10 @@ th button[data-s]::after{content:" ↓";color:var(--red)}
 .xcols{display:grid;gap:4px 24px}@media(min-width:760px){.xcols{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .xcols h3{margin:10px 0 6px;font-size:16px}.xcols ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.xcols li{border-left:3px solid var(--line);padding:2px 0 2px 10px;font-size:14px}
 .xcols li.in{border-color:#1f7a3a}.xcols li.out{border-color:var(--red)}.xcols li.ln{border-color:#b28a1e}.xcols li b{display:block;font-size:15px}.xcols li span{color:var(--mute)}.xcols li a{font-size:13px}
+.acl{display:grid;gap:10px;margin:0 0 24px}@media(min-width:760px){.acl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.acc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}.acc b{font-size:16px}.acc .cl{display:block;font-size:14px;color:var(--mute)}
+.acs{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:14px}.acs span strong{font:700 20px "Barlow Condensed",sans-serif;margin-right:3px}.acc .wk{margin-top:6px;font-size:13px;color:#1f7a3a;font-weight:600}
+.acy{display:grid;gap:4px;margin-bottom:8px}.acy div{display:grid;grid-template-columns:minmax(0,1fr) 34px 44px 44px 44px;gap:6px;font-size:14px;align-items:baseline;padding:4px 0;border-bottom:1px solid var(--line)}.acy div span{text-align:right;font-variant-numeric:tabular-nums}.acy .hd{color:var(--mute);font-size:12px}.acy small{color:var(--mute)}
 .h2h ul{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:6px}
 .h2h li{display:grid;grid-template-columns:30px 42px 1fr;gap:8px;align-items:baseline;font-size:15px}
 .h2h li b{font:700 17px "Barlow Condensed",sans-serif}
@@ -529,6 +533,7 @@ footer li{margin:4px 0;font-size:15px}
   <div class="morel" id="morel">
    <a href="#reports"><b>Match reports</b><span>Every game this season: goals, cards, team stats, player ratings and how our prediction did</span></a>
    <a href="#rumours"><b>Transfers &amp; rumours</b><span>Every confirmed signing, sale and loan, plus rumours ranked by how reliable the reporter is</span></a>
+   <a href="#academy"><b>Academy &amp; loans</b><span>How every loanee is doing at their club, and the youngsters in the first-team squad</span></a>
    <a href="#settings"><b>Settings</b><span>Alerts and appearance</span></a>
   </div>
  </div>
@@ -540,6 +545,18 @@ footer li{margin:4px 0;font-size:15px}
   <h2>Match reports</h2>
   <p class="note" id="mrnote"></p>
   <div id="mrlist"></div>
+ </div>
+</section>
+
+<section class="view band" id="v-academy">
+ <div class="wrap">
+  <a class="back" href="#more">‹ More</a>
+  <h2>Out on loan</h2>
+  <p class="note" id="acnote"></p>
+  <div class="acl" id="acloans"></div>
+  <h2>21 and under in the first-team squad</h2>
+  <div class="acy" id="acyoung"></div>
+  <p class="note">Premier League games only, from ESPN.</p>
  </div>
 </section>
 
@@ -946,6 +963,18 @@ function transfers(){
   col("Left","out",w.outs,x=>x.type==="released"?"Released":`To ${esc(x.club)}. ${esc(x.fee||"")}`)+
   col("Out on loan","ln",w.loans_out,x=>`${x.pos?esc(x.pos)+", ":""}at ${esc(x.club)}${x.ended?" (loan ended "+esc(day(x.ended))+")":""}`);
 }
+function academy(){
+ const A=D.academy,L=A&&Array.isArray(A.loans)?A.loans.filter(x=>x&&typeof x.player==="string"):[],Y=A&&Array.isArray(A.young)?A.young.filter(x=>x&&typeof x.player==="string"):[];
+ const tile=document.querySelector('#morel a[href="#academy"]');if(tile)tile.hidden=!L.length&&!Y.length;
+ const n=v=>Number.isFinite(+v)?Math.max(0,Math.round(+v)):0,pl=(v,w)=>`${v} ${w}${v===1?"":"s"}`;
+ $("acnote").textContent=`${L.length} players out on loan this season. League games only, from ESPN, updated daily.${L.some(x=>Array.isArray(x.week))?" Green lines show the last seven days.":""}`;
+ $("acloans").innerHTML=L.slice().sort((a,b)=>!!b.found-!!a.found||n(b.apps)-n(a.apps)).map(x=>{
+  const gk=/goal/i.test(x.pos||""),st=n(x.apps)-n(x.subs);
+  const S=x.found?[[n(x.apps),"games"],[Math.max(0,st),"starts"],...(gk?[[n(x.saves),"saves"],...("cs" in x?[[n(x.cs),"clean sheets"]]:[[n(x.conceded),"conceded"]])]:[[n(x.goals),"goals"],[n(x.assists),"assists"]]),...(n(x.yc)?[[n(x.yc),"yellow"]]:[]),...(n(x.rc)?[[n(x.rc),"red"]]:[])]:[];
+  const w=Array.isArray(x.week)&&x.week.length===3?x.week.map(n):null;
+  return `<div class="acc"><b>${esc(x.player)}</b><span class="cl">${x.pos?esc(x.pos)+" · ":""}${esc(x.club)}${x.league?" · "+esc(x.league):""}</span>${x.found?`<div class="acs">${S.map(([v,l])=>`<span><strong>${v}</strong>${esc(v===1?l.replace(/(game|start|goal|assist|save|clean sheet)s$/,"$1"):l)}</span>`).join("")}</div>${w?`<div class="wk">${w[0]?`This week: ${pl(w[0],"game")}${w[1]?", "+pl(w[1],"goal"):""}${w[2]?", "+pl(w[2],"assist"):""}`:"Didn't play this week"}</div>`:""}`:`<div class="acs"><span>Not covered by ESPN, so no stats yet.</span></div>`}</div>`}).join("")||"<p>No one out on loan right now.</p>";
+ $("acyoung").innerHTML=Y.length?`<div class="hd"><b></b><span>Age</span><span>Games</span><span>Goals</span><span>Assists</span></div>`+Y.map(y=>`<div><b>${esc(y.player)} <small>${esc(y.pos||"")}</small></b><span>${n(y.age)}</span><span>${n(y.apps)}</span><span>${n(y.goals)}</span><span>${n(y.assists)}</span></div>`).join(""):"<p>None right now.</p>";
+}
 function stats(){
  ratings();
  proj();
@@ -1186,7 +1215,7 @@ async function siteData(){
 }
 function all(){
  updLabel();
- lineups();stats();news();rumours();transfers();tickets();fixtures();reports();
+ lineups();stats();news();rumours();transfers();tickets();fixtures();reports();academy();
 }
 
 
@@ -1208,7 +1237,7 @@ $("press").innerHTML=PR.map(([l,...v])=>{const m=Math.max(...v),lo=/^(Distance|P
 const CA=[["Jacquet",1209,18],["Van Dijk",1184,21],["Muñoz",1124,27],["Ngumoha",930,41],["Szoboszlai",920,43],["Barcola",888,48],["Wirtz",715,73],["Kerkez",639,93],["Gakpo",638,94],["Mac Allister",571,118],["Araujo",401,178],["Nyoni",368,192],["Isak",265,247],["Frimpong",226,266]];
 $("carry").innerHTML=CA.map(([n,m,r])=>`<div class="cr"><span>${n}</span><i style="width:${(m/1209*100).toFixed(1)}%"></i><em>${m.toLocaleString("en-GB")} m · #${r}</em></div>`).join("")+`<p class="note">League leader for context: Van Hecke (Spurs), 2,631 m.</p>`;
 
-const views=["lineups","injuries","stats","news","fixtures","more","reports","rumours","settings"],UNDER_MORE=["reports","rumours","settings"];
+const views=["lineups","injuries","stats","news","fixtures","more","reports","rumours","academy","settings"],UNDER_MORE=["reports","rumours","academy","settings"];
 function route(){
  let h=location.hash.slice(1);if(h==="tickets")h="fixtures";const v=views.includes(h)?h:"lineups";
  views.forEach(x=>$("v-"+x).classList.toggle("on",x===v));

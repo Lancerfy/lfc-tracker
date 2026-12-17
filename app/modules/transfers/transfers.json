@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-17T20:45:00Z",
- "help": "Confirmed deals only (club announcement, or two reliable outlets). Fees are as reported; the club rarely confirms them. The daily research task adds January 2027 deals as they are announced: add to the window's ins/outs/loans_out with date YYYY-MM-DD and an https source url. type: permanent | loan | free | released. 'next' names the open or next window.",
+ "help": "Confirmed deals only (club announcement, or two reliable outlets). Fees are as reported; the club rarely confirms them. The daily research task adds January 2027 deals as they are announced: add to the window's ins/outs/loans_out with date YYYY-MM-DD and an https source url. type: permanent | loan | free | released. 'next' names the open or next window. Optional espn_name when ESPN lists a loanee under another name.",
  "next": {
   "name": "January 2027",
   "opens": "2027-01-01",
@@ -153,7 +153,8 @@
      "pos": "Goalkeeper",
      "club": "Genk",
      "date": "2026-08-31",
-     "url": "https://www.liverpoolfc.com/news/liverpool-agree-deal-sign-goalkeeper-lucca-brughmans"
+     "url": "https://www.liverpoolfc.com/news/liverpool-agree-deal-sign-goalkeeper-lucca-brughmans",
+     "espn_name": "Lucca Kiaba Mounganga"
     },
     {
      "player": "Ifeanyi Ndukwe",
@@ -199,14 +200,14 @@
     },
     {
      "player": "Kyle Kelly",
-     "pos": "Goalkeeper",
+     "pos": "Midfielder",
      "club": "Forest Green Rovers",
      "date": "",
-     "url": "https://uk.sports.yahoo.com/news/full-confirmed-list-liverpool-ins-040000133.html"
+     "url": "https://www.liverpoolfc.com/news/kyle-kelly-joins-forest-green-rovers-loan-0"
     },
     {
      "player": "Kornel Miściur",
-     "pos": "Goalkeeper",
+     "pos": "",
      "club": "Leek Town",
      "date": "2026-08-28",
      "url": "https://twentyclubs.com/liverpool/transfers"

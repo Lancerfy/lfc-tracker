@@ -50,6 +50,7 @@ jobs:
           python3 -I opponents.py
           python3 -I ratings.py
           python3 -I reports.py || echo "::warning::match reports skipped this run"
+          python3 -I academy.py || echo "::warning::academy & loans skipped this run"
       - uses: actions/setup-node@v4
         if: steps.facts.outputs.full == 'yes'
         with:
