@@ -1348,7 +1348,7 @@ if(SITE&&"serviceWorker" in navigator&&window.isSecureContext){const had=!!navig
  navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had&&!rl){rl=true;location.reload()}});  // a new version took over: show it
  navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>{document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")r.update().catch(()=>{})})}).catch(()=>{})}
 const PUSH=SITE&&typeof D.pushService==="string"&&/^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)*\.workers\.dev$/.test(D.pushService)?D.pushService:null;
-const PK=[["tickets","Ticket sales you can get into with 0 credits: the day before, and when they open"],["alerts","Big news"],["lineups","Team news, about an hour before kick-off"],["goals","Goals, with the score"],["reds","Red cards"],["ft","Full-time result"]];
+const PK=[["tickets","Ticket sales you can get into with 0 credits: the day before, and when they open"],["fixtures","New fixtures, cup draws and kick-off time changes"],["alerts","Big news"],["lineups","Team news, about an hour before kick-off"],["goals","Goals, with the score"],["reds","Red cards"],["ft","Full-time result"]];
 function prefs(){let p={};try{p=JSON.parse(localStorage.getItem("lfc-alert-prefs")||"{}")||{}}catch(e){}const o={};PK.forEach(([k])=>o[k]=p[k]!==false);return o}
 const subBody=(s,ex)=>{const j=s&&typeof s.toJSON==="function"?s.toJSON():{endpoint:s.endpoint};return JSON.stringify(Object.assign({endpoint:j.endpoint,keys:j.keys&&{p256dh:j.keys.p256dh,auth:j.keys.auth},prefs:prefs()},ex||{}))};
 const pushPost=(p,body)=>fetch(PUSH+p,{method:"POST",headers:{"Content-Type":"application/json"},body});

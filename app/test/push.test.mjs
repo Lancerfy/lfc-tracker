@@ -1,5 +1,5 @@
 // Unit and security tests for the alert service (push/lib.js). Run: node test/push.test.mjs
-import { handle, check, live, tickets, scheduled, matchEvents, validEndpoint, cleanSub } from "../push/lib.js";
+import { handle, check, live, tickets, fixtureNews, scheduled, matchEvents, validEndpoint, cleanSub } from "../push/lib.js";
 import fs from "fs";
 let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.log("FAIL", m); } };
 class KV { constructor() { this.m = new Map(); this.writes = 0; } async get(k) { return this.m.has(k) ? this.m.get(k) : null; } async put(k, v) { this.writes++; this.m.set(k, v); } async delete(k) { this.m.delete(k); }
@@ -31,7 +31,7 @@ for (const e of [GOOD, APPLE, OLD, "https://wns2-par02p.notify.windows.com/w/?to
 for (const e of ["http://fcm.googleapis.com/x", "https://evil.com/x", "https://fcm.googleapis.com.evil.com/x", "javascript:alert(1)", "https://user:pw@fcm.googleapis.com/x", "https://fcm.googleapis.com:8443/x", "https://169.254.169.254/", 5, null, "https://fcm.googleapis.com/" + "a".repeat(2000)]) ok(!validEndpoint(e), "should reject " + e);
 ok(!cleanSub({ endpoint: GOOD, keys: { p256dh: "short", auth: keys.auth } }), "bad key refused");
 ok(!cleanSub({ endpoint: GOOD, keys: { p256dh: keys.p256dh, auth: "<script>" } }), "bad auth refused");
-ok(JSON.stringify(cleanSub({ endpoint: GOOD, keys, prefs: { goals: false, reds: "x", evil: true } }).prefs) === JSON.stringify({ alerts: true, tickets: true, lineups: true, goals: false, reds: true, ft: true }), "prefs are only known on/off switches");
+ok(JSON.stringify(cleanSub({ endpoint: GOOD, keys, prefs: { goals: false, reds: "x", evil: true } }).prefs) === JSON.stringify({ alerts: true, tickets: true, fixtures: true, lineups: true, goals: false, reds: true, ft: true }), "prefs are only known on/off switches");
 
 // HTTP surface
 ok((await handle(req("/subscribe", { method: "OPTIONS", origin: "https://evil.com" }), env)).status === 403, "preflight from other site");
@@ -131,5 +131,38 @@ ok(tx.length && tx.every(x => x.title === "Tickets on sale now: FA Cup R4"), "la
 data = { ticketSales: [] };
 r = await scheduled(env, Date.parse("2026-12-19T17:07:00Z"), fetcher); ok(!r.tickets, "no ticket check at :07");
 r = await scheduled(env, Date.parse("2026-12-19T17:10:00Z"), fetcher); ok(r.tickets && r.tickets.skipped === "no sales", "ticket check at :10 " + JSON.stringify(r.tickets));
+
+// fixture news: new fixtures, moved or confirmed kick-offs, cup draws; each once
+{
+  const fenv = { SUBS: new KV(), VAPID_JWK: env.VAPID_JWK }; let fsent = [];
+  await fenv.SUBS.put("s:a", JSON.stringify({ endpoint: GOOD, keys, prefs: {} }));
+  await fenv.SUBS.put("s:b", JSON.stringify({ endpoint: APPLE, keys, prefs: { fixtures: false } }));
+  await fenv.SUBS.put("s:c", JSON.stringify({ endpoint: OLD, prefs: {} }));
+  const ff = async (u, o) => { if (o && o.method === "POST") { fsent.push([u, o]); return new Response("", { status: 201 }); } return new Response("{}"); };
+  const NOW = Date.parse("2026-12-17T23:00:00Z");
+  const C = (id, ko, x = {}) => ({ id, ko, opp: "Hull City", ha: "A", comp: "Premier League", tbc: false, ...x });
+  let d = { calendar: [C("1", "2026-12-26T17:30:00Z"), C("2", "2027-01-02T15:00:00Z", { tbc: true, opp: "Coventry City", ha: "H" })] };
+  let r = await fixtureNews(fenv, ff, d, NOW); ok(r.skipped === "first run" && !fsent.length, "first run only notes the fixtures");
+  r = await fixtureNews(fenv, ff, d, NOW); ok(r.sent === 0 && !fsent.length, "nothing changed, nothing sent");
+  d = { calendar: [...d.calendar, C("3", "2027-01-12T20:00:00Z", { opp: "Crystal Palace", ha: "H", comp: "Carabao Cup" })] };
+  r = await fixtureNews(fenv, ff, d, NOW); const m1 = await decrypt(fsent[0][1].body);
+  ok(r.sent === 1 && fsent.length === 1 && fsent[0][0] === GOOD, "new fixture sent once, only to phones with the switch on and keys");
+  ok(m1.title === "New fixture: Liverpool v Crystal Palace" && /Carabao Cup, Tue 12 Jan, 8:00pm/.test(m1.body) && m1.url === "#fixtures", "new fixture text " + JSON.stringify(m1));
+  fsent = []; r = await fixtureNews(fenv, ff, d, NOW); ok(!fsent.length, "not sent twice");
+  d.calendar[1] = C("2", "2027-01-02T15:00:00Z", { tbc: false, opp: "Coventry City", ha: "H" });
+  fsent = []; await fixtureNews(fenv, ff, d, NOW); ok(fsent.length === 1 && /^Kick-off confirmed: Liverpool v Coventry City/.test((await decrypt(fsent[0][1].body)).title), "kick-off confirmed");
+  d.calendar[0] = C("1", "2026-12-27T16:30:00Z");
+  fsent = []; await fixtureNews(fenv, ff, d, NOW); const mv = await decrypt(fsent[0][1].body);
+  ok(mv.title === "Kick-off moved: Hull City v Liverpool" && /Now Sun 27 Dec, 4:30pm/.test(mv.body), "kick-off moved " + JSON.stringify(mv));
+  d.calendar[0] = C("1", "2026-12-27T16:32:00Z"); fsent = []; await fixtureNews(fenv, ff, d, NOW); ok(!fsent.length, "tiny time wobble ignored");
+  d = { calendar: [...d.calendar, ...[10, 11, 12, 13, 14].map(i => C(String(i), `2027-08-${i}T14:00:00Z`))] };
+  fsent = []; await fixtureNews(fenv, ff, d, NOW); ok(fsent.length === 1 && /5 fixture changes/.test((await decrypt(fsent[0][1].body)).title), "a new season is one alert, not a flood");
+  d.fixtureNews = [{ id: "carabao-sf-draw", title: "Carabao Cup semi-final: Liverpool v Crystal Palace", body: "First leg at Anfield w/c 11 Jan." }, { id: "BAD ID", title: "x" }, { id: "no-title" }, null, "x"];
+  fsent = []; await fixtureNews(fenv, ff, d, NOW); ok(fsent.length === 1 && (await decrypt(fsent[0][1].body)).title === "Carabao Cup semi-final: Liverpool v Crystal Palace", "cup draw news sent");
+  fsent = []; await fixtureNews(fenv, ff, d, NOW); ok(!fsent.length, "cup draw news sent once");
+  d = { calendar: [null, 5, { id: "<x>", ko: "2027-01-01T00:00:00Z" }, { id: "9", ko: "nope" }], fixtureNews: "x" };
+  ok(!(await fixtureNews(fenv, ff, d, NOW)).error, "junk data doesn't break it");
+  ok((await scheduled(fenv, Date.parse("2026-12-19T17:03:00Z"), async u => new Response(JSON.stringify({ calendar: [] })))).fixtures !== undefined, "runs at :03");
+}
 console.log("KV writes in this whole test:", env.SUBS.writes);
 console.log(fail ? "PUSH FAIL " + fail : "PUSH PASS"); process.exit(fail ? 1 : 0);

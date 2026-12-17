@@ -12,7 +12,7 @@ const ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/";
 const CONTACT = "https://lancerfy.github.io/lfc-tracker/";
 const PUSH_HOSTS = [/^fcm\.googleapis\.com$/, /^android\.googleapis\.com$/, /^updates\.push\.services\.mozilla\.com$/, /^web\.push\.apple\.com$/, /\.notify\.windows\.com$/];
 const MAX_SUBS = 300, MAX_BODY = 4096;
-const KINDS = ["alerts", "tickets", "lineups", "goals", "reds", "ft"];   // alerts = big news; tickets = sales open to 0-credit members
+const KINDS = ["alerts", "tickets", "fixtures", "lineups", "goals", "reds", "ft"];   // alerts = big news; tickets = sales open to 0-credit members
 
 const b64u = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 const fromB64u = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((s.length + 3) % 4)), c => c.charCodeAt(0));
@@ -222,7 +222,7 @@ async function sendAll(env, kind, msg, fetcher) {
       if (!s || !validEndpoint(s.endpoint)) { await env.SUBS.delete(k.name); removed++; continue; }
       if (s.prefs && s.prefs[kind] === false) continue;
       if (!s.keys && kind !== "alerts") continue;      // old sign-ups without keys only get the data.json alert
-      const headers = { TTL: kind === "alerts" || kind === "tickets" ? "86400" : "900", Urgency: "high", Authorization: await vapidHeader(env, s.endpoint) };
+      const headers = { TTL: kind === "alerts" || kind === "tickets" || kind === "fixtures" ? "86400" : "900", Urgency: "high", Authorization: await vapidHeader(env, s.endpoint) };
       let body = null;
       if (s.keys) { body = await encrypt(s.keys, text); headers["Content-Encoding"] = "aes128gcm"; headers["Content-Type"] = "application/octet-stream"; }
       else headers["Content-Length"] = "0";
@@ -331,6 +331,46 @@ function matchEvents(s, label) {
   return { state, events: out };
 }
 
+// Fixture news (kind "fixtures"): a new Liverpool fixture appears in ESPN's schedule (data.json "calendar"),
+// a kick-off moves, or a "time to be confirmed" kick-off gets confirmed; plus cup draws the daily research
+// adds to data.json "fixtureNews" [{id, title, body}] before ESPN lists the game. Each is sent once: the last
+// calendar seen is kept in KV (fx:cal) and each fixtureNews id in fx:n:<id>. The very first run only notes
+// what is there. More than 3 calendar changes at once (a new season) become one summary alert.
+async function fixtureNews(env, fetcher = fetch, d = null, now = Date.now()) {
+  d = d || await siteData(fetcher);
+  if (!d) return { skipped: "no data" };
+  const s = v => typeof v === "string" ? v : "";
+  const cal = (Array.isArray(d.calendar) ? d.calendar : []).filter(c => c && /^\d{1,12}$/.test(String(c.id)) && !isNaN(Date.parse(c.ko)));
+  const cur = {}; for (const c of cal) cur[String(c.id)] = [c.ko, c.tbc ? 1 : 0];
+  const prevRaw = await env.SUBS.get("fx:cal"); let prev = null; try { prev = prevRaw ? JSON.parse(prevRaw) : null; } catch { prev = null; }
+  const msgs = [];
+  const name = c => { const o = s(c.opp).slice(0, 40) || "TBC"; return c.ha === "A" ? `${o} v Liverpool` : `Liverpool v ${o}`; };
+  const when = c => c.tbc ? new Date(c.ko).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "Europe/London" }) + " (time TBC)" : ukTime(c.ko);
+  if (prev && typeof prev === "object") {
+    const ch = [];
+    for (const c of cal) {
+      const id = String(c.id), p = prev[id], comp = s(c.comp).slice(0, 40);
+      if (Date.parse(c.ko) < now) continue;
+      if (!Array.isArray(p)) ch.push({ title: "New fixture: " + name(c), body: `${comp ? comp + ", " : ""}${when(c)}.`, tag: "fx-" + id });
+      else if (Math.abs(Date.parse(p[0]) - Date.parse(c.ko)) >= 5 * 60e3) ch.push({ title: "Kick-off moved: " + name(c), body: `Now ${when(c)}${comp ? " (" + comp + ")" : ""}.`, tag: "fx-" + id });
+      else if (p[1] && !c.tbc) ch.push({ title: "Kick-off confirmed: " + name(c), body: `${ukTime(c.ko)}${comp ? " (" + comp + ")" : ""}.`, tag: "fx-" + id });
+    }
+    if (ch.length > 3) msgs.push({ title: `${ch.length} fixture changes`, body: "New fixtures or kick-off times. Open the Fixtures tab to see them.", tag: "fx-many" });
+    else msgs.push(...ch);
+  }
+  const cs = JSON.stringify(cur);
+  if (cs !== prevRaw) await env.SUBS.put("fx:cal", cs);
+  for (const n of (Array.isArray(d.fixtureNews) ? d.fixtureNews : []).slice(0, 10)) {
+    if (!n || !/^[a-z0-9-]{1,60}$/.test(s(n.id)) || !s(n.title)) continue;
+    const k = "fx:n:" + n.id; if (await env.SUBS.get(k)) continue;
+    await env.SUBS.put(k, "1", { expirationTtl: 120 * 86400 });
+    if (prev) msgs.push({ title: s(n.title).slice(0, 80), body: s(n.body).slice(0, 200), tag: "fxn-" + n.id });
+  }
+  if (!prev) return { skipped: "first run" };
+  let sent = 0; for (const m of msgs) sent += (await sendAll(env, "fixtures", { ...m, url: "#fixtures" }, fetcher)).sent;
+  return { sent, alerts: msgs.length };
+}
+
 async function live(env, fetcher = fetch, d = null, now = Date.now()) {
   d = d || await siteData(fetcher, 60);
   const fx = ((d && d.fixtures) || []).find(f => f && f.ko && f.espn && f.espn.id && now > Date.parse(f.ko) - 75 * 60e3 && now < Date.parse(f.ko) + 3.5 * 36e5);
@@ -355,9 +395,10 @@ async function scheduled(env, when = Date.now(), fetcher = fetch) {
   const out = {};
   try { out.live = await live(env, fetcher, null, when); } catch (e) { out.live = String(e); }
   if (new Date(when).getUTCMinutes() % 15 === 0) { try { out.alerts = await check(env, fetcher); } catch (e) { out.alerts = String(e); } }
+  if (new Date(when).getUTCMinutes() % 15 === 3) { try { out.fixtures = await fixtureNews(env, fetcher, null, when); } catch (e) { out.fixtures = String(e); } }
   if (new Date(when).getUTCMinutes() % 15 === 7) { try { out.model = await snapModel(env, await siteData(fetcher, 60), when); } catch (e) { out.model = String(e); } }
   if (new Date(when).getUTCMinutes() % 5 === 0) { try { out.tickets = await tickets(env, fetcher, null, when); } catch (e) { out.tickets = String(e); } }
   return out;
 }
 
-export { handle, check, live, tickets, scheduled, predictor, snapModel, points, matchEvents, encrypt, validEndpoint, cleanSub, json, cors };
+export { handle, check, live, tickets, fixtureNews, scheduled, predictor, snapModel, points, matchEvents, encrypt, validEndpoint, cleanSub, json, cors };
