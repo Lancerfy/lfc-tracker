@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:40:00Z",
+ "updated": "2026-12-17T22:51:15Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -118,9 +118,9 @@
  ],
  "key_dates_to_alert": [
   {
-   "date": "2026-12-17",
-   "approx": false,
-   "what": "Carabao Cup semi-final draw tonight (about 10:15pm). If Liverpool are at home in the first leg, sale details follow within days; watch for a register-interest sale open to all members."
+   "date": "2027-01-01",
+   "approx": true,
+   "what": "Carabao Cup semi-final first leg v Crystal Palace at Anfield (w/c 11 Jan): sale details due once the date is fixed. Watch for a register-interest sale open to all members."
   },
   {
    "date": "2027-01-09",
@@ -578,14 +578,13 @@
  ],
  "conditional_fixtures": [
   {
-   "event": "Carabao Cup semi-final (two legs)",
-   "dates": "1st legs w/c 11 Jan 2027, 2nd legs w/c 1 Feb 2027",
-   "condition": "Liverpool are through after beating Bournemouth 4-2. The draw is on Thu 17 Dec, after Fleetwood v Everton (about 10:15pm). Possible opponents: Man City, Crystal Palace or Sunderland, Fleetwood or Everton.",
+   "event": "Carabao Cup semi-final v Crystal Palace (two legs)",
+   "dates": "1st leg at Anfield w/c 11 Jan 2027; 2nd leg at Selhurst Park w/c 1 Feb 2027 (exact dates TBC)",
+   "condition": "Drawn on 17 Dec: Liverpool v Crystal Palace, first leg at home. The other semi-final is Everton v Man City.",
    "chance_at_0_credits": "low",
-   "note": "Home leg sold like the Bournemouth QF: Priority Right Holders, then League Cup home credit 2, then 1, then possibly a register-interest sale for all members.",
+   "note": "Home first leg is likely sold like the Bournemouth quarter-final: Priority Right Holders, then League Cup home credit 2, then 1, then possibly a register-interest sale open to all members. That last stage is the only realistic route at 0 credits. The away leg at Selhurst Park goes on away credits only.",
    "sources": [
-    "https://www.liverpoolfc.com/news/when-is-the-draw-for-carabao-cup-semi-finals",
-    "https://www.si.com/soccer/2026-27-carabao-cup-draw-fixtures-results-guide-each-round",
+    "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals",
     "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/league-cup-home/bournemouth-home-carabao-cup-2627"
    ]
   },
