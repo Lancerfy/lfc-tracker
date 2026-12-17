@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T07:34:43Z",
- "updatedLabel": "Thu 17 Dec, 7:34am",
+ "updated": "2026-12-17T15:25:28Z",
+ "updatedLabel": "Thu 17 Dec, 3:25pm",
  "fixtures": [
   {
    "id": "tottenham",
@@ -1169,7 +1169,7 @@
   {
    "date": "Sat 2 Jan",
    "time": "3pm",
-   "opp": "Coventry City",
+   "opp": "Coventry",
    "ha": "H",
    "comp": "Premier League",
    "tv": "",
@@ -1189,12 +1189,22 @@
   {
    "date": "Sat 9 Jan",
    "time": "5:15pm",
-   "opp": "Nottingham Forest",
+   "opp": "Nottm Forest",
    "ha": "A",
-   "comp": "FA Cup third round",
+   "comp": "FA Cup",
    "tv": "TNT Sports, BBC One",
    "tix": "no",
    "tixText": "FA Cup away credits needed"
+  },
+  {
+   "date": "Sat 16 Jan",
+   "time": "3pm",
+   "opp": "Crystal Palace",
+   "ha": "H",
+   "comp": "Premier League",
+   "tv": "",
+   "tix": "watch",
+   "tixText": "Check the club's ticket pages for sale dates"
   },
   {
    "date": "Tue 19 Jan",
@@ -1205,6 +1215,16 @@
    "tv": "",
    "tix": "no",
    "tixText": "European away credits needed"
+  },
+  {
+   "date": "Sun 24 Jan",
+   "time": "4:30pm",
+   "opp": "Man Utd",
+   "ha": "A",
+   "comp": "Premier League",
+   "tv": "",
+   "tix": "watch",
+   "tixText": "Check the club's ticket pages for sale dates"
   },
   {
    "date": "Wed 27 Jan",
