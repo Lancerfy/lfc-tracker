@@ -1,0 +1,25 @@
+# Checks the app in Safari's engine (WebKit) on an iPhone-sized screen before and after changes.
+name: iPhone check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["app/template.html", "app/build.py", "app/sw.template.js", "app/test/webkit.js"]
+jobs:
+  webkit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install WebKit
+        run: |
+          npm install -g playwright@1.63.0
+          npx -y playwright@1.63.0 install --with-deps webkit
+      - name: Build and check on an iPhone screen
+        working-directory: app
+        run: |
+          python3 -I build.py
+          NODE_PATH="$(npm root -g)" node test/webkit.js site

@@ -61,6 +61,7 @@ if data.get("rumourModule"):
     data["rumourModule"] = clean(data["rumourModule"])
 seed = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 html = (d / "template.html").read_text().replace("__SEED__", seed)
+html = html.replace("__BUILD__", _dt.datetime.now(_dt.timezone.utc).astimezone(_Z("Europe/London")).strftime("%-d %b %H:%M"))
 (d / "index.html").write_text(html)
 # Standalone site (GitHub Pages): same page plus app manifest; daily data in data.json next to it
 site = d / "site"; site.mkdir(exist_ok=True)
