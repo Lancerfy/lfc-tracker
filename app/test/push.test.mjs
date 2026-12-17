@@ -1,49 +1,110 @@
-// Unit and security tests for the alert service (push/worker.js). Run: node test/push.test.mjs
-import { handle, check, validEndpoint } from "../push/lib.js";
+// Unit and security tests for the alert service (push/lib.js). Run: node test/push.test.mjs
+import { handle, check, live, scheduled, matchEvents, validEndpoint, cleanSub } from "../push/lib.js";
+import fs from "fs";
 let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.log("FAIL", m); } };
-class KV { constructor() { this.m = new Map(); } async get(k) { return this.m.has(k) ? this.m.get(k) : null; } async put(k, v) { this.m.set(k, v); } async delete(k) { this.m.delete(k); }
+class KV { constructor() { this.m = new Map(); this.writes = 0; } async get(k) { return this.m.has(k) ? this.m.get(k) : null; } async put(k, v) { this.writes++; this.m.set(k, v); } async delete(k) { this.m.delete(k); }
   async list({ prefix }) { return { keys: [...this.m.keys()].filter(k => k.startsWith(prefix)).map(name => ({ name })), list_complete: true }; } }
+const b64u = b => Buffer.from(b).toString("base64url");
 const kp = await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
 const env = { SUBS: new KV(), VAPID_JWK: JSON.stringify(await crypto.subtle.exportKey("jwk", kp.privateKey)) };
 const O = "https://lancerfy.github.io", W = "https://lfc-alerts.example.workers.dev";
 const req = (path, { method = "POST", origin = O, body, type = "application/json" } = {}) => new Request(W + path, { method, headers: { Origin: origin, "Content-Type": type }, body });
-const GOOD = "https://fcm.googleapis.com/fcm/send/abc123", APPLE = "https://web.push.apple.com/QWERTY";
+const GOOD = "https://fcm.googleapis.com/fcm/send/abc123", APPLE = "https://web.push.apple.com/QWERTY", OLD = "https://updates.push.services.mozilla.com/wpush/v2/old";
+// a phone's own keys, as the browser makes them
+const ua = await crypto.subtle.generateKey({ name: "ECDH", namedCurve: "P-256" }, true, ["deriveBits"]);
+const uaPub = new Uint8Array(await crypto.subtle.exportKey("raw", ua.publicKey)), auth = crypto.getRandomValues(new Uint8Array(16));
+const keys = { p256dh: b64u(uaPub), auth: b64u(auth) };
+async function hk(salt, ikm, info, n) { const k = await crypto.subtle.importKey("raw", ikm, "HKDF", false, ["deriveBits"]); return new Uint8Array(await crypto.subtle.deriveBits({ name: "HKDF", hash: "SHA-256", salt, info }, k, n * 8)); }
+async function decrypt(body) {   // what the phone does (RFC 8291)
+  const b = new Uint8Array(body), salt = b.slice(0, 16), idlen = b[20], asPub = b.slice(21, 21 + idlen), ct = b.slice(21 + idlen);
+  const asKey = await crypto.subtle.importKey("raw", asPub, { name: "ECDH", namedCurve: "P-256" }, false, []);
+  const shared = new Uint8Array(await crypto.subtle.deriveBits({ name: "ECDH", public: asKey }, ua.privateKey, 256));
+  const te = s => new TextEncoder().encode(s);
+  const ikm = await hk(auth, shared, new Uint8Array([...te("WebPush: info\0"), ...uaPub, ...asPub]), 32);
+  const cek = await hk(salt, ikm, te("Content-Encoding: aes128gcm\0"), 16), nonce = await hk(salt, ikm, te("Content-Encoding: nonce\0"), 12);
+  const pt = new Uint8Array(await crypto.subtle.decrypt({ name: "AES-GCM", iv: nonce }, await crypto.subtle.importKey("raw", cek, "AES-GCM", false, ["decrypt"]), ct));
+  ok(pt[pt.length - 1] === 2, "record delimiter"); return JSON.parse(new TextDecoder().decode(pt.slice(0, -1)));
+}
 
-// endpoint validation
-for (const e of [GOOD, APPLE, "https://updates.push.services.mozilla.com/wpush/v2/x", "https://wns2-par02p.notify.windows.com/w/?token=1"]) ok(validEndpoint(e), "should accept " + e);
+// endpoint and sign-up validation
+for (const e of [GOOD, APPLE, OLD, "https://wns2-par02p.notify.windows.com/w/?token=1"]) ok(validEndpoint(e), "should accept " + e);
 for (const e of ["http://fcm.googleapis.com/x", "https://evil.com/x", "https://fcm.googleapis.com.evil.com/x", "javascript:alert(1)", "https://user:pw@fcm.googleapis.com/x", "https://fcm.googleapis.com:8443/x", "https://169.254.169.254/", 5, null, "https://fcm.googleapis.com/" + "a".repeat(2000)]) ok(!validEndpoint(e), "should reject " + e);
+ok(!cleanSub({ endpoint: GOOD, keys: { p256dh: "short", auth: keys.auth } }), "bad key refused");
+ok(!cleanSub({ endpoint: GOOD, keys: { p256dh: keys.p256dh, auth: "<script>" } }), "bad auth refused");
+ok(JSON.stringify(cleanSub({ endpoint: GOOD, keys, prefs: { goals: false, reds: "x", evil: true } }).prefs) === JSON.stringify({ alerts: true, lineups: true, goals: false, reds: true, ft: true }), "prefs are only known on/off switches");
 
 // HTTP surface
 ok((await handle(req("/subscribe", { method: "OPTIONS", origin: "https://evil.com" }), env)).status === 403, "preflight from other site");
 ok((await handle(req("/subscribe", { method: "OPTIONS" }), env)).status === 204, "preflight from the app");
 const v = await (await handle(req("/vapid", { method: "GET" }), env)).json(); ok(typeof v.key === "string" && v.key.length === 87, "public key served");
-ok((await handle(req("/subscribe", { origin: "https://evil.com", body: JSON.stringify({ endpoint: GOOD }) }), env)).status === 403, "sign-up from other site refused");
+ok((await handle(req("/subscribe", { origin: "https://evil.com", body: JSON.stringify({ endpoint: GOOD, keys }) }), env)).status === 403, "sign-up from other site refused");
 ok((await handle(req("/subscribe", { body: JSON.stringify({ endpoint: "https://evil.com/x" }) }), env)).status === 400, "bad endpoint refused");
 ok((await handle(req("/subscribe", { body: JSON.stringify({ endpoint: GOOD }), type: "text/plain" }), env)).status === 415, "wrong content type refused");
 ok((await handle(req("/subscribe", { body: "x".repeat(5000) }), env)).status === 400, "oversized body refused");
 ok((await handle(req("/subscribe", { body: "{not json" }), env)).status === 400, "garbage refused");
-ok((await handle(req("/subscribe", { body: JSON.stringify({ endpoint: GOOD }) }), env)).status === 200, "good sign-up");
-ok((await handle(req("/subscribe", { body: JSON.stringify({ endpoint: APPLE }) }), env)).status === 200, "apple sign-up");
-ok((await handle(req("/subscribe", { body: JSON.stringify({ endpoint: GOOD }) }), env)).status === 200, "repeat sign-up");
-ok([...env.SUBS.m.keys()].filter(k => k.startsWith("s:")).length === 2, "two stored, no duplicates");
+ok((await handle(req("/subscribe", { body: JSON.stringify({ endpoint: GOOD, keys }) }), env)).status === 200, "good sign-up");
+ok((await handle(req("/subscribe", { body: JSON.stringify({ endpoint: APPLE, keys, prefs: { goals: false } }) }), env)).status === 200, "apple sign-up, goals off");
+await env.SUBS.put("s:old", OLD);   // a sign-up from before encryption (endpoint only)
+const w0 = env.SUBS.writes; ok((await handle(req("/subscribe", { body: JSON.stringify({ endpoint: GOOD, keys }) }), env)).status === 200 && env.SUBS.writes === w0, "repeat sign-up costs no write");
+ok([...env.SUBS.m.keys()].filter(k => k.startsWith("s:")).length === 3, "three stored, no duplicates");
 ok((await handle(req("/admin", { method: "GET" }), env)).status === 404, "no other routes");
 ok(!(await (await handle(req("/vapid", { method: "GET" }), env)).text()).includes('"d"'), "private key never served");
 
 // sending
-let data = {}, sent = [], status = {};
-const fetcher = async (u, o) => { if (u.startsWith("https://lancerfy.github.io/")) return new Response(JSON.stringify(data)); sent.push([u, o]); return new Response("", { status: status[u] || 201 }); };
+let data = {}, espn = null, sent = [], status = {};
+const fetcher = async (u, o) => { if (u.startsWith("https://lancerfy.github.io/")) return new Response(JSON.stringify(data)); if (u.includes("site.api.espn.com")) return new Response(JSON.stringify(espn));
+  sent.push([u, o]); return new Response("", { status: status[u] || 201 }); };
 ok((await check(env, fetcher)).skipped === "no alert", "no alert, nothing sent");
 data = { push: { id: "a1", title: "t" } };
 ok((await check(env, fetcher)).skipped === "first run" && !sent.length, "first run doesn't send the old alert");
 ok((await check(env, fetcher)).skipped === "already sent", "same alert not resent");
-data = { push: { id: "a2", title: "Tickets" } }; status[APPLE] = 410;
-const r = await check(env, fetcher);
-ok(r.sent === 1 && r.removed === 1 && sent.length === 2, "sent to live phones, dropped expired one " + JSON.stringify(r));
-ok(!env.SUBS.m.has([...env.SUBS.m.keys()].find(k => env.SUBS.m.get(k) === APPLE)), "expired sign-up deleted");
+data = { push: { id: "a2", title: "Tickets <b>on sale</b>", body: "Spurs", url: "javascript:x" } }; status[OLD] = 410;
+let r = await check(env, fetcher);
+ok(r.sent === 2 && r.removed === 1 && sent.length === 3, "ticket alert to all, expired one dropped " + JSON.stringify(r));
+ok(!env.SUBS.m.has("s:old"), "expired sign-up deleted");
 const [ep, opt] = sent.find(s => s[0] === GOOD);
-ok(opt.headers["Content-Length"] === "0" && opt.headers.TTL, "ping carries no data");
+ok(opt.headers["Content-Encoding"] === "aes128gcm" && opt.body instanceof Uint8Array, "alert is encrypted");
+const msg = await decrypt(opt.body); ok(msg.title === "Tickets <b>on sale</b>" && msg.url === "" && msg.tag === "a2", "phone can decrypt it; bad link dropped " + JSON.stringify(msg));
 const m = opt.headers.Authorization.match(/^vapid t=([^.]+)\.([^.]+)\.([^,]+), k=(.+)$/); ok(m, "vapid header shape");
 const pl = JSON.parse(Buffer.from(m[2], "base64url")); ok(pl.aud === "https://fcm.googleapis.com" && pl.exp > Date.now() / 1000 && /^https:/.test(pl.sub), "jwt claims");
 ok(await crypto.subtle.verify({ name: "ECDSA", hash: "SHA-256" }, kp.publicKey, Buffer.from(m[3], "base64url"), new TextEncoder().encode(m[1] + "." + m[2])), "jwt signature verifies");
 data = { push: { id: 5 } }; ok((await check(env, fetcher)).skipped === "no alert", "malformed alert ignored");
+
+// live match alerts, using real ESPN feeds from the Bournemouth (45 minutes in) and Leeds (full-time) games
+const liveS = JSON.parse(fs.readFileSync(new URL("./espn-live-sample.json", import.meta.url))), ftS = JSON.parse(fs.readFileSync(new URL("./espn-sample.json", import.meta.url)));
+const ev = matchEvents(liveS, "1").events;
+ok(ev[0].kind === "lineups" && /^4-3-3: Mamardashvili; Tsimikas, Gomez, Araujo, Frimpong;/.test(ev[0].body), "team news in shape order: " + ev[0].body);
+ok(ev.filter(e => e.kind === "goals").map(e => e.title).join("|") === "GOAL! Liverpool 1–0 Bournemouth|GOAL! Liverpool 2–0 Bournemouth", "goals with the score");
+ok(matchEvents(ftS, "2").events.some(e => e.kind === "ft" && e.title === "Full-time: Liverpool 0–0 Leeds"), "full-time");
+const og = JSON.parse(JSON.stringify(liveS)); og.keyEvents.push({ id: "999", type: { type: "own-goal" }, text: "Own Goal by Joe Gomez, Liverpool. Liverpool 2, Bournemouth 1.", clock: { displayValue: "50'" }, team: { id: "364" }, participants: [{ athlete: { displayName: "Joe Gomez" } }] });
+og.keyEvents.push({ id: "1000", type: { type: "red-card" }, text: "Ryan Christie (Bournemouth) is shown the red card.", clock: { displayValue: "60'" }, team: { id: "349", displayName: "AFC Bournemouth" }, participants: [{ athlete: { displayName: "Ryan Christie" } }] });
+const oe = matchEvents(og, "3").events;
+ok(oe.find(e => e.id === "g999").title === "Goal: Liverpool 2–1 Bournemouth" && /own goal/.test(oe.find(e => e.id === "g999").body), "own goal against us isn't a GOAL!");
+ok(oe.some(e => e.kind === "reds" && /Christie/.test(e.title)), "red card");
+const ko = Date.parse("2026-12-19T17:30:00Z"); data = { fixtures: [{ ko: "2026-12-19T17:30:00Z", espn: { league: "eng.1", id: "777" } }] };
+sent = []; espn = liveS;
+ok((await live(env, fetcher, null, ko - 3 * 36e5)).skipped === "no game on" && !sent.length, "no ESPN calls away from match time");
+const pre = JSON.parse(JSON.stringify(liveS)); pre.header.competitions[0].status.type.state = "pre"; pre.keyEvents = []; espn = pre;
+r = await live(env, fetcher, null, ko - 60 * 60e3);
+ok(r.sent === 2 && sent.length === 2, "team news an hour before goes to both phones " + JSON.stringify(r));
+ok((await decrypt(sent[0][1].body)).title === "Liverpool team news v Bournemouth", "team news text");
+sent = []; espn = liveS; r = await live(env, fetcher, null, ko + 40 * 60e3);
+ok(r.sent === 2 && sent.length === 2, "two goals to the phone that wants goals only " + JSON.stringify(r));
+ok(!sent.some(s => s[0] === APPLE), "goals off means no goal alerts");
+sent = []; r = await live(env, fetcher, null, ko + 41 * 60e3); ok(r.sent === 0 && !sent.length, "nothing new, nothing sent");
+sent = []; espn = og; r = await live(env, fetcher, null, ko + 61 * 60e3); ok(r.sent === 3, "own goal (1 phone) and red card (2 phones) " + JSON.stringify(r));
+// joining part-way: a new game already going (e.g. just after setup) stays quiet about what already happened
+sent = []; data = { fixtures: [{ ko: "2026-12-19T17:30:00Z", espn: { league: "eng.1", id: "888" } }] }; espn = liveS;
+r = await live(env, fetcher, null, ko + 40 * 60e3); ok(r.quiet && !sent.length, "no flood when joining mid-game");
+ftS.header.competitions[0].status.type.state = "post"; espn = ftS; sent = [];
+data = { fixtures: [{ ko: "2026-12-19T17:30:00Z", espn: { league: "eng.1", id: "888" } }] };
+r = await live(env, fetcher, null, ko + 2 * 36e5); const fts = await Promise.all(sent.map(s => decrypt(s[1].body)));
+ok(r.sent >= 2 && fts.some(x => x.title === "Full-time: Liverpool 0–0 Leeds"), "full-time sent " + JSON.stringify(r) + JSON.stringify(fts.map(x=>x.title)));
+data = { fixtures: [{ ko: "2026-12-19T17:30:00Z", espn: { league: "eng.1);x", id: "888" } }] }; espn = ftS;
+ok(!(await live(env, fetcher, null, ko + 2 * 36e5)).error, "odd league name doesn't break the ESPN address");
+// the minute timer runs the ticket/news check only every 15 minutes
+data = { push: { id: "a3", title: "x" } };
+r = await scheduled(env, Date.parse("2026-12-19T17:07:00Z"), fetcher); ok(!r.alerts, "no data alert check at :07");
+r = await scheduled(env, Date.parse("2026-12-19T17:15:00Z"), fetcher); ok(r.alerts && r.alerts.id === "a3", "data alert check at :15 " + JSON.stringify(r));
+console.log("KV writes in this whole test:", env.SUBS.writes);
 console.log(fail ? "PUSH FAIL " + fail : "PUSH PASS"); process.exit(fail ? 1 : 0);

@@ -20,14 +20,20 @@ srv.listen(0,"127.0.0.1",async()=>{const port=srv.address().port,origin=`http://
   const body=new URL(q.url()).pathname==="/vapid"?{key:"B"+"A".repeat(86)}:{ok:true};return r.fulfill({body:JSON.stringify(body),contentType:"application/json",headers:{"access-control-allow-origin":origin}})});
  const p=await ctx.newPage();p.on("pageerror",e=>errs.push(e.message));
  await p.addInitScript(()=>{window.__csp=[];document.addEventListener("securitypolicyviolation",e=>window.__csp.push(e.violatedDirective+" "+e.blockedURI));
-  let sub=null;PushManager.prototype.getSubscription=async()=>sub;
-  PushManager.prototype.subscribe=async o=>{window.__key=o.applicationServerKey.length;sub={endpoint:"https://fcm.googleapis.com/fcm/send/test",unsubscribe:async()=>{sub=null;return true}};return sub}});
+  const mk=()=>({endpoint:"https://fcm.googleapis.com/fcm/send/test",toJSON:()=>({endpoint:"https://fcm.googleapis.com/fcm/send/test",keys:{p256dh:"B"+"A".repeat(86),auth:"A".repeat(22)}}),unsubscribe:async()=>{sub=null;sessionStorage.removeItem("sub");return true}});
+  let sub=sessionStorage.getItem("sub")?mk():null;PushManager.prototype.getSubscription=async()=>sub;
+  PushManager.prototype.subscribe=async o=>{window.__key=o.applicationServerKey.length;sub=mk();sessionStorage.setItem("sub","1");return sub}});
  await p.goto(origin+"/#fixtures");await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForTimeout(800);
  ok(await p.locator("#pushbox").isVisible(),"alerts box visible");ok((await p.locator("#pushbtn").innerText())==="Turn on alerts","button says turn on");
  await p.locator("#pushbtn").click();await p.waitForTimeout(600);
  ok((await p.locator("#pushbtn").innerText())==="Turn off alerts","button flips to off: "+await p.locator("#pushst").innerText());
  ok(await p.evaluate(()=>window.__key)===65,"public key decoded to 65 bytes");
- ok(calls.some(c=>c[1]==="/subscribe"&&JSON.parse(c[2]).endpoint.startsWith("https://fcm.")&&Object.keys(JSON.parse(c[2])).length===1),"only the endpoint is sent");
+ const sb=calls.filter(c=>c[1]==="/subscribe").map(c=>JSON.parse(c[2])).pop()||{};
+ ok(sb.endpoint&&sb.endpoint.startsWith("https://fcm.")&&sb.keys&&sb.keys.auth&&JSON.stringify(Object.keys(sb).sort())==='["endpoint","keys","prefs"]',"sends the endpoint, its keys and the choices only "+JSON.stringify(sb));
+ ok(await p.locator("#pprefs input[type=checkbox]").count()===5,"five alert switches");
+ await p.locator('#pprefs input[data-k="goals"]').uncheck();await p.waitForTimeout(400);
+ const sb2=calls.filter(c=>c[1]==="/subscribe").map(c=>JSON.parse(c[2])).pop()||{};ok(sb2.prefs&&sb2.prefs.goals===false&&sb2.prefs.ft===true,"switching goals off is saved "+JSON.stringify(sb2.prefs));
+ await p.reload();await p.waitForTimeout(800);ok(!(await p.locator('#pprefs input[data-k="goals"]').isChecked()),"choice remembered after reopening");
  await p.locator("#pushbtn").click();await p.waitForTimeout(500);
  ok(calls.some(c=>c[1]==="/unsubscribe"),"turning off tells the service");ok((await p.locator("#pushbtn").innerText())==="Turn on alerts","button back to on");
  ok(!(await p.evaluate(()=>window.__csp)).length,"no CSP violations "+JSON.stringify(await p.evaluate(()=>window.__csp)));ok(csp.includes(W),"CSP allows only the alert service");
@@ -38,7 +44,10 @@ srv.listen(0,"127.0.0.1",async()=>{const port=srv.address().port,origin=`http://
   console.log("notification",JSON.stringify(shown));
   ok(shown.length===1&&t.length<=80&&o.body.length<=200&&o.tag==="t1"&&o.data.url==="./","notification shown, trimmed, unsafe link dropped");
   shown.length=0;vm.runInNewContext(fs.readFileSync(path.join(SITE,"sw.js"),"utf8"),{self,caches:{},URL,fetch:async()=>{throw 0}});L.push({waitUntil:x=>w=x});await w;
-  ok(shown.length===1&&shown[0][0]==="Liverpool FC Tracker","offline push still shows a notification")}
+  ok(shown.length===1&&shown[0][0]==="Liverpool FC Tracker","offline push still shows a notification");
+  shown.length=0;L.push({data:{json:()=>({title:"GOAL! Liverpool 1–0 Spurs",body:"Isak 23'",url:"#lineups",tag:"match-1"})},waitUntil:x=>w=x});await w;
+  ok(shown.length===1&&shown[0][0]==="GOAL! Liverpool 1–0 Spurs"&&shown[0][1].tag==="match-1"&&shown[0][1].data.url==="./#lineups","match alert shows its own text");
+  shown.length=0;L.push({data:{json:()=>{throw 0}},waitUntil:x=>w=x});await w;ok(shown.length===1,"unreadable alert still shows something")}
  ok(!(await p.evaluate(()=>!!window.pwned)),"no script injection");ok(!errs.length,"page errors "+errs);
  // without a configured service the box stays hidden (the normal smoke test site)
  await b.close();srv.close();fs.rmSync(T,{recursive:true,force:true});console.log(fail?"PUSHUI FAIL "+fail:"PUSHUI PASS");process.exit(fail?1:0)});

@@ -239,7 +239,7 @@ th button[data-s]::after{content:" ↓";color:var(--red)}
 .lauto{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px}
 .lauto input{width:20px;height:20px;accent-color:var(--red)}
 .ox{margin-top:12px;display:grid;gap:10px}
-.pushbox{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;margin:14px 0}.pushbox h2{margin:0 0 4px}.pushbox p{margin:0 0 10px}.pbtn{font:600 16px Barlow,sans-serif;background:var(--red);color:#fff;border:0;border-radius:10px;padding:10px 16px;min-height:44px}.pbtn:disabled{opacity:.6}
+.pushbox{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;margin:14px 0}.pushbox h2{margin:0 0 4px}.pushbox p{margin:0 0 10px}.pbtn{font:600 16px Barlow,sans-serif;background:var(--red);color:#fff;border:0;border-radius:10px;padding:10px 16px;min-height:44px}.pbtn:disabled{opacity:.6}.pprefs{display:grid;gap:8px;margin-top:12px}.pprefs label{display:flex;gap:10px;align-items:center;font-size:16px;min-height:36px}.pprefs input{width:22px;height:22px;accent-color:var(--red)}
 .oxi{margin-top:12px}.oxi h4,.pat h4{margin:0 0 6px;font:700 18px "Barlow Condensed",sans-serif}
 .opitch{position:relative;aspect-ratio:3/3.4;max-width:340px;border-radius:12px;background:repeating-linear-gradient(180deg,var(--grass) 0 10%,var(--grass2) 10% 20%);overflow:hidden}
 .opitch::before{content:"";position:absolute;inset:6px;border:2px solid #ffffff55;border-radius:6px}
@@ -499,7 +499,7 @@ footer li{margin:4px 0;font-size:15px}
 <section class="view band" id="v-fixtures">
  <div class="wrap">
   <h2>Fixtures, TV and tickets</h2>
-  <div class="pushbox" id="pushbox" hidden><h2>Alerts on this phone</h2><p id="pushst"></p><button type="button" class="pbtn" id="pushbtn" hidden>Turn on alerts</button></div>
+  <div class="pushbox" id="pushbox" hidden><h2>Alerts on this phone</h2><p id="pushst"></p><button type="button" class="pbtn" id="pushbtn" hidden>Turn on alerts</button><div class="pprefs" id="pprefs" hidden></div></div>
   <div class="fxl" id="fxlist"></div>
   <p class="note">Times are UK. Ticket notes are for an All Red member with 0 credits.</p>
   <div class="sec"></div>
@@ -1071,21 +1071,28 @@ if(SITE&&"serviceWorker" in navigator&&window.isSecureContext){const had=!!navig
  navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had&&!rl){rl=true;location.reload()}});  // a new version took over: show it
  navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>{document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")r.update().catch(()=>{})})}).catch(()=>{})}
 const PUSH=SITE&&typeof D.pushService==="string"&&/^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)*\.workers\.dev$/.test(D.pushService)?D.pushService:null;
-function setPush(on){const b=$("pushbtn");b.hidden=false;b.textContent=on?"Turn off alerts":"Turn on alerts";b.dataset.on=on?"1":"";
- $("pushst").textContent=on?"Alerts are on for this device. You'll get one when tickets you could buy go on sale or big news breaks.":Notification.permission==="denied"?"Notifications are blocked for this site. Allow them in your phone's settings, then come back here.":"Get a notification when tickets you could buy go on sale or big news breaks. Nothing else is sent, and you can turn it off here any time."}
+const PK=[["alerts","Ticket sales you could use and big news"],["lineups","Team news, about an hour before kick-off"],["goals","Goals, with the score"],["reds","Red cards"],["ft","Full-time result"]];
+function prefs(){let p={};try{p=JSON.parse(localStorage.getItem("lfc-alert-prefs")||"{}")||{}}catch(e){}const o={};PK.forEach(([k])=>o[k]=p[k]!==false);return o}
+const subBody=(s,ex)=>{const j=s&&typeof s.toJSON==="function"?s.toJSON():{endpoint:s.endpoint};return JSON.stringify(Object.assign({endpoint:j.endpoint,keys:j.keys&&{p256dh:j.keys.p256dh,auth:j.keys.auth},prefs:prefs()},ex||{}))};
+const pushPost=(p,body)=>fetch(PUSH+p,{method:"POST",headers:{"Content-Type":"application/json"},body});
+function prefsUI(on){const box=$("pprefs");box.hidden=!on;if(!on){box.innerHTML="";return}const p=prefs();
+ box.innerHTML=PK.map(([k,l])=>`<label><input type="checkbox" data-k="${k}" ${p[k]?"checked":""}> ${l}</label>`).join("");
+ box.querySelectorAll("input").forEach(i=>i.addEventListener("change",async()=>{const q=prefs();q[i.dataset.k]=i.checked;try{localStorage.setItem("lfc-alert-prefs",JSON.stringify(q))}catch(e){}
+  try{const s=await(await navigator.serviceWorker.ready).pushManager.getSubscription();if(s&&!(await pushPost("/subscribe",subBody(s))).ok)throw 0}catch(e){$("pushst").textContent="Couldn't save that just now. Check your signal and try again."}}))}
+function setPush(on){const b=$("pushbtn");b.hidden=false;b.textContent=on?"Turn off alerts":"Turn on alerts";b.dataset.on=on?"1":"";prefsUI(on);
+ $("pushst").textContent=on?"Alerts are on for this device. Choose which ones you want:":Notification.permission==="denied"?"Notifications are blocked for this site. Allow them in your phone's settings, then come back here.":"Get a notification for ticket sales you could use, big news, and Liverpool's team news, goals, red cards and results during games. You choose which, and can turn them off here any time."}
 function pushUI(){const box=$("pushbox");if(!PUSH){box.hidden=true;return}box.hidden=false;
  const ios=/iPhone|iPad|iPod/.test(navigator.userAgent),standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
  if(!window.isSecureContext||!("serviceWorker" in navigator)||!("PushManager" in window)||!("Notification" in window)){$("pushbtn").hidden=true;
   $("pushst").textContent=ios&&!standalone?"On iPhone, add the app to your Home Screen first (tap Share, then Add to Home Screen). Open it from there and turn alerts on.":"This browser can't show alerts. Try Chrome or Safari, or the app on your Home Screen.";return}
- setPush(false);navigator.serviceWorker.ready.then(r=>r.pushManager.getSubscription()).then(s=>setPush(!!s)).catch(()=>{})}
+ setPush(false);navigator.serviceWorker.ready.then(r=>r.pushManager.getSubscription()).then(s=>{setPush(!!s);if(s)pushPost("/subscribe",subBody(s)).catch(()=>{})}).catch(()=>{})}
 async function pushToggle(){const b=$("pushbtn");b.disabled=true;
- try{const reg=await navigator.serviceWorker.ready;let s=await reg.pushManager.getSubscription();const post=(p,ep)=>fetch(PUSH+p,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({endpoint:ep})});
-  if(b.dataset.on){if(s){await post("/unsubscribe",s.endpoint).catch(()=>{});await s.unsubscribe()}setPush(false);return}
+ try{const reg=await navigator.serviceWorker.ready;let s=await reg.pushManager.getSubscription();  if(b.dataset.on){if(s){await pushPost("/unsubscribe",JSON.stringify({endpoint:s.endpoint})).catch(()=>{});await s.unsubscribe()}setPush(false);return}
   if(await Notification.requestPermission()!=="granted"){setPush(false);return}
   const k=String((await (await fetch(PUSH+"/vapid")).json()).key||"");if(!/^[A-Za-z0-9_-]{80,100}$/.test(k))throw 0;
   const key=Uint8Array.from(atob(k.replace(/-/g,"+").replace(/_/g,"/")+"==".slice(0,(4-k.length%4)%4)),c=>c.charCodeAt(0));
   s=s||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:key});
-  if(!(await post("/subscribe",s.endpoint)).ok)throw 0;setPush(true)}
+  if(!(await pushPost("/subscribe",subBody(s))).ok)throw 0;setPush(true)}
  catch(e){$("pushst").textContent="Couldn't change alerts just now. Check your signal and try again."}
  finally{b.disabled=false}}
 $("pushbtn").addEventListener("click",pushToggle);pushUI();

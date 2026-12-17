@@ -17,16 +17,19 @@ self.addEventListener("fetch", e => {
     return r;
   }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(r => r || caches.match("index.html"))));
 });
-// Alerts: the alert service sends an empty ping; the alert text comes from our own data.json.
+// Alerts: match alerts arrive encrypted with their text; ticket/news alerts may arrive empty, and then the
+// text comes from our own data.json. Everything is shown as plain text.
 self.addEventListener("push", e => {
-  e.waitUntil(fetch("data.json?alert=" + Date.now(), { cache: "no-store" }).then(r => r.json()).catch(() => null).then(d => {
-    const p = d && d.push && typeof d.push === "object" ? d.push : {};
-    const s = (v, n) => typeof v === "string" ? v.slice(0, n) : "";
-    const link = typeof p.url === "string" && /^#[a-z]+$/.test(p.url) ? "./" + p.url : "./";
+  const s = (v, n) => typeof v === "string" ? v.slice(0, n) : "";
+  const show = p => {
+    p = p && typeof p === "object" ? p : {};
+    const link = /^#[a-z]+$/.test(s(p.url, 20)) ? "./" + p.url : "./";
     return self.registration.showNotification(s(p.title, 80) || "Liverpool FC Tracker", {
-      body: s(p.body, 200) || "There's a new update in the app.", tag: s(p.id, 40) || "lfc", icon: "icon-192.png", badge: "icon-192.png", data: { url: link }
+      body: s(p.body, 200) || "There's a new update in the app.", tag: s(p.tag, 60) || s(p.id, 40) || "lfc", renotify: true, icon: "icon-192.png", badge: "icon-192.png", data: { url: link }
     });
-  }));
+  };
+  let p = null; try { p = e.data ? e.data.json() : null; } catch (_) { p = null; }
+  e.waitUntil(p ? show(p) : fetch("data.json?alert=" + Date.now(), { cache: "no-store" }).then(r => r.json()).catch(() => null).then(d => show(d && d.push)));
 });
 self.addEventListener("notificationclick", e => {
   e.notification.close();
