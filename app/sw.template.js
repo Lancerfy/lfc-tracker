@@ -11,7 +11,8 @@ self.addEventListener("fetch", e => {
   const u = new URL(e.request.url);
   if (e.request.method !== "GET" || u.origin !== self.location.origin) return;
   // network first, so updates show straight away; fall back to the saved copy when offline
-  e.respondWith(fetch(e.request).then(r => {
+  // no-cache: always check with the server (cheap: unchanged files come back as 304), so the Home Screen app never shows an old version
+  e.respondWith(fetch(u.href, { cache: "no-cache", credentials: "same-origin" }).then(r => {
     if (r.ok && r.type === "basic") { const c = r.clone(); caches.open(CACHE).then(x => x.put(e.request, c)); }
     return r;
   }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(r => r || caches.match("index.html"))));

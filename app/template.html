@@ -1066,7 +1066,9 @@ $("refresh").addEventListener("click",async()=>{
 $("lnow").addEventListener("click",()=>SITE?(eF&&espnFetch(eF)):liveFetch());
 $("lauto").addEventListener("change",liveSchedule);
 document.addEventListener("visibilitychange",()=>{if(SITE){if(!document.hidden){siteData();espnLoop()}}else liveSchedule()});
-if(SITE&&"serviceWorker" in navigator&&window.isSecureContext)navigator.serviceWorker.register("sw.js").catch(()=>{});
+if(SITE&&"serviceWorker" in navigator&&window.isSecureContext){const had=!!navigator.serviceWorker.controller;let rl=false;
+ navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had&&!rl){rl=true;location.reload()}});  // a new version took over: show it
+ navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>{document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")r.update().catch(()=>{})})}).catch(()=>{})}
 const PUSH=SITE&&typeof D.pushService==="string"&&/^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)*\.workers\.dev$/.test(D.pushService)?D.pushService:null;
 function setPush(on){const b=$("pushbtn");b.hidden=false;b.textContent=on?"Turn off alerts":"Turn on alerts";b.dataset.on=on?"1":"";
  $("pushst").textContent=on?"Alerts are on for this device. You'll get one when tickets you could buy go on sale or big news breaks.":Notification.permission==="denied"?"Notifications are blocked for this site. Allow them in your phone's settings, then come back here.":"Get a notification when tickets you could buy go on sale or big news breaks. Nothing else is sent, and you can turn it off here any time."}
