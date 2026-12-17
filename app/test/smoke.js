@@ -36,6 +36,9 @@ const cases={good,evil:evil(),broken:broken(),garbage:"{not json"};
    out[t]=await p.evaluate(t=>{const s=document.getElementById("v-"+t);return s?s.innerText.length:-1},t)}
   out.navFit=await p.evaluate(()=>[...document.querySelectorAll("nav a")].every(a=>a.scrollWidth<=a.clientWidth+1));if(!out.navFit)errs.push("JS: bottom tab labels don't fit");out.titleFit=await p.evaluate(()=>{const h=document.querySelector("header h1");return h.scrollWidth<=h.clientWidth+1});if(!out.titleFit)errs.push("JS: title cut off");
   out.theme=await p.evaluate(()=>{const bg=()=>getComputedStyle(document.body).backgroundColor;const a=bg();document.getElementById("theme").click();const c=bg();document.getElementById("theme").click();return a!==c&&bg()===a});if(!out.theme)errs.push("JS: light/dark toggle broken");
+  out.settings=await p.evaluate(async()=>{document.getElementById("setbtn").click();await new Promise(r=>setTimeout(r,150));const v=document.getElementById("v-settings");const r={shown:v.classList.contains("on"),theme:v.querySelectorAll("#themeseg button").length,alertsInFixtures:!!document.querySelector("#v-fixtures #pushbox")};
+   v.querySelector('#themeseg [data-t="dark"]').click();r.dark=getComputedStyle(document.body).backgroundColor;v.querySelector('#themeseg [data-t="auto"]').click();location.hash="lineups";return r});
+  if(!out.settings.shown||out.settings.theme!==3||out.settings.alertsInFixtures)errs.push("JS: settings page broken");
   out.chips=await p.locator(".pitch .chip").count();
   await p.evaluate(()=>location.hash="lineups");await p.waitForTimeout(150);
   out.toggleGone=!(await p.locator("#xiview").count());out.trend=await p.locator("#rec .cr").count();out.learnTitle=await p.evaluate(()=>{const e=document.querySelector("#modelsec h2");return e?e.textContent:""});

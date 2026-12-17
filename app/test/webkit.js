@@ -13,6 +13,7 @@ srv.listen(0,"127.0.0.1",async()=>{let b;try{b=await pw.webkit.launch()}catch(e)
  for(const t of ["lineups","injuries","stats","news","rumours","fixtures"]){await p.evaluate(t=>location.hash=t,t);await p.waitForTimeout(300);
   ok(await p.evaluate(t=>document.getElementById("v-"+t).innerText.length>200,t),"tab "+t+" empty")}
  ok(await p.locator(".pitch .chip").count()===11,"pitch");
+ await p.locator("#setbtn").click();await p.waitForTimeout(300);
  const box=await p.locator("#pushbox").isVisible();ok(box,"alerts box hidden");
  console.log("alerts box:",box,JSON.stringify(await p.locator("#pushbox").innerText()),"PushManager:",await p.evaluate(()=>"PushManager" in window));
  ok(!errs.length,"script errors "+errs.join("; "));

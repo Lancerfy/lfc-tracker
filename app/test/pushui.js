@@ -23,7 +23,7 @@ srv.listen(0,"127.0.0.1",async()=>{const port=srv.address().port,origin=`http://
   const mk=()=>({endpoint:"https://fcm.googleapis.com/fcm/send/test",toJSON:()=>({endpoint:"https://fcm.googleapis.com/fcm/send/test",keys:{p256dh:"B"+"A".repeat(86),auth:"A".repeat(22)}}),unsubscribe:async()=>{sub=null;sessionStorage.removeItem("sub");return true}});
   let sub=sessionStorage.getItem("sub")?mk():null;PushManager.prototype.getSubscription=async()=>sub;
   PushManager.prototype.subscribe=async o=>{window.__key=o.applicationServerKey.length;sub=mk();sessionStorage.setItem("sub","1");return sub}});
- await p.goto(origin+"/#fixtures");await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForTimeout(800);
+ await p.goto(origin+"/#settings");await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForTimeout(800);
  ok(await p.locator("#pushbox").isVisible(),"alerts box visible");ok((await p.locator("#pushbtn").innerText())==="Turn on alerts","button says turn on");
  await p.locator("#pushbtn").click();await p.waitForTimeout(600);
  ok((await p.locator("#pushbtn").innerText())==="Turn off alerts","button flips to off: "+await p.locator("#pushst").innerText());

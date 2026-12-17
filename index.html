@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lBXilgYII1mhYOy6Jg4zBjXVnx76+UrVtD9uXAndm54=' 'sha256-sXWmVuIAPe5va6uk5Xh8kzyAJGnYvYCMLULWGTCQXZ4='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com https://lfc-alerts.lancerfy.workers.dev; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lBXilgYII1mhYOy6Jg4zBjXVnx76+UrVtD9uXAndm54=' 'sha256-GdTTOdRSi+EezP/GZiV5zk7oAp80t9vTn4D+sEiO7CM='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com https://lfc-alerts.lancerfy.workers.dev; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <script>try{const t=localStorage.getItem("lfc-theme");if(t==="dark"||t==="light")document.documentElement.style.colorScheme=t}catch(e){}</script>
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,8 +27,8 @@ header.band{background:var(--red);color:#fff;padding-top:max(20px,env(safe-area-
 header p{margin:4px 0 0;opacity:.9;font-size:15px}
 .btn{font:600 15px Barlow,sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
 header .btn{color:#fff}
-.hbtns{display:flex;gap:6px;flex:none}.btn.ib{padding:0;width:44px;font-size:20px;line-height:1}
-@media (max-width:430px){header .btn{padding:6px 9px;font-size:14px}header .btn.ib{padding:0;width:34px;border-color:transparent;font-size:19px}.hbtns{gap:2px}header.band .brand svg{width:28px}header.band .brand{gap:7px}header.band .hrow{gap:8px}header .brand h1{font-size:16.5px;letter-spacing:0}}
+.hbtns{display:flex;gap:6px;flex:none}.btn.ib{padding:0;width:44px;font-size:20px;line-height:1;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}.pushbox h3{margin:0 0 6px}
+@media (max-width:430px){header .btn{padding:6px 9px;font-size:14px}header .btn.ib{padding:0;width:36px;min-height:40px;border-color:transparent;font-size:20px}.hbtns{gap:2px}header.band .brand svg{width:28px}header.band .brand{gap:7px}header.band .hrow{gap:8px}header .brand h1{font-size:16.5px;letter-spacing:0}}
 @media (max-width:370px){header.band{padding-left:8px;padding-right:8px}header.band .wrap{padding-left:4px;padding-right:4px}header .hbtns .btn:not(.ib){padding:6px 7px}}
 .btn:disabled{opacity:.6;cursor:wait}
 button:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
@@ -308,7 +308,7 @@ footer li{margin:4px 0;font-size:15px}
     <p>Unofficial fan app · <span id="upd">Updated</span></p>
    </div>
   </div>
-  <div class="hbtns"><button class="btn ib" id="theme" type="button" aria-label="Switch to dark mode">☾</button><button class="btn" id="refresh" type="button">Refresh</button></div>
+  <div class="hbtns"><button class="btn ib" id="theme" type="button" aria-label="Switch to dark mode">☾</button><a class="btn ib" id="setbtn" href="#settings" aria-label="Settings and alerts" title="Settings and alerts">⚙</a><button class="btn ib" id="refresh" type="button" aria-label="Refresh" title="Refresh">↻</button></div>
  </div>
 </header>
 
@@ -496,10 +496,19 @@ footer li{margin:4px 0;font-size:15px}
  </div>
 </section>
 
+<section class="view band" id="v-settings">
+ <div class="wrap">
+  <h2>Settings</h2>
+  <div class="pushbox" id="pushbox" hidden><h3>Alerts</h3><p id="pushst"></p><button type="button" class="pbtn" id="pushbtn" hidden>Turn on alerts</button><div class="pprefs" id="pprefs" hidden></div>
+   <p class="note">Alerts are set separately on each device. Turn them on here on every phone, tablet or computer you want them on.</p></div>
+  <div class="pushbox"><h3>Appearance</h3><div class="seg" id="themeseg" role="group" aria-label="Appearance"><button type="button" data-t="light" aria-pressed="false">Light</button><button type="button" data-t="dark" aria-pressed="false">Dark</button><button type="button" data-t="auto" aria-pressed="false">Match device</button></div></div>
+  <p><a href="#lineups">Back to the app</a></p>
+ </div>
+</section>
+
 <section class="view band" id="v-fixtures">
  <div class="wrap">
   <h2>Fixtures, TV and tickets</h2>
-  <div class="pushbox" id="pushbox" hidden><h2>Alerts on this phone</h2><p id="pushst"></p><button type="button" class="pbtn" id="pushbtn" hidden>Turn on alerts</button><div class="pprefs" id="pprefs" hidden></div></div>
   <div class="fxl" id="fxlist"></div>
   <p class="note">Times are UK. Ticket notes are for an All Red member with 0 credits.</p>
   <div class="sec"></div>
@@ -552,7 +561,7 @@ footer li{margin:4px 0;font-size:15px}
   </ul>
   <p class="note" style="color:#f0dadd">Squawka lists Barcola as suspended for Spurs, but the club says his ban was served against Leeds.</p>
   <p class="note" style="color:#f0dadd">Liverpool FC Tracker is an unofficial fan app. It isn't made by or connected to Liverpool Football Club.</p>
-  <p class="note">App version 17 Dec 16:06</p>
+  <p class="note">App version 17 Dec 16:11</p>
  </div>
 </footer>
 
@@ -1034,7 +1043,7 @@ $("press").innerHTML=PR.map(([l,...v])=>{const m=Math.max(...v),lo=/^(Distance|P
 const CA=[["Jacquet",1209,18],["Van Dijk",1184,21],["Muñoz",1124,27],["Ngumoha",930,41],["Szoboszlai",920,43],["Barcola",888,48],["Wirtz",715,73],["Kerkez",639,93],["Gakpo",638,94],["Mac Allister",571,118],["Araujo",401,178],["Nyoni",368,192],["Isak",265,247],["Frimpong",226,266]];
 $("carry").innerHTML=CA.map(([n,m,r])=>`<div class="cr"><span>${n}</span><i style="width:${(m/1209*100).toFixed(1)}%"></i><em>${m.toLocaleString("en-GB")} m · #${r}</em></div>`).join("")+`<p class="note">League leader for context: Van Hecke (Spurs), 2,631 m.</p>`;
 
-const views=["lineups","injuries","stats","news","rumours","fixtures"];
+const views=["lineups","injuries","stats","news","rumours","fixtures","settings"];
 function route(){
  let h=location.hash.slice(1);if(h==="tickets")h="fixtures";const v=views.includes(h)?h:"lineups";
  views.forEach(x=>$("v-"+x).classList.toggle("on",x===v));
@@ -1058,11 +1067,12 @@ function apply(snap){
  try{docRef.onSnapshot(apply,()=>{})}catch(e){}
 })();
 $("refresh").addEventListener("click",async()=>{
- const b=$("refresh");b.disabled=true;b.textContent="Checking…";
+ const b=$("refresh");b.disabled=true;b.textContent="…";b.setAttribute("aria-label","Checking");
  let msg="Up to date";
- if(SITE){if(await siteData())msg="Updated";if(eF)espnFetch(eF);b.textContent=msg;setTimeout(()=>{b.textContent="Refresh";b.disabled=false},2000);return}
+ const done=m=>{b.textContent=m==="Couldn't check"?"!":"✓";b.title=m;b.setAttribute("aria-label",m);setTimeout(()=>{b.textContent="↻";b.title="Refresh";b.setAttribute("aria-label","Refresh");b.disabled=false},2000)};
+ if(SITE){if(await siteData())msg="Updated";if(eF)espnFetch(eF);return done(msg)}
  try{if(docRef){const s=await docRef.get();if(apply(s))msg="Updated"}}catch(e){msg="Couldn't check"}
- b.textContent=msg;setTimeout(()=>{b.textContent="Refresh";b.disabled=false},2000);
+ done(msg);
 });
 $("lnow").addEventListener("click",()=>SITE?(eF&&espnFetch(eF)):liveFetch());
 $("lauto").addEventListener("change",liveSchedule);
@@ -1080,11 +1090,11 @@ function prefsUI(on){const box=$("pprefs");box.hidden=!on;if(!on){box.innerHTML=
  box.querySelectorAll("input").forEach(i=>i.addEventListener("change",async()=>{const q=prefs();q[i.dataset.k]=i.checked;try{localStorage.setItem("lfc-alert-prefs",JSON.stringify(q))}catch(e){}
   try{const s=await(await navigator.serviceWorker.ready).pushManager.getSubscription();if(s&&!(await pushPost("/subscribe",subBody(s))).ok)throw 0}catch(e){$("pushst").textContent="Couldn't save that just now. Check your signal and try again."}}))}
 function setPush(on){const b=$("pushbtn");b.hidden=false;b.textContent=on?"Turn off alerts":"Turn on alerts";b.dataset.on=on?"1":"";prefsUI(on);
- $("pushst").textContent=on?"Alerts are on for this device. Choose which ones you want:":Notification.permission==="denied"?"Notifications are blocked for this site. Allow them in your phone's settings, then come back here.":"Get a notification for ticket sales you could use, big news, and Liverpool's team news, goals, red cards and results during games. You choose which, and can turn them off here any time."}
+ $("pushst").textContent=on?"Alerts are on for this device. Choose which ones you want:":Notification.permission==="denied"?"Notifications are blocked for this site. Allow them in your device or browser settings, then come back here.":"Get a notification for ticket sales you could use, big news, and Liverpool's team news, goals, red cards and results during games. You choose which, and can turn them off here any time."}
 function pushUI(){const box=$("pushbox");if(!PUSH){box.hidden=true;return}box.hidden=false;
  const ios=/iPhone|iPad|iPod/.test(navigator.userAgent),standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
  if(!window.isSecureContext||!("serviceWorker" in navigator)||!("PushManager" in window)||!("Notification" in window)){$("pushbtn").hidden=true;
-  $("pushst").textContent=ios&&!standalone?"On iPhone, add the app to your Home Screen first (tap Share, then Add to Home Screen). Open it from there and turn alerts on.":"This browser can't show alerts. Try Chrome or Safari, or the app on your Home Screen.";return}
+  $("pushst").textContent=ios&&!standalone?"On iPhone, add the app to your Home Screen first (tap Share, then Add to Home Screen). Open it from there and turn alerts on.":"This browser can't show alerts. Try Chrome, Edge, Firefox or Safari, or the app on your Home Screen.";return}
  setPush(false);navigator.serviceWorker.ready.then(r=>r.pushManager.getSubscription()).then(s=>{setPush(!!s);if(s)pushPost("/subscribe",subBody(s)).catch(()=>{})}).catch(()=>{})}
 async function pushToggle(){const b=$("pushbtn");b.disabled=true;
  try{const reg=await navigator.serviceWorker.ready;let s=await reg.pushManager.getSubscription();  if(b.dataset.on){if(s){await pushPost("/unsubscribe",JSON.stringify({endpoint:s.endpoint})).catch(()=>{});await s.unsubscribe()}setPush(false);return}
@@ -1097,8 +1107,11 @@ async function pushToggle(){const b=$("pushbtn");b.disabled=true;
  finally{b.disabled=false}}
 $("pushbtn").addEventListener("click",pushToggle);pushUI();
 const themeNow=()=>{const c=document.documentElement.style.colorScheme;return c==="dark"||c==="light"?c:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"};
-function themeBtn(){const d=themeNow()==="dark",b=$("theme");b.textContent=d?"☀":"☾";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=b.getAttribute("aria-label")}
-$("theme").addEventListener("click",()=>{const t=themeNow()==="dark"?"light":"dark";document.documentElement.style.colorScheme=t;try{localStorage.setItem("lfc-theme",t)}catch(e){}themeBtn();try{form()}catch(e){}});
+function themeBtn(){const d=themeNow()==="dark",b=$("theme");b.textContent=d?"☀":"☾";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=b.getAttribute("aria-label");
+ const c=document.documentElement.style.colorScheme,cur=c==="dark"||c==="light"?c:"auto";document.querySelectorAll("#themeseg button").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.t===cur)))}
+function setTheme(t){if(t==="auto"){document.documentElement.style.colorScheme="";try{localStorage.removeItem("lfc-theme")}catch(e){}}else{document.documentElement.style.colorScheme=t;try{localStorage.setItem("lfc-theme",t)}catch(e){}}themeBtn();try{form()}catch(e){}}
+document.querySelectorAll("#themeseg button").forEach(x=>x.addEventListener("click",()=>setTheme(x.dataset.t)));
+$("theme").addEventListener("click",()=>setTheme(themeNow()==="dark"?"light":"dark"));
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",themeBtn);themeBtn();
 if(SITE){siteData();setInterval(siteData,15*60e3);setInterval(()=>{if(eF)espnSetup(eF)},60e3)}
 setInterval(()=>{if(liveF&&SAMPLE)liveSetup(liveF)},60e3);
