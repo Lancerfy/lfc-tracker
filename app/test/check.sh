@@ -19,6 +19,8 @@ PY
 if grep -qiE "le11|loughborough|robrowley|@gmail|aged 27|\bRob('s)?\b" site/index.html site/data.json index.html; then echo "FAIL privacy: personal details found"; exit 1; fi
 # the app's source files are public on GitHub too
 if grep -rIliE "le11|loughborough|robrowley|@gmail|aged 27|\bRob('s)?\b" --exclude-dir=test --exclude-dir=node_modules . ; then echo "FAIL privacy: personal details in source files"; exit 1; fi
+python3 -I test/ics_test.py "$D/site"
+grep -q "id=\"calapple\" href=\"webcal://lancerfy.github.io/lfc-tracker/fixtures.ics\"" site/index.html || { echo "FAIL calendar button missing"; exit 1; }
 NODE_PATH="$(npm root -g)" timeout 170 node test/smoke.js "$D/site"
 NODE_PATH="$(npm root -g)" timeout 60 node test/offline.js "$D/site"
 NODE_PATH="$(npm root -g)" timeout 60 node test/positions.js "$D/site"

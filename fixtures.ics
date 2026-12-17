@@ -1,0 +1,322 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//LFC Tracker//Fixtures//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Liverpool fixtures (LFC Tracker)
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401879200@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:61690
+DTSTART:20261219T173000Z
+DURATION:PT2H
+SUMMARY:Liverpool v Tottenham Hotspur (Sky Sports)
+LOCATION:Anfield
+DESCRIPTION:Premier League. TV: Sky Sports. From LFC Tracker\, an unoffici
+ al fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878733@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:71770
+DTSTART:20261226T173000Z
+DURATION:PT2H
+SUMMARY:Hull City v Liverpool (Sky Sports)
+LOCATION:The MKM Stadium
+DESCRIPTION:Premier League. TV: Sky Sports. From LFC Tracker\, an unoffici
+ al fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879194@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:77695
+DTSTART:20261230T201500Z
+DURATION:PT2H
+SUMMARY:Aston Villa v Liverpool (Sky Sports)
+LOCATION:Villa Park
+DESCRIPTION:Premier League. TV: Sky Sports. From LFC Tracker\, an unoffici
+ al fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879181@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:81700
+DTSTART:20270102T150000Z
+DURATION:PT2H
+SUMMARY:Liverpool v Coventry City
+LOCATION:Anfield
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878727@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:86335
+DTSTART:20270105T201500Z
+DURATION:PT2H
+SUMMARY:Sunderland v Liverpool (Sky Sports)
+LOCATION:Stadium of Light
+DESCRIPTION:Premier League. TV: Sky Sports. From LFC Tracker\, an unoffici
+ al fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401939112@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:91915
+DTSTART:20270109T171500Z
+DURATION:PT2H
+SUMMARY:Nottingham Forest v Liverpool (TNT Sports\, BBC One)
+LOCATION:The City Ground
+DESCRIPTION:FA Cup. TV: TNT Sports\, BBC One. From LFC Tracker\, an unoffi
+ cial fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879166@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:1860
+DTSTART:20270116T150000Z
+DURATION:PT2H
+SUMMARY:Liverpool v Crystal Palace
+LOCATION:Anfield
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915360@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:6480
+DTSTART:20270119T200000Z
+DURATION:PT2H
+SUMMARY:Internazionale v Liverpool (Amazon Prime Video)
+LOCATION:San Siro
+DESCRIPTION:Champions League. TV: Amazon Prime Video. From LFC Tracker\, a
+ n unofficial fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878718@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:13470
+DTSTART:20270124T163000Z
+DURATION:PT2H
+SUMMARY:Manchester United v Liverpool (Sky Sports)
+LOCATION:Old Trafford
+DESCRIPTION:Premier League. TV: Sky Sports. From LFC Tracker\, an unoffici
+ al fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401915353@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:18000
+DTSTART:20270127T200000Z
+DURATION:PT2H
+SUMMARY:Liverpool v Lens (TNT Sports)
+LOCATION:Anfield
+DESCRIPTION:Champions League. TV: TNT Sports. From LFC Tracker\, an unoffi
+ cial fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879155@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:21870
+DTSTART:20270130T123000Z
+DURATION:PT2H
+SUMMARY:Liverpool v Everton
+LOCATION:Anfield
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878712@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:32100
+DTSTART:20270206T150000Z
+DURATION:PT2H
+SUMMARY:Arsenal v Liverpool
+LOCATION:Emirates Stadium
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879145@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:38160
+DTSTART:20270210T200000Z
+DURATION:PT2H
+SUMMARY:Coventry City v Liverpool
+LOCATION:Coventry Building Society Arena
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878703@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:52260
+DTSTART:20270220T150000Z
+DURATION:PT2H
+SUMMARY:Liverpool v Hull City
+LOCATION:Anfield
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879129@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:62340
+DTSTART:20270227T150000Z
+DURATION:PT2H
+SUMMARY:Tottenham Hotspur v Liverpool
+LOCATION:Tottenham Hotspur Stadium
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879125@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:68400
+DTSTART:20270303T200000Z
+DURATION:PT2H
+SUMMARY:Liverpool v Aston Villa
+LOCATION:Anfield
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878690@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:82500
+DTSTART:20270313T150000Z
+DURATION:PT2H
+SUMMARY:Liverpool v Ipswich Town
+LOCATION:Anfield
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879111@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:92580
+DTSTART:20270320T150000Z
+DURATION:PT2H
+SUMMARY:Fulham v Liverpool
+LOCATION:Craven Cottage
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879101@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:22760
+DTSTART:20270410T140000Z
+DURATION:PT2H
+SUMMARY:Liverpool v Newcastle United
+LOCATION:Anfield
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878681@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:32840
+DTSTART:20270417T140000Z
+DURATION:PT2H
+SUMMARY:Nottingham Forest v Liverpool
+LOCATION:The City Ground
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879092@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:42920
+DTSTART:20270424T140000Z
+DURATION:PT2H
+SUMMARY:Leeds United v Liverpool
+LOCATION:Elland Road
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878674@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:53000
+DTSTART:20270501T140000Z
+DURATION:PT2H
+SUMMARY:Liverpool v Chelsea
+LOCATION:Anfield
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878668@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:63080
+DTSTART:20270508T140000Z
+DURATION:PT2H
+SUMMARY:Manchester City v Liverpool
+LOCATION:Etihad Stadium
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878663@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:73160
+DTSTART:20270515T140000Z
+DURATION:PT2H
+SUMMARY:Liverpool v Brentford
+LOCATION:Anfield
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401878662@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:84680
+DTSTART:20270523T140000Z
+DURATION:PT2H
+SUMMARY:Brighton & Hove Albion v Liverpool
+LOCATION:American Express Stadium
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401879059@lfc-tracker
+DTSTAMP:20261217T203507Z
+SEQUENCE:94820
+DTSTART:20270530T150000Z
+DURATION:PT2H
+SUMMARY:Liverpool v AFC Bournemouth
+LOCATION:Anfield
+DESCRIPTION:Premier League. TV not confirmed yet. From LFC Tracker\, an un
+ official fan app: https://lancerfy.github.io/lfc-tracker/
+URL:https://lancerfy.github.io/lfc-tracker/#fixtures
+END:VEVENT
+END:VCALENDAR

@@ -5,7 +5,7 @@
 set -euo pipefail
 D="$(cd "$(dirname "$0")" && pwd)"; R="$(cd "$D/.." && pwd)"; MSG="${1:-Daily update}"
 bash "$D/test/check.sh"
-cp "$D/site/index.html" "$D/site/data.json" "$D/site/sw.js" "$D/site/manifest.webmanifest" "$D/site/"*.png "$D/site/.nojekyll" "$R/"
+cp "$D/site/index.html" "$D/site/data.json" "$D/site/sw.js" "$D/site/manifest.webmanifest" "$D/site/fixtures.ics" "$D/site/"*.png "$D/site/.nojekyll" "$R/"
 cd "$R"
 if [ -n "${GIT_NAME:-}" ]; then git config user.name "$GIT_NAME"; git config user.email "$GIT_EMAIL"; fi
 git add -A

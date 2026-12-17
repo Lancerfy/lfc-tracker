@@ -91,6 +91,9 @@ head = '<meta http-equiv="Content-Security-Policy" content="' + csp + '"><meta n
 (site / "index.html").write_text(html.replace("</title>", "</title>" + head, 1))
 (site / "data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
 (site / ".nojekyll").write_text("")
+# Calendar feed: every remaining fixture with the UK TV channel, for phones to subscribe to (webcal://)
+import sys as _sys; _sys.path.insert(0, str(d)); import ics as _ics
+(site / "fixtures.ics").write_text(_ics.make(data.get("calendar"), data.get("watch")), newline="")
 # Offline support: keep the last good page and data so the app opens with no signal
 ver = hashlib.sha256(html.encode()).hexdigest()[:10]
 (site / "sw.js").write_text((d / "sw.template.js").read_text().replace("__VER__", ver))

@@ -69,11 +69,11 @@ const cases={good,evil:evil(),broken:broken(),garbage:"{not json"};
   out.injected=await p.evaluate(()=>document.querySelectorAll("img[src=x]").length);
   out.pwned=await p.evaluate(()=>!!window.pwned);out.polluted=await p.evaluate(()=>({}).polluted===1);
   out.csp=await p.evaluate(()=>window.__csp);
-  out.badLinks=await p.evaluate(()=>[...document.querySelectorAll("a[href]")].map(a=>a.getAttribute("href")).filter(h=>!/^(https:|#)/.test(h)));
+  out.badLinks=await p.evaluate(()=>[...document.querySelectorAll("a[href]")].map(a=>a.getAttribute("href")).filter(h=>!/^(https:|#)/.test(h)&&h!=="webcal://lancerfy.github.io/lfc-tracker/fixtures.ics"));
   if(name==="good"){await p.evaluate(()=>{location.hash="lineups";scrollTo(0,0)});await p.waitForTimeout(200);await ctx.close().catch(()=>{})}
   console.log("==",name,JSON.stringify(out));if(errs.length)console.log("  errors:",errs.slice(0,8));
   const empty=["lineups","injuries","stats","news","rumours","fixtures"].filter(t=>out[t]<200);if(empty.length)errs.push("JS: empty tabs "+empty);if(out.chips!==11)errs.push("JS: pitch has "+out.chips+" players");
-  if(out.injected||out.pwned||out.polluted||out.csp.length||errs.some(e=>e.startsWith("JS")))fail++;
+  if(out.badLinks.length||out.injected||out.pwned||out.polluted||out.csp.length||errs.some(e=>e.startsWith("JS")))fail++;
   await ctx.close().catch(()=>{});
  }
  await b.close();console.log(fail?"FAIL "+fail:"ALL PASS");process.exit(fail?1:0)})();

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T15:25:28Z",
- "updatedLabel": "Thu 17 Dec, 3:25pm",
+ "updated": "2026-12-17T20:31:33Z",
+ "updatedLabel": "Thu 17 Dec, 8:31pm",
  "fixtures": [
   {
    "id": "tottenham",
@@ -1565,5 +1565,241 @@
   "title": "Test 2: encrypted alerts work",
   "body": "This one was encrypted just for your phone. Match alerts for Spurs on Saturday will arrive the same way.",
   "url": "#lineups"
- }
+ },
+ "calendar": [
+  {
+   "id": "401879200",
+   "ko": "2026-12-19T17:30:00Z",
+   "opp": "Tottenham Hotspur",
+   "ha": "H",
+   "comp": "Premier League",
+   "venue": "Anfield",
+   "tbc": false
+  },
+  {
+   "id": "401878733",
+   "ko": "2026-12-26T17:30:00Z",
+   "opp": "Hull City",
+   "ha": "A",
+   "comp": "Premier League",
+   "venue": "The MKM Stadium",
+   "tbc": false
+  },
+  {
+   "id": "401879194",
+   "ko": "2026-12-30T20:15:00Z",
+   "opp": "Aston Villa",
+   "ha": "A",
+   "comp": "Premier League",
+   "venue": "Villa Park",
+   "tbc": false
+  },
+  {
+   "id": "401879181",
+   "ko": "2027-01-02T15:00:00Z",
+   "opp": "Coventry City",
+   "ha": "H",
+   "comp": "Premier League",
+   "venue": "Anfield",
+   "tbc": false
+  },
+  {
+   "id": "401878727",
+   "ko": "2027-01-05T20:15:00Z",
+   "opp": "Sunderland",
+   "ha": "A",
+   "comp": "Premier League",
+   "venue": "Stadium of Light",
+   "tbc": false
+  },
+  {
+   "id": "401939112",
+   "ko": "2027-01-09T17:15:00Z",
+   "opp": "Nottingham Forest",
+   "ha": "A",
+   "comp": "FA Cup",
+   "venue": "The City Ground",
+   "tbc": false
+  },
+  {
+   "id": "401879166",
+   "ko": "2027-01-16T15:00:00Z",
+   "opp": "Crystal Palace",
+   "ha": "H",
+   "comp": "Premier League",
+   "venue": "Anfield",
+   "tbc": false
+  },
+  {
+   "id": "401915360",
+   "ko": "2027-01-19T20:00:00Z",
+   "opp": "Internazionale",
+   "ha": "A",
+   "comp": "Champions League",
+   "venue": "San Siro",
+   "tbc": false
+  },
+  {
+   "id": "401878718",
+   "ko": "2027-01-24T16:30:00Z",
+   "opp": "Manchester United",
+   "ha": "A",
+   "comp": "Premier League",
+   "venue": "Old Trafford",
+   "tbc": false
+  },
+  {
+   "id": "401915353",
+   "ko": "2027-01-27T20:00:00Z",
+   "opp": "Lens",
+   "ha": "H",
+   "comp": "Champions League",
+   "venue": "Anfield",
+   "tbc": false
+  },
+  {
+   "id": "401879155",
+   "ko": "2027-01-30T12:30:00Z",
+   "opp": "Everton",
+   "ha": "H",
+   "comp": "Premier League",
+   "venue": "Anfield",
+   "tbc": false
+  },
+  {
+   "id": "401878712",
+   "ko": "2027-02-06T15:00:00Z",
+   "opp": "Arsenal",
+   "ha": "A",
+   "comp": "Premier League",
+   "venue": "Emirates Stadium",
+   "tbc": false
+  },
+  {
+   "id": "401879145",
+   "ko": "2027-02-10T20:00:00Z",
+   "opp": "Coventry City",
+   "ha": "A",
+   "comp": "Premier League",
+   "venue": "Coventry Building Society Arena",
+   "tbc": false
+  },
+  {
+   "id": "401878703",
+   "ko": "2027-02-20T15:00:00Z",
+   "opp": "Hull City",
+   "ha": "H",
+   "comp": "Premier League",
+   "venue": "Anfield",
+   "tbc": false
+  },
+  {
+   "id": "401879129",
+   "ko": "2027-02-27T15:00:00Z",
+   "opp": "Tottenham Hotspur",
+   "ha": "A",
+   "comp": "Premier League",
+   "venue": "Tottenham Hotspur Stadium",
+   "tbc": false
+  },
+  {
+   "id": "401879125",
+   "ko": "2027-03-03T20:00:00Z",
+   "opp": "Aston Villa",
+   "ha": "H",
+   "comp": "Premier League",
+   "venue": "Anfield",
+   "tbc": false
+  },
+  {
+   "id": "401878690",
+   "ko": "2027-03-13T15:00:00Z",
+   "opp": "Ipswich Town",
+   "ha": "H",
+   "comp": "Premier League",
+   "venue": "Anfield",
+   "tbc": false
+  },
+  {
+   "id": "401879111",
+   "ko": "2027-03-20T15:00:00Z",
+   "opp": "Fulham",
+   "ha": "A",
+   "comp": "Premier League",
+   "venue": "Craven Cottage",
+   "tbc": false
+  },
+  {
+   "id": "401879101",
+   "ko": "2027-04-10T14:00:00Z",
+   "opp": "Newcastle United",
+   "ha": "H",
+   "comp": "Premier League",
+   "venue": "Anfield",
+   "tbc": false
+  },
+  {
+   "id": "401878681",
+   "ko": "2027-04-17T14:00:00Z",
+   "opp": "Nottingham Forest",
+   "ha": "A",
+   "comp": "Premier League",
+   "venue": "The City Ground",
+   "tbc": false
+  },
+  {
+   "id": "401879092",
+   "ko": "2027-04-24T14:00:00Z",
+   "opp": "Leeds United",
+   "ha": "A",
+   "comp": "Premier League",
+   "venue": "Elland Road",
+   "tbc": false
+  },
+  {
+   "id": "401878674",
+   "ko": "2027-05-01T14:00:00Z",
+   "opp": "Chelsea",
+   "ha": "H",
+   "comp": "Premier League",
+   "venue": "Anfield",
+   "tbc": false
+  },
+  {
+   "id": "401878668",
+   "ko": "2027-05-08T14:00:00Z",
+   "opp": "Manchester City",
+   "ha": "A",
+   "comp": "Premier League",
+   "venue": "Etihad Stadium",
+   "tbc": false
+  },
+  {
+   "id": "401878663",
+   "ko": "2027-05-15T14:00:00Z",
+   "opp": "Brentford",
+   "ha": "H",
+   "comp": "Premier League",
+   "venue": "Anfield",
+   "tbc": false
+  },
+  {
+   "id": "401878662",
+   "ko": "2027-05-23T14:00:00Z",
+   "opp": "Brighton & Hove Albion",
+   "ha": "A",
+   "comp": "Premier League",
+   "venue": "American Express Stadium",
+   "tbc": false
+  },
+  {
+   "id": "401879059",
+   "ko": "2027-05-30T15:00:00Z",
+   "opp": "AFC Bournemouth",
+   "ha": "H",
+   "comp": "Premier League",
+   "venue": "Anfield",
+   "tbc": false
+  }
+ ]
 }

@@ -288,6 +288,7 @@ details.allsrc summary{cursor:pointer;min-height:44px;display:flex;align-items:c
 .srow b{font-weight:600}.srow em{font-style:normal;text-align:right;font-weight:700}
 .t-none{background:var(--red);color:#fff}.t-very_low{background:#ffd34d;color:#1b1214}.t-low{background:var(--teal);color:#fff}
 .fxr .ws{grid-column:2/-1;font-size:14px;color:var(--mute)}
+.cal{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;border:1px solid var(--line,#ddd);border-radius:12px;padding:12px 14px;margin:0 0 16px}.cal span{display:block;font-size:14px;opacity:.8}.calb{display:flex;gap:8px;flex-wrap:wrap}.calb .btn{min-height:40px;padding:6px 14px;font-size:14px;text-decoration:none;display:inline-flex;align-items:center}
 .alerts{display:grid;gap:6px;margin:0 0 20px;padding:0;list-style:none}
 .alerts li{display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px;font-size:15px}
 .alerts b{color:var(--red)}
@@ -538,6 +539,7 @@ footer li{margin:4px 0;font-size:15px}
 <section class="view band" id="v-fixtures">
  <div class="wrap">
   <h2>Fixtures, TV and tickets</h2>
+  <div class="cal" id="cal"><div><b>Put every game in your calendar</b><span>Kick-offs, TV channel and venue. Times update on their own when they change.</span></div><div class="calb"><a class="btn" id="calapple" href="webcal://lancerfy.github.io/lfc-tracker/fixtures.ics">iPhone / Mac</a><a class="btn" id="calgoogle" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Flancerfy.github.io%2Flfc-tracker%2Ffixtures.ics" target="_blank" rel="noopener">Google</a><button class="btn" id="calcopy" type="button">Copy link</button></div></div>
   <div class="fxl" id="fxlist"></div>
   <p class="note">Times are UK. Ticket notes are for an All Red member with 0 credits.</p>
   <div class="sec"></div>
@@ -932,8 +934,12 @@ function sales(){
  const L=S.filter(x=>Date.parse(x.opens)>now-6*36e5).sort((a,b)=>Date.parse(a.opens)-Date.parse(b.opens));
  $("sales").innerHTML=`<h2>Sales you can get into</h2>`+(L.length?`<ul class="alerts">${L.map(x=>{const t=Date.parse(x.opens),open=t<=now;return `<li><b>${open?"On sale now":"Opens "+esc(fmt(t))}</b><span>${esc(x.match)}${x.who?". "+esc(x.who):""}${x.note?". "+esc(x.note):""}${/^https:\/\/www\.liverpoolfc\.com\//.test(x.url||"")?` <a href="${esc(x.url)}">Details</a>`:""}</span></li>`}).join("")}</ul>`:`<p>None announced right now for members with 0 credits.</p>`)+`<p class="note">Turn on <a href="#settings">ticket alerts in Settings</a> to get a push the day before one opens and again the moment it does.</p>`;
 }
+function calLinks(){
+ const c=$("calcopy");if(!c||c.dataset.w)return;c.dataset.w=1;
+ c.addEventListener("click",()=>{const u="https://lancerfy.github.io/lfc-tracker/fixtures.ics";(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{c.textContent="Copied"},()=>{prompt("Calendar link",u)});setTimeout(()=>{c.textContent="Copy link"},2500)});
+}
 function fixtures(){
- sales();
+ sales();calLinks();
  const TM=D.ticketModule;
  const today0=new Date().toLocaleDateString("en-CA",{timeZone:"Europe/London"});
  if(TM&&Array.isArray(TM.fixtures)&&TM.fixtures.some(x=>x&&x.date>=today0)){

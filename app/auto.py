@@ -210,6 +210,15 @@ def roll(data):
         if prev: row.update({k: prev[k] for k in ("tv", "tix", "tixText") if k in prev})
         fl.append(row)
     if fl: data["fixtureList"] = fl
+    # every remaining fixture, for the calendar feed (fixtures.ics); kick-off times follow ESPN as games move
+    cal = []
+    for e in sched:
+        c = e["competitions"][0]
+        me = next(x for x in c["competitors"] if x["team"]["id"] == "364"); them = next(x for x in c["competitors"] if x is not me)
+        cal.append({"id": str(e["id"]), "ko": iso(e["date"]).strftime("%Y-%m-%dT%H:%M:%SZ"), "opp": them["team"].get("displayName", ""),
+                    "ha": "H" if me["homeAway"] == "home" else "A", "comp": comp_of((e.get("league") or {}).get("name", ""))[0],
+                    "venue": (c.get("venue") or {}).get("fullName") or "", "tbc": bool(c.get("timeValid") is False or e.get("timeValid") is False)})
+    if cal: data["calendar"] = cal
     return True
 
 

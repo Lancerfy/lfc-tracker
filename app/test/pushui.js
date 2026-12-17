@@ -2,7 +2,7 @@
 // "Turn on alerts" flow, the CSP, and that a push shows a plain-text notification from data.json.
 const {chromium}=require("playwright");const http=require("http"),fs=require("fs"),path=require("path"),os=require("os"),cp=require("child_process");
 const SRC=path.join(__dirname,"..");const T=fs.mkdtempSync(path.join(os.tmpdir(),"lfcpush-"));
-for(const f of ["template.html","data.json","model.json","projections.json","oppauto.json","build.py","sw.template.js"])if(fs.existsSync(path.join(SRC,f)))fs.copyFileSync(path.join(SRC,f),path.join(T,f));
+for(const f of ["template.html","data.json","model.json","projections.json","oppauto.json","build.py","ics.py","sw.template.js"])if(fs.existsSync(path.join(SRC,f)))fs.copyFileSync(path.join(SRC,f),path.join(T,f));
 fs.cpSync(path.join(SRC,"site"),path.join(T,"site"),{recursive:true});fs.mkdirSync(path.join(T,"push"));
 const W="https://lfc-alerts.test.workers.dev";fs.writeFileSync(path.join(T,"push","config.json"),JSON.stringify({url:W}));
 const X='<img src=x onerror="window.pwned=1">';
