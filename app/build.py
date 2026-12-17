@@ -11,6 +11,11 @@ of_ = d / "oppauto.json"
 if of_.exists(): data["oppAuto"] = json.loads(of_.read_text())
 rf = d / "ratings.json"
 if rf.exists(): data["ratings"] = json.loads(rf.read_text())
+mr = d / "reports.json"
+if mr.exists():
+    _r = json.loads(mr.read_text())
+    _r["games"] = [g for g in _r.get("games") or [] if isinstance(g, dict) and re.fullmatch(r"\d{1,12}", str(g.get("id", ""))) and isinstance(g.get("ev"), list)][:60]
+    data["reports"] = _r
 mods = d / "modules" if (d / "modules").exists() else d.parent / "liverpool-modules"
 # "Updated" = when any data in the app last changed (team news, model, projections or helper research)
 import datetime as _dt
