@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["app/push/worker.js", "app/push/lib.js", "app/push/wrangler.toml", ".github/workflows/alerts.yml"]
+    paths: ["app/push/worker.js", "app/push/lib.js", "app/test/push.test.mjs", "app/test/predictor.test.mjs", "app/push/wrangler.toml", ".github/workflows/alerts.yml"]
 permissions:
   contents: write
 concurrency: alerts
@@ -27,6 +27,10 @@ jobs:
         if: steps.ready.outputs.go == 'yes'
         with:
           node-version: 22
+      - name: Test the service before deploying
+        if: steps.ready.outputs.go == 'yes'
+        working-directory: app
+        run: node test/push.test.mjs && node test/predictor.test.mjs
       - name: Deploy the alert service
         if: steps.ready.outputs.go == 'yes'
         working-directory: app/push

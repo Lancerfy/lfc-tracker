@@ -25,6 +25,8 @@ NODE_PATH="$(npm root -g)" timeout 170 node test/smoke.js "$D/site"
 NODE_PATH="$(npm root -g)" timeout 60 node test/offline.js "$D/site"
 NODE_PATH="$(npm root -g)" timeout 60 node test/positions.js "$D/site"
 node test/push.test.mjs
+node test/predictor.test.mjs
+NODE_PATH="$(npm root -g)" timeout 120 node test/predictorui.mjs
 NODE_PATH="$(npm root -g)" timeout 90 node test/pushui.js
 NODE_PATH="$(npm root -g)" timeout 90 node test/webkit.js "$D/site"
 echo "CHECK OK"

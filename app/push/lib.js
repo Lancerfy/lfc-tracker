@@ -83,6 +83,114 @@ async function readBody(req) {
 async function countSubs(env) { let n = 0, cursor; do { const l = await env.SUBS.list({ prefix: "s:", cursor }); n += l.keys.length; cursor = l.list_complete ? null : l.cursor; } while (cursor); return n; }
 function readSub(v) { if (!v) return null; if (v[0] !== "{") return { endpoint: v, prefs: {} }; try { return JSON.parse(v); } catch { return null; } }
 
+// ---------- Predictor game: private family leagues, no accounts ----------
+// A league is joined by link with a nickname. Each device gets a random secret token (only its SHA-256 is
+// stored). Picks are Liverpool's score first, e.g. [2, 1] = Liverpool 2, opponents 1, and lock at kick-off.
+// 3 points for the exact score, 1 for the right result. The app's own prediction plays along as "The app".
+// KV keys: pl:<league> league, pp:<league>:<player> that player's picks, pr:<espn id> final score,
+//          pm:<espn id> match details and the app's pick (saved every 15 minutes until kick-off).
+const MAX_LEAGUES = 200, MAX_PLAYERS = 20;
+const NICK = /^[\p{L}\p{N}][\p{L}\p{N} .'_-]{0,15}$/u, LNAME = /^[\p{L}\p{N}][\p{L}\p{N} .'&!_-]{0,29}$/u;
+const rid = n => { const a = crypto.getRandomValues(new Uint8Array(n)), c = "abcdefghjkmnpqrstuvwxyz23456789"; return [...a].map(x => c[x % c.length]).join(""); };
+const sha = async t => b64u(await crypto.subtle.digest("SHA-256", enc(t)));
+const okId = (x, n) => typeof x === "string" && new RegExp(`^[a-z0-9]{${n}}$`).test(x);
+const goal = v => Number.isInteger(v) && v >= 0 && v <= 15;
+const res = (a, b) => Math.sign(a - b);
+const points = (p, r) => !p || !r ? 0 : p[0] === r[0] && p[1] === r[1] ? 3 : res(p[0], p[1]) === res(r[0], r[1]) ? 1 : 0;
+const getJ = async (env, k) => { const v = await env.SUBS.get(k); try { return v ? JSON.parse(v) : null; } catch { return null; } };
+function matchInfo(f, d) {
+  const proj = d && d.proj, cal = ((d && d.calendar) || []).find(c => c && f && f.espn && String(c.id) === String(f.espn.id));
+  if (!f || !f.ko || !f.espn || !/^\d{1,12}$/.test(String(f.espn.id || "")) || isNaN(Date.parse(f.ko))) return null;
+  const m = ((proj && proj.matches) || []).find(x => x && x.id === f.id), sc = m && /^(\d{1,2})-(\d{1,2})$/.exec(String(m.score || ""));
+  return { id: String(f.espn.id), opp: String(f.tab || f.opp || "").slice(0, 40), ha: cal && cal.ha === "A" ? "A" : cal && cal.ha === "H" ? "H" : "", ko: f.ko,
+           lg: /^[a-z0-9.]{1,20}$/.test((f.espn && f.espn.league) || "") ? f.espn.league : "all", model: sc ? [+sc[1], +sc[2]] : null };
+}
+async function snapModel(env, d, now = Date.now()) {     // keep the app's pick for each upcoming game, frozen at kick-off
+  let n = 0;
+  for (const f of (d && d.fixtures) || []) {
+    const m = matchInfo(f, d); if (!m || now >= Date.parse(m.ko)) continue;
+    const k = "pm:" + m.id, old = await env.SUBS.get(k), v = JSON.stringify(m);
+    if (old !== v) { await env.SUBS.put(k, v, { expirationTtl: 400 * 86400 }); n++; }
+  }
+  return n;
+}
+async function finalScore(env, m, fetcher, now) {
+  const k = "pr:" + m.id, have = await getJ(env, k); if (have) return have;
+  if (now < Date.parse(m.ko) + 105 * 60e3) return null;
+  const r = await fetcher(`${ESPN}${m.lg}/summary?event=${m.id}`); if (!r.ok) return null;
+  const c = (((await r.json()).header || {}).competitions || [])[0] || {};
+  if (((c.status || {}).type || {}).state !== "post") return null;
+  const me = (c.competitors || []).find(x => x && x.team && String(x.team.id) === "364"), them = (c.competitors || []).find(x => x && x !== me);
+  if (!me || !them) return null;
+  const sc = [parseInt(me.score, 10), parseInt(them.score, 10)]; if (!sc.every(goal)) return null;
+  await env.SUBS.put(k, JSON.stringify(sc), { expirationTtl: 400 * 86400 }); return sc;
+}
+async function predictor(req, env, url, h, fetcher = fetch, now = Date.now()) {
+  const p = url.pathname;
+  if (req.method === "GET" && p === "/league") {
+    const id = url.searchParams.get("id"); if (!okId(id, 12)) return json({ error: "bad league" }, 400, h);
+    const L = await getJ(env, "pl:" + id); if (!L) return json({ error: "no league" }, 404, h);
+    const d = await siteData(fetcher, 60).catch(() => null);
+    const picks = {}; for (const pid of Object.keys(L.players)) picks[pid] = (await getJ(env, `pp:${id}:${pid}`)) || {};
+    const ids = new Set(((d && d.fixtures) || []).map(f => matchInfo(f, d)).filter(Boolean).map(m => m.id));
+    for (const pid in picks) for (const e in picks[pid]) ids.add(e);
+    const matches = [];
+    for (const e of ids) {
+      if (!/^\d{1,12}$/.test(e)) continue;
+      let m = await getJ(env, "pm:" + e); if (!m) { const f = ((d && d.fixtures) || []).find(f => f && f.espn && String(f.espn.id) === e); m = matchInfo(f, d); }
+      if (!m || Date.parse(m.ko) < L.created - 3 * 86400e3) continue;
+      const started = now >= Date.parse(m.ko), r = started ? await finalScore(env, m, fetcher, now).catch(() => null) : null;
+      matches.push({ id: e, opp: m.opp, ha: m.ha, ko: m.ko, started, result: r, model: started ? m.model : null,
+        picks: Object.fromEntries(Object.keys(L.players).map(pid => [pid, picks[pid][e] ? (started ? picks[pid][e].slice(0, 2) : "hidden") : null])) });
+    }
+    matches.sort((a, b) => Date.parse(b.ko) - Date.parse(a.ko));
+    const table = Object.entries(L.players).map(([pid, x]) => ({ pid, nick: x.nick, pts: 0, exact: 0, right: 0, played: 0 }));
+    table.push({ pid: "app", nick: "The app", pts: 0, exact: 0, right: 0, played: 0 });
+    for (const m of matches) if (m.result) for (const t of table) {
+      const pk = t.pid === "app" ? m.model : m.picks[t.pid]; if (!Array.isArray(pk)) continue;
+      const pt = points(pk, m.result); t.played++; t.pts += pt; if (pt === 3) t.exact++; if (pt >= 1) t.right++;
+    }
+    table.sort((a, b) => b.pts - a.pts || b.exact - a.exact || a.nick.localeCompare(b.nick));
+    return json({ id, name: L.name, players: Object.fromEntries(Object.entries(L.players).map(([k, v]) => [k, v.nick])), table, matches: matches.slice(0, 60) }, 200, h);
+  }
+  if (req.method !== "POST" || !["/league/new", "/league/join", "/pick"].includes(p)) return null;
+  if (!h["Access-Control-Allow-Origin"]) return json({ error: "origin" }, 403, h);
+  if (!/^application\/json\b/.test(req.headers.get("Content-Type") || "")) return json({ error: "type" }, 415, h);
+  const b = await readBody(req); if (!b || typeof b !== "object") return json({ error: "bad request" }, 400, h);
+  if (p === "/league/new" || p === "/league/join") {
+    const nick = typeof b.nick === "string" ? b.nick.trim() : ""; if (!NICK.test(nick)) return json({ error: "Nicknames are 1 to 16 letters, numbers or spaces" }, 400, h);
+    let id = b.league, L;
+    if (p === "/league/new") {
+      const name = typeof b.name === "string" ? b.name.trim() : ""; if (!LNAME.test(name)) return json({ error: "League names are 1 to 30 letters, numbers or spaces" }, 400, h);
+      const count = parseInt((await env.SUBS.get("pc")) || "0", 10); if (count >= MAX_LEAGUES) return json({ error: "No room for new leagues right now" }, 429, h);
+      id = rid(12); L = { name, created: now, players: {} }; await env.SUBS.put("pc", String(count + 1));
+    } else {
+      if (!okId(id, 12)) return json({ error: "bad league" }, 400, h);
+      L = await getJ(env, "pl:" + id); if (!L) return json({ error: "That league link doesn't work" }, 404, h);
+      if (Object.keys(L.players).length >= MAX_PLAYERS) return json({ error: "That league is full" }, 429, h);
+      if (Object.values(L.players).some(x => x.nick.toLowerCase() === nick.toLowerCase())) return json({ error: "Someone in this league already uses that name" }, 409, h);
+    }
+    const pid = rid(8), token = rid(32);
+    L.players[pid] = { nick, t: await sha(token), joined: now };
+    await env.SUBS.put("pl:" + id, JSON.stringify(L));
+    return json({ league: id, name: L.name, player: pid, token }, 200, h);
+  }
+  // /pick
+  if (!okId(b.league, 12) || !okId(b.player, 8) || !okId(b.token, 32) || !/^\d{1,12}$/.test(String(b.match || ""))) return json({ error: "bad pick" }, 400, h);
+  const pk = Array.isArray(b.score) && b.score.length === 2 && b.score.every(goal) ? b.score : null; if (!pk) return json({ error: "Scores are 0 to 15" }, 400, h);
+  const L = await getJ(env, "pl:" + b.league), me = L && L.players[b.player];
+  if (!me || me.t !== await sha(b.token)) return json({ error: "Not in this league" }, 403, h);
+  const d = await siteData(fetcher, 60), m = ((d && d.fixtures) || []).map(f => matchInfo(f, d)).find(x => x && x.id === String(b.match));
+  if (!m) return json({ error: "That game isn't open for picks" }, 400, h);
+  if (now >= Date.parse(m.ko)) return json({ error: "Too late: that game has kicked off" }, 409, h);
+  if (!(await env.SUBS.get("pm:" + m.id))) await env.SUBS.put("pm:" + m.id, JSON.stringify(m), { expirationTtl: 400 * 86400 });
+  const mine = (await getJ(env, `pp:${b.league}:${b.player}`)) || {};
+  mine[m.id] = [pk[0], pk[1], now];
+  for (const k of Object.keys(mine).sort().slice(0, Math.max(0, Object.keys(mine).length - 120))) delete mine[k];
+  await env.SUBS.put(`pp:${b.league}:${b.player}`, JSON.stringify(mine));
+  return json({ ok: true, match: m.id, score: pk }, 200, h);
+}
+
 async function handle(req, env) {
   const url = new URL(req.url), h = cors(req);
   if (req.method === "OPTIONS") return new Response(null, { status: h["Access-Control-Allow-Origin"] ? 204 : 403, headers: h });
@@ -100,6 +208,7 @@ async function handle(req, env) {
     await env.SUBS.put(id, val);
     return json({ ok: true }, 200, h);
   }
+  const g = await predictor(req, env, url, h); if (g) return g;
   return json({ error: "not found" }, 404, h);
 }
 
@@ -246,8 +355,9 @@ async function scheduled(env, when = Date.now(), fetcher = fetch) {
   const out = {};
   try { out.live = await live(env, fetcher, null, when); } catch (e) { out.live = String(e); }
   if (new Date(when).getUTCMinutes() % 15 === 0) { try { out.alerts = await check(env, fetcher); } catch (e) { out.alerts = String(e); } }
+  if (new Date(when).getUTCMinutes() % 15 === 7) { try { out.model = await snapModel(env, await siteData(fetcher, 60), when); } catch (e) { out.model = String(e); } }
   if (new Date(when).getUTCMinutes() % 5 === 0) { try { out.tickets = await tickets(env, fetcher, null, when); } catch (e) { out.tickets = String(e); } }
   return out;
 }
 
-export { handle, check, live, tickets, scheduled, matchEvents, encrypt, validEndpoint, cleanSub, json, cors };
+export { handle, check, live, tickets, scheduled, predictor, snapModel, points, matchEvents, encrypt, validEndpoint, cleanSub, json, cors };
