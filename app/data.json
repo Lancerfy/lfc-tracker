@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T20:31:33Z",
- "updatedLabel": "Thu 17 Dec, 8:31pm",
+ "updated": "2026-12-17T23:57:15Z",
+ "updatedLabel": "Thu 17 Dec, 11:57pm",
  "fixtures": [
   {
    "id": "tottenham",
@@ -1197,6 +1197,16 @@
    "tixText": "FA Cup away credits needed"
   },
   {
+   "date": "Tue 12 Jan",
+   "time": "8pm",
+   "opp": "Crystal Palace",
+   "ha": "H",
+   "comp": "Carabao Cup",
+   "tv": "",
+   "tix": "watch",
+   "tixText": "Check the club's ticket pages for sale dates"
+  },
+  {
    "date": "Sat 16 Jan",
    "time": "3pm",
    "opp": "Crystal Palace",
@@ -1225,16 +1235,6 @@
    "tv": "",
    "tix": "watch",
    "tixText": "Check the club's ticket pages for sale dates"
-  },
-  {
-   "date": "Wed 27 Jan",
-   "time": "8pm",
-   "opp": "Lens",
-   "ha": "H",
-   "comp": "Champions League",
-   "tv": "",
-   "tix": "watch",
-   "tixText": "Check the members' sale; Europe has its own credits"
   }
  ],
  "table": [
@@ -1623,6 +1623,15 @@
    "tbc": false
   },
   {
+   "id": "401945378",
+   "ko": "2027-01-12T20:00:00Z",
+   "opp": "Crystal Palace",
+   "ha": "H",
+   "comp": "Carabao Cup",
+   "venue": "Anfield",
+   "tbc": true
+  },
+  {
    "id": "401879166",
    "ko": "2027-01-16T15:00:00Z",
    "opp": "Crystal Palace",
@@ -1666,6 +1675,15 @@
    "comp": "Premier League",
    "venue": "Anfield",
    "tbc": false
+  },
+  {
+   "id": "401945376",
+   "ko": "2027-02-02T20:00:00Z",
+   "opp": "Crystal Palace",
+   "ha": "A",
+   "comp": "Carabao Cup",
+   "venue": "Selhurst Park",
+   "tbc": true
   },
   {
    "id": "401878712",
