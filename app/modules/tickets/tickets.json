@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:51:15Z",
+ "updated": "2026-12-17T22:53:33Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -235,6 +235,22 @@
    ]
   },
   {
+   "date": "2027-01-11",
+   "date_label": "w/c 11 Jan",
+   "kickoff_uk": "Date TBC",
+   "opponent": "Crystal Palace",
+   "venue": "H",
+   "competition": "Carabao Cup semi-final, 1st leg",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "low",
+   "sale_status": "Sale details come once the date is fixed. Likely sold like the Bournemouth quarter-final: League Cup home credits first, then possibly a register-interest sale open to all members.",
+   "what_to_watch": "A register-interest sale for all members, your only realistic route at 0 credits. Your ticket alert fires if one is announced.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals"
+   ]
+  },
+  {
    "date": "2027-01-16",
    "kickoff_uk": "15:00",
    "opponent": "Crystal Palace",
@@ -319,6 +335,22 @@
     "https://www.liverpoolfc.com/info/all-members-tickets"
    ],
    "in_under4_ballot_list": false
+  },
+  {
+   "date": "2027-02-01",
+   "date_label": "w/c 1 Feb",
+   "kickoff_uk": "Date TBC",
+   "opponent": "Crystal Palace",
+   "venue": "A",
+   "competition": "Carabao Cup semi-final, 2nd leg",
+   "kickoff_confirmed": true,
+   "chance_at_0_credits": "none",
+   "sale_status": "Away cup tickets go by League Cup away credits.",
+   "what_to_watch": "Nothing to watch at 0 credits.",
+   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "sources": [
+    "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals"
+   ]
   },
   {
    "date": "2027-02-06",
@@ -577,17 +609,6 @@
   }
  ],
  "conditional_fixtures": [
-  {
-   "event": "Carabao Cup semi-final v Crystal Palace (two legs)",
-   "dates": "1st leg at Anfield w/c 11 Jan 2027; 2nd leg at Selhurst Park w/c 1 Feb 2027 (exact dates TBC)",
-   "condition": "Drawn on 17 Dec: Liverpool v Crystal Palace, first leg at home. The other semi-final is Everton v Man City.",
-   "chance_at_0_credits": "low",
-   "note": "Home first leg is likely sold like the Bournemouth quarter-final: Priority Right Holders, then League Cup home credit 2, then 1, then possibly a register-interest sale open to all members. That last stage is the only realistic route at 0 credits. The away leg at Selhurst Park goes on away credits only.",
-   "sources": [
-    "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals",
-    "https://www.liverpoolfc.com/tickets/ticket-info/2026-27/league-cup-home/bournemouth-home-carabao-cup-2627"
-   ]
-  },
   {
    "event": "Carabao Cup final, Wembley",
    "dates": "Sun 21 Mar 2027",
