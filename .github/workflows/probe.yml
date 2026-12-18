@@ -11,7 +11,7 @@ jobs:
           mkdir out; cd out
           UA="Mozilla/5.0 (compatible; lfc-tracker; +https://lancerfy.github.io/lfc-tracker/)"
           i=0
-          for u in https://www.liverpoolfc.com/news https://www.liverpoolfc.com/tickets/members-ticket-sale https://www.liverpoolfc.com/tickets/ticket-info/2026-27/league-cup-home/bournemouth-home-carabao-cup-2627 https://www.liverpoolfc.com/fixtures https://www.liverpoolfc.com/tickets https://www.theguardian.com/football/liverpool/rss https://www.liverpoolfc.com/news/rss https://www.skysports.com/rss/11669 https://www.liverpoolfc.com/sitemap.xml https://fantasy.premierleague.com/api/bootstrap-static/; do
+          for u in https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219 https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-2026-27 https://www.liverpoolfc.com/tickets/match/nottingham-forest-v-liverpool-english-fa-cup-20270109 https://www.liverpoolfc.com/tickets/members-ticket-sale/all-members https://www.liverpoolfc.com/news/liverpool-v-tottenham-tv-channels-live-commentary-watch-highlights-and-more https://www.liverpoolfc.com/news/nottingham-forest-v-liverpool-fa-cup-tie-ticket-details https://www.liverpoolfc.com/news/listing/ticket-news https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-rc-lens-202627; do
             i=$((i+1)); curl -sL -A "$UA" -m 30 -o "p$i.html" -w "$i %{http_code} %{size_download} $u\n" "$u" || echo "$i fail $u"
           done | tee index.txt
       - run: |
