@@ -1,0 +1,20 @@
+# Temporary: fetches a few public pages so the parsers can be written against real HTML. Removed after use.
+name: Probe pages
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir out; cd out
+          UA="Mozilla/5.0 (compatible; lfc-tracker; +https://lancerfy.github.io/lfc-tracker/)"
+          i=0
+          for u in https://www.liverpoolfc.com/news https://www.liverpoolfc.com/tickets/members-ticket-sale https://www.liverpoolfc.com/tickets/ticket-info/2026-27/league-cup-home/bournemouth-home-carabao-cup-2627 https://www.liverpoolfc.com/fixtures https://www.liverpoolfc.com/tickets https://www.theguardian.com/football/liverpool/rss https://www.liverpoolfc.com/news/rss https://www.skysports.com/rss/11669 https://www.liverpoolfc.com/sitemap.xml; do
+            i=$((i+1)); curl -sL -A "$UA" -m 30 -o "p$i.html" -w "$i %{http_code} %{size_download} $u\n" "$u" || echo "$i fail $u"
+          done | tee index.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pages
+          path: out
