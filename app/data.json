@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T03:55:47Z",
- "updatedLabel": "Fri 18 Dec, 3:55am",
+ "updated": "2026-12-18T05:56:11Z",
+ "updatedLabel": "Fri 18 Dec, 5:56am",
  "fixtures": [
   {
    "id": "tottenham",
@@ -933,6 +933,26 @@
  ],
  "news": [
   {
+   "date": "18 Dec",
+   "title": "Has Anfield lost its fear factor?",
+   "body": "The Merseysiders' famous home has been far from a fortress in 2026",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7869796/2026/12/18/liverpool-anfield-home-record/",
+   "tier": 2,
+   "ts": "2026-12-18T05:30:35Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Premier League predictions: Arsenal vs Man Utd, Liverpool vs Spurs and rest of GW16",
+   "body": "Who do our writers back this week? Are they, the algorithm, a child or the subscribers top of the leaderboard? Here is The Athletic's guide",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7868726/2026/12/18/premier-league-predictions-arsenal-vs-man-utd-liverpool-vs-spurs-and-rest-of-gw16/",
+   "tier": 2,
+   "ts": "2026-12-18T05:13:01Z",
+   "auto": true
+  },
+  {
    "date": "17 Dec",
    "title": "Bournemouth xG: Liverpool 1.80, Bournemouth 2.92",
    "body": "Liverpool won 4-2 but Bournemouth created more: 22 shots to 17 and 58% of the ball. Liverpool were clinical, with four goals from five shots on target. Muñoz played centrally and scored twice, which gives Iraola another option up front over a busy festive run.",
@@ -1200,24 +1220,6 @@
    "tier": 2,
    "ts": "2026-12-16T11:34:08Z",
    "auto": true
-  },
-  {
-   "date": "16 Dec",
-   "title": "Will Liverpool ever be able to unlock Bournemouth-era Milos Kerkez?",
-   "body": "After a difficult first season at Anfield the hope was reuniting with Andoni Iraola would spark improvement – so far, that is not the case",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7863409/2026/12/16/kerkez-form-liverpool-iraola-bournemouth/",
-   "tier": 2,
-   "ts": "2026-12-16T05:20:38Z",
-   "auto": true
-  },
-  {
-   "date": "15 Dec",
-   "title": "Iraola: the club is \"definitely\" working on January",
-   "body": "\"It's not easy because no team wants to lose players in January, but definitely the club is working on the market.\" He also said picking the team is \"one of my most difficult jobs\" and that Koumas is ahead of Chiesa.",
-   "src": "Liverpool FC press conference",
-   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-carabao-cup-afc-bournemouth",
-   "tier": 1
   }
  ],
  "rumours": [
