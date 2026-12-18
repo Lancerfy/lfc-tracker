@@ -448,17 +448,31 @@ def main():
     prev_auto = [n for n in data.get("news") or [] if isinstance(n, dict) and n.get("auto")]
     items = gather(errors)
 
-    # club articles: summary and date from the page (only for ones we haven't seen before)
-    known_lfc = {n["url"]: n for n in prev_auto if n.get("src") == "Liverpool FC"}
-    for x in [i for i in items if i["src"] == "Liverpool FC"][:8]:
-        if x["url"] in known_lfc:
-            x["body"], x["t"] = known_lfc[x["url"]].get("body", ""), parse_time(known_lfc[x["url"]].get("ts"))
-            continue
-        try: x["body"], x["t"] = lfc_article_meta(fetch(x["url"]))
-        except Exception as e: errors.append(clean(f"Liverpool FC article: {e}", 160))
-    old_t = {n.get("url"): parse_time(n.get("ts")) for n in prev_auto}
+    # club articles: summary and date from the page, remembered so each page is read once. The club's listing
+    # has no dates, so a page we couldn't read keeps the time we first saw it (and is tried again next run).
+    sf = D / "history" / "newsfeed_seen.json"
+    try: seen = json.loads(sf.read_text())
+    except (OSError, ValueError): seen = {}
+    if not isinstance(seen, dict): seen = {}
+    for n in prev_auto:
+        if n.get("url") and n["url"] not in seen and parse_time(n.get("ts")): seen[n["url"]] = {"ts": n["ts"], "body": n.get("body", ""), "retry": False}
     for x in items:
-        if x["t"] is None: x["t"] = old_t.get(x["url"]) or now      # no date anywhere: first time we saw it
+        if x["t"] is not None: continue
+        s_ = seen.get(x["url"])
+        if s_ and not s_.get("retry"):
+            x["body"], x["t"] = clean(s_.get("body"), 300), parse_time(s_.get("ts"))
+            if x["t"]: continue
+        body, t = "", None
+        try: body, t = lfc_article_meta(fetch(x["url"]))
+        except Exception as e: errors.append(clean(f"Liverpool FC article: {e}", 160))
+        first = parse_time((s_ or {}).get("ts")) or now
+        x["body"], x["t"] = body, t or first
+        seen[x["url"]] = {"ts": iso(x["t"]), "body": body, "retry": t is None}
+    cutoff = iso(now - dt.timedelta(days=30))
+    seen = dict(sorted(((u, v) for u, v in seen.items() if isinstance(v, dict) and str(v.get("ts", "")) >= cutoff), key=lambda kv: kv[1]["ts"], reverse=True)[:300])
+    sf.parent.mkdir(exist_ok=True)
+    new_seen = json.dumps(seen, ensure_ascii=False, indent=0, sort_keys=True)
+    if not sf.exists() or sf.read_text() != new_seen: sf.write_text(new_seen)
 
     squad = squad_names(data)
     news = build_news(items, squad, now, prev_auto)

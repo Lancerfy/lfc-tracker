@@ -76,6 +76,14 @@ run(w)
 check(before == ((w / "data.json").read_text(), (w / "modules/rumours/rumours.json").read_text()), "a second run with the same feeds changes nothing")
 shutil.rmtree(w)
 
+# 2b. starting from yesterday's automatic items (as in the daily job), repeat runs settle and stay the same
+w = setup()
+run(w, now="2026-12-17T06:00:00Z"); run(w)
+before = (w / "data.json").read_text(), (w / "modules/rumours/rumours.json").read_text()
+run(w, now="2026-12-18T04:30:00Z")
+check(before == ((w / "data.json").read_text(), (w / "modules/rumours/rumours.json").read_text()), "repeat runs on top of earlier automatic items change nothing")
+shutil.rmtree(w)
+
 # 3. every source down: nothing changes
 w = setup(); empty = pathlib.Path(tempfile.mkdtemp())
 r = run(w, samples=empty)
