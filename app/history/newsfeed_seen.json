@@ -14,6 +14,11 @@
 "retry": false,
 "ts": "2026-12-16T23:56:54Z"
 },
+"https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko": {
+"body": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+"retry": false,
+"ts": "2026-12-18T09:15:33Z"
+},
 "https://www.bbc.co.uk/sport/football/articles/cmvg2643w43do": {
 "body": "Chelsea should have been awarded a spot-kick on VAR review in their 3-0 victory over Liverpool, the KMI Panel has ruled.",
 "retry": false,
@@ -34,15 +39,30 @@
 "retry": false,
 "ts": "2026-12-17T00:15:03Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-challenge-clear-bold-35073705": {
+"body": "Our Liverpool fans' jury deliver their verdicts on the Carabao Cup win over Bournemouth and look ahead to the Premier League clash against Tottenham Hotspur",
+"retry": false,
+"ts": "2026-12-18T10:51:48Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-could-new-liverpool-35070916": {
 "body": "Jeremie Frimpong and Ronald Araujo can provide a horses-for-courses approach to the right-back role at Liverpool, writes Paul Gorst",
 "retry": false,
 "ts": "2026-12-17T16:28:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-new-liverpool-luxury-35068149": {
+"body": "A look at how Liverpool could line-up when they host Tottenham Hotspur in the Premier League this weekend",
+"retry": false,
+"ts": "2026-12-18T07:16:00Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063": {
 "body": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League",
 "retry": false,
 "ts": "2026-12-17T14:58:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-injury-news-tottenham-35069283": {
+"body": "Liverpool host Tottenham Hotspur at Anfield in the Premier League on Saturday night",
+"retry": false,
+"ts": "2026-12-18T07:00:00Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-january-transfer-window-united-35072098": {
 "body": "Liverpool are looking to bank some more cash after reaching the Carabao Cup semi-finals on Wednesday night thanks to a convincing win over Bournemouth",
@@ -133,6 +153,11 @@
 "body": "Watch highlights of Liverpool’s 2-0 victory at Burnley in the Subway Players Cup.",
 "retry": false,
 "ts": "2026-12-17T16:30:00Z"
+},
+"https://www.liverpoolfc.com/news/training-photos-lfc-women-prepare-for-final-game-of-2026-against-palace": {
+"body": "View photos of Liverpool FC Women working towards their final outing in 2026.",
+"retry": false,
+"ts": "2026-12-18T13:08:00Z"
 },
 "https://www.liverpoolfc.com/news/trey-nyoni-on-nice-goal-making-his-dad-happy-and-why-consistency-is-most-important": {
 "body": "Trey Nyoni humbly insisted his focus is on consistency after a ‘nice’ goal in Liverpool’s 4-2 win against AFC Bournemouth.",

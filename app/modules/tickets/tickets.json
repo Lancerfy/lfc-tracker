@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:28:24Z",
+ "updated": "2026-12-18T13:27:34Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -704,34 +704,10 @@
  ],
  "sales": [
   {
-   "id": "hull-20261226-05b10bc5",
-   "match": "Hull (A), Premier League",
-   "opens": "2026-12-16T13:00:00Z",
-   "who": "Season Ticket Holders and All Red Members, 15+ away league credits",
-   "note": "Buy online from 1pm until 2.45pm Wednesday 16 December.",
-   "url": "https://www.liverpoolfc.com/tickets/match/hull-city-v-liverpool-english-premier-league-20261226",
-   "zero_credits": false,
-   "status": "sold-out",
-   "auto": true,
-   "date": "2026-12-26"
-  },
-  {
    "id": "tottenham-20261219-5af36838",
    "match": "Tottenham (H), Premier League",
    "opens": "2026-12-17T08:15:00Z",
    "who": "All Red Members, wheelchair bay / ambulant seats only, registered members only",
-   "note": "Buy online from 8.15am Thursday 17 December.",
-   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
-   "zero_credits": false,
-   "status": "buy-now",
-   "auto": true,
-   "date": "2026-12-19"
-  },
-  {
-   "id": "tottenham-20261219-7a048ed2",
-   "match": "Tottenham (H), Premier League",
-   "opens": "2026-12-17T08:15:00Z",
-   "who": "Additional Members Sale, 3+ home league credits, registered members only",
    "note": "Buy online from 8.15am Thursday 17 December.",
    "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
    "zero_credits": false,

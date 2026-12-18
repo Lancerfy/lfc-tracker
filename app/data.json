@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T11:29:05Z",
- "updatedLabel": "Fri 18 Dec, 11:29am",
+ "updated": "2026-12-18T13:32:44Z",
+ "updatedLabel": "Fri 18 Dec, 1:32pm",
  "fixtures": [
   {
    "id": "tottenham",
@@ -934,22 +934,62 @@
  "news": [
   {
    "date": "18 Dec",
+   "title": "Training photos: LFC Women prepare for final game of 2026 against Palace",
+   "body": "View photos of Liverpool FC Women working towards their final outing in 2026.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/training-photos-lfc-women-prepare-for-final-game-of-2026-against-palace",
+   "tier": 1,
+   "ts": "2026-12-18T13:08:00Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Anfield stadium tour drops to £22 in last minute Christmas deal",
+   "body": "Get a behind-the-scenes look at the pitch, tunnel and dressing rooms as well as a visit to the LFC Museum",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/whats-on/shopping/anfield-stadium-tour-drops-22-35073692",
+   "tier": 3,
+   "ts": "2026-12-18T13:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Andoni Iraola press conference LIVE - Virgil van Dijk, Ryan Gravenberch and Liverpool injury latest",
+   "body": "Live coverage of Andoni Iraola's press conference to preview his Liverpool side's Premier League encounter at home to Tottenham Hotspur",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-press-conference-live-35073997",
+   "tier": 3,
+   "ts": "2026-12-18T12:47:10Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Martin Škrtel and Jerzy Dudek confirmed for Anfield return by Liverpool",
+   "body": "Club ambassador Ian Rush and Forever Reds chair John Aldridge are also set to be in the dugout",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/whats-on/whats-on-news/martin-krtel-jerzy-dudek-confirmed-35073974",
+   "tier": 3,
+   "ts": "2026-12-18T12:05:23Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
+   "body": "Liverpool face Spurs, live on Sky Sports at Anfield on Saturday, in a meeting between two sides in transition.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
+   "tier": 2,
+   "ts": "2026-12-18T11:47:00Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
    "title": "Ronald Araujo fan Q&A: LFC love, idol, hidden talent and a painted-on moustache",
    "body": "Get to know more about Ronald Araujo, the footballer and person, after he answered a wide range of questions from fans around the world.",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/ronald-araujo-lfc-love-idol-hidden-talent-and-painted-on-moustache",
    "tier": 1,
    "ts": "2026-12-18T11:05:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Andoni Iraola challenge clear as bold Liverpool selection decision sends timely reminder",
-   "body": "Our Liverpool fans' jury deliver their verdicts on the Carabao Cup win over Bournemouth and look ahead to the Premier League clash against Tottenham Hotspur",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-challenge-clear-bold-35073705",
-   "tier": 3,
-   "ts": "2026-12-18T10:51:48Z",
    "auto": true
   },
   {
@@ -1000,36 +1040,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-best-pre-match-stats",
    "tier": 1,
    "ts": "2026-12-18T08:48:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Live on Sunday: Watch Liverpool v Crystal Palace in the WSL",
-   "body": "Watch Liverpool’s Barclays Women’s Super League clash with Crystal Palace live for free on Sunday.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/live-watch-liverpool-v-crystal-palace-women-super-league",
-   "tier": 1,
-   "ts": "2026-12-18T08:34:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Andoni Iraola has new Liverpool luxury as Virgil van Dijk and Alexander Isak decisions await",
-   "body": "A look at how Liverpool could line-up when they host Tottenham Hotspur in the Premier League this weekend",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-new-liverpool-luxury-35068149",
-   "tier": 3,
-   "ts": "2026-12-18T07:16:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Eleven players to miss Liverpool vs Tottenham as injuries strike down key men",
-   "body": "Liverpool host Tottenham Hotspur at Anfield in the Premier League on Saturday night",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-injury-news-tottenham-35069283",
-   "tier": 3,
-   "ts": "2026-12-18T07:00:00Z",
    "auto": true
   },
   {
@@ -1209,16 +1219,6 @@
    "url": "https://www.nytimes.com/athletic/7868155/2026/12/16/vitezslav-jaros-liverpool-goalkeeper-injury-update/",
    "tier": 2,
    "ts": "2026-12-16T17:22:24Z",
-   "auto": true
-  },
-  {
-   "date": "16 Dec",
-   "title": "Liverpool FC issues warning to fans after data breach",
-   "body": "Liverpool FC fans and Wimbledon tennis customers are warned to be vigilant after data breaches.",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/news/articles/cmde188x87kko",
-   "tier": 2,
-   "ts": "2026-12-16T16:40:19Z",
    "auto": true
   }
  ],
