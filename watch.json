@@ -1,0 +1,89 @@
+{
+ "2026-12-16": {
+  "tv": [
+   "ITV",
+   "Sky Sports"
+  ],
+  "ok": true,
+  "src": "https://www.liverpoolfc.com/news/liverpool-bournemouth-carabao-cup-quarter-final-fixture-details"
+ },
+ "2026-12-19": {
+  "tv": [
+   "Sky Sports"
+  ],
+  "ok": true,
+  "src": "https://www.liverpoolfc.com/fixtures"
+ },
+ "2026-12-26": {
+  "tv": [
+   "Sky Sports"
+  ],
+  "ok": true,
+  "src": "https://www.liverpoolfc.com/fixtures"
+ },
+ "2026-12-30": {
+  "tv": [
+   "Sky Sports"
+  ],
+  "ok": true,
+  "src": "https://www.liverpoolfc.com/fixtures"
+ },
+ "2027-01-02": {
+  "tv": [],
+  "ok": true,
+  "note": "3pm Saturday games are blacked out in the UK"
+ },
+ "2027-01-05": {
+  "tv": [
+   "Sky Sports"
+  ],
+  "ok": true,
+  "src": "https://www.liverpoolfc.com/fixtures"
+ },
+ "2027-01-09": {
+  "tv": [
+   "BBC",
+   "TNT Sports"
+  ],
+  "ok": true,
+  "src": "https://www.liverpoolfc.com/fixtures"
+ },
+ "2027-01-16": {
+  "tv": [],
+  "ok": true,
+  "note": "3pm Saturday games are blacked out in the UK"
+ },
+ "2027-01-19": {
+  "tv": [
+   "Amazon Prime Video"
+  ],
+  "ok": true,
+  "src": "https://www.liverpoolfc.com/fixtures"
+ },
+ "2027-01-24": {
+  "tv": [
+   "Sky Sports"
+  ],
+  "ok": true,
+  "src": "https://www.liverpoolfc.com/fixtures"
+ },
+ "2027-01-27": {
+  "tv": [
+   "TNT Sports"
+  ],
+  "ok": false,
+  "note": "Expected: TNT holds the UK Champions League rights; not yet confirmed"
+ },
+ "2027-01-30": {
+  "tv": [
+   "TNT Sports"
+  ],
+  "ok": true,
+  "src": "https://www.liverpoolfc.com/fixtures"
+ },
+ "2027-02-06": {
+  "tv": [],
+  "ok": false,
+  "note": "Not on UK TV unless it's moved for broadcast"
+ }
+}
