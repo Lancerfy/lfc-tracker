@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T05:56:11Z",
- "updatedLabel": "Fri 18 Dec, 5:56am",
+ "updated": "2026-12-18T11:29:05Z",
+ "updatedLabel": "Fri 18 Dec, 11:29am",
  "fixtures": [
   {
    "id": "tottenham",
@@ -934,6 +934,106 @@
  "news": [
   {
    "date": "18 Dec",
+   "title": "Ronald Araujo fan Q&A: LFC love, idol, hidden talent and a painted-on moustache",
+   "body": "Get to know more about Ronald Araujo, the footballer and person, after he answered a wide range of questions from fans around the world.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/ronald-araujo-lfc-love-idol-hidden-talent-and-painted-on-moustache",
+   "tier": 1,
+   "ts": "2026-12-18T11:05:00Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Andoni Iraola challenge clear as bold Liverpool selection decision sends timely reminder",
+   "body": "Our Liverpool fans' jury deliver their verdicts on the Carabao Cup win over Bournemouth and look ahead to the Premier League clash against Tottenham Hotspur",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-challenge-clear-bold-35073705",
+   "tier": 3,
+   "ts": "2026-12-18T10:51:48Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Four players added to Liverpool FC Legends squad for clash with Inter",
+   "body": "Four familiar faces are set to return for Liverpool FC Legends' meeting with Inter Legends at Anfield on March 27, 2027.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/four-players-confirmed-liverpool-fc-legends-v-inter-legends",
+   "tier": 1,
+   "ts": "2026-12-18T10:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "LFC and Kodansha to project iconic anime film onto Anfield on Saturday",
+   "body": "Liverpool FC and Kodansha will collaborate on a unique projection onto Anfield ahead of Saturday’s match against Tottenham Hotspur.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/lfc-and-kodansha-to-project-iconic-anime-film-onto-anfield-on-saturday",
+   "tier": 1,
+   "ts": "2026-12-18T09:21:00Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+   "body": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
+   "tier": 2,
+   "ts": "2026-12-18T09:15:33Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Video: Liverpool's 10 best Premier League wins over Tottenham Hotspur at Anfield",
+   "body": "Watch 10 of Liverpool's best Premier League wins over Tottenham Hotspur at Anfield in our countdown compilation.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/video-liverpool-best-anfield-premier-league-wins-tottenham-hotspur",
+   "tier": 1,
+   "ts": "2026-12-18T09:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Liverpool v Spurs stats: PL's highest-scoring fixture, milestones and Anfield records",
+   "body": "Read the best facts and figures ahead of Liverpool's hosting of Tottenham Hotspur in the Premier League.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-best-pre-match-stats",
+   "tier": 1,
+   "ts": "2026-12-18T08:48:00Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Live on Sunday: Watch Liverpool v Crystal Palace in the WSL",
+   "body": "Watch Liverpool’s Barclays Women’s Super League clash with Crystal Palace live for free on Sunday.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/live-watch-liverpool-v-crystal-palace-women-super-league",
+   "tier": 1,
+   "ts": "2026-12-18T08:34:00Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Andoni Iraola has new Liverpool luxury as Virgil van Dijk and Alexander Isak decisions await",
+   "body": "A look at how Liverpool could line-up when they host Tottenham Hotspur in the Premier League this weekend",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-new-liverpool-luxury-35068149",
+   "tier": 3,
+   "ts": "2026-12-18T07:16:00Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Eleven players to miss Liverpool vs Tottenham as injuries strike down key men",
+   "body": "Liverpool host Tottenham Hotspur at Anfield in the Premier League on Saturday night",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-injury-news-tottenham-35069283",
+   "tier": 3,
+   "ts": "2026-12-18T07:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
    "title": "Has Anfield lost its fear factor?",
    "body": "The Merseysiders' famous home has been far from a fortress in 2026",
    "src": "The Athletic",
@@ -971,92 +1071,12 @@
   },
   {
    "date": "17 Dec",
-   "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+   "title": "Carabao Cup semis confirmed as four HUGE fixture pile-ups revealed",
    "body": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
    "src": "Sky Sports",
    "url": "https://www.skysports.com/football/news/11669/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
    "tier": 2,
    "ts": "2026-12-17T22:21:00Z",
-   "auto": true
-  },
-  {
-   "date": "17 Dec",
-   "title": "Jeremie Frimpong discusses his second Liverpool season and 'amazing' Andoni Iraola",
-   "body": "Representing Liverpool continues to be an immense privilege for Jeremie Frimpong as he closes in on a half-century of appearances.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/jeremie-frimpong-second-season-at-liverpool-and-amazing-andoni-iraola",
-   "tier": 1,
-   "ts": "2026-12-17T19:55:00Z",
-   "auto": true
-  },
-  {
-   "date": "17 Dec",
-   "title": "Liverpool set for second cash boost after FIFA payment as £47m transfer 'annoys' Man Utd",
-   "body": "Liverpool are looking to bank some more cash after reaching the Carabao Cup semi-finals on Wednesday night thanks to a convincing win over Bournemouth",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-january-transfer-window-united-35072098",
-   "tier": 3,
-   "ts": "2026-12-17T19:01:15Z",
-   "auto": true
-  },
-  {
-   "date": "17 Dec",
-   "title": "'Is it really Florian?!' – Frimpong, Kerkez and Wirtz make surprise calls to LFC fans",
-   "body": "Watch as Jeremie Frimpong, Milos Kerkez and Florian Wirtz go undercover with surprise phone calls to Liverpool fans.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/is-it-really-florian-frimpong-kerkez-and-wirtz-make-surprise-calls-to-lfc-fans",
-   "tier": 1,
-   "ts": "2026-12-17T17:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "17 Dec",
-   "title": "Subway Players Cup highlights: Burnley 0-2 Liverpool",
-   "body": "Watch highlights of Liverpool’s 2-0 victory at Burnley in the Subway Players Cup.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/subway-players-cup-highlights-burnley-0-2-liverpool",
-   "tier": 1,
-   "ts": "2026-12-17T16:30:00Z",
-   "auto": true
-  },
-  {
-   "date": "17 Dec",
-   "title": "Andoni Iraola could have new Liverpool rotation policy - and Anfield weapon to unleash",
-   "body": "Jeremie Frimpong and Ronald Araujo can provide a horses-for-courses approach to the right-back role at Liverpool, writes Paul Gorst",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-could-new-liverpool-35070916",
-   "tier": 3,
-   "ts": "2026-12-17T16:28:00Z",
-   "auto": true
-  },
-  {
-   "date": "17 Dec",
-   "title": "Liverpool hit by suspensions as pair walk Premier League disciplinary tightrope",
-   "body": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063",
-   "tier": 3,
-   "ts": "2026-12-17T14:58:00Z",
-   "auto": true
-  },
-  {
-   "date": "17 Dec",
-   "title": "Nottingham Forest v Liverpool: FA Cup tie ticket details",
-   "body": "Away ticket details have been announced for Liverpool’s Emirates FA Cup tie at Nottingham Forest.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/nottingham-forest-v-liverpool-fa-cup-tie-ticket-details",
-   "tier": 1,
-   "ts": "2026-12-17T14:09:00Z",
-   "auto": true
-  },
-  {
-   "date": "17 Dec",
-   "title": "Liverpool v Tottenham: TV channels, live commentary, watch highlights and more",
-   "body": "Here is how to follow Liverpool’s Premier League fixture against Tottenham Hotspur at Anfield on Saturday.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-tv-channels-live-commentary-watch-highlights-and-more",
-   "tier": 1,
-   "ts": "2026-12-17T14:00:00Z",
    "auto": true
   },
   {
@@ -1199,26 +1219,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cmde188x87kko",
    "tier": 2,
    "ts": "2026-12-16T16:40:19Z",
-   "auto": true
-  },
-  {
-   "date": "16 Dec",
-   "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
-   "body": "Liverpool are interested in Monaco midfielder Lamine Camara and will consider making a move in January.",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/11669/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-   "tier": 2,
-   "ts": "2026-12-16T14:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "16 Dec",
-   "title": "Van Dijk challenge on Welbeck should have been penalty - panel",
-   "body": "Chelsea should have been awarded a spot-kick on VAR review in their 3-0 victory over Liverpool, the KMI Panel has ruled.",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2643w43do",
-   "tier": 2,
-   "ts": "2026-12-16T11:34:08Z",
    "auto": true
   }
  ],

@@ -49,6 +49,11 @@
 "retry": false,
 "ts": "2026-12-17T19:01:15Z"
 },
+"https://www.liverpoolfc.com/news/four-players-confirmed-liverpool-fc-legends-v-inter-legends": {
+"body": "Four familiar faces are set to return for Liverpool FC Legends' meeting with Inter Legends at Anfield on March 27, 2027.",
+"retry": false,
+"ts": "2026-12-18T10:00:00Z"
+},
 "https://www.liverpoolfc.com/news/grace-fisk-and-rachael-laws-join-lfc-foundation-monday-club-christmas-celebrations": {
 "body": "Liverpool FC Women captain Grace Fisk and goalkeeper Rachael Laws helped spread some festive cheer as they joined participants at LFC Foundation's Monday Club Christmas lunch at Anfield.",
 "retry": false,
@@ -74,10 +79,25 @@
 "retry": false,
 "ts": "2026-12-17T15:00:00Z"
 },
+"https://www.liverpoolfc.com/news/lfc-and-kodansha-to-project-iconic-anime-film-onto-anfield-on-saturday": {
+"body": "Liverpool FC and Kodansha will collaborate on a unique projection onto Anfield ahead of Saturday’s match against Tottenham Hotspur.",
+"retry": false,
+"ts": "2026-12-18T09:21:00Z"
+},
+"https://www.liverpoolfc.com/news/live-watch-liverpool-v-crystal-palace-women-super-league": {
+"body": "Watch Liverpool’s Barclays Women’s Super League clash with Crystal Palace live for free on Sunday.",
+"retry": false,
+"ts": "2026-12-18T08:34:00Z"
+},
 "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals": {
 "body": "Liverpool will take on Crystal Palace in the semi-finals of the Carabao Cup.",
 "retry": false,
 "ts": "2026-12-17T22:24:00Z"
+},
+"https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-best-pre-match-stats": {
+"body": "Read the best facts and figures ahead of Liverpool's hosting of Tottenham Hotspur in the Premier League.",
+"retry": false,
+"ts": "2026-12-18T08:48:00Z"
 },
 "https://www.liverpoolfc.com/news/liverpool-v-tottenham-match-officials-for-premier-league-clash": {
 "body": "The match officials have been announced for Liverpool’s Premier League clash with Tottenham Hotspur on Saturday.",
@@ -94,6 +114,21 @@
 "retry": false,
 "ts": "2026-12-17T14:09:00Z"
 },
+"https://www.liverpoolfc.com/news/on-sale-now-liverpool-v-tottenham-hotspur-matchday-programme": {
+"body": "Virgil van Dijk features on the cover of the official matchday programme for Liverpool's Premier League clash with Tottenham Hotspur.",
+"retry": false,
+"ts": "2026-12-18T07:00:00Z"
+},
+"https://www.liverpoolfc.com/news/ronald-araujo-lfc-love-idol-hidden-talent-and-painted-on-moustache": {
+"body": "Get to know more about Ronald Araujo, the footballer and person, after he answered a wide range of questions from fans around the world.",
+"retry": false,
+"ts": "2026-12-18T11:05:00Z"
+},
+"https://www.liverpoolfc.com/news/shaun-cooper-and-tommy-elphick-on-life-with-andoni-iraola-at-lfc": {
+"body": "First-team coaches Shaun Cooper and Tommy Elphick have seen 'really positive' signs of Liverpool's adaptation under Andoni Iraola but believe there is plenty more to come.",
+"retry": false,
+"ts": "2026-12-17T00:00:00Z"
+},
 "https://www.liverpoolfc.com/news/subway-players-cup-highlights-burnley-0-2-liverpool": {
 "body": "Watch highlights of Liverpool’s 2-0 victory at Burnley in the Subway Players Cup.",
 "retry": false,
@@ -103,6 +138,11 @@
 "body": "Trey Nyoni humbly insisted his focus is on consistency after a ‘nice’ goal in Liverpool’s 4-2 win against AFC Bournemouth.",
 "retry": false,
 "ts": "2026-12-17T10:56:00Z"
+},
+"https://www.liverpoolfc.com/news/video-liverpool-best-anfield-premier-league-wins-tottenham-hotspur": {
+"body": "Watch 10 of Liverpool's best Premier League wins over Tottenham Hotspur at Anfield in our countdown compilation.",
+"retry": false,
+"ts": "2026-12-18T09:00:00Z"
 },
 "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-tottenham-press-conference": {
 "body": "Watch Andoni Iraola’s pre-Tottenham Hotspur press conference live from 1.30pm GMT on Friday.",
@@ -124,10 +164,20 @@
 "retry": false,
 "ts": "2026-12-16T17:22:24Z"
 },
+"https://www.nytimes.com/athletic/7868726/2026/12/18/premier-league-predictions-arsenal-vs-man-utd-liverpool-vs-spurs-and-rest-of-gw16/": {
+"body": "Who do our writers back this week? Are they, the algorithm, a child or the subscribers top of the leaderboard? Here is The Athletic's guide",
+"retry": false,
+"ts": "2026-12-18T05:13:01Z"
+},
 "https://www.nytimes.com/athletic/7869103/2026/12/17/liverpool-bournemouth-victor-munoz-isak/": {
 "body": "The Spanish forward was electric leading the line against Bournemouth in the Carabao Cup — Andoni Iraola may have hit the jackpot",
 "retry": false,
 "ts": "2026-12-17T06:36:26Z"
+},
+"https://www.nytimes.com/athletic/7869796/2026/12/18/liverpool-anfield-home-record/": {
+"body": "The Merseysiders' famous home has been far from a fortress in 2026",
+"retry": false,
+"ts": "2026-12-18T05:30:35Z"
 },
 "https://www.skysports.com/football/news/11669/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs": {
 "body": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",

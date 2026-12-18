@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:54:40Z",
+ "updated": "2026-12-18T11:28:24Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -142,14 +142,14 @@
    "competition": "Premier League",
    "kickoff_confirmed": true,
    "chance_at_0_credits": "none",
-   "sale_status": "On now: Additional Members Sale, 3+ home league credits, registered members only (opened 8:15am Thu 17 Dec). Next: Additional Members Sale, 2+ home league credits, registered members only, 11am Fri 18 Dec. Nothing for 0 credits so far.",
+   "sale_status": "On now: Additional Members Sale, 2+ home league credits, registered members only (opened 11am Fri 18 Dec). Next: Additional Members Sale, 1+ home league credits, registered members only, 3pm Fri 18 Dec. Nothing for 0 credits so far.",
    "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
    "what_to_watch": "0 credits allowed) opens about two weeks before each home league match.",
    "buy_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
    "sources": [
     "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219"
    ],
-   "sale_status_auto": "2026-12-18T03:46:27Z"
+   "sale_status_auto": "2026-12-18T11:28:24Z"
   },
   {
    "date": "2026-12-26",
@@ -176,14 +176,14 @@
    "competition": "Premier League",
    "kickoff_confirmed": true,
    "chance_at_0_credits": "none",
-   "sale_status": "On now: Season Ticket Holders and All Red Members, 2+ away league credits (opened 3pm Thu 17 Dec). Next: Season Ticket Holders and All Red Members, 1+ away league credits, 8:15am Fri 18 Dec. Nothing for 0 credits so far.",
+   "sale_status": "On now: Season Ticket Holders and All Red Members, 1+ away league credits (opened 8:15am Fri 18 Dec). Nothing for 0 credits so far.",
    "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
    "what_to_watch": "Nothing to watch at 0 credits.",
    "buy_url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
    "sources": [
     "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule"
    ],
-   "sale_status_auto": "2026-12-18T03:46:27Z"
+   "sale_status_auto": "2026-12-18T11:28:24Z"
   },
   {
    "date": "2027-01-02",
@@ -704,54 +704,6 @@
  ],
  "sales": [
   {
-   "id": "coventry-20270102-73057ac9",
-   "match": "Coventry (H), Premier League",
-   "opens": "2026-12-16T10:00:00Z",
-   "who": "Local General Ballot",
-   "note": "Registration: Opens 10am Wednesday 16 December until 9am Thursday 17 December.",
-   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-english-premier-league-20270201",
-   "zero_credits": false,
-   "status": "registration-ended",
-   "auto": true,
-   "date": "2027-01-02"
-  },
-  {
-   "id": "coventry-20270102-b551d101",
-   "match": "Coventry (H), Premier League",
-   "opens": "2026-12-16T10:00:00Z",
-   "who": "Local Members Ballot",
-   "note": "Registration: Opens 10am Wednesday 16 December until 9am Thursday 17 December.",
-   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-english-premier-league-20270201",
-   "zero_credits": false,
-   "status": "registration-ended",
-   "auto": true,
-   "date": "2027-01-02"
-  },
-  {
-   "id": "coventry-20270102-cbf958fd",
-   "match": "Coventry (H), Premier League",
-   "opens": "2026-12-16T10:00:00Z",
-   "who": "Young Adult Area Ballot",
-   "note": "All Red Members Aged Between 17-24yrs",
-   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-english-premier-league-20270201",
-   "zero_credits": false,
-   "status": "registration-ended",
-   "auto": true,
-   "date": "2027-01-02"
-  },
-  {
-   "id": "coventry-20270102-4a26390f",
-   "match": "Coventry (H), Premier League",
-   "opens": "2026-12-16T11:00:00Z",
-   "who": "Additional Members Sale Registration",
-   "note": "Registration will open online from 11am Wednesday 16 December until 10am Thursday 17 December.",
-   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-english-premier-league-20270201",
-   "zero_credits": true,
-   "status": "registration-ended",
-   "auto": true,
-   "date": "2027-01-02"
-  },
-  {
    "id": "hull-20261226-05b10bc5",
    "match": "Hull (A), Premier League",
    "opens": "2026-12-16T13:00:00Z",
@@ -819,7 +771,7 @@
    "note": "Buy online from 3pm Thursday 17 December until 8am Friday 18 December.",
    "url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
    "zero_credits": false,
-   "status": "buy-now",
+   "status": "sale-ended",
    "auto": true,
    "date": "2026-12-30"
   },
@@ -831,7 +783,7 @@
    "note": "Buy online from 8.15am Friday 18 December.",
    "url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
    "zero_credits": false,
-   "status": "on-sale-soon",
+   "status": "buy-now",
    "auto": true,
    "date": "2026-12-30"
   },
@@ -843,7 +795,7 @@
    "note": "Buy online from 11am until 2.45pm Friday 18 December.",
    "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
    "zero_credits": false,
-   "status": "on-sale-soon",
+   "status": "buy-now",
    "auto": true,
    "date": "2026-12-19"
   },
