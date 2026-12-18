@@ -61,6 +61,15 @@ info, s = c.sales_for_page("liverpool-v-crystal-palace-2026-27", page("match-pal
 reg = [x for x in s if x["zero_credits"]]
 check(len(reg) == 1 and "Registration" in reg[0]["who"], "All Red registration ballot flagged as open at 0 credits")
 
+# a real 0-credit route (18 Dec): register interest, then a first-come Additional Members Sale for those who registered
+info, s = c.sales_for_page("liverpool-v-coventry-english-premier-league-20270201", page("match-coventry.html.gz"))
+z = {x["opens"]: x for x in s if x["zero_credits"]}
+check(sorted(z) == ["2026-12-16T11:00:00Z", "2026-12-23T11:00:00Z"], "Coventry: registration and sale open at 0 credits, got %s" % sorted(z))
+check(z.get("2026-12-23T11:00:00Z", {}).get("who") == "Additional Members Sale, registered members only", "Coventry sale says registered members only")
+check(not any(x["zero_credits"] for x in s if re.search(r"Local|Young Adult", x["who"])), "local and young adult ballots not flagged")
+st = c.status_line(s, NOW)
+check("Open to you at 0 credits: Additional Members Sale, registered members only" in st and "11am Wed 23 Dec" in st, "Coventry status: %s" % st)
+
 info, s = c.sales_for_page("liverpool-champions-league-rc-lens-202627", page("match-lens.html.gz"))
 check(info and info["comp"] == "Champions League" and s == [], "hospitality-only page gives no sales")
 

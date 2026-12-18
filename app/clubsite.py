@@ -25,6 +25,7 @@ import json
 import pathlib
 import re
 import sys
+import time
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -36,11 +37,16 @@ MAX_PAGES = 30
 DEC = json.JSONDecoder()
 
 
-def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        if r.status != 200: raise RuntimeError("HTTP %s for %s" % (r.status, url))
-        return r.read(8_000_000).decode("utf-8", "replace")
+def fetch(url, tries=3):
+    for i in range(tries):                       # the club's edge sometimes answers 502/503 for a moment
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                if r.status != 200: raise RuntimeError("HTTP %s for %s" % (r.status, url))
+                return r.read(8_000_000).decode("utf-8", "replace")
+        except Exception:
+            if i == tries - 1: raise
+            time.sleep(5 * (i + 1))
 
 
 def clean(s, n=200):
@@ -202,7 +208,7 @@ def cut(s, n):
 def first_sentence(body):
     for part in body.split(" / "):
         p = part.strip()
-        if re.search(r"\b(from|until|between|opens?)\b", p, re.I) and re.search(r"\d", p): return cut(p, 160)
+        if re.search(r"\b(from|until|between|opens?)\b", p, re.I) and re.search(r"\d", p): return cut(re.sub(r"\.{2,}$", ".", p), 160)
     return ""
 
 
@@ -216,7 +222,7 @@ def compact_who(card):
         bits.append(re.sub(r"\s+", " ", "%s+ %s %s credits" % (m.group(3), (m.group(2) or "").lower(), comp)).replace("  ", " "))
     if re.search(r"wheelchair|ambulant", head, re.I): bits.append("wheelchair bay / ambulant seats only")
     if re.search(r"successful in the ballot", head, re.I): bits.append("ballot winners only")
-    elif re.search(r"\bregistered\b", head, re.I): bits.append("registered members only")
+    elif re.search(r"\bregistered\b", head, re.I) or re.search(r"\b(?:who|and) have registered\b", card["body"], re.I): bits.append("registered members only")
     title = re.sub(r"\s+who require.*$", "", card["title"], flags=re.I).strip()
     if not bits and card["who"]: return cut(title + ": " + card["who"], 120)
     return cut(", ".join([title] + bits), 120)
