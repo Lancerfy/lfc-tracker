@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T02:16:37Z",
- "updatedLabel": "Fri 18 Dec, 2:16am",
+ "updated": "2026-12-18T03:47:06Z",
+ "updatedLabel": "Fri 18 Dec, 3:47am",
  "fixtures": [
   {
    "id": "tottenham",
@@ -674,34 +674,39 @@
  },
  "out": [
   [
+   "Vitezslav Jaros",
+   "out",
+   "Knee injury - Unknown return date (Premier League, 2026-07-29)"
+  ],
+  [
    "Virgil van Dijk",
    "doubt",
-   "Knee. Missed the last two games and out tonight. Iraola: \"let's see after Bournemouth\"."
-  ],
-  [
-   "Ryan Gravenberch",
-   "out",
-   "Heel. Not played since late October, training alone, \"progressing\". No date."
-  ],
-  [
-   "Wataru Endo",
-   "out",
-   "Soleus (calf). Club plan is early January plus about two weeks; FPL estimates 30 January."
+   "Knee. Missed the last two games and out tonight. Iraola: \"let's see after Bournemouth\". Latest from the Premier League (2026-12-10): Knee injury - 50% chance of playing."
   ],
   [
    "Conor Bradley",
    "out",
-   "Recovering from knee surgery. Second in the return queue; late December or early January."
+   "Recovering from knee surgery. Second in the return queue; late December or early January. Latest from the Premier League (2026-07-23): Knee injury - Unknown return date."
   ],
   [
    "Giovanni Leoni",
    "out",
-   "ACL. Two U21 games played; needs at least one more before the first team."
+   "ACL. Two U21 games played; needs at least one more before the first team. Latest from the Premier League (2026-07-23): Knee injury - Expected back 30 Dec."
+  ],
+  [
+   "Ryan Gravenberch",
+   "out",
+   "Heel. Not played since late October, training alone, \"progressing\". No date. Latest from the Premier League (2026-11-03): Foot injury - Unknown return date."
+  ],
+  [
+   "Wataru Endo",
+   "out",
+   "Soleus (calf). Club plan is early January plus about two weeks; FPL estimates 30 January. Latest from the Premier League (2026-12-15): Muscular injury - Expected back 30 Jan."
   ],
   [
    "Hugo Ekitike",
    "out",
-   "Ruptured Achilles in April. Last in the return queue."
+   "Ruptured Achilles in April. Last in the return queue. Latest from the Premier League (2026-07-23): Achilles injury - Unknown return date."
   ],
   [
    "Bradley Barcola",
@@ -935,6 +940,156 @@
    "url": "https://sports.yahoo.com/soccer/articles/liverpool-4-2-bournemouth-iraola-221800376.html"
   },
   {
+   "date": "17 Dec",
+   "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+   "body": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
+   "tier": 2,
+   "ts": "2026-12-17T22:30:26Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+   "body": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+   "tier": 2,
+   "ts": "2026-12-17T22:21:00Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Jeremie Frimpong discusses his second Liverpool season and 'amazing' Andoni Iraola",
+   "body": "Representing Liverpool continues to be an immense privilege for Jeremie Frimpong as he closes in on a half-century of appearances.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/jeremie-frimpong-second-season-at-liverpool-and-amazing-andoni-iraola",
+   "tier": 1,
+   "ts": "2026-12-17T19:55:00Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Liverpool set for second cash boost after FIFA payment as £47m transfer 'annoys' Man Utd",
+   "body": "Liverpool are looking to bank some more cash after reaching the Carabao Cup semi-finals on Wednesday night thanks to a convincing win over Bournemouth",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-january-transfer-window-united-35072098",
+   "tier": 3,
+   "ts": "2026-12-17T19:01:15Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "'Is it really Florian?!' – Frimpong, Kerkez and Wirtz make surprise calls to LFC fans",
+   "body": "Watch as Jeremie Frimpong, Milos Kerkez and Florian Wirtz go undercover with surprise phone calls to Liverpool fans.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/is-it-really-florian-frimpong-kerkez-and-wirtz-make-surprise-calls-to-lfc-fans",
+   "tier": 1,
+   "ts": "2026-12-17T17:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Subway Players Cup highlights: Burnley 0-2 Liverpool",
+   "body": "Watch highlights of Liverpool’s 2-0 victory at Burnley in the Subway Players Cup.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/subway-players-cup-highlights-burnley-0-2-liverpool",
+   "tier": 1,
+   "ts": "2026-12-17T16:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Andoni Iraola could have new Liverpool rotation policy - and Anfield weapon to unleash",
+   "body": "Jeremie Frimpong and Ronald Araujo can provide a horses-for-courses approach to the right-back role at Liverpool, writes Paul Gorst",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-could-new-liverpool-35070916",
+   "tier": 3,
+   "ts": "2026-12-17T16:28:00Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Liverpool hit by suspensions as pair walk Premier League disciplinary tightrope",
+   "body": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063",
+   "tier": 3,
+   "ts": "2026-12-17T14:58:00Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Nottingham Forest v Liverpool: FA Cup tie ticket details",
+   "body": "Away ticket details have been announced for Liverpool’s Emirates FA Cup tie at Nottingham Forest.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/nottingham-forest-v-liverpool-fa-cup-tie-ticket-details",
+   "tier": 1,
+   "ts": "2026-12-17T14:09:00Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Liverpool v Tottenham: TV channels, live commentary, watch highlights and more",
+   "body": "Here is how to follow Liverpool’s Premier League fixture against Tottenham Hotspur at Anfield on Saturday.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-tv-channels-live-commentary-watch-highlights-and-more",
+   "tier": 1,
+   "ts": "2026-12-17T14:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
+   "body": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back last summer.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
+   "tier": 2,
+   "ts": "2026-12-17T13:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
+   "body": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
+   "tier": 2,
+   "ts": "2026-12-17T12:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Victor Munoz just established himself as Liverpool's best alternative to Alexander Isak",
+   "body": "The Spanish forward was electric leading the line against Bournemouth in the Carabao Cup — Andoni Iraola may have hit the jackpot",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7869103/2026/12/17/liverpool-bournemouth-victor-munoz-isak/",
+   "tier": 2,
+   "ts": "2026-12-17T06:36:26Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Iraola sees new options as youngsters shine, put Liverpool in cup semis",
+   "body": "Andoni Iraola heaped praise on youngsters Víctor Muñoz, James McConnell and Trey Nyoni after the trio provided the goals in Liverpool's 4-2 victory over Bournemouth at Anfield on Wednesday.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50803339/iraola-liverpool-carabao-cup-semifinals",
+   "tier": 2,
+   "ts": "2026-12-17T00:15:03Z",
+   "auto": true
+  },
+  {
+   "date": "17 Dec",
+   "title": "Liverpool flex the strength in depth they'll need for holiday fixtures",
+   "body": "Liverpool will need their fringe players to step up over the festive period, and Wednesday's Carabao Cup quarterfinal win showed what they're capable of.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50802895/liverpool-depth-carabao-cup-bournemouth",
+   "tier": 2,
+   "ts": "2026-12-17T00:09:29Z",
+   "auto": true
+  },
+  {
    "date": "16 Dec",
    "title": "Liverpool 4-2 Bournemouth: into the Carabao Cup semi-finals",
    "body": "McConnell scored and set one up, Muñoz scored twice and Nyoni added a fourth before Bournemouth pulled two back. Araujo (4') and McConnell (52') were booked, their second cup yellows, so both miss the semi-final first leg. Mac Allister was also booked. Wirtz, Szoboszlai, Gakpo and Koumas came off the bench with Spurs on Saturday.",
@@ -967,36 +1122,102 @@
    "tier": 2
   },
   {
+   "date": "16 Dec",
+   "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+   "body": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo",
+   "tier": 2,
+   "ts": "2026-12-16T23:56:54Z",
+   "auto": true
+  },
+  {
+   "date": "16 Dec",
+   "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
+   "body": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
+   "tier": 2,
+   "ts": "2026-12-16T23:11:00Z",
+   "auto": true
+  },
+  {
+   "date": "16 Dec",
+   "title": "Muñoz double leads young Liverpool side's romp into Carabao semifinals",
+   "body": "Andoni Iraola's faith in his supporting cast paid off as Liverpool cruised into the Carabao Cup semifinals with an emphatic 4-2 win over Bournemouth on Wednesday.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401932187",
+   "tier": 2,
+   "ts": "2026-12-16T22:02:10Z",
+   "auto": true
+  },
+  {
+   "date": "16 Dec",
+   "title": "Liverpool 4 Bournemouth 2: Munoz's No9 audition, Nyoni's classy finish, McConnell's night to shine",
+   "body": "Andoni Iraola's side reached the Carabao Cup semi-finals with victory over his old club at Anfield",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7863106/2026/12/16/liverpool-munoz-mcconnell-nyoni/",
+   "tier": 2,
+   "ts": "2026-12-16T21:52:54Z",
+   "auto": true
+  },
+  {
+   "date": "16 Dec",
+   "title": "Liverpool hope goalkeeper Vitezslav Jaros will return from injury in January",
+   "body": "The 25-year-old has been on the sidelines for ten months after sustaining a serious knee injury during a season-long loan at Ajax.",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7868155/2026/12/16/vitezslav-jaros-liverpool-goalkeeper-injury-update/",
+   "tier": 2,
+   "ts": "2026-12-16T17:22:24Z",
+   "auto": true
+  },
+  {
+   "date": "16 Dec",
+   "title": "Liverpool FC issues warning to fans after data breach",
+   "body": "Liverpool FC fans and Wimbledon tennis customers are warned to be vigilant after data breaches.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/news/articles/cmde188x87kko",
+   "tier": 2,
+   "ts": "2026-12-16T16:40:19Z",
+   "auto": true
+  },
+  {
+   "date": "16 Dec",
+   "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
+   "body": "Liverpool are interested in Monaco midfielder Lamine Camara and will consider making a move in January.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+   "tier": 2,
+   "ts": "2026-12-16T14:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "16 Dec",
+   "title": "Van Dijk challenge on Welbeck should have been penalty - panel",
+   "body": "Chelsea should have been awarded a spot-kick on VAR review in their 3-0 victory over Liverpool, the KMI Panel has ruled.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2643w43do",
+   "tier": 2,
+   "ts": "2026-12-16T11:34:08Z",
+   "auto": true
+  },
+  {
+   "date": "16 Dec",
+   "title": "Will Liverpool ever be able to unlock Bournemouth-era Milos Kerkez?",
+   "body": "After a difficult first season at Anfield the hope was reuniting with Andoni Iraola would spark improvement – so far, that is not the case",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7863409/2026/12/16/kerkez-form-liverpool-iraola-bournemouth/",
+   "tier": 2,
+   "ts": "2026-12-16T05:20:38Z",
+   "auto": true
+  },
+  {
    "date": "15 Dec",
    "title": "Iraola: the club is \"definitely\" working on January",
    "body": "\"It's not easy because no team wants to lose players in January, but definitely the club is working on the market.\" He also said picking the team is \"one of my most difficult jobs\" and that Koumas is ahead of Chiesa.",
    "src": "Liverpool FC press conference",
    "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-carabao-cup-afc-bournemouth",
    "tier": 1
-  },
-  {
-   "date": "15 Dec",
-   "title": "Gravenberch \"progressing\", Endo aiming for late January",
-   "body": "Gravenberch (heel) is training alone with no return date. Endo's soleus injury means early January plus about two weeks. Leoni needs one more U21 game.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/lfc-injury-update-virgil-van-dijk-ryan-gravenberch-and-wataru-endo",
-   "tier": 1
-  },
-  {
-   "date": "12 Dec",
-   "title": "Liverpool 0-0 Leeds: 2.35 xG and no goal",
-   "body": "Fourth goalless home league game of the season, and one win in five in all competitions. Liverpool are 4th on 26 points.",
-   "src": "ESPN",
-   "url": "https://www.espn.co.uk/football/match/_/gameId/401878743",
-   "tier": 2
-  },
-  {
-   "date": "9 Dec",
-   "title": "Porto come from behind to win at Anfield",
-   "body": "Wirtz scored, then Porto struck twice late. Liverpool are 7th in the Champions League table with two games left, one point clear of 9th.",
-   "src": "Opta Analyst",
-   "url": "https://theanalyst.com/articles/liverpool-vs-porto-stats-champions-league-december-2026",
-   "tier": 2
   }
  ],
  "rumours": [
@@ -1489,21 +1710,21 @@
     "Sky Sports"
    ],
    "ok": true,
-   "src": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-confirmed-for-liverpool-in-december"
+   "src": "https://www.liverpoolfc.com/fixtures"
   },
   "2026-12-26": {
    "tv": [
     "Sky Sports"
    ],
    "ok": true,
-   "src": "https://www.liverpoolfc.com/news/festive-fixtures-updates-three-liverpools-premier-league-games"
+   "src": "https://www.liverpoolfc.com/fixtures"
   },
   "2026-12-30": {
    "tv": [
     "Sky Sports"
    ],
    "ok": true,
-   "src": "https://www.liverpoolfc.com/news/festive-fixtures-updates-three-liverpools-premier-league-games"
+   "src": "https://www.liverpoolfc.com/fixtures"
   },
   "2027-01-02": {
    "tv": [],
@@ -1515,14 +1736,15 @@
     "Sky Sports"
    ],
    "ok": true,
-   "src": "https://www.liverpoolfc.com/news/festive-fixtures-updates-three-liverpools-premier-league-games"
+   "src": "https://www.liverpoolfc.com/fixtures"
   },
   "2027-01-09": {
    "tv": [
-    "TNT Sports",
-    "BBC One"
+    "BBC",
+    "TNT Sports"
    ],
-   "ok": true
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/fixtures"
   },
   "2027-01-16": {
    "tv": [],
@@ -1534,13 +1756,14 @@
     "Amazon Prime Video"
    ],
    "ok": true,
-   "src": "https://www.advanced-television.com/2026/12/10/inter-v-liverpool-champions-league-clash-to-stream-on-prime-video/"
+   "src": "https://www.liverpoolfc.com/fixtures"
   },
   "2027-01-24": {
    "tv": [
     "Sky Sports"
    ],
-   "ok": true
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/fixtures"
   },
   "2027-01-27": {
    "tv": [
@@ -1550,9 +1773,11 @@
    "note": "Expected: TNT holds the UK Champions League rights; not yet confirmed"
   },
   "2027-01-30": {
-   "tv": [],
-   "ok": false,
-   "note": "12:30 kick-off, so it'll be televised; channel to be confirmed"
+   "tv": [
+    "TNT Sports"
+   ],
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/fixtures"
   },
   "2027-02-06": {
    "tv": [],
@@ -1923,5 +2148,6 @@
    }
   ]
  },
- "researchUpdated": "2026-12-17T07:33:00Z"
+ "researchUpdated": "2026-12-17T07:33:00Z",
+ "outUpdated": "2026-12-18T03:46:27Z"
 }
