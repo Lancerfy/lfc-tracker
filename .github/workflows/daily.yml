@@ -1,7 +1,7 @@
 # Keeps Liverpool FC Tracker up to date on its own, with no AI and nobody in the loop.
 # Every hour it checks ESPN for finished games and new fixtures; once a day (05:20 UTC) it does a full
-# refresh. Facts come from ESPN's free feed; the research Claude adds (team news, rumours, tickets)
-# is kept as it is. Nothing is published unless every test passes.
+# refresh. Facts come from ESPN's free feed; ticket sales and UK TV channels from liverpoolfc.com (clubsite.py);
+# the research Claude adds (team news, rumours) is kept as it is. Nothing is published unless every test passes.
 name: Data refresh
 on:
   schedule:
@@ -29,15 +29,18 @@ jobs:
         run: |
           set -euo pipefail
           cp data.json /tmp/before.json
+          cp modules/tickets/tickets.json /tmp/before-tickets.json
           python3 -I auto.py results
           python3 -I auto.py roll
           python3 -I injuries.py || echo "::warning::Premier League injury feed skipped this run"
-          if cmp -s <(python3 -c 'import json,sys;d=json.load(open("/tmp/before.json"));[d.pop(k,None) for k in ("updated","updatedLabel")];print(json.dumps(d,sort_keys=True))') \
+          # liverpoolfc.com: ticket sales (for the sale alerts) and UK TV channels; a site problem never stops the run
+          python3 -I clubsite.py || echo "::warning::club site check skipped this run"
+          if cmp -s /tmp/before-tickets.json modules/tickets/tickets.json && cmp -s <(python3 -c 'import json,sys;d=json.load(open("/tmp/before.json"));[d.pop(k,None) for k in ("updated","updatedLabel")];print(json.dumps(d,sort_keys=True))') \
                     <(python3 -c 'import json,sys;d=json.load(open("data.json"));[d.pop(k,None) for k in ("updated","updatedLabel")];print(json.dumps(d,sort_keys=True))'); then
             changed=no; else changed=yes; fi
           full=no
           if [ "$changed" = yes ] || [ "${{ github.event_name }}" = workflow_dispatch ] || [ "${{ github.event.schedule }}" = "20 5 * * *" ]; then full=yes; fi
-          if [ "$full" = no ]; then cp /tmp/before.json data.json; fi
+          if [ "$full" = no ]; then cp /tmp/before.json data.json; cp /tmp/before-tickets.json modules/tickets/tickets.json; fi
           echo "full=$full" >> "$GITHUB_OUTPUT"; echo "changed=$changed full=$full"
       - name: Warn if the match-eve research run has stopped
         if: github.event.schedule == '20 5 * * *' || github.event_name == 'workflow_dispatch'
