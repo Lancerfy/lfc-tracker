@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet title="XSL_formatting" type="text/xsl" href="/rss/rssRender.xsl"?>
+    <rss version='2.0'>
+    <channel>
+       <title>SkySports | Liverpool</title>
+       <link>http://sport-web.global-sport-web-uk-1</link>
+       <description>Liverpool News</description>
+       <language>en-gb</language>
+       <lastBuildDate>Fri, 18 Dec 2026 02:19:03 GMT</lastBuildDate>
+       <copyright>Copyright 2026, BSKYB. All Rights Reserved.</copyright>
+       <category>Football</category>
+       <image>
+            <title>Sky Sports</title>
+            <url>https://www.skysports.com/images/site/ss-logo-07.gif</url>
+            <link>https://www.skysports.com</link>
+       </image>
+       <ttl>120</ttl>
+       	<item>
+           <title><![CDATA[Carabao Cup semis confirmed with a possible Merseyside derby final! ]]></title>
+           <description><![CDATA[An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.]]></description>
+           <link>https://www.skysports.com/football/news/11669/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four</link>
+           <pubDate>Thu, 17 Dec 2026 22:21:00 GMT</pubDate>
+           <category>News Story</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/08/1920x1080/skysports-carabao-cup-trophy_7311954.jpg?20260801184714" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Should Liverpool have kept Robertson with Kerkez still struggling?]]></title>
+           <description><![CDATA[Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back last summer.]]></description>
+           <link>https://www.skysports.com/football/news/11669/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield</link>
+           <pubDate>Thu, 17 Dec 2026 13:00:00 GMT</pubDate>
+           <category>News Story</category>
+           <enclosure type="image/jpg" url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7434543.jpg?20261216125554" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[PL Predictions: How will your team fare this weekend?]]></title>
+           <description><![CDATA[Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the <a href='https://qrcode.skysports.com/PLmaindeeplink'>Premier League</a>. ]]></description>
+           <link>https://www.skysports.com/football/news/11669/13624095/premier-league-predictions-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more</link>
+           <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
+           <category>Article/Blog</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg?20261024123906" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Liverpool latest: Munoz can make difference up top, says Iraola]]></title>
+           <description><![CDATA[]]></description>
+           <link>https://www.skysports.com/football/live-blog/11669/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts</link>
+           <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
+           <category>Liveblog</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Not the most ideal prep! Incredible moment Liverpool stars beat Bunting!]]></title>
+           <description><![CDATA[Watch the moment Liverpool players Freddie Woodman and Conor Bradley beat Stephen Bunting in a leg of 501 - not the most ideal World Darts Championship preparation for The Bullet!]]></description>
+           <link>https://www.skysports.com/watch/video/13624880/world-darts-championship-incredible-moment-liverpool-stars-beat-stephen-bunting</link>
+           <pubDate>Thu, 17 Dec 2026 13:05:00 GMT</pubDate>
+           <category>Video</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/12/1920x1080/skysports-bunting-liverpool_7435521.jpg?20261217131008" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash]]></title>
+           <description><![CDATA[Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.]]></description>
+           <link>https://www.skysports.com/football/news/11669/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs</link>
+           <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+           <category>News Story</category>
+           <enclosure type="image/jpg" url="https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg?20261216094143" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Premier League predictor - play and see how the table could look!]]></title>
+           <description><![CDATA[]]></description>
+           <link>https://www.skysports.com/football/live-blog/11669/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results</link>
+           <pubDate>Fri, 11 Dec 2026 08:30:00 GMT</pubDate>
+           <category>Liveblog</category>
+           <enclosure type="image/jpg" url="https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg?20261117135327" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Redknapp: Nyoni could be Liverpool's No 6 for next decade]]></title>
+           <description><![CDATA[Jamie Redknapp believes Trey Nyoni is already making himself "almost indispensable" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.]]></description>
+           <link>https://www.skysports.com/football/news/11669/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp</link>
+           <pubDate>Wed, 16 Dec 2026 23:11:00 GMT</pubDate>
+           <category>Article/Blog</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/12/1920x1080/skysports-trey-nyoni-liverpool_7435014.jpg?20261216213614" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Liverpool reach Carabao Cup semis after six-goal thriller with Bournemouth]]></title>
+           <description><![CDATA[Highlights of the Carabao Cup quarter-final between Liverpool and Bournemouth at Anfield.]]></description>
+           <link>https://www.skysports.com/watch/video/13624640/liverpool-4-2-bournemouth-carabao-cup-highlights</link>
+           <pubDate>Wed, 16 Dec 2026 22:22:00 GMT</pubDate>
+           <category>Video</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/12/1920x1080/skysports-liverpool-bournemouth_7435050.jpg?20261216222456" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Munoz scores twice to help Liverpool into Carabao Cup semi-finals]]></title>
+           <description><![CDATA[Victor Munoz scored twice as Liverpool&#8217;s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.]]></description>
+           <link>https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050</link>
+           <pubDate>Wed, 16 Dec 2026 21:57:00 GMT</pubDate>
+           <category>Report</category>
+           <enclosure type="image/jpg" url="https://e2.365dm.com/26/11/1920x1080/skysports-victor-munoz-liverpool_7413807.jpg?20261122182227" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Adli taps home to reduce Bournemouth deficit against Liverpool]]></title>
+           <description><![CDATA[Amine Adli taps home from close range to give Bournemouth a glimmer of hope in their Carabao Cup tie against Liverpool.]]></description>
+           <link>https://www.skysports.com/watch/video/13624632/amine-adli-taps-home-to-reduce-bournemouth-deficit-against-liverpool</link>
+           <pubDate>Wed, 16 Dec 2026 21:43:00 GMT</pubDate>
+           <category>Video</category>
+           <enclosure type="image/jpg" url="https://e2.365dm.com/26/12/1920x1080/skysports-adli-bournemouth_7435028.jpg?20261216214703" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Liverpool 4-2 Bournemouth commentary]]></title>
+           <description><![CDATA[]]></description>
+           <link>https://www.skysports.com/football/liverpool-vs-bournemouth/live/579050</link>
+           <pubDate>Wed, 16 Dec 2026 09:31:00 GMT</pubDate>
+           <category>Liveblog</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/12/1920x1080/skysports-trey-nyoni-liverpool_7435014.jpg?20261216213614" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Dancing feet! Nyoni scores ridiculously good first ever goal at Anfield!]]></title>
+           <description><![CDATA[Trey Nyoni makes it four for Liverpool in their Carabao Cup quarter-final match against Bournemouth.]]></description>
+           <link>https://www.skysports.com/watch/video/13624618/carabao-cup-trey-nyoni-scores-his-first-anfield-goal-to-make-it-four-against-bournemouth</link>
+           <pubDate>Wed, 16 Dec 2026 21:23:00 GMT</pubDate>
+           <category>Video</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/12/1920x1080/skysports-football-carabao-cup_7435011.jpg?20261216213303" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA['Look at what it means!' - Youngster McConnell scores his first Liverpool goal]]></title>
+           <description><![CDATA[James McConnell opens the scoring for Liverpool in their Carabao Cup quarter-final against Bournemouth with his first goal.]]></description>
+           <link>https://www.skysports.com/watch/video/13624603/look-at-what-it-means-youngster-mcconnell-opens-scoring-for-liverpool-with-his-first-goal</link>
+           <pubDate>Wed, 16 Dec 2026 20:48:00 GMT</pubDate>
+           <category>Video</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/12/1920x1080/skysports-mcconnell-goal-liverpool_7434958.jpg?20261216205332" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Liverpool eye Monaco midfielder previously targeted by Chelsea]]></title>
+           <description><![CDATA[Liverpool are interested in Monaco midfielder Lamine Camara and will consider making a move in January.]]></description>
+           <link>https://www.skysports.com/football/news/11669/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window</link>
+           <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+           <category>News Story</category>
+           <enclosure type="image/jpg" url="https://e1.365dm.com/26/09/1920x1080/skysports-lamine-camara-monaco_7338521.jpg?20260902095102" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Boos heard at Anfield as Liverpool held to goalless draw by Leeds]]></title>
+           <description><![CDATA[There were boos from sections of the Anfield crowd as Liverpool drew 0-0 with Leeds and extended their winless streak in all competitions to three matches.]]></description>
+           <link>https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591</link>
+           <pubDate>Sat, 12 Dec 2026 17:25:00 GMT</pubDate>
+           <category>Report</category>
+           <enclosure type="image/jpg" url="https://e2.365dm.com/26/12/1920x1080/skysports-liverpool-alexander-isak_7431466.jpg?20261212171717" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[‘Never get ahead of steam!’ - Merse questions Liverpool's attacking struggles]]></title>
+           <description><![CDATA[Paul Merson believes Liverpool have lost their home advantage at Anfield, praises Florian Wirtz as their best player and questions the underwhelming performances of their attacking options. ]]></description>
+           <link>https://www.skysports.com/watch/video/13623135/merse-claims-liverpool-have-lost-anfield-advantage-as-he-praises-wirtz-and-questions-attacking-options</link>
+           <pubDate>Sat, 12 Dec 2026 17:45:00 GMT</pubDate>
+           <category>Video</category>
+           <enclosure type="image/jpg" url="https://e1.365dm.com/26/12/1920x1080/skysports-paul-merson-liverpool_7431499.jpg?20261212174844" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Liverpool and Leeds play out entertaining goalless draw]]></title>
+           <description><![CDATA[Highlights from the Premier League match between Liverpool and Leeds United.]]></description>
+           <link>https://www.skysports.com/watch/video/13623103/liverpool-0-0-leeds-united-premier-league-highlights</link>
+           <pubDate>Sat, 12 Dec 2026 17:14:00 GMT</pubDate>
+           <category>Video</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7431467.jpg?20261212171730" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Calm, balance & line-breaking passing: What Nyoni brings to Liverpool's midfield]]></title>
+           <description><![CDATA[Curtis Jones' departure from Anfield last summer left Liverpool looking short of options in midfield - but Trey Nyoni's emergence this season has extinguished any such concerns, while also giving head coach Andoni Iraola a selection dilemma.]]></description>
+           <link>https://www.skysports.com/football/news/11669/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side</link>
+           <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
+           <category>News Story</category>
+           <enclosure type="image/jpg" url="https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7428862.jpg?20261209145831" length="123456" />
+      </item>
+      	<item>
+           <title><![CDATA[Van Dijk a doubt - 'Important players' out for Iraola ahead of Leeds clash]]></title>
+           <description><![CDATA[Andoni Iraola is not sure Vigil van Dijk will be fit while other 'important players' out for Liverpool ahead of Leeds clash.]]></description>
+           <link>https://www.skysports.com/watch/video/13622660/van-dijk-a-doubt-important-players-out-for-andoni-iraolas-liverpool-ahead-of-leeds-clash</link>
+           <pubDate>Fri, 11 Dec 2026 11:28:00 GMT</pubDate>
+           <category>Video</category>
+           <enclosure type="image/jpg" url="https://e2.365dm.com/26/12/1920x1080/skysports-van-dijk-barcola_7430433.jpg?20261211120613" length="123456" />
+      </item>
+            </channel>
+      </rss>
+ 
