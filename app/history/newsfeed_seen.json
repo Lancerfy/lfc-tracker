@@ -1,4 +1,54 @@
 {
+"https://www.bbc.co.uk/news/articles/cmde188x87kko": {
+"body": "Liverpool FC fans and Wimbledon tennis customers are warned to be vigilant after data breaches.",
+"retry": false,
+"ts": "2026-12-16T16:40:19Z"
+},
+"https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o": {
+"body": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+"retry": false,
+"ts": "2026-12-17T22:30:26Z"
+},
+"https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo": {
+"body": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+"retry": false,
+"ts": "2026-12-16T23:56:54Z"
+},
+"https://www.bbc.co.uk/sport/football/articles/cmvg2643w43do": {
+"body": "Chelsea should have been awarded a spot-kick on VAR review in their 3-0 victory over Liverpool, the KMI Panel has ruled.",
+"retry": false,
+"ts": "2026-12-16T11:34:08Z"
+},
+"https://www.espn.com/soccer/report/_/gameId/401932187": {
+"body": "Andoni Iraola's faith in his supporting cast paid off as Liverpool cruised into the Carabao Cup semifinals with an emphatic 4-2 win over Bournemouth on Wednesday.",
+"retry": false,
+"ts": "2026-12-16T22:02:10Z"
+},
+"https://www.espn.com/soccer/story/_/id/50802895/liverpool-depth-carabao-cup-bournemouth": {
+"body": "Liverpool will need their fringe players to step up over the festive period, and Wednesday's Carabao Cup quarterfinal win showed what they're capable of.",
+"retry": false,
+"ts": "2026-12-17T00:09:29Z"
+},
+"https://www.espn.com/soccer/story/_/id/50803339/iraola-liverpool-carabao-cup-semifinals": {
+"body": "Andoni Iraola heaped praise on youngsters Víctor Muñoz, James McConnell and Trey Nyoni after the trio provided the goals in Liverpool's 4-2 victory over Bournemouth at Anfield on Wednesday.",
+"retry": false,
+"ts": "2026-12-17T00:15:03Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-could-new-liverpool-35070916": {
+"body": "Jeremie Frimpong and Ronald Araujo can provide a horses-for-courses approach to the right-back role at Liverpool, writes Paul Gorst",
+"retry": false,
+"ts": "2026-12-17T16:28:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063": {
+"body": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League",
+"retry": false,
+"ts": "2026-12-17T14:58:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-january-transfer-window-united-35072098": {
+"body": "Liverpool are looking to bank some more cash after reaching the Carabao Cup semi-finals on Wednesday night thanks to a convincing win over Bournemouth",
+"retry": false,
+"ts": "2026-12-17T19:01:15Z"
+},
 "https://www.liverpoolfc.com/news/grace-fisk-and-rachael-laws-join-lfc-foundation-monday-club-christmas-celebrations": {
 "body": "Liverpool FC Women captain Grace Fisk and goalkeeper Rachael Laws helped spread some festive cheer as they joined participants at LFC Foundation's Monday Club Christmas lunch at Anfield.",
 "retry": false,
@@ -58,5 +108,50 @@
 "body": "Watch Andoni Iraola’s pre-Tottenham Hotspur press conference live from 1.30pm GMT on Friday.",
 "retry": false,
 "ts": "2026-12-17T13:00:00Z"
+},
+"https://www.nytimes.com/athletic/7863106/2026/12/16/liverpool-munoz-mcconnell-nyoni/": {
+"body": "Andoni Iraola's side reached the Carabao Cup semi-finals with victory over his old club at Anfield",
+"retry": false,
+"ts": "2026-12-16T21:52:54Z"
+},
+"https://www.nytimes.com/athletic/7863409/2026/12/16/kerkez-form-liverpool-iraola-bournemouth/": {
+"body": "After a difficult first season at Anfield the hope was reuniting with Andoni Iraola would spark improvement – so far, that is not the case",
+"retry": false,
+"ts": "2026-12-16T05:20:38Z"
+},
+"https://www.nytimes.com/athletic/7868155/2026/12/16/vitezslav-jaros-liverpool-goalkeeper-injury-update/": {
+"body": "The 25-year-old has been on the sidelines for ten months after sustaining a serious knee injury during a season-long loan at Ajax.",
+"retry": false,
+"ts": "2026-12-16T17:22:24Z"
+},
+"https://www.nytimes.com/athletic/7869103/2026/12/17/liverpool-bournemouth-victor-munoz-isak/": {
+"body": "The Spanish forward was electric leading the line against Bournemouth in the Carabao Cup — Andoni Iraola may have hit the jackpot",
+"retry": false,
+"ts": "2026-12-17T06:36:26Z"
+},
+"https://www.skysports.com/football/news/11669/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs": {
+"body": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
+"retry": false,
+"ts": "2026-12-17T12:00:00Z"
+},
+"https://www.skysports.com/football/news/11669/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window": {
+"body": "Liverpool are interested in Monaco midfielder Lamine Camara and will consider making a move in January.",
+"retry": false,
+"ts": "2026-12-16T14:00:00Z"
+},
+"https://www.skysports.com/football/news/11669/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield": {
+"body": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back last summer.",
+"retry": false,
+"ts": "2026-12-17T13:00:00Z"
+},
+"https://www.skysports.com/football/news/11669/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp": {
+"body": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
+"retry": false,
+"ts": "2026-12-16T23:11:00Z"
+},
+"https://www.skysports.com/football/news/11669/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four": {
+"body": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
+"retry": false,
+"ts": "2026-12-17T22:21:00Z"
 }
 }
