@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T23:57:15Z",
- "updatedLabel": "Thu 17 Dec, 11:57pm",
+ "updated": "2026-12-18T02:16:37Z",
+ "updatedLabel": "Fri 18 Dec, 2:16am",
  "fixtures": [
   {
    "id": "tottenham",
@@ -91,7 +91,7 @@
     "Ngumoha",
     "Koumas"
    ],
-   "why": "The league side that drew with Leeds, with Mac Allister back for Nyoni and Barcola back for Gakpo. Gomez, Araujo, Mac Allister, Muñoz and Barcola all played big minutes in the 4-2 cup win, so one or two could be rested; Muñoz's two goals make him hard to drop. Wirtz, Szoboszlai and Isak were kept fresh. Van Dijk's knee decides the back four: Iraola said \"let's see after Bournemouth\".",
+   "why": "The league side that drew with Leeds, with Mac Allister back for Nyoni and Barcola back for Gakpo. Gomez, Araujo, Mac Allister, Muñoz and Barcola all played big minutes in the 4-2 cup win, so one or two could be rested; Muñoz's two goals make him hard to drop. Wirtz, Szoboszlai and Isak were kept fresh. Van Dijk's knee decides the back four: Iraola said \"let's see after Bournemouth\". Barcola's ban was served against Leeds, so he is available; he and Araujo are both on four league bookings, so one more before the 19th league game means a one-match ban.",
    "oppH": "Tottenham (12th, 20 pts)",
    "opp": [
     "Out: Xavi Simons, Odobert, Savio, Mudryk",
@@ -1827,5 +1827,100 @@
    "title": "Carabao Cup semi-final: Liverpool v Crystal Palace",
    "body": "1st leg at Anfield w/c 11 Jan, 2nd leg at Selhurst Park w/c 1 Feb. Exact dates TBC."
   }
- ]
+ ],
+ "bookings": {
+  "played": 15,
+  "players": [
+   {
+    "name": "Barcola",
+    "yc": 4,
+    "rc": 1,
+    "risk": "One more league booking before game 19 means a 1-match ban"
+   },
+   {
+    "name": "Araujo",
+    "yc": 4,
+    "rc": 0,
+    "risk": "One more league booking before game 19 means a 1-match ban"
+   },
+   {
+    "name": "Mac Allister",
+    "yc": 5,
+    "rc": 0,
+    "risk": ""
+   },
+   {
+    "name": "Van Dijk",
+    "yc": 3,
+    "rc": 0,
+    "risk": ""
+   },
+   {
+    "name": "Kerkez",
+    "yc": 3,
+    "rc": 0,
+    "risk": ""
+   },
+   {
+    "name": "Muñoz",
+    "yc": 3,
+    "rc": 0,
+    "risk": ""
+   },
+   {
+    "name": "Frimpong",
+    "yc": 2,
+    "rc": 0,
+    "risk": ""
+   },
+   {
+    "name": "Jacquet",
+    "yc": 2,
+    "rc": 0,
+    "risk": ""
+   },
+   {
+    "name": "Nyoni",
+    "yc": 2,
+    "rc": 0,
+    "risk": ""
+   },
+   {
+    "name": "Alisson",
+    "yc": 1,
+    "rc": 0,
+    "risk": ""
+   },
+   {
+    "name": "Gomez",
+    "yc": 1,
+    "rc": 0,
+    "risk": ""
+   },
+   {
+    "name": "Szoboszlai",
+    "yc": 1,
+    "rc": 0,
+    "risk": ""
+   },
+   {
+    "name": "Wirtz",
+    "yc": 1,
+    "rc": 0,
+    "risk": ""
+   },
+   {
+    "name": "Isak",
+    "yc": 1,
+    "rc": 0,
+    "risk": ""
+   },
+   {
+    "name": "Gravenberch",
+    "yc": 0,
+    "rc": 1,
+    "risk": ""
+   }
+  ]
+ }
 }

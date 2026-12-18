@@ -219,6 +219,25 @@ def roll(data):
                     "ha": "H" if me["homeAway"] == "home" else "A", "comp": comp_of((e.get("league") or {}).get("name", ""))[0],
                     "venue": (c.get("venue") or {}).get("fullName") or "", "tbc": bool(c.get("timeValid") is False or e.get("timeValid") is False)})
     if cal: data["calendar"] = cal
+    # Premier League bookings and ban risk. Rules: 5 league yellows within the first 19 league games = 1-match ban,
+    # 10 within the first 32 = 2 matches, 15 = 3 matches. Red cards (incl. two yellows in a game) are separate bans.
+    try:
+        played = next((r[1] for r in data.get("table") or [] if r and r[0] == "Liverpool"), None)
+        ros = get(f"{API}eng.1/teams/364/roster").get("athletes") or []
+        rows = []
+        for a in ros:
+            st = {x["name"]: x.get("value") for c in ((a.get("statistics") or {}).get("splits") or {}).get("categories") or [] for x in c.get("stats") or []}
+            yc, rc = int(st.get("yellowCards") or 0), int(st.get("redCards") or 0)
+            if not yc and not rc: continue
+            risk = ""
+            if isinstance(played, int):
+                for lim, cut, ban in ((5, 19, 1), (10, 32, 2), (15, 38, 3)):
+                    if yc == lim - 1 and played < cut:
+                        risk = f"One more league booking before game {cut} means a {ban}-match ban"; break
+            rows.append({"name": short_name(a.get("displayName", ""), data["players"]), "yc": yc, "rc": rc, "risk": risk})
+        if ros: data["bookings"] = {"played": played, "players": sorted(rows, key=lambda r: (-bool(r["risk"]), -r["yc"], -r["rc"]))}
+    except Exception as ex:
+        print("bookings skipped", ex)
     return True
 
 

@@ -438,6 +438,7 @@ footer li{margin:4px 0;font-size:15px}
  <div class="wrap">
   <h2>Injuries and suspensions</h2>
   <div class="grid" id="out"></div>
+  <div id="bookings"></div>
  </div>
 </section>
 
@@ -869,6 +870,8 @@ function lineups(){
  }else{$("opp").innerHTML=f.opp.map(o=>`<li>${esc(o)}</li>`).join("");$("oppx").innerHTML=""}
  const first=XI.find(r=>r[0]===sel)||XI[10];
  pick(first[0],first[3]);
+ {const B=D.bookings,P=B&&Array.isArray(B.players)?B.players.filter(x=>x&&typeof x.name==="string"):[],n=v=>Number.isFinite(+v)?Math.max(0,Math.round(+v)):0,R=P.filter(x=>typeof x.risk==="string"&&x.risk);
+  $("bookings").innerHTML=P.length?`<h2 style="margin-top:24px">Suspension watch</h2>${R.length?`<ul class="alerts">${R.map(x=>`<li><b>${esc(x.name)}</b><span>${n(x.yc)} league bookings. ${esc(x.risk)}.</span></li>`).join("")}</ul>`:"<p>No one is one booking away from a ban.</p>"}<details class="h2h"><summary>All league bookings (${Number.isFinite(+B.played)?n(B.played)+" games played":"this season"})</summary><ul>${P.map(x=>`<li><b>${"🟨".repeat(Math.min(n(x.yc),15))}${n(x.rc)?" "+"🟥".repeat(Math.min(n(x.rc),3)):""}</b><span></span><span>${esc(x.name)}</span></li>`).join("")}</ul></details><p class="note">Premier League rules: 5 league yellows within the first 19 league games is a 1-match ban, 10 within 32 is 2 matches, 15 is 3. Red cards are banned separately. Updated automatically from ESPN.</p>`:"";}
  $("out").innerHTML=D.out.map(([n,t,d])=>`<div class="box"><b class="t">${esc(n)}</b><span class="tag t-${esc(t)}">${t==="out"?"Out":t==="doubt"?"Doubt":"Back"}</span><p>${esc(d)}</p></div>`).join("");
 }
 
