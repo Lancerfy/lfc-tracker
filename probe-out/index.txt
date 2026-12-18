@@ -1,0 +1,24 @@
+1 200 634875 text/html; charset=utf-8 https://www.liverpoolfc.com/news
+2 200 1303045 text/html; charset=utf-8 https://www.liverpoolfc.com/rss
+3 200 634875 text/html; charset=utf-8 https://www.liverpoolfc.com/news/rss
+4 200 612345 text/html; charset=utf-8 https://www.liverpoolfc.com/news/listing/club-news
+5 200 15324 application/xml https://www.skysports.com/rss/11669
+6 200 536451 text/html; charset=UTF-8 https://www.skysports.com/liverpool-news
+7 200 18863 text/xml; charset=utf-8 https://feeds.bbci.co.uk/sport/football/teams/liverpool/rss.xml
+8 200 24586 text/xml; charset=UTF-8 https://www.youtube.com/feeds/videos.xml?channel_id=UCX1em-uaFMS02Rrk_Bowyng
+9 200 34929 application/rss+xml; charset=utf-8 https://www.liverpoolecho.co.uk/all-about/liverpool-fc?service=rss
+10 200 159974 application/xml https://www.nytimes.com/athletic/rss/football/liverpool/
+11 200 781527 text/html; charset=utf-8 https://www.thetimes.com/sport/football/rss
+12 200 154278 text/xml; charset=utf-8 https://www.telegraph.co.uk/football/rss.xml
+13 200 24337 application/rss+xml; charset=UTF-8 https://www.thisisanfield.com/feed/
+14 200 148610 application/xml; charset=utf-8 https://news.google.com/rss/search?q=Liverpool+transfer+when:2d&hl=en-GB&gl=GB&ceid=GB:en
+15 200 67090 application/xml; charset=utf-8 https://news.google.com/rss/search?q=Liverpool+(Ornstein+OR+Romano+OR+Pearce+OR+Joyce)+when:3d&hl=en-GB&gl=GB&ceid=GB:en
+16 200 14161 text/xml;charset=UTF-8 https://www.espn.co.uk/espn/rss/football/news
+17 200 1454 text/xml; charset=utf-8 https://www.independent.co.uk/topic/liverpool/rss
+18 404 46 application/json; charset=utf-8 https://www.football.london/all-about/liverpool-fc?service=rss
+19 200 360449 text/html https://www.bbc.co.uk/sport/football/gossip
+20 404 235045 text/html; charset=UTF-8 https://www.skysports.com/football/transfer-centre
+21 404 1259 text/html; charset=utf-8 https://rss.app/feeds/
+22 410 0  https://nitter.net/FabrizioRomano/rss
+23 200 19719 application/rss+xml; charset=utf-8 https://www.mirror.co.uk/all-about/liverpool-fc?service=rss
+24 200 208160 application/xml; charset=utf-8 https://www.dailymail.co.uk/sport/liverpool/index.rss
