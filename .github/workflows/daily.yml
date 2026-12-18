@@ -10,6 +10,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
 concurrency:
   group: data
   cancel-in-progress: false
@@ -30,6 +31,7 @@ jobs:
           cp data.json /tmp/before.json
           python3 -I auto.py results
           python3 -I auto.py roll
+          python3 -I injuries.py || echo "::warning::Premier League injury feed skipped this run"
           if cmp -s <(python3 -c 'import json,sys;d=json.load(open("/tmp/before.json"));[d.pop(k,None) for k in ("updated","updatedLabel")];print(json.dumps(d,sort_keys=True))') \
                     <(python3 -c 'import json,sys;d=json.load(open("data.json"));[d.pop(k,None) for k in ("updated","updatedLabel")];print(json.dumps(d,sort_keys=True))'); then
             changed=no; else changed=yes; fi
@@ -37,6 +39,22 @@ jobs:
           if [ "$changed" = yes ] || [ "${{ github.event_name }}" = workflow_dispatch ] || [ "${{ github.event.schedule }}" = "20 5 * * *" ]; then full=yes; fi
           if [ "$full" = no ]; then cp /tmp/before.json data.json; fi
           echo "full=$full" >> "$GITHUB_OUTPUT"; echo "changed=$changed full=$full"
+      - name: Warn if the match-eve research run has stopped
+        if: github.event.schedule == '20 5 * * *' || github.event_name == 'workflow_dispatch'
+        working-directory: app
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -uo pipefail
+          if msg=$(python3 -I watchdog.py); then echo "$msg"; exit 0; fi
+          echo "::warning::$msg"
+          title="Research run has stopped"
+          open=$(gh api "repos/$REPO/issues?state=open&per_page=100" --jq "[.[] | select(.title == \"$title\")] | length")
+          if [ "$open" = 0 ]; then
+            gh api "repos/$REPO/issues" -f title="$title" \
+              -f body="$msg Ask Claude in the project to check the Daily Liverpool app update task. The app's own data (results, fixtures, injuries) keeps updating either way. Close this issue once it is running again."
+          fi
       - name: Learn from results, predict, project the season, scout opponents
         if: steps.facts.outputs.full == 'yes'
         working-directory: app
