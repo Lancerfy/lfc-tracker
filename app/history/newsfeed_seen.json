@@ -54,6 +54,11 @@
 "retry": false,
 "ts": "2026-12-18T07:16:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-press-conference-live-35073997": {
+"body": "Live coverage of Andoni Iraola's press conference to preview his Liverpool side's Premier League encounter at home to Tottenham Hotspur",
+"retry": false,
+"ts": "2026-12-18T12:47:10Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063": {
 "body": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League",
 "retry": false,
@@ -69,6 +74,26 @@
 "retry": false,
 "ts": "2026-12-17T19:01:15Z"
 },
+"https://www.liverpoolecho.co.uk/whats-on/shopping/anfield-stadium-tour-drops-22-35073692": {
+"body": "Get a behind-the-scenes look at the pitch, tunnel and dressing rooms as well as a visit to the LFC Museum",
+"retry": false,
+"ts": "2026-12-18T13:00:00Z"
+},
+"https://www.liverpoolecho.co.uk/whats-on/whats-on-news/martin-krtel-jerzy-dudek-confirmed-35073974": {
+"body": "Club ambassador Ian Rush and Forever Reds chair John Aldridge are also set to be in the dugout",
+"retry": false,
+"ts": "2026-12-18T12:05:23Z"
+},
+"https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-tottenham-analysis-midfield-options-rotation": {
+"body": "Read a round-up of news from Andoni Iraola’s press conference ahead of Liverpool v Tottenham Hotspur.",
+"retry": false,
+"ts": "2026-12-18T14:54:00Z"
+},
+"https://www.liverpoolfc.com/news/beata-olsson-wins-liverpool-fc-women-player-of-the-month-award": {
+"body": "Beata Olsson has won Liverpool FC Women's Standard Chartered Player of the Month award for November.",
+"retry": false,
+"ts": "2026-12-18T17:00:00Z"
+},
 "https://www.liverpoolfc.com/news/four-players-confirmed-liverpool-fc-legends-v-inter-legends": {
 "body": "Four familiar faces are set to return for Liverpool FC Legends' meeting with Inter Legends at Anfield on March 27, 2027.",
 "retry": false,
@@ -83,6 +108,11 @@
 "body": "Take in a new view of Liverpool's victory over AFC Bournemouth in the Carabao Cup with the latest 'Inside Anfield'.",
 "retry": false,
 "ts": "2026-12-17T17:21:00Z"
+},
+"https://www.liverpoolfc.com/news/internazionale-v-liverpool-champions-league-ticket-details-202627": {
+"body": "View the away ticket sales details for Liverpool’s Champions League fixture against Internazionale.",
+"retry": false,
+"ts": "2026-12-18T15:04:00Z"
 },
 "https://www.liverpoolfc.com/news/is-it-really-florian-frimpong-kerkez-and-wirtz-make-surprise-calls-to-lfc-fans": {
 "body": "Watch as Jeremie Frimpong, Milos Kerkez and Florian Wirtz go undercover with surprise phone calls to Liverpool fans.",
@@ -104,6 +134,11 @@
 "retry": false,
 "ts": "2026-12-18T09:21:00Z"
 },
+"https://www.liverpoolfc.com/news/lfc-women-injury-update-ceri-holland-and-anna-josendal": {
+"body": "Ceri Holland is likely to miss Liverpool FC Women's meeting with Crystal Palace at St Helens Stadium.",
+"retry": false,
+"ts": "2026-12-18T14:38:00Z"
+},
 "https://www.liverpoolfc.com/news/live-watch-liverpool-v-crystal-palace-women-super-league": {
 "body": "Watch Liverpool’s Barclays Women’s Super League clash with Crystal Palace live for free on Sunday.",
 "retry": false,
@@ -114,10 +149,20 @@
 "retry": false,
 "ts": "2026-12-17T22:24:00Z"
 },
+"https://www.liverpoolfc.com/news/liverpool-v-aston-villa-subway-players-cup-fixture-details": {
+"body": "Fixture details for Liverpool FC Women’s Subway Players Cup quarter-final tie against Aston Villa have been confirmed.",
+"retry": false,
+"ts": "2026-12-18T16:30:00Z"
+},
 "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-best-pre-match-stats": {
 "body": "Read the best facts and figures ahead of Liverpool's hosting of Tottenham Hotspur in the Premier League.",
 "retry": false,
 "ts": "2026-12-18T08:48:00Z"
+},
+"https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026": {
+"body": "Andoni Iraola revealed it is 'going to be difficult' for Virgil van Dijk to feature against Tottenham Hotspur in the Premier League - but refused to rule out the centre-back completely.",
+"retry": false,
+"ts": "2026-12-18T18:00:00Z"
 },
 "https://www.liverpoolfc.com/news/liverpool-v-tottenham-match-officials-for-premier-league-clash": {
 "body": "The match officials have been announced for Liverpool’s Premier League clash with Tottenham Hotspur on Saturday.",
@@ -129,6 +174,11 @@
 "retry": false,
 "ts": "2026-12-17T14:00:00Z"
 },
+"https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability": {
+"body": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad. ​​​​​​Last updated on December 11.",
+"retry": false,
+"ts": "2026-12-18T14:02:00Z"
+},
 "https://www.liverpoolfc.com/news/nottingham-forest-v-liverpool-fa-cup-tie-ticket-details": {
 "body": "Away ticket details have been announced for Liverpool’s Emirates FA Cup tie at Nottingham Forest.",
 "retry": false,
@@ -138,6 +188,11 @@
 "body": "Virgil van Dijk features on the cover of the official matchday programme for Liverpool's Premier League clash with Tottenham Hotspur.",
 "retry": false,
 "ts": "2026-12-18T07:00:00Z"
+},
+"https://www.liverpoolfc.com/news/opposition-lowdown-tottenham-hotspur-premier-league": {
+"body": "Get the lowdown on Tottenham Hotspur ahead of Liverpool’s hosting of Roberto De Zerbi’s team in the Premier League on Saturday.",
+"retry": false,
+"ts": "2026-12-18T16:00:00Z"
 },
 "https://www.liverpoolfc.com/news/ronald-araujo-lfc-love-idol-hidden-talent-and-painted-on-moustache": {
 "body": "Get to know more about Ronald Araujo, the footballer and person, after he answered a wide range of questions from fans around the world.",
@@ -169,10 +224,20 @@
 "retry": false,
 "ts": "2026-12-18T09:00:00Z"
 },
+"https://www.liverpoolfc.com/news/virgil-van-dijk-and-ryan-gravenberch-injury-update": {
+"body": "Virgil van Dijk is a major doubt for Liverpool's Premier League meeting with Tottenham Hotspur on Saturday and Ryan Gravenberch has been ruled out.",
+"retry": false,
+"ts": "2026-12-18T13:50:00Z"
+},
 "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-tottenham-press-conference": {
 "body": "Watch Andoni Iraola’s pre-Tottenham Hotspur press conference live from 1.30pm GMT on Friday.",
 "retry": false,
 "ts": "2026-12-17T13:00:00Z"
+},
+"https://www.liverpoolfc.com/news/watch-gareth-taylor-pre-crystal-palace-press-conference": {
+"body": "Watch Gareth Taylor's press conference before Liverpool's Barclays Women's Super League home clash with Crystal Palace on Sunday.",
+"retry": false,
+"ts": "2026-12-18T15:18:00Z"
 },
 "https://www.nytimes.com/athletic/7863106/2026/12/16/liverpool-munoz-mcconnell-nyoni/": {
 "body": "Andoni Iraola's side reached the Carabao Cup semi-finals with victory over his old club at Anfield",
@@ -228,5 +293,10 @@
 "body": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
 "retry": false,
 "ts": "2026-12-17T22:21:00Z"
+},
+"https://www.skysports.com/football/news/11669/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark": {
+"body": "Liverpool face Spurs, live on Sky Sports at Anfield on Saturday, in a meeting between two sides in transition.",
+"retry": false,
+"ts": "2026-12-18T11:47:00Z"
 }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:27:34Z",
+ "updated": "2026-12-18T18:27:56Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -141,15 +141,15 @@
    "venue": "H",
    "competition": "Premier League",
    "kickoff_confirmed": true,
-   "chance_at_0_credits": "none",
-   "sale_status": "On now: Additional Members Sale, 2+ home league credits, registered members only (opened 11am Fri 18 Dec). Next: Additional Members Sale, 1+ home league credits, registered members only, 3pm Fri 18 Dec. Nothing for 0 credits so far.",
+   "chance_at_0_credits": "low",
+   "sale_status": "On now: Additional Members Sale, 1+ home league credits, registered members only (opened 3pm Fri 18 Dec). Next: Additional Members Sale, registered members only, 10:30am Sat 19 Dec. Open to you at 0 credits: Additional Members Sale, registered members only.",
    "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
    "what_to_watch": "0 credits allowed) opens about two weeks before each home league match.",
    "buy_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
    "sources": [
     "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219"
    ],
-   "sale_status_auto": "2026-12-18T11:28:24Z"
+   "sale_status_auto": "2026-12-18T18:27:56Z"
   },
   {
    "date": "2026-12-26",
@@ -211,15 +211,15 @@
    "venue": "A",
    "competition": "Premier League",
    "kickoff_confirmed": false,
-   "chance_at_0_credits": "none",
-   "sale_status": "Latest sale: Season Ticket Holders and All Red Members, 10+ away league credits (3pm Tue 15 Dec), now ended. Nothing for 0 credits so far.",
+   "chance_at_0_credits": "low",
+   "sale_status": "Next: Season Ticket Holders and All Red Members, 1+ away league credits, 1pm Mon 21 Dec. Open to you at 0 credits: Season Ticket Holders and All Red Members: Registration Period.",
    "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
    "what_to_watch": "Nothing to watch at 0 credits.",
    "buy_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
    "sources": [
     "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule"
    ],
-   "sale_status_auto": "2026-12-18T03:46:27Z"
+   "sale_status_auto": "2026-12-18T18:27:56Z"
   },
   {
    "date": "2027-01-09",
@@ -283,13 +283,14 @@
    "competition": "Champions League (league phase MD7)",
    "kickoff_confirmed": true,
    "chance_at_0_credits": "none",
-   "sale_status": "European away credits only.",
+   "sale_status": "Next: Registration for All Season Ticket Holders & *All Red Members & Seasonal Hospitality Membe, 11am Mon 21 Dec. Nothing for 0 credits so far.",
    "how_tickets_are_sold": "European away sales go by European away credit balance.",
    "what_to_watch": "Nothing to watch at 0 credits.",
-   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "buy_url": "https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627",
    "sources": [
     "https://bleacherreport.com/articles/25489784-champions-league-draw-2026-27-schedule-dates-league-phase-fixtures"
-   ]
+   ],
+   "sale_status_auto": "2026-12-18T18:27:56Z"
   },
   {
    "date": "2027-01-24",
@@ -771,7 +772,7 @@
    "note": "Buy online from 11am until 2.45pm Friday 18 December.",
    "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
    "zero_credits": false,
-   "status": "buy-now",
+   "status": "sale-ended",
    "auto": true,
    "date": "2026-12-19"
   },
@@ -783,6 +784,18 @@
    "note": "Buy online from 3pm Friday 18 December.",
    "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
    "zero_credits": false,
+   "status": "buy-now",
+   "auto": true,
+   "date": "2026-12-19"
+  },
+  {
+   "id": "tottenham-20261219-5e623d56",
+   "match": "Tottenham (H), Premier League",
+   "opens": "2026-12-19T10:30:00Z",
+   "who": "Additional Members Sale, registered members only",
+   "note": "Buy online from 10.30am Saturday 19 December.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
+   "zero_credits": true,
    "status": "on-sale-soon",
    "auto": true,
    "date": "2026-12-19"
@@ -798,6 +811,42 @@
    "status": "on-sale-soon",
    "auto": true,
    "date": "2027-01-09"
+  },
+  {
+   "id": "internazionale-20270119-314d3b2a",
+   "match": "Internazionale (A), Champions League",
+   "opens": "2026-12-21T11:00:00Z",
+   "who": "Registration for All Season Ticket Holders & *All Red Members & Seasonal Hospitality Membe",
+   "note": "Register online from 11am Monday 21 December until 10am Tuesday 22 December.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627",
+   "zero_credits": false,
+   "status": "register-soon",
+   "auto": true,
+   "date": "2027-01-19"
+  },
+  {
+   "id": "sunderland-20270105-8e80e325",
+   "match": "Sunderland (A), Premier League",
+   "opens": "2026-12-21T13:00:00Z",
+   "who": "Season Ticket Holders and All Red Members, 1+ away league credits",
+   "note": "Buy online from 1pm Monday 21 December until 7.30am Tuesday 22 December",
+   "url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-05"
+  },
+  {
+   "id": "sunderland-20270105-fea26017",
+   "match": "Sunderland (A), Premier League",
+   "opens": "2026-12-22T08:15:00Z",
+   "who": "Season Ticket Holders and All Red Members: Registration Period",
+   "note": "Registration will be open online from 8.15am Tuesday 22 December until 8am Wednesday 23 December ONLY.",
+   "url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
+   "zero_credits": true,
+   "status": "register-soon",
+   "auto": true,
+   "date": "2027-01-05"
   },
   {
    "id": "nottingham-forest-20270109-e95b247a",
@@ -846,6 +895,54 @@
    "status": "on-sale-soon",
    "auto": true,
    "date": "2027-01-09"
+  },
+  {
+   "id": "internazionale-20270119-2c660a16",
+   "match": "Internazionale (A), Champions League",
+   "opens": "2026-12-29T08:15:00Z",
+   "who": "Season Ticket Holders and All Red Member, 2+ away European credits",
+   "note": "Buy online from 8.15am Tuesday 29 December until 10.30am Wednesday 30 December.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-19"
+  },
+  {
+   "id": "internazionale-20270119-ca6671ea",
+   "match": "Internazionale (A), Champions League",
+   "opens": "2026-12-30T11:00:00Z",
+   "who": "Season Ticket Holders and All Red Member, 1+ away European credits",
+   "note": "Buy online from 11am Wednesday 30 December until 8am Thursday 31 December.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-19"
+  },
+  {
+   "id": "sunderland-20270105-59a92f92",
+   "match": "Sunderland (A), Premier League",
+   "opens": "2026-12-31T08:15:00Z",
+   "who": "Season Ticket Holders & All Red Members, registered members only",
+   "note": "Buy online from 8.15am Thursday 31 December.",
+   "url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
+   "zero_credits": true,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-05"
+  },
+  {
+   "id": "internazionale-20270119-56ef8b12",
+   "match": "Internazionale (A), Champions League",
+   "opens": "2027-01-04T08:15:00Z",
+   "who": "Season Ticket Holders and All Red Members & Seasonal Hospitality members, registered members only",
+   "note": "Buy online from 8.15am until 11.30am Monday 4 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-internazionale-202627",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-19"
   }
  ],
  "sales_help": "Sales a member with 0 credits can enter (register-interest, general sale, Auto Cup Scheme ballot, All Red registration). One entry each: id (lower-case-with-dashes), match, opens (ISO UTC, exact time from liverpoolfc.com), who, note, url (liverpoolfc.com), zero_credits true. Alerts go out 24h before and when it opens."
