@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-19T21:09+00:00",
+ "updated": "2026-12-19T21:14+00:00",
  "matches": [
-  {
-   "id": "tottenham",
-   "xgFor": 1.41,
-   "xgAgainst": 0.88,
-   "win": 49,
-   "draw": 27,
-   "loss": 23,
-   "score": "1-0",
-   "cup": false,
-   "note": ""
-  },
   {
    "id": "hull",
    "xgFor": 1.08,
@@ -31,6 +20,17 @@
    "draw": 24,
    "loss": 41,
    "score": "1-1",
+   "cup": false,
+   "note": ""
+  },
+  {
+   "id": "coventry",
+   "xgFor": 2.35,
+   "xgAgainst": 0.88,
+   "win": 70,
+   "draw": 17,
+   "loss": 12,
+   "score": "2-0",
    "cup": false,
    "note": ""
   }

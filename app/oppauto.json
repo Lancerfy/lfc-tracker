@@ -1,315 +1,6 @@
 {
- "updated": "2026-12-19T18:36:14Z",
+ "updated": "2026-12-19T21:14:16Z",
  "fixtures": {
-  "tottenham": {
-   "team": "Tottenham Hotspur",
-   "h2h": [
-    {
-     "date": "2026-09-15",
-     "comp": "Carabao Cup, Third Round",
-     "ha": "H",
-     "gf": 3,
-     "ga": 1,
-     "res": "W",
-     "note": ""
-    },
-    {
-     "date": "2026-03-15",
-     "comp": "Premier League",
-     "ha": "H",
-     "gf": 1,
-     "ga": 1,
-     "res": "D",
-     "note": ""
-    },
-    {
-     "date": "2025-12-20",
-     "comp": "Premier League",
-     "ha": "A",
-     "gf": 2,
-     "ga": 1,
-     "res": "W",
-     "note": ""
-    },
-    {
-     "date": "2025-04-27",
-     "comp": "Premier League",
-     "ha": "H",
-     "gf": 5,
-     "ga": 1,
-     "res": "W",
-     "note": ""
-    },
-    {
-     "date": "2025-02-06",
-     "comp": "Carabao Cup, Semifinals",
-     "ha": "H",
-     "gf": 4,
-     "ga": 0,
-     "res": "W",
-     "note": "2nd Leg - Liverpool advance 4-1 on aggregate"
-    }
-   ],
-   "form": {
-    "liverpool": [
-     {
-      "date": "2026-12-02",
-      "opp": "Sunderland",
-      "ha": "H",
-      "gf": 2,
-      "ga": 1,
-      "res": "W",
-      "comp": "Premier League"
-     },
-     {
-      "date": "2026-12-05",
-      "opp": "Chelsea",
-      "ha": "A",
-      "gf": 0,
-      "ga": 3,
-      "res": "L",
-      "comp": "Premier League"
-     },
-     {
-      "date": "2026-12-09",
-      "opp": "FC Porto",
-      "ha": "H",
-      "gf": 1,
-      "ga": 2,
-      "res": "L",
-      "comp": "UEFA Champions League"
-     },
-     {
-      "date": "2026-12-12",
-      "opp": "Leeds United",
-      "ha": "H",
-      "gf": 0,
-      "ga": 0,
-      "res": "D",
-      "comp": "Premier League"
-     },
-     {
-      "date": "2026-12-16",
-      "opp": "AFC Bournemouth",
-      "ha": "H",
-      "gf": 4,
-      "ga": 2,
-      "res": "W",
-      "comp": "Carabao Cup"
-     }
-    ],
-    "opp": [
-     {
-      "date": "2026-11-21",
-      "opp": "Ipswich Town",
-      "ha": "H",
-      "gf": 2,
-      "ga": 0,
-      "res": "W",
-      "comp": "Premier League"
-     },
-     {
-      "date": "2026-11-29",
-      "opp": "Sunderland",
-      "ha": "A",
-      "gf": 2,
-      "ga": 0,
-      "res": "W",
-      "comp": "Premier League"
-     },
-     {
-      "date": "2026-12-03",
-      "opp": "Fulham",
-      "ha": "H",
-      "gf": 1,
-      "ga": 1,
-      "res": "D",
-      "comp": "Premier League"
-     },
-     {
-      "date": "2026-12-06",
-      "opp": "Arsenal",
-      "ha": "H",
-      "gf": 1,
-      "ga": 1,
-      "res": "D",
-      "comp": "Premier League"
-     },
-     {
-      "date": "2026-12-14",
-      "opp": "Hull City",
-      "ha": "A",
-      "gf": 0,
-      "ga": 2,
-      "res": "L",
-      "comp": "Premier League"
-     }
-    ]
-   },
-   "xi": {
-    "formation": "4-2-3-1",
-    "from": "Hull City (A), 0-2",
-    "date": "2026-12-14",
-    "xi": [
-     {
-      "name": "Antonín Kinsky",
-      "pos": "G",
-      "fp": 1,
-      "starts": 5,
-      "conf": 100
-     },
-     {
-      "name": "Micky van de Ven",
-      "pos": "CD-L",
-      "fp": 6,
-      "starts": 4,
-      "conf": 89
-     },
-     {
-      "name": "Jan Paul van Hecke",
-      "pos": "CD-R",
-      "fp": 5,
-      "starts": 4,
-      "conf": 69
-     },
-     {
-      "name": "Andy Robertson",
-      "pos": "LB",
-      "fp": 3,
-      "starts": 3,
-      "conf": 70
-     },
-     {
-      "name": "Pedro Porro",
-      "pos": "RB",
-      "fp": 2,
-      "starts": 4,
-      "conf": 86
-     },
-     {
-      "name": "James Maddison",
-      "pos": "AM",
-      "fp": 10,
-      "starts": 4,
-      "conf": 81
-     },
-     {
-      "name": "Rodrigo Bentancur",
-      "pos": "LM",
-      "fp": 4,
-      "starts": 3,
-      "conf": 70
-     },
-     {
-      "name": "Archie Gray",
-      "pos": "RM",
-      "fp": 8,
-      "starts": 3,
-      "conf": 64
-     },
-     {
-      "name": "Dominic Solanke",
-      "pos": "F",
-      "fp": 9,
-      "starts": 4,
-      "conf": 81
-     },
-     {
-      "name": "Luca Williams-Barnett",
-      "pos": "AM-L",
-      "fp": 11,
-      "starts": 4,
-      "conf": 86
-     },
-     {
-      "name": "Mohammed Kudus",
-      "pos": "AM-R",
-      "fp": 7,
-      "starts": 4,
-      "conf": 81
-     }
-    ],
-    "swaps": [
-     [
-      "Tosin Adarabioyo",
-      "Jan Paul van Hecke",
-      "injured last game"
-     ]
-    ]
-   },
-   "patterns": {
-    "games": 5,
-    "goalsFor": 7,
-    "goalsAgainst": 3,
-    "spFor": 1,
-    "spAgainst": 2,
-    "spForKinds": [
-     [
-      "Corner",
-      1
-     ]
-    ],
-    "spAgainstKinds": [
-     [
-      "Free kick",
-      1
-     ],
-     [
-      "Penalty",
-      1
-     ]
-    ],
-    "firstSub": 59,
-    "subsPerGame": 4.8,
-    "mostOff": [
-     [
-      "James Maddison",
-      4
-     ],
-     [
-      "Luca Williams-Barnett",
-      3
-     ]
-    ],
-    "topSwap": [
-     "James Maddison",
-     "Lucas Bergvall",
-     2
-    ]
-   },
-   "recent": [
-    [
-     "2026-11-21",
-     "Ipswich Town",
-     "home",
-     "2-0"
-    ],
-    [
-     "2026-11-29",
-     "Sunderland",
-     "away",
-     "2-0"
-    ],
-    [
-     "2026-12-03",
-     "Fulham",
-     "home",
-     "1-1"
-    ],
-    [
-     "2026-12-06",
-     "Arsenal",
-     "home",
-     "1-1"
-    ],
-    [
-     "2026-12-14",
-     "Hull City",
-     "away",
-     "0-2"
-    ]
-   ]
-  },
   "hull": {
    "team": "Hull City",
    "h2h": [
@@ -930,6 +621,263 @@
      "Coventry City",
      "away",
      "6-0"
+    ]
+   ]
+  },
+  "coventry": {
+   "team": "Coventry City",
+   "h2h": [],
+   "form": {
+    "liverpool": [
+     {
+      "date": "2026-12-02",
+      "opp": "Sunderland",
+      "ha": "H",
+      "gf": 2,
+      "ga": 1,
+      "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Chelsea",
+      "ha": "A",
+      "gf": 0,
+      "ga": 3,
+      "res": "L",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-09",
+      "opp": "FC Porto",
+      "ha": "H",
+      "gf": 1,
+      "ga": 2,
+      "res": "L",
+      "comp": "UEFA Champions League"
+     },
+     {
+      "date": "2026-12-12",
+      "opp": "Leeds United",
+      "ha": "H",
+      "gf": 0,
+      "ga": 0,
+      "res": "D",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-16",
+      "opp": "AFC Bournemouth",
+      "ha": "H",
+      "gf": 4,
+      "ga": 2,
+      "res": "W",
+      "comp": "Carabao Cup"
+     }
+    ],
+    "opp": [
+     {
+      "date": "2026-11-21",
+      "opp": "Crystal Palace",
+      "ha": "H",
+      "gf": 3,
+      "ga": 2,
+      "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-11-28",
+      "opp": "Leeds United",
+      "ha": "A",
+      "gf": 0,
+      "ga": 3,
+      "res": "L",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-01",
+      "opp": "Ipswich Town",
+      "ha": "H",
+      "gf": 2,
+      "ga": 0,
+      "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-05",
+      "opp": "Manchester United",
+      "ha": "A",
+      "gf": 1,
+      "ga": 3,
+      "res": "L",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-13",
+      "opp": "Aston Villa",
+      "ha": "H",
+      "gf": 0,
+      "ga": 6,
+      "res": "L",
+      "comp": "Premier League"
+     }
+    ]
+   },
+   "xi": {
+    "formation": "3-4-2-1",
+    "from": "Aston Villa (H), 0-6",
+    "date": "2026-12-13",
+    "xi": [
+     {
+      "name": "Carl Rushworth",
+      "pos": "G",
+      "fp": 1,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Ethan Pinnock",
+      "pos": "CD",
+      "fp": 5,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Stephen Mfuni",
+      "pos": "CD-L",
+      "fp": 4,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Bobby Thomas",
+      "pos": "CD-R",
+      "fp": 6,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Gustavo Hamer",
+      "pos": "CM-L",
+      "fp": 8,
+      "starts": 2,
+      "conf": 45
+     },
+     {
+      "name": "Victor Torp",
+      "pos": "CM-R",
+      "fp": 7,
+      "starts": 4,
+      "conf": 86
+     },
+     {
+      "name": "Jay Da Silva",
+      "pos": "LM",
+      "fp": 3,
+      "starts": 2,
+      "conf": 45
+     },
+     {
+      "name": "Milan van Ewijk",
+      "pos": "RM",
+      "fp": 2,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Brandon Thomas-Asante",
+      "pos": "F",
+      "fp": 9,
+      "starts": 3,
+      "conf": 75
+     },
+     {
+      "name": "Jack Rudoni",
+      "pos": "CF-L",
+      "fp": 11,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Tatsuhiro Sakamoto",
+      "pos": "CF-R",
+      "fp": 10,
+      "starts": 5,
+      "conf": 100
+     }
+    ],
+    "swaps": []
+   },
+   "patterns": {
+    "games": 5,
+    "goalsFor": 6,
+    "goalsAgainst": 14,
+    "spFor": 1,
+    "spAgainst": 2,
+    "spForKinds": [
+     [
+      "Penalty",
+      1
+     ]
+    ],
+    "spAgainstKinds": [
+     [
+      "Free kick",
+      1
+     ],
+     [
+      "Corner",
+      1
+     ]
+    ],
+    "firstSub": 58,
+    "subsPerGame": 4.2,
+    "mostOff": [
+     [
+      "Yann Gboho",
+      3
+     ],
+     [
+      "Victor Torp",
+      3
+     ]
+    ],
+    "topSwap": [
+     "Matt Grimes",
+     "Gustavo Hamer",
+     2
+    ]
+   },
+   "recent": [
+    [
+     "2026-11-21",
+     "Crystal Palace",
+     "home",
+     "3-2"
+    ],
+    [
+     "2026-11-28",
+     "Leeds United",
+     "away",
+     "0-3"
+    ],
+    [
+     "2026-12-01",
+     "Ipswich Town",
+     "home",
+     "2-0"
+    ],
+    [
+     "2026-12-05",
+     "Manchester United",
+     "away",
+     "1-3"
+    ],
+    [
+     "2026-12-13",
+     "Aston Villa",
+     "home",
+     "0-6"
     ]
    ]
   }

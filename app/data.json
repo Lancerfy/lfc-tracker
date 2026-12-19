@@ -1,152 +1,7 @@
 {
- "updated": "2026-12-19T21:08:11Z",
- "updatedLabel": "Sat 19 Dec, 9:08pm",
+ "updated": "2026-12-19T21:14:07Z",
+ "updatedLabel": "Sat 19 Dec, 9:14pm",
  "fixtures": [
-  {
-   "id": "tottenham",
-   "tab": "Tottenham",
-   "sub": "Sat 19 Dec, 5:30pm · PL",
-   "meta": [
-    "Anfield",
-    "Premier League",
-    "Saturday 19 December, 5:30pm UK",
-    "4-2-3-1"
-   ],
-   "xi": [
-    [
-     "Alisson",
-     50,
-     92,
-     95
-    ],
-    [
-     "Gomez",
-     86,
-     72,
-     60
-    ],
-    [
-     "Araujo",
-     62,
-     77,
-     80
-    ],
-    [
-     "Jacquet",
-     38,
-     77,
-     90
-    ],
-    [
-     "Kerkez",
-     14,
-     72,
-     90
-    ],
-    [
-     "Szoboszlai",
-     35,
-     55,
-     85
-    ],
-    [
-     "Mac Allister",
-     65,
-     55,
-     75
-    ],
-    [
-     "Muñoz",
-     84,
-     34,
-     75
-    ],
-    [
-     "Wirtz",
-     50,
-     36,
-     95
-    ],
-    [
-     "Barcola",
-     16,
-     34,
-     60
-    ],
-    [
-     "Isak",
-     50,
-     14,
-     95
-    ]
-   ],
-   "bench": [
-    "Mamardashvili",
-    "Van Dijk",
-    "Frimpong",
-    "Tsimikas",
-    "Nyoni",
-    "McConnell",
-    "Gakpo",
-    "Ngumoha",
-    "Koumas"
-   ],
-   "why": "The league side that drew with Leeds, with Mac Allister back for Nyoni and Barcola back for Gakpo. Gomez, Araujo, Mac Allister, Muñoz and Barcola all played big minutes in the 4-2 cup win, so one or two could be rested; Muñoz's two goals make him hard to drop. Wirtz, Szoboszlai and Isak were kept fresh. Van Dijk is unlikely: Iraola said on Friday it is \"going to be difficult\" for him, though the player is \"a little bit more optimistic\", so Araujo and Jacquet should stay at centre-back with Van Dijk on the bench at most. Gravenberch still \"feels pain with the boots\" and is out. Barcola's ban was served against Leeds, so he is available; he and Araujo are both on four league bookings, so one more before the 19th league game means a one-match ban.",
-   "oppH": "Tottenham (12th, 20 pts)",
-   "opp": [
-    "Out: Xavi Simons, Odobert, Savio, Mudryk",
-    "Doubtful: Tonali, van Hecke, Tel",
-    "Andy Robertson likely at left-back against his old club",
-    "Liverpool unbeaten in the last five meetings (W4 D1)",
-    "Spurs form: L D D W W"
-   ],
-   "oppTable": "Tottenham",
-   "ko": "2026-12-19T17:30:00Z",
-   "comp": "Premier League",
-   "opponent": "Tottenham Hotspur",
-   "date": "2026-12-19",
-   "espn": {
-    "league": "eng.1",
-    "id": "401879200"
-   },
-   "unavailable": [],
-   "confirmed": [
-    "Alisson",
-    "Szoboszlai",
-    "Araujo",
-    "Jacquet",
-    "Kerkez",
-    "Mac Allister",
-    "Nyoni",
-    "Gakpo",
-    "Wirtz",
-    "Barcola",
-    "Isak"
-   ],
-   "confirmedPos": {
-    "Szoboszlai": "RB",
-    "Araujo": "CD",
-    "Nyoni": "CM",
-    "Gakpo": "RF",
-    "Barcola": "LF",
-    "Wirtz": "AM"
-   },
-   "confirmedBench": [
-    "Mamardashvili",
-    "Gomez",
-    "Chiesa",
-    "Tsimikas",
-    "Muñoz",
-    "Frimpong",
-    "McConnell",
-    "Koumas",
-    "Ngumoha"
-   ],
-   "result": {
-    "score": "Liverpool 2–1 Tottenham",
-    "text": "Liverpool: Gakpo 37', Gakpo 83'. Tottenham: Maddison 55'."
-   }
-  },
   {
    "id": "hull",
    "tab": "Hull",
@@ -365,6 +220,34 @@
     "id": "401879194"
    },
    "tv": "Sky Sports",
+   "unavailable": []
+  },
+  {
+   "id": "coventry",
+   "tab": "Coventry",
+   "sub": "Sat 2 Jan, 3pm · PL",
+   "meta": [
+    "Home, Anfield",
+    "Premier League",
+    "Saturday 2 January, 3pm UK"
+   ],
+   "xi": [],
+   "bench": [],
+   "why": "No team news yet, so this pick comes from Iraola's selection patterns this season alone. It's updated as team news comes in.",
+   "oppH": "Coventry (14th in the league)",
+   "opp": [
+    "Kick-off and venue from ESPN's fixture list; times can still change for TV"
+   ],
+   "oppTable": "Coventry",
+   "ko": "2027-01-02T15:00:00Z",
+   "comp": "Premier League",
+   "opponent": "Coventry",
+   "home": true,
+   "date": "2027-01-02",
+   "espn": {
+    "league": "eng.1",
+    "id": "401879181"
+   },
    "unavailable": []
   }
  ],
