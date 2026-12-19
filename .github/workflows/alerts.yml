@@ -53,6 +53,9 @@ jobs:
           [ -n "$URL" ] || { echo "No workers.dev address. Open Workers & Pages in the Cloudflare dashboard once to pick one, then re-run."; exit 1; }
           for i in $(seq 1 12); do curl -fsS "$URL/vapid" >/dev/null && break; [ "$i" = 12 ] && { echo "Service not answering yet"; exit 1; }; sleep 10; done   # a new workers.dev address can take a minute to go live
           printf '{"url":"%s"}\n' "$URL" > config.json
+          # the line-up alert reads liverpoolfc.com first; make sure the service can reach it (ESPN stays the backup)
+          cc=$(curl -sS -m 30 "$URL/club-check" || true); echo "club site check: $cc"
+          echo "$cc" | grep -q '"status":200' && echo "$cc" | grep -qv '"newsLinks":0' || echo "::warning::The alert service couldn't read liverpoolfc.com; line-up alerts will come from ESPN only"
       - name: Save the service address for the app
         if: steps.ready.outputs.go == 'yes'
         run: |

@@ -208,6 +208,19 @@ async function handle(req, env) {
     await env.SUBS.put(id, val);
     return json({ ok: true }, 200, h);
   }
+  if (req.method === "GET" && url.pathname === "/club-check") {   // can the alert service read the club's news page? (run after each deploy)
+    const last = +(await env.SUBS.get("cc:t") || 0); if (Date.now() - last < 5 * 60e3) return json({ error: "try again in a few minutes" }, 429, h);
+    await env.SUBS.put("cc:t", String(Date.now()), { expirationTtl: 3600 });
+    try { const r = await fetch(LFC + "/news", { headers: { "User-Agent": "Mozilla/5.0 (compatible; lfc-tracker; +" + CONTACT + ")" } }); const t = r.ok ? await r.text() : "";
+      return json({ status: r.status, bytes: t.length, newsLinks: (t.match(/href="\/news\//g) || []).length }, 200, h); }
+    catch (e) { return json({ status: 0, error: String(e).slice(0, 80) }, 200, h); }
+  }
+  if (req.method === "GET" && url.pathname === "/lineup") {
+    const id = url.searchParams.get("id") || "";
+    if (!/^\d{1,12}$/.test(id)) return json({ error: "id" }, 400, h);
+    let v = null; try { v = JSON.parse(await env.SUBS.get("xi:" + id) || "null"); } catch { v = null; }
+    return json(v ? { xi: v.xi, subs: v.subs || [], src: v.src || "club", at: v.at || null } : {}, 200, { ...h, "Cache-Control": "max-age=20" });
+  }
   const g = await predictor(req, env, url, h); if (g) return g;
   return json({ error: "not found" }, 404, h);
 }
@@ -371,16 +384,77 @@ async function fixtureNews(env, fetcher = fetch, d = null, now = Date.now()) {
   return { sent, alerts: msgs.length };
 }
 
+// ---- the club's team sheet ----
+// liverpoolfc.com posts "Team news: Confirmed Liverpool line-up v <opponent>" about an hour before kick-off,
+// often long before ESPN's feed has the line-up. From 75 minutes before kick-off the alert service reads the
+// club's news page every minute until it finds that article for this game (checked by its publish time), sends
+// the line-up alert straight away and keeps the team in KV (xi:<espn id>), where the app reads it (GET /lineup).
+const LFC = "https://www.liverpoolfc.com", SHEET = "/news/team-news-confirmed-liverpool-line-up-v-";
+const slugify = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+function sheetNames(t) {
+  t = String(t).replace(/&nbsp;|&#160;|\u00a0/g, " ").replace(/&#x27;|&#39;|&rsquo;|&#8217;|\u2019/g, "'").replace(/&amp;/g, "&").replace(/\s+/g, " ");
+  const a = t.split(",").map(x => x.replace(/\((c|capt?\.?|captain|gk)\)/ig, "").replace(/[.;\s]+$/, "").trim()).filter(Boolean);
+  return a.length && a.every(x => /^[\p{L}' .-]{2,30}$/u.test(x)) ? a : null;
+}
+function parseSheet(html) {
+  html = String(html || "");
+  const pm = html.match(/"datePublished"\s*:\s*"([^"]{10,40})"/) || html.match(/datePublished\\":\\"([^"\\]{10,40})/);
+  const pub = pm && !isNaN(Date.parse(pm[1])) ? pm[1] : null;
+  let xi = null, subs = [], m;
+  const rx = /Liverpool:\s*(?:<\/?[a-z][^>]*>\s*)*([^<]{20,500})/g;
+  while (!xi && (m = rx.exec(html))) { const n = sheetNames(m[1]); if (n && n.length === 11) xi = n; }
+  const rs = /Subs(?:titutes)?:\s*(?:<\/?[a-z][^>]*>\s*)*([^<]{8,500})/g;
+  while ((m = rs.exec(html))) { const n = sheetNames(m[1]); if (n && n.length >= 3 && n.length <= 15) { subs = n; break; } }
+  return xi ? { xi, subs, pub } : null;
+}
+async function clubSheet(fetcher, ko, opp) {
+  const H = { headers: { "User-Agent": "Mozilla/5.0 (compatible; lfc-tracker; +" + CONTACT + ")", "Accept": "text/html" } };
+  const urls = [];
+  if (opp) urls.push(SHEET + slugify(opp));
+  try {
+    const r = await fetcher(LFC + "/news", H);
+    if (r.ok) { const h = await r.text(), rx = /href="(\/news\/team-news-confirmed-liverpool-line-up-v-[a-z0-9-]{2,80})"/g; let m; while ((m = rx.exec(h)) && urls.length < 5) if (!urls.includes(m[1])) urls.push(m[1]); }
+  } catch { /* the guessed address is still tried */ }
+  for (const u of urls) {
+    try {
+      const r = await fetcher(LFC + u, H); if (!r.ok) continue;
+      const p = parseSheet(await r.text()); if (!p || !p.pub) continue;
+      const t = Date.parse(p.pub); if (t > ko - 24 * 36e5 && t < ko + 3 * 36e5) return { xi: p.xi, subs: p.subs, url: LFC + u, src: "club" };
+    } catch { /* next */ }
+  }
+  return null;
+}
+
 async function live(env, fetcher = fetch, d = null, now = Date.now()) {
   d = d || await siteData(fetcher, 60);
-  const fx = ((d && d.fixtures) || []).find(f => f && f.ko && f.espn && f.espn.id && now > Date.parse(f.ko) - 75 * 60e3 && now < Date.parse(f.ko) + 3.5 * 36e5);
+  const fx = ((d && d.fixtures) || []).find(f => f && f.ko && f.espn && /^\d{1,12}$/.test(String(f.espn.id)) && now > Date.parse(f.ko) - 75 * 60e3 && now < Date.parse(f.ko) + 3.5 * 36e5);
   if (!fx) return { skipped: "no game on" };
-  const lg = /^[a-z0-9.]+$/.test(fx.espn.league || "") ? fx.espn.league : "all";
-  const r = await fetcher(`${ESPN}${lg}/summary?event=${encodeURIComponent(fx.espn.id)}`);
-  if (!r.ok) return { skipped: "espn " + r.status };
-  const { state, events } = matchEvents(await r.json(), String(fx.espn.id));
-  const key = "m:" + fx.espn.id, seenRaw = await env.SUBS.get(key);
+  const eid = String(fx.espn.id), ko = Date.parse(fx.ko);
+  const cal = (Array.isArray(d.calendar) ? d.calendar : []).find(c => c && String(c.id) === eid);
+  const opp = (cal && typeof cal.opp === "string" ? cal.opp : typeof fx.tab === "string" ? fx.tab : "").slice(0, 40);
+  const key = "m:" + eid, seenRaw = await env.SUBS.get(key);
   const seen = new Set(seenRaw ? JSON.parse(seenRaw) : []);
+  // 1. the club's team sheet (first), until found
+  let sheet = null; try { sheet = JSON.parse(await env.SUBS.get("xi:" + eid) || "null"); } catch { sheet = null; }
+  if (!sheet && !seen.has("lu") && now < ko + 20 * 60e3) {
+    sheet = await clubSheet(fetcher, ko, opp);
+    if (sheet) { sheet.at = new Date(now).toISOString(); await env.SUBS.put("xi:" + eid, JSON.stringify(sheet), { expirationTtl: 4 * 86400 }); }
+  }
+  // 2. ESPN's match feed: line-up (backup), goals, red cards, full-time
+  const lg = /^[a-z0-9.]+$/.test(fx.espn.league || "") ? fx.espn.league : "all";
+  let state = "pre", events = [], espnErr = null;
+  try {
+    const r = await fetcher(`${ESPN}${lg}/summary?event=${encodeURIComponent(eid)}`);
+    if (r.ok) ({ state, events } = matchEvents(await r.json(), eid)); else espnErr = "espn " + r.status;
+  } catch (e) { espnErr = "espn " + String(e).slice(0, 60); }
+  if (sheet && !events.some(e => e.id === "lu")) {
+    const body = ("Starting XI: " + sheet.xi.join(", ") + "." + (sheet.subs.length ? " Subs: " + sheet.subs.join(", ") + "." : "")).slice(0, 200);
+    events.unshift({ id: "lu", kind: "lineups", title: `Liverpool team news v ${opp || "today's opponent"}`.slice(0, 80), body, url: "#lineups", tag: "match-" + eid + "-lu" });
+  } else if (sheet) { const e = events.find(x => x.id === "lu"); if (e) e.id = "lu"; }
+  // 3. alarm: nothing from either source 50 minutes before kick-off
+  if (!events.some(e => e.id === "lu") && !seen.has("lu") && now >= ko - 50 * 60e3 && now < ko)
+    events.push({ id: "lu-late", kind: "lineups", title: "Liverpool line-up not in yet", body: "Neither the club's site nor ESPN has the team yet. It will be sent the moment it's published; liverpoolfc.com usually has it first.", url: "#lineups", tag: "match-" + eid + "-lul" });
+  if (espnErr && !events.length) return { skipped: espnErr, sheet: !!sheet };
   const fresh = events.filter(e => !seen.has(e.id));
   if (!fresh.length) return { state, sent: 0 };
   // joining part-way through (e.g. right after setup): note what already happened, only alert from now on
@@ -401,4 +475,4 @@ async function scheduled(env, when = Date.now(), fetcher = fetch) {
   return out;
 }
 
-export { handle, check, live, tickets, fixtureNews, scheduled, predictor, snapModel, points, matchEvents, encrypt, validEndpoint, cleanSub, json, cors };
+export { handle, check, live, parseSheet, clubSheet, slugify, tickets, fixtureNews, scheduled, predictor, snapModel, points, matchEvents, encrypt, validEndpoint, cleanSub, json, cors };

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lBXilgYII1mhYOy6Jg4zBjXVnx76+UrVtD9uXAndm54=' 'sha256-iGJgCWm87A+wFftKloED4uYGRd65xgvhjmruxWwf/74='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com https://lfc-alerts.lancerfy.workers.dev; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lBXilgYII1mhYOy6Jg4zBjXVnx76+UrVtD9uXAndm54=' 'sha256-rS6wBQZOF8V1qovMQeMAgm1rEgfXcsApwtE7pml0SsQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com https://lfc-alerts.lancerfy.workers.dev; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <script>try{const t=localStorage.getItem("lfc-theme");if(t==="dark"||t==="light")document.documentElement.style.colorScheme=t}catch(e){}</script>
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -676,7 +676,7 @@ footer li{margin:4px 0;font-size:15px}
   </ul>
   <p class="note" style="color:#f0dadd">Squawka lists Barcola as suspended for Spurs, but the club says his ban was served against Leeds.</p>
   <p class="note" style="color:#f0dadd">Liverpool FC Tracker is an unofficial fan app. It isn't made by or connected to Liverpool Football Club.</p>
-  <p class="note">App version 19 Dec 16:39</p>
+  <p class="note">App version 19 Dec 16:44</p>
  </div>
 </footer>
 
@@ -1239,6 +1239,7 @@ function espnLoop(){
 }
 async function espnFetch(f){
  if(eBusy)return;eBusy=true;const b=$("lnow");b.disabled=true;b.textContent="Checking…";
+ await clubSheet(f);
  try{
   const r=await fetch(`${ESPN}${encodeURIComponent(f.espn.league)}/summary?event=${encodeURIComponent(f.espn.id)}`,{cache:"no-store",signal:TO(10000)});
   if(!r.ok)throw 0;const d=await r.json();d.at=Date.now();
@@ -1253,6 +1254,19 @@ async function espnFetch(f){
   if(eF===f){espnRender(f,d);if(cur===f.id)drawPitch(f)}
  }catch(e){$("lbody").insertAdjacentHTML("afterbegin",`<p class="note">Couldn't reach the live feed just now; trying again shortly.</p>`)}
  eBusy=false;b.disabled=false;b.textContent="Update now";
+}
+// the club's own "Confirmed Liverpool line-up" article, read by the alert service the minute it goes up (ESPN can lag by an hour)
+const mapName=full=>{const nf=norm(full);return Object.keys(D.players).find(n=>nf.includes(norm(n))||norm(n).includes(nf))||String(full).split(" ").slice(-1)[0]};
+async function clubSheet(f){
+ let P=null;try{P=SITE&&typeof D.pushService==="string"&&/^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)*\.workers\.dev$/.test(D.pushService)?D.pushService:null}catch(e){return}
+ if(!P||!f.espn||Array.isArray(f.confirmed)&&f.confirmed.length===11)return;
+ const d=eData[f.id],T=d&&(d.rosters||[]).find(t=>/Liverpool/.test(t.team?.displayName||""));
+ if(T&&(T.roster||[]).filter(p=>p&&p.starter).length>=11)return;
+ try{const r=await fetch(`${P}/lineup?id=${encodeURIComponent(String(f.espn.id).replace(/\D/g,""))}`,{cache:"no-store",signal:TO(8000)});if(!r.ok)return;
+  const j=await r.json(),ok=a=>Array.isArray(a)&&a.every(x=>typeof x==="string"&&x.length<=40);
+  if(!ok(j.xi)||j.xi.length!==11)return;
+  f.confirmed=j.xi.map(mapName);if(ok(j.subs))f.confirmedBench=j.subs.slice(0,15).map(mapName);
+  if(eF===f&&cur===f.id)drawPitch(f)}catch(e){}
 }
 function sbHtml(home,away,hs,as,txt,on){return `<div class="sb"><div class="tm">${esc(home)}</div><div><div class="sc${hs==null?" vs":""}">${hs==null?"v":esc(hs)+"–"+esc(as)}</div><div class="ck ${on?"on":"idle"}" id="lclock">${esc(txt)}</div></div><div class="tm">${esc(away)}</div></div>`}
 function mmss(x){x=Math.max(0,Math.floor(x));return String(Math.floor(x/60)).padStart(2,"0")+":"+String(x%60).padStart(2,"0")}

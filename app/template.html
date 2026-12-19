@@ -1239,6 +1239,7 @@ function espnLoop(){
 }
 async function espnFetch(f){
  if(eBusy)return;eBusy=true;const b=$("lnow");b.disabled=true;b.textContent="Checking…";
+ await clubSheet(f);
  try{
   const r=await fetch(`${ESPN}${encodeURIComponent(f.espn.league)}/summary?event=${encodeURIComponent(f.espn.id)}`,{cache:"no-store",signal:TO(10000)});
   if(!r.ok)throw 0;const d=await r.json();d.at=Date.now();
@@ -1253,6 +1254,19 @@ async function espnFetch(f){
   if(eF===f){espnRender(f,d);if(cur===f.id)drawPitch(f)}
  }catch(e){$("lbody").insertAdjacentHTML("afterbegin",`<p class="note">Couldn't reach the live feed just now; trying again shortly.</p>`)}
  eBusy=false;b.disabled=false;b.textContent="Update now";
+}
+// the club's own "Confirmed Liverpool line-up" article, read by the alert service the minute it goes up (ESPN can lag by an hour)
+const mapName=full=>{const nf=norm(full);return Object.keys(D.players).find(n=>nf.includes(norm(n))||norm(n).includes(nf))||String(full).split(" ").slice(-1)[0]};
+async function clubSheet(f){
+ let P=null;try{P=SITE&&typeof D.pushService==="string"&&/^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)*\.workers\.dev$/.test(D.pushService)?D.pushService:null}catch(e){return}
+ if(!P||!f.espn||Array.isArray(f.confirmed)&&f.confirmed.length===11)return;
+ const d=eData[f.id],T=d&&(d.rosters||[]).find(t=>/Liverpool/.test(t.team?.displayName||""));
+ if(T&&(T.roster||[]).filter(p=>p&&p.starter).length>=11)return;
+ try{const r=await fetch(`${P}/lineup?id=${encodeURIComponent(String(f.espn.id).replace(/\D/g,""))}`,{cache:"no-store",signal:TO(8000)});if(!r.ok)return;
+  const j=await r.json(),ok=a=>Array.isArray(a)&&a.every(x=>typeof x==="string"&&x.length<=40);
+  if(!ok(j.xi)||j.xi.length!==11)return;
+  f.confirmed=j.xi.map(mapName);if(ok(j.subs))f.confirmedBench=j.subs.slice(0,15).map(mapName);
+  if(eF===f&&cur===f.id)drawPitch(f)}catch(e){}
 }
 function sbHtml(home,away,hs,as,txt,on){return `<div class="sb"><div class="tm">${esc(home)}</div><div><div class="sc${hs==null?" vs":""}">${hs==null?"v":esc(hs)+"–"+esc(as)}</div><div class="ck ${on?"on":"idle"}" id="lclock">${esc(txt)}</div></div><div class="tm">${esc(away)}</div></div>`}
 function mmss(x){x=Math.max(0,Math.floor(x));return String(Math.floor(x/60)).padStart(2,"0")+":"+String(x%60).padStart(2,"0")}

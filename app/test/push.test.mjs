@@ -1,5 +1,5 @@
 // Unit and security tests for the alert service (push/lib.js). Run: node test/push.test.mjs
-import { handle, check, live, tickets, fixtureNews, scheduled, matchEvents, validEndpoint, cleanSub } from "../push/lib.js";
+import { parseSheet, handle, check, live, tickets, fixtureNews, scheduled, matchEvents, validEndpoint, cleanSub } from "../push/lib.js";
 import fs from "fs";
 let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.log("FAIL", m); } };
 class KV { constructor() { this.m = new Map(); this.writes = 0; } async get(k) { return this.m.has(k) ? this.m.get(k) : null; } async put(k, v) { this.writes++; this.m.set(k, v); } async delete(k) { this.m.delete(k); }
@@ -52,7 +52,9 @@ ok(!(await (await handle(req("/vapid", { method: "GET" }), env)).text()).include
 
 // sending
 let data = {}, espn = null, sent = [], status = {};
-const fetcher = async (u, o) => { if (u.startsWith("https://lancerfy.github.io/")) return new Response(JSON.stringify(data)); if (u.includes("site.api.espn.com")) return new Response(JSON.stringify(espn));
+let club = {}; const clubHits = [];
+const fetcher = async (u, o) => { if (u.startsWith("https://lancerfy.github.io/")) return new Response(JSON.stringify(data));
+  if (u.startsWith("https://www.liverpoolfc.com/")) { clubHits.push(u); return club[u] != null ? new Response(club[u]) : new Response("not found", { status: 404 }); } if (u.includes("site.api.espn.com")) return new Response(JSON.stringify(espn));
   sent.push([u, o]); return new Response("", { status: status[u] || 201 }); };
 ok((await check(env, fetcher)).skipped === "no alert", "no alert, nothing sent");
 data = { push: { id: "a1", title: "t" } };
@@ -165,4 +167,43 @@ r = await scheduled(env, Date.parse("2026-12-19T17:10:00Z"), fetcher); ok(r.tick
   ok((await scheduled(fenv, Date.parse("2026-12-19T17:03:00Z"), async u => new Response(JSON.stringify({ calendar: [] })))).fixtures !== undefined, "runs at :03");
 }
 console.log("KV writes in this whole test:", env.SUBS.writes);
+
+// the club's team sheet: read from liverpoolfc.com before ESPN has it, sent once, served to the app, never stale
+{
+  const K = Date.parse("2026-12-26T17:30:00Z"), F = { fixtures: [{ ko: "2026-12-26T17:30:00Z", tab: "Hull", espn: { league: "eng.1", id: "4242" } }], calendar: [{ id: "4242", opp: "Hull City", ko: "2026-12-26T17:30:00Z" }] };
+  const page = (pub, xi) => `<html><script type="application/ld+json">{"@type":"NewsArticle","datePublished":"${pub}"}</script><p><strong>Liverpool:</strong> ${xi}.</p><p><strong>Subs:</strong> Mamardashvili, Gomez, Chiesa, Tsimikas, Muñoz.</p></html>`;
+  const XI = "Alisson, Jacquet, Kerkez, Wirtz, Szoboszlai (c), Isak, Mac Allister, Gakpo, Barcola, Araujo, Nyoni";
+  const S = "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city";
+  const empty = JSON.parse(JSON.stringify(liveS)); empty.header.competitions[0].status.type.state = "pre"; empty.keyEvents = []; empty.rosters = [];
+  data = F; espn = empty; sent = []; club = { "https://www.liverpoolfc.com/news": "<a href=\"/news/other\">x</a>", [S]: page("2025-04-02T15:30:00.000Z", XI) };
+  r = await live(env, fetcher, null, K - 70 * 60e3);
+  ok(!sent.length && !env.SUBS.m.has("xi:4242"), "last season's article with the same address is ignored " + JSON.stringify(r));
+  let res = await handle(new Request("https://w.dev/lineup?id=4242", { headers: { Origin: "https://lancerfy.github.io" } }), env);
+  ok(JSON.stringify(await res.json()) === "{}", "no team sheet yet: app gets nothing");
+  club[S] = page("2026-12-26T16:30:00.000Z", XI); r = await live(env, fetcher, null, K - 59 * 60e3);
+  ok(sent.length >= 2, "club team sheet alert goes out at once, before ESPN has it " + JSON.stringify(r));
+  const t = await decrypt(sent[0][1].body);
+  ok(t.title === "Liverpool team news v Hull City" && /^Starting XI: Alisson, Jacquet/.test(t.body) && /Subs: Mamardashvili/.test(t.body) && !/\(c\)/.test(t.body), "alert text " + JSON.stringify(t));
+  res = await handle(new Request("https://w.dev/lineup?id=4242", { headers: { Origin: "https://lancerfy.github.io" } }), env); const j = await res.json();
+  ok(j.xi.length === 11 && j.xi[4] === "Szoboszlai" && j.subs.length === 5 && res.headers.get("Access-Control-Allow-Origin") === "https://lancerfy.github.io", "app can read the team sheet");
+  ok((await handle(new Request("https://w.dev/lineup?id=../x"), env)).status === 400, "bad id refused");
+  const hits = clubHits.length; sent = []; r = await live(env, fetcher, null, K - 58 * 60e3);
+  ok(!sent.length && clubHits.length === hits, "sent once; the club site isn't read again once found");
+  const withXI = JSON.parse(JSON.stringify(liveS)); withXI.header.competitions[0].status.type.state = "pre"; withXI.keyEvents = []; espn = withXI;
+  sent = []; r = await live(env, fetcher, null, K - 45 * 60e3); ok(!sent.length, "ESPN's line-up later isn't a second alert");
+  // found through the club's news page when the address isn't the usual one; alarm when nobody has it
+  env.SUBS.m.delete("m:4242"); env.SUBS.m.delete("xi:4242"); espn = empty; sent = [];
+  club = { "https://www.liverpoolfc.com/news": "<a href=\"/news/team-news-confirmed-liverpool-line-up-v-hull-city-fa-cup\">x</a><a href=\"/news/wsl-team-news-confirmed-liverpool-line-up-v-hull\">w</a>" };
+  r = await live(env, fetcher, null, K - 55 * 60e3); ok(!sent.length, "nothing yet, no alarm before 50 minutes");
+  r = await live(env, fetcher, null, K - 50 * 60e3); ok(sent.length >= 2 && (await decrypt(sent[0][1].body)).title === "Liverpool line-up not in yet", "alarm at 50 minutes when no source has the team");
+  sent = []; r = await live(env, fetcher, null, K - 49 * 60e3); ok(!sent.length, "alarm only once");
+  club["https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city-fa-cup"] = page("2026-12-26T16:45:00Z", XI);
+  sent = []; r = await live(env, fetcher, null, K - 44 * 60e3); ok(sent.length >= 2 && !clubHits.some(u => /wsl-/.test(u)), "found via the news page (women's team ignored), sent when it appears");
+  // hostile page: markup and junk names never make a team sheet
+  ok(parseSheet(page("2026-12-26T16:30:00Z", "<img src=x onerror=alert(1)>, B, C, D, E, F, G, H, I, J, K")) === null && parseSheet(page("2026-12-26T16:30:00Z", "A1, B, C, D, E, F, G, H, I, J, K")) === null && parseSheet("Liverpool: " + "x".repeat(600)) === null, "junk rejected");
+  // ESPN down: the club sheet still goes out
+  env.SUBS.m.delete("m:4242"); env.SUBS.m.delete("xi:4242"); club[S] = page("2026-12-26T16:30:00Z", XI); sent = [];
+  const fe = async (u, o) => u.includes("site.api.espn.com") ? new Response("down", { status: 503 }) : fetcher(u, o);
+  r = await live(env, fe, null, K - 60 * 60e3); ok(sent.length >= 2, "ESPN down: team sheet still sent " + JSON.stringify(r));
+}
 console.log(fail ? "PUSH FAIL " + fail : "PUSH PASS"); process.exit(fail ? 1 : 0);
