@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-19T18:36+00:00",
+ "updated": "2026-12-19T21:09+00:00",
  "matches": [
   {
    "id": "tottenham",
-   "xgFor": 1.35,
-   "xgAgainst": 0.89,
-   "win": 47,
-   "draw": 28,
-   "loss": 25,
+   "xgFor": 1.41,
+   "xgAgainst": 0.88,
+   "win": 49,
+   "draw": 27,
+   "loss": 23,
    "score": "1-0",
    "cup": false,
    "note": ""
   },
   {
    "id": "hull",
-   "xgFor": 1.07,
-   "xgAgainst": 1.33,
+   "xgFor": 1.08,
+   "xgAgainst": 1.32,
    "win": 30,
    "draw": 27,
-   "loss": 43,
+   "loss": 42,
    "score": "1-1",
    "cup": false,
    "note": ""
   },
   {
    "id": "villa",
-   "xgFor": 1.44,
-   "xgAgainst": 1.62,
-   "win": 34,
+   "xgFor": 1.46,
+   "xgAgainst": 1.61,
+   "win": 35,
    "draw": 24,
-   "loss": 42,
+   "loss": 41,
    "score": "1-1",
    "cup": false,
    "note": ""
@@ -40,8 +40,8 @@
    "team": "Arsenal",
    "pts": 34,
    "proj": 77,
-   "title": 59.9,
-   "top4": 96.7,
+   "title": 59.1,
+   "top4": 96.5,
    "top5": 98.5,
    "releg": 0.0,
    "lfc": false
@@ -50,9 +50,9 @@
    "team": "Brighton",
    "pts": 27,
    "proj": 72,
-   "title": 25.0,
-   "top4": 89.1,
-   "top5": 94.6,
+   "title": 25.5,
+   "top4": 88.8,
+   "top5": 94.3,
    "releg": 0.0,
    "lfc": false
   },
@@ -60,19 +60,29 @@
    "team": "Man City",
    "pts": 31,
    "proj": 68,
-   "title": 8.0,
-   "top4": 66.0,
-   "top5": 78.6,
+   "title": 7.8,
+   "top4": 64.1,
+   "top5": 77.7,
    "releg": 0.0,
    "lfc": false
+  },
+  {
+   "team": "Liverpool",
+   "pts": 29,
+   "proj": 64,
+   "title": 1.9,
+   "top4": 36.2,
+   "top5": 52.7,
+   "releg": 0.0,
+   "lfc": true
   },
   {
    "team": "Leeds",
    "pts": 27,
    "proj": 64,
    "title": 2.4,
-   "top4": 40.1,
-   "top5": 56.6,
+   "top4": 39.2,
+   "top5": 55.3,
    "releg": 0.0,
    "lfc": false
   },
@@ -80,29 +90,19 @@
    "team": "Brentford",
    "pts": 25,
    "proj": 64,
-   "title": 2.4,
-   "top4": 42.3,
-   "top5": 58.9,
+   "title": 2.6,
+   "top4": 41.2,
+   "top5": 57.1,
    "releg": 0.0,
    "lfc": false
-  },
-  {
-   "team": "Liverpool",
-   "pts": 26,
-   "proj": 63,
-   "title": 1.5,
-   "top4": 29.1,
-   "top5": 44.0,
-   "releg": 0.0,
-   "lfc": true
   },
   {
    "team": "Newcastle",
    "pts": 25,
    "proj": 58,
    "title": 0.2,
-   "top4": 9.2,
-   "top5": 16.5,
+   "top4": 8.3,
+   "top5": 15.4,
    "releg": 0.0,
    "lfc": false
   },
@@ -111,8 +111,8 @@
    "pts": 24,
    "proj": 58,
    "title": 0.2,
-   "top4": 10.2,
-   "top5": 18.9,
+   "top4": 10.0,
+   "top5": 18.4,
    "releg": 0.0,
    "lfc": false
   },
@@ -120,9 +120,9 @@
    "team": "Chelsea",
    "pts": 23,
    "proj": 57,
-   "title": 0.3,
-   "top4": 8.7,
-   "top5": 15.9,
+   "title": 0.2,
+   "top4": 8.3,
+   "top5": 15.3,
    "releg": 0.0,
    "lfc": false
   },
@@ -131,9 +131,9 @@
    "pts": 22,
    "proj": 56,
    "title": 0.1,
-   "top4": 5.6,
-   "top5": 10.7,
-   "releg": 0.0,
+   "top4": 5.1,
+   "top5": 10.0,
+   "releg": 0.1,
    "lfc": false
   },
   {
@@ -141,19 +141,19 @@
    "pts": 23,
    "proj": 53,
    "title": 0.0,
-   "top4": 2.0,
-   "top5": 4.5,
+   "top4": 1.9,
+   "top5": 4.3,
    "releg": 0.1,
    "lfc": false
   },
   {
    "team": "Spurs",
    "pts": 20,
-   "proj": 51,
+   "proj": 49,
    "title": 0.0,
-   "top4": 0.7,
-   "top5": 1.9,
-   "releg": 0.3,
+   "top4": 0.3,
+   "top5": 0.7,
+   "releg": 0.7,
    "lfc": false
   },
   {
@@ -161,7 +161,7 @@
    "pts": 18,
    "proj": 46,
    "title": 0.0,
-   "top4": 0.2,
+   "top4": 0.1,
    "top5": 0.4,
    "releg": 2.5,
    "lfc": false
@@ -183,7 +183,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 30.3,
+   "releg": 30.1,
    "lfc": false
   },
   {
@@ -193,7 +193,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 33.2,
+   "releg": 33.1,
    "lfc": false
   },
   {
@@ -203,7 +203,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 48.8,
+   "releg": 50.6,
    "lfc": false
   },
   {
@@ -213,7 +213,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 56.3,
+   "releg": 56.0,
    "lfc": false
   },
   {
@@ -223,7 +223,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 54.5,
+   "releg": 54.0,
    "lfc": false
   },
   {
@@ -233,26 +233,26 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 67.5,
+   "releg": 66.4,
    "lfc": false
   }
  ],
  "lfcFinish": [
-  1.5,
-  4.8,
-  9.6,
-  13.3,
-  14.8,
-  14.5,
-  12.4,
-  10.0,
-  7.6,
-  5.6,
-  3.3,
-  1.7,
+  1.9,
+  6.9,
+  12.1,
+  15.3,
+  16.4,
+  14.7,
+  11.6,
+  8.5,
+  5.7,
+  3.9,
+  2.0,
   0.7,
-  0.2,
-  0.1,
+  0.3,
+  0.0,
+  0.0,
   0.0,
   0.0,
   0.0,
@@ -260,13 +260,20 @@
   0.0
  ],
  "sims": 10000,
- "remaining": 226,
+ "remaining": 225,
  "leagueAvgGoals": 1.41,
  "record": [
   {
    "match": "Bournemouth",
    "pred": "1-1 (49%)",
    "actual": "4-2",
+   "right": true,
+   "exact": false
+  },
+  {
+   "match": "Tottenham",
+   "pred": "1-0 (47%)",
+   "actual": "2-1",
    "right": true,
    "exact": false
   }

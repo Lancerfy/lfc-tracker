@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T18:36:09Z",
- "updatedLabel": "Sat 19 Dec, 6:36pm",
+ "updated": "2026-12-19T21:08:11Z",
+ "updatedLabel": "Sat 19 Dec, 9:08pm",
  "fixtures": [
   {
    "id": "tottenham",
@@ -141,7 +141,11 @@
     "McConnell",
     "Koumas",
     "Ngumoha"
-   ]
+   ],
+   "result": {
+    "score": "Liverpool 2–1 Tottenham",
+    "text": "Liverpool: Gakpo 37', Gakpo 83'. Tottenham: Maddison 55'."
+   }
   },
   {
    "id": "hull",
@@ -247,7 +251,13 @@
    "espn": {
     "league": "eng.1",
     "id": "401878733"
-   }
+   },
+   "unavailable": [
+    "Araujo"
+   ],
+   "suspended": [
+    "Araujo"
+   ]
   },
   {
    "id": "villa",
@@ -354,7 +364,8 @@
     "league": "eng.1",
     "id": "401879194"
    },
-   "tv": "Sky Sports"
+   "tv": "Sky Sports",
+   "unavailable": []
   }
  ],
  "players": {
@@ -1512,6 +1523,15 @@
    31
   ],
   [
+   "Liverpool",
+   16,
+   8,
+   5,
+   3,
+   7,
+   29
+  ],
+  [
    "Brighton",
    15,
    8,
@@ -1528,15 +1548,6 @@
    3,
    10,
    27
-  ],
-  [
-   "Liverpool",
-   15,
-   7,
-   5,
-   3,
-   6,
-   26
   ],
   [
    "Brentford",
@@ -1594,11 +1605,11 @@
   ],
   [
    "Tottenham",
-   15,
+   16,
    5,
    5,
-   5,
-   1,
+   6,
+   0,
    20
   ],
   [
@@ -1728,6 +1739,13 @@
    "right": 8,
    "of": 11,
    "date": "2026-12-16"
+  },
+  {
+   "id": "tottenham",
+   "date": "2026-12-19",
+   "match": "Tottenham",
+   "right": 9,
+   "of": 11
   }
  ],
  "watch": {
@@ -2079,97 +2097,130 @@
   }
  ],
  "bookings": {
-  "played": 15,
+  "played": 16,
+  "games": [
+   "401879319",
+   "401879314",
+   "401879288",
+   "401879279",
+   "401879276",
+   "401879264",
+   "401879262",
+   "401878765",
+   "401879246",
+   "401879243",
+   "401878755",
+   "401879229",
+   "401879219",
+   "401879213",
+   "401878743",
+   "401879200"
+  ],
   "players": [
+   {
+    "name": "Araujo",
+    "yc": 5,
+    "rc": 0,
+    "risk": "",
+    "ban": "Suspended (5th league booking): misses Hull City (26/12)"
+   },
    {
     "name": "Barcola",
     "yc": 4,
     "rc": 1,
-    "risk": "One more league booking before game 19 means a 1-match ban"
+    "risk": "One more league booking before game 19 means a 1-match ban",
+    "ban": ""
    },
    {
-    "name": "Araujo",
+    "name": "Kerkez",
     "yc": 4,
     "rc": 0,
-    "risk": "One more league booking before game 19 means a 1-match ban"
+    "risk": "One more league booking before game 19 means a 1-match ban",
+    "ban": ""
    },
    {
     "name": "Mac Allister",
     "yc": 5,
     "rc": 0,
-    "risk": ""
+    "risk": "",
+    "ban": ""
    },
    {
-    "name": "Van Dijk",
+    "name": "Jacquet",
     "yc": 3,
     "rc": 0,
-    "risk": ""
-   },
-   {
-    "name": "Kerkez",
-    "yc": 3,
-    "rc": 0,
-    "risk": ""
+    "risk": "",
+    "ban": ""
    },
    {
     "name": "Muñoz",
     "yc": 3,
     "rc": 0,
-    "risk": ""
+    "risk": "",
+    "ban": ""
+   },
+   {
+    "name": "Van Dijk",
+    "yc": 3,
+    "rc": 0,
+    "risk": "",
+    "ban": ""
+   },
+   {
+    "name": "Alisson",
+    "yc": 2,
+    "rc": 0,
+    "risk": "",
+    "ban": ""
    },
    {
     "name": "Frimpong",
     "yc": 2,
     "rc": 0,
-    "risk": ""
-   },
-   {
-    "name": "Jacquet",
-    "yc": 2,
-    "rc": 0,
-    "risk": ""
+    "risk": "",
+    "ban": ""
    },
    {
     "name": "Nyoni",
     "yc": 2,
     "rc": 0,
-    "risk": ""
-   },
-   {
-    "name": "Alisson",
-    "yc": 1,
-    "rc": 0,
-    "risk": ""
+    "risk": "",
+    "ban": ""
    },
    {
     "name": "Gomez",
     "yc": 1,
     "rc": 0,
-    "risk": ""
-   },
-   {
-    "name": "Szoboszlai",
-    "yc": 1,
-    "rc": 0,
-    "risk": ""
-   },
-   {
-    "name": "Wirtz",
-    "yc": 1,
-    "rc": 0,
-    "risk": ""
+    "risk": "",
+    "ban": ""
    },
    {
     "name": "Isak",
     "yc": 1,
     "rc": 0,
-    "risk": ""
+    "risk": "",
+    "ban": ""
+   },
+   {
+    "name": "Szoboszlai",
+    "yc": 1,
+    "rc": 0,
+    "risk": "",
+    "ban": ""
+   },
+   {
+    "name": "Wirtz",
+    "yc": 1,
+    "rc": 0,
+    "risk": "",
+    "ban": ""
    },
    {
     "name": "Gravenberch",
     "yc": 0,
     "rc": 1,
-    "risk": ""
+    "risk": "",
+    "ban": ""
    }
   ]
  },

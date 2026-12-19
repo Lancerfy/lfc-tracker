@@ -3399,5 +3399,167 @@
 6.0
 ]
 }
+},
+"401879200": {
+"id": "401879200",
+"date": "2026-12-19",
+"ko": "2026-12-19T17:30Z",
+"opp": "Tottenham Hotspur",
+"ha": "H",
+"gf": 2,
+"ga": 1,
+"pens": null,
+"comp": "Premier League",
+"venue": "Anfield",
+"head": "Silky Gakpo double downs Spurs as Liverpool remain in title picture",
+"ev": [
+[
+"35'",
+"yc",
+"L",
+"Milos Kerkez",
+""
+],
+[
+"37'",
+"goal",
+"L",
+"Cody Gakpo",
+"Florian Wirtz"
+],
+[
+"48'",
+"yc",
+"L",
+"Jérémy Jacquet",
+""
+],
+[
+"55'",
+"goal",
+"O",
+"James Maddison",
+"Mohammed Kudus"
+],
+[
+"59'",
+"yc",
+"O",
+"Mohammed Kudus",
+""
+],
+[
+"61'",
+"yc",
+"O",
+"Mateus Fernandes",
+""
+],
+[
+"70'",
+"yc",
+"O",
+"Mathys Tel",
+""
+],
+[
+"76'",
+"yc",
+"L",
+"Alisson Becker",
+""
+],
+[
+"77'",
+"yc",
+"L",
+"Ronald Araujo",
+""
+],
+[
+"77'",
+"sub",
+"L",
+"Víctor Muñoz",
+"Alexander Isak"
+],
+[
+"78'",
+"sub",
+"L",
+"Jeremie Frimpong",
+"Dominik Szoboszlai"
+],
+[
+"83'",
+"goal",
+"L",
+"Cody Gakpo",
+"Bradley Barcola"
+],
+[
+"88'",
+"sub",
+"L",
+"Rio Ngumoha",
+"Cody Gakpo"
+],
+[
+"88'",
+"sub",
+"L",
+"Joe Gomez",
+"Bradley Barcola"
+],
+[
+"90'+6'",
+"sub",
+"L",
+"James McConnell",
+"Florian Wirtz"
+]
+],
+"st": {
+"foulsCommitted": [
+13.0,
+13.0
+],
+"offsides": [
+2.0,
+1.0
+],
+"wonCorners": [
+7.0,
+5.0
+],
+"saves": [
+6.0,
+5.0
+],
+"possessionPct": [
+47.0,
+53.0
+],
+"totalShots": [
+21.0,
+18.0
+],
+"shotsOnTarget": [
+7.0,
+7.0
+],
+"accuratePasses": [
+360.0,
+420.0
+],
+"totalTackles": [
+11.0,
+16.0
+],
+"interceptions": [
+10.0,
+8.0
+]
+}
 }
 }

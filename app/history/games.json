@@ -3124,5 +3124,132 @@
 "sub": false
 }
 ]
+},
+"401879200": {
+"lg": "eng.1",
+"date": "2026-12-19T17:30Z",
+"name": "Tottenham Hotspur at Liverpool",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Ronald Araujo",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": true,
+"pos": "AM",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Cody Gakpo",
+"start": true,
+"pos": "AM-L",
+"sub": false
+},
+{
+"name": "Bradley Barcola",
+"start": true,
+"pos": "AM-R",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Rio Ngumoha",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Joe Gomez",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Jeremie Frimpong",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Federico Chiesa",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
 }
 }

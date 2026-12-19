@@ -28,7 +28,12 @@
 "win": 47,
 "draw": 28,
 "loss": 25,
-"score": "1-0"
+"score": "1-0",
+"actual": "2-1",
+"result": "win",
+"right": true,
+"exact": false,
+"brier": 0.422
 },
 {
 "id": "hull",
@@ -40,7 +45,7 @@
 "ko": "2026-12-26T17:30:00Z",
 "win": 30,
 "draw": 27,
-"loss": 43,
+"loss": 42,
 "score": "1-1"
 },
 {
@@ -51,9 +56,9 @@
 },
 "match": "Aston Villa",
 "ko": "2026-12-30T20:15:00Z",
-"win": 34,
+"win": 35,
 "draw": 24,
-"loss": 42,
+"loss": 41,
 "score": "1-1"
 }
 ]

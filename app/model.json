@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T18:36+00:00",
- "games": 24,
+ "updated": "2026-12-19T21:09+00:00",
+ "games": 25,
  "accuracy": 83,
  "baseline": 80,
  "params": {
@@ -13,14 +13,18 @@
  "leagueStarts": [
   [
    "Alisson Becker",
-   15
+   16
   ],
   [
    "Jérémy Jacquet",
-   15
+   16
   ],
   [
    "Florian Wirtz",
+   16
+  ],
+  [
+   "Alexander Isak",
    15
   ],
   [
@@ -28,32 +32,28 @@
    14
   ],
   [
-   "Alexander Isak",
+   "Milos Kerkez",
    14
   ],
   [
-   "Milos Kerkez",
+   "Dominik Szoboszlai",
    13
   ],
   [
-   "Dominik Szoboszlai",
-   12
-  ],
-  [
    "Ronald Araujo",
-   12
+   13
   ],
   [
    "Alexis Mac Allister",
-   11
+   12
   ],
   [
    "Bradley Barcola",
-   10
+   11
   ],
   [
    "Cody Gakpo",
-   8
+   9
   ],
   [
    "Víctor Muñoz",
@@ -68,7 +68,7 @@
    4
   ]
  ],
- "leagueGames": 15,
+ "leagueGames": 16,
  "fixtures": [
   {
    "id": "tottenham",
@@ -171,65 +171,65 @@
      "Wirtz",
      50,
      36,
-     87
+     88
     ],
     [
      "Jacquet",
      38,
      77,
-     85
+     86
     ],
     [
      "Isak",
      50,
      14,
-     84
-    ],
-    [
-     "Araujo",
-     86,
-     72,
-     79
+     85
     ],
     [
      "Kerkez",
      14,
      72,
-     78
+     79
     ],
     [
      "Szoboszlai",
      35,
      55,
-     75
+     76
     ],
     [
      "Mac Allister",
      65,
      55,
-     70
+     71
     ],
     [
      "Barcola",
      16,
      34,
-     64
+     65
     ],
     [
      "Muñoz",
      84,
      34,
-     57
+     55
     ],
     [
      "Van Dijk",
      62,
      77,
-     46
+     42
+    ],
+    [
+     "Gomez",
+     86,
+     72,
+     41
     ]
    ],
    "bench": [
-    "Gomez",
+    "Araujo",
     "Mamardashvili",
     "Frimpong",
     "Tsimikas",
@@ -243,7 +243,7 @@
     "Van Dijk"
    ],
    "outs": [
-    "Gomez"
+    "Araujo"
    ]
   },
   {
@@ -259,61 +259,61 @@
      "Wirtz",
      50,
      36,
-     84
+     85
     ],
     [
      "Jacquet",
      38,
      77,
-     82
+     83
     ],
     [
      "Isak",
      50,
      14,
-     81
+     82
     ],
     [
      "Araujo",
      86,
      72,
-     70
+     71
     ],
     [
      "Kerkez",
      14,
      72,
-     69
+     70
     ],
     [
      "Szoboszlai",
      35,
      55,
-     66
+     67
     ],
     [
      "Mac Allister",
      65,
      55,
-     61
+     62
     ],
     [
      "Barcola",
      16,
      34,
-     61
+     62
     ],
     [
      "Muñoz",
      84,
      34,
-     54
+     52
     ],
     [
      "Van Dijk",
      62,
      77,
-     46
+     42
     ]
    ],
    "bench": [
@@ -353,11 +353,6 @@
  "load": {
   "Alisson": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "S"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "S"
@@ -391,15 +386,15 @@
     "2026-12-16",
     "ABournemouth",
     "B"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "S"
    ]
   ],
   "Mamardashvili": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "B"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "B"
@@ -433,15 +428,15 @@
     "2026-12-16",
     "ABournemouth",
     "S"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "B"
    ]
   ],
   "Gomez": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "On"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "B"
@@ -475,15 +470,15 @@
     "2026-12-16",
     "ABournemouth",
     "S"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "On"
    ]
   ],
   "Araujo": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "S"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "S"
@@ -516,16 +511,16 @@
    [
     "2026-12-16",
     "ABournemouth",
+    "S"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
     "S"
    ]
   ],
   "Jacquet": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "S"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "S"
@@ -559,15 +554,15 @@
     "2026-12-16",
     "ABournemouth",
     "B"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "S"
    ]
   ],
   "Kerkez": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "S"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "S"
@@ -601,15 +596,15 @@
     "2026-12-16",
     "ABournemouth",
     "-"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "S"
    ]
   ],
   "Tsimikas": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "B"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "B"
@@ -643,15 +638,15 @@
     "2026-12-16",
     "ABournemouth",
     "S"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "B"
    ]
   ],
   "Frimpong": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "On"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "S"
@@ -685,15 +680,15 @@
     "2026-12-16",
     "ABournemouth",
     "S"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "On"
    ]
   ],
   "Chambers": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "-"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "On"
@@ -727,15 +722,15 @@
     "2026-12-16",
     "ABournemouth",
     "On"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "-"
    ]
   ],
   "Szoboszlai": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "S"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "S"
@@ -769,14 +764,14 @@
     "2026-12-16",
     "ABournemouth",
     "On"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "S"
    ]
   ],
   "Mac Allister": [
-   [
-    "2026-11-22",
-    "Man Utd",
-    "S"
-   ],
    [
     "2026-11-25",
     "Club Brugge",
@@ -810,16 +805,16 @@
    [
     "2026-12-16",
     "ABournemouth",
+    "S"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
     "S"
    ]
   ],
   "Nyoni": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "On"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "S"
@@ -852,16 +847,16 @@
    [
     "2026-12-16",
     "ABournemouth",
+    "S"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
     "S"
    ]
   ],
   "McConnell": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "B"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "B"
@@ -895,15 +890,15 @@
     "2026-12-16",
     "ABournemouth",
     "S"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "On"
    ]
   ],
   "Wirtz": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "S"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "S"
@@ -937,14 +932,14 @@
     "2026-12-16",
     "ABournemouth",
     "On"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "S"
    ]
   ],
   "Barcola": [
-   [
-    "2026-11-22",
-    "Man Utd",
-    "S"
-   ],
    [
     "2026-11-25",
     "Club Brugge",
@@ -978,16 +973,16 @@
    [
     "2026-12-16",
     "ABournemouth",
+    "S"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
     "S"
    ]
   ],
   "Gakpo": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "-"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "-"
@@ -1021,15 +1016,15 @@
     "2026-12-16",
     "ABournemouth",
     "On"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "S"
    ]
   ],
   "Muñoz": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "On"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "S"
@@ -1063,15 +1058,15 @@
     "2026-12-16",
     "ABournemouth",
     "S"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "On"
    ]
   ],
   "Isak": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "S"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "S"
@@ -1105,15 +1100,15 @@
     "2026-12-16",
     "ABournemouth",
     "B"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "S"
    ]
   ],
   "Koumas": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "On"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "On"
@@ -1147,15 +1142,15 @@
     "2026-12-16",
     "ABournemouth",
     "On"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "B"
    ]
   ],
   "Ngumoha": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "S"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "On"
@@ -1189,15 +1184,15 @@
     "2026-12-16",
     "ABournemouth",
     "S"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "On"
    ]
   ],
   "Chiesa": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "B"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "-"
@@ -1230,16 +1225,16 @@
    [
     "2026-12-16",
     "ABournemouth",
+    "B"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
     "B"
    ]
   ],
   "Danns": [
    [
-    "2026-11-22",
-    "Man Utd",
-    "-"
-   ],
-   [
     "2026-11-25",
     "Club Brugge",
     "B"
@@ -1273,14 +1268,14 @@
     "2026-12-16",
     "ABournemouth",
     "-"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
+    "-"
    ]
   ],
   "Van Dijk": [
-   [
-    "2026-11-22",
-    "Man Utd",
-    "S"
-   ],
    [
     "2026-11-25",
     "Club Brugge",
@@ -1314,6 +1309,11 @@
    [
     "2026-12-16",
     "ABournemouth",
+    "-"
+   ],
+   [
+    "2026-12-19",
+    "Tottenham",
     "-"
    ]
   ]

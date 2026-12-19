@@ -811,6 +811,29 @@ function liveLineup(f){
  const CB=Array.isArray(f.confirmedBench)?f.confirmedBench.filter(n=>typeof n==="string").slice(0,15):null;
  return{xi,bench:[],unused:CB||[...new Set(pb)],state:"post",src:"team sheet",formation:"",guess:!CB}}
 // one row under the name: booking, rating, goals, assists, substitution; nothing sits on the shirt
+// Suspension watch: from each finished game's events (data.json "bookings"), plus cards shown in a league game
+// that is on now or just finished (ESPN's live feed), so a booking counts the moment it happens.
+const BLIM=[[5,19,1],[10,32,2],[15,38,3]];
+function renderBookings(){
+ const B=D.bookings,n=v=>Number.isFinite(+v)?Math.max(0,Math.round(+v)):0,str=v=>typeof v==="string"?v:"";
+ const P=(B&&Array.isArray(B.players)?B.players.filter(x=>x&&typeof x.name==="string"):[]).map(x=>({name:x.name,yc:n(x.yc),rc:n(x.rc),risk:str(x.risk),ban:str(x.ban),live:""}));
+ let played=Number.isFinite(+B?.played)?n(B.played):null;const counted=new Set(Array.isArray(B?.games)?B.games.map(String):[]);
+ for(const f of D.fixtures||[]){const d=SITE?eData[f.id]:null;if(!d||!f.espn||f.espn.league!=="eng.1"||counted.has(String(f.espn.id)))continue;
+  const st=d.header?.competitions?.[0]?.status?.type?.state;if(st!=="in"&&st!=="post")continue;
+  const opp=d.header.competitions[0].competitors?.find(c=>c?.team?.id!=="364")?.team?.shortDisplayName||"";
+  const cards={};for(const k of d.keyEvents||[]){const t=String(k?.type?.type||"");if(!/yellow-card|red-card/.test(t)||String(k?.team?.id||"")!=="364")continue;
+   const who=k.participants?.[0]?.athlete?.displayName;if(typeof who!=="string")continue;const nm=mapName(who);(cards[nm]=cards[nm]||{y:0,r:0})[/red/.test(t)?"r":"y"]++}
+  if(played!=null)played++;
+  for(const [nm,c] of Object.entries(cards)){let x=P.find(p=>p.name===nm);if(!x){x={name:nm,yc:0,rc:0,risk:"",ban:"",live:""};P.push(x)}
+   const before=x.yc,y=c.r&&c.y?c.y-1:c.y;x.yc+=y;x.rc+=c.r;x.risk="";x.live=st==="in"?" (live)":"";
+   if(c.r)x.ban=`Sent off v ${opp}: ${c.y?"1-match ban":"usually a 3-match ban"} from the next league game`;
+   for(const [lim,cut,ban] of BLIM)if(before<lim&&lim<=x.yc&&played!=null&&played<=cut)x.ban=`Suspended (${lim}th league booking, v ${opp}): ${ban}-match ban from the next league game`}
+ }
+ for(const x of P){if(x.ban||played==null)continue;for(const [lim,cut,ban] of BLIM)if(x.yc===lim-1&&played<cut){x.risk=`One more league booking before game ${cut} means a ${ban}-match ban`;break}}
+ P.sort((a,b)=>(!!b.ban-!!a.ban)||(!!b.risk-!!a.risk)||b.yc-a.yc||b.rc-a.rc);
+ const S=P.filter(x=>x.ban),R=P.filter(x=>x.risk);
+ $("bookings").innerHTML=P.length?`<h2 style="margin-top:24px">Suspension watch</h2>${S.length?`<ul class="alerts">${S.map(x=>`<li><b>${esc(x.name)}</b><span class="tag t-out">Suspended</span><span>${esc(x.ban)}.${esc(x.live)}</span></li>`).join("")}</ul>`:""}${R.length?`<ul class="alerts">${R.map(x=>`<li><b>${esc(x.name)}</b><span>${x.yc} league bookings${esc(x.live)}. ${esc(x.risk)}.</span></li>`).join("")}</ul>`:S.length?"":"<p>No one is one booking away from a ban.</p>"}<details class="h2h"><summary>All league bookings (${played!=null?played+" games played":"this season"})</summary><ul>${P.filter(x=>x.yc||x.rc).map(x=>`<li><b>${"🟨".repeat(Math.min(x.yc,15))}${x.rc?" "+"🟥".repeat(Math.min(x.rc,3)):""}</b><span></span><span>${esc(x.name)}</span></li>`).join("")}</ul></details><p class="note">Premier League rules: 5 league yellows within the first 19 league games is a 1-match ban, 10 within 32 is 2 matches, 15 is 3. Two yellows in a game is a 1-match ban (those yellows don't count); a straight red is usually 3. Updated automatically after every game, and live during league games.</p>`:"";
+}
 function infoRow(p,rt){const g=Array.isArray(p.goals)?p.goals:[],a=Array.isArray(p.assists)?p.assists:[];
  const parts=[p.card?`<span class="cd ${p.card==="y"?"":esc(p.card)}" title="${p.card==="y"?"Booked":"Sent off"}"></span>`:"",rt(p.rating)]
   .concat(g.map(x=>`<span class="gl" title="${x.og?"Own goal":x.pen?"Penalty":"Goal"} ${esc(x.min)}">⚽${x.og?"OG ":x.pen?"P ":""}${esc(x.min)}</span>`))
@@ -893,8 +916,7 @@ function lineups(){
  }else{$("opp").innerHTML=f.opp.map(o=>`<li>${esc(o)}</li>`).join("");$("oppx").innerHTML=""}
  const first=XI.find(r=>r[0]===sel)||XI[10];
  pick(first[0],first[3]);
- {const B=D.bookings,P=B&&Array.isArray(B.players)?B.players.filter(x=>x&&typeof x.name==="string"):[],n=v=>Number.isFinite(+v)?Math.max(0,Math.round(+v)):0,R=P.filter(x=>typeof x.risk==="string"&&x.risk);
-  $("bookings").innerHTML=P.length?`<h2 style="margin-top:24px">Suspension watch</h2>${R.length?`<ul class="alerts">${R.map(x=>`<li><b>${esc(x.name)}</b><span>${n(x.yc)} league bookings. ${esc(x.risk)}.</span></li>`).join("")}</ul>`:"<p>No one is one booking away from a ban.</p>"}<details class="h2h"><summary>All league bookings (${Number.isFinite(+B.played)?n(B.played)+" games played":"this season"})</summary><ul>${P.map(x=>`<li><b>${"🟨".repeat(Math.min(n(x.yc),15))}${n(x.rc)?" "+"🟥".repeat(Math.min(n(x.rc),3)):""}</b><span></span><span>${esc(x.name)}</span></li>`).join("")}</ul></details><p class="note">Premier League rules: 5 league yellows within the first 19 league games is a 1-match ban, 10 within 32 is 2 matches, 15 is 3. Red cards are banned separately. Updated automatically from ESPN.</p>`:"";}
+ renderBookings();
  $("out").innerHTML=D.out.map(([n,t,d])=>`<div class="box"><b class="t">${esc(n)}</b><span class="tag t-${esc(t)}">${t==="out"?"Out":t==="doubt"?"Doubt":"Back"}</span><p>${esc(d)}</p></div>`).join("");
 }
 
@@ -1273,6 +1295,7 @@ async function espnFetch(f){
    if(eF===f){lineups();eBusy=false;b.disabled=false;b.textContent="Update now";return}
   }
   if(eF===f){espnRender(f,d);if(cur===f.id)drawPitch(f)}
+  try{renderBookings()}catch(e){}
  }catch(e){$("lbody").insertAdjacentHTML("afterbegin",`<p class="note">Couldn't reach the live feed just now; trying again shortly.</p>`)}
  eBusy=false;b.disabled=false;b.textContent="Update now";
 }
