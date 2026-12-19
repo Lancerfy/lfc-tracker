@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T21:14:07Z",
- "updatedLabel": "Sat 19 Dec, 9:14pm",
+ "updated": "2026-12-19T21:45:48Z",
+ "updatedLabel": "Sat 19 Dec, 9:45pm",
  "fixtures": [
   {
    "id": "hull",
@@ -635,6 +635,11 @@
    "Ruptured Achilles in April. Last in the return queue. Latest from the Premier League (2026-07-23): Achilles injury - Unknown return date."
   ],
   [
+   "Ronald Araujo",
+   "out",
+   "Suspended until 30 Dec (Premier League, 2026-12-19)"
+  ],
+  [
    "Bradley Barcola",
    "back",
    "Red-card ban served against Leeds. Available again."
@@ -860,112 +865,192 @@
  "news": [
   {
    "date": "19 Dec",
-   "title": "Liverpool vs. Tottenham LIVE: Premier League score, updates and commentary",
-   "body": "Liverpool welcome Spurs to Anfield for their fourth home game in a row. Follow live updates here, with ESPN.",
+   "title": "Liverpool 2-1 Tottenham Hotspur: Watch free highlights",
+   "body": "Watch bitesize highlights of Liverpool's 2-1 victory over Tottenham Hotspur for free.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/watch-free-highlights-liverpool-tottenham-hotspur",
+   "tier": 1,
+   "ts": "2026-12-19T21:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Andoni Iraola hopeful of Virgil van Dijk injury return vs. Hull",
+   "body": "The Liverpool captain's return would be timely with Ronald Araujo banned after his yellow card against Tottenham.",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7875459/2026/12/19/virgil-van-dijk-liverpool-hull-injury-return/",
+   "tier": 2,
+   "ts": "2026-12-19T21:21:40Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Andoni Iraola pays tribute to Dominik Szoboszlai for what Liverpool captain did against Tottenham",
+   "body": "Andoni Iraola hails Dominik Szoboszlai for battling through illness to captain Liverpool in their 2-1 Premier League win at home to Tottenham Hotspur",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-pays-tribute-dominik-35079816",
+   "tier": 3,
+   "ts": "2026-12-19T21:16:12Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Watch Andoni Iraola's press conference after Liverpool 2-1 Tottenham Hotspur",
+   "body": "Watch Andoni Iraola's press conference after Liverpool's 2-1 victory against Tottenham Hotspur at Anfield.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-post-tottenham-hotspur-press-conference",
+   "tier": 1,
+   "ts": "2026-12-19T21:03:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Roberto De Zerbi: Tottenham denied 'clear penalty' in Liverpool loss",
+   "body": "Spurs appeals were waved away after Bradley Barcola appeared to trip Destiny Udogie.",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7875387/2026/12/19/roberto-de-zerbi-spurs-liverpool-penalty/",
+   "tier": 2,
+   "ts": "2026-12-19T21:02:33Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Tottenham's De Zerbi slams officials in defeat: 'We're waiting for another excuse'",
+   "body": "Tottenham Hotspur head coach Roberto De Zerbi has lamented the decision not to award his side a \"clear penalty\" in his team's 2-1 defeat to Liverpool.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
+   "tier": 2,
+   "ts": "2026-12-19T20:55:22Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Andoni Iraola must make big Liverpool Boxing Day decision before getting January transfer help",
+   "body": "The Paul Gorst verdict from Anfield as Liverpool go third in the Premier League table with a 2-1 win over Tottenham Hotspur",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraola-must-make-big-35079811",
+   "tier": 3,
+   "ts": "2026-12-19T20:54:16Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Andoni Iraola press conference: 'Deserved' win over Spurs, Gakpo impact, Szoboszlai and more",
+   "body": "Andoni Iraola believed Liverpool were fully deserving of their hard-fought victory over Tottenham Hotspur on Saturday evening.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-2-1-tottenham-hotspur",
+   "tier": 1,
+   "ts": "2026-12-19T20:48:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Revealed: Liverpool's Carlsberg Player of the Match against Tottenham Hotspur",
+   "body": "Cody Gakpo earned his second Carlsberg Player of the Match award in the 2026-27 season on Saturday.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/revealed-liverpools-carlsberg-player-of-the-match-against-tottenham-hotspur",
+   "tier": 1,
+   "ts": "2026-12-19T20:39:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
+   "body": "",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13625687/xxxx-premier-league-hits-and-misses",
+   "tier": 2,
+   "ts": "2026-12-19T20:20:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Cody Gakpo: A very important win for us - we're going in the right direction",
+   "body": "Cody Gakpo was pleased to help guide Liverpool to a 'very important' 2-1 win over Tottenham Hotspur in the Premier League.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/cody-gakpo-tottenham-hotspur-reaction-premier-league",
+   "tier": 1,
+   "ts": "2026-12-19T20:14:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Liverpool 2-1 Tottenham: Gakpo brace extends Spurs' winless Anfield run - as it happened",
+   "body": "A brace from Cody Gakpo took all three points for Liverpool to continue Spurs' winless run at Anfield.",
    "src": "ESPN",
    "url": "https://www.espn.com/soccer/story/_/id/50827613/liverpool-tottenham-live-premier-league-updates",
    "tier": 2,
-   "ts": "2026-12-19T18:13:09Z",
+   "ts": "2026-12-19T20:00:49Z",
    "auto": true
   },
   {
    "date": "19 Dec",
-   "title": "Premier League live updates: Liverpool host Spurs; Man City beat Hull; more",
-   "body": "",
+   "title": "Silky Gakpo double downs Spurs as Liverpool remain in title picture",
+   "body": "Cody Gakpo continued his fine scoring form against Tottenham as the Liverpool forward's brace saw off Roberto De Zerbi's spirited side.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401879200",
+   "tier": 2,
+   "ts": "2026-12-19T19:54:39Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Liverpool player ratings as Cody Gakpo 8/10 but 5/10 star struggles in big Tottenham win",
+   "body": "Player ratings from Anfield as Liverpool beat Tottenham Hotspur 2-1 in the Premier League",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-tottenham-breaking-35079797",
+   "tier": 3,
+   "ts": "2026-12-19T19:37:58Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Premier League recap: Liverpool beat Spurs 2-1; Pulisic's 50th Milan goal",
+   "body": "Cody Gakpo scored twice as Liverpool defeated Tottenham 2-1, Man City hung on to beat Hull 2-1 with an Erling Haaland brace, and Christian Pulisic scored his 50th goal for AC Milan.",
    "src": "ESPN",
    "url": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
    "tier": 2,
-   "ts": "2026-12-19T18:06:58Z",
+   "ts": "2026-12-19T19:36:52Z",
    "auto": true
   },
   {
    "date": "19 Dec",
-   "title": "Vote: Liverpool's Carlsberg Player of the Match against Tottenham",
-   "body": "Cast your vote for Liverpool’s Carlsberg Player of the Match against Tottenham Hotspur.",
+   "title": "Match report: Cody Gakpo scores twice as Liverpool beat Tottenham",
+   "body": "Cody Gakpo scored twice to help Liverpool to a 2-1 victory over Tottenham Hotspur in the Premier League on Saturday evening.",
    "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/vote-liverpool-player-of-the-match-tottenham",
+   "url": "https://www.liverpoolfc.com/news/liverpool-2-1-tottenham-hotspur-match-report-premier-league",
    "tier": 1,
-   "ts": "2026-12-19T17:10:00Z",
+   "ts": "2026-12-19T19:31:00Z",
    "auto": true
   },
   {
    "date": "19 Dec",
-   "title": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
-   "body": "Liverpool make seven changes for tonight’s visit of Tottenham Hotspur to Anfield.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur",
-   "tier": 1,
-   "ts": "2026-12-19T16:14:00Z",
+   "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+   "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+   "tier": 2,
+   "ts": "2026-12-19T19:25:00Z",
    "auto": true
   },
   {
    "date": "19 Dec",
-   "title": "U18s match report: Liverpool 4-0 Newcastle United",
-   "body": "Liverpool U18s rounded off the year with a comprehensive 4-0 win over Newcastle United.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/u18s-match-report-liverpool-4-0-newcastle-united",
-   "tier": 1,
-   "ts": "2026-12-19T15:30:00Z",
+   "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+   "body": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo",
+   "tier": 2,
+   "ts": "2026-12-19T19:24:58Z",
    "auto": true
   },
   {
    "date": "19 Dec",
-   "title": "U21s match report: Giovanni Leoni plays 90 minutes as Liverpool edged out by Aston Villa",
-   "body": "Giovanni Leoni played the full match as Liverpool U21s were beaten 1-0 by Aston Villa in Premier League 2.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/u21s-match-report-giovanni-leoni-plays-90-minutes-as-liverpool-edged-out-by-aston-villa",
-   "tier": 1,
-   "ts": "2026-12-19T14:09:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Lucas Leiva makes Liverpool title prediction as he hails 'fantastic' young talent",
-   "body": "The former Liverpool favourite hails Trey Nyoni, praises Florian Wirtz's character and backs the club's under-fire full-backs to succeed",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/lucas-leiva-makes-liverpool-title-35076685",
-   "tier": 3,
-   "ts": "2026-12-19T12:58:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Get your LFC Women v Crystal Palace matchday programme",
-   "body": "The official matchday programme is the perfect souvenir for Liverpool's Barclays Women's Super League clash with Crystal Palace on Sunday.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/get-your-lfc-women-v-crystal-palace-matchday-programme",
-   "tier": 1,
-   "ts": "2026-12-19T12:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Newcastle star named as ideal Liverpool transfer solution as £40m man given advice",
-   "body": "Stephen Warnock has offered advice for Milos Kerkez to improve his game but feels his old club could upgrade in the transfer market",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/newcastle-star-named-ideal-liverpool-35074542",
-   "tier": 3,
-   "ts": "2026-12-19T10:58:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "WSL pre-match stat pack: Liverpool v Crystal Palace",
-   "body": "Read a statistical preview of Liverpool's clash with Crystal Palace in the Barclays Women's Super League on Sunday.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/wsl-pre-match-stat-pack-liverpool-v-crystal-palace",
-   "tier": 1,
-   "ts": "2026-12-19T10:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Liverpool line-ups for Tottenham as tough Alexander Isak and Victor Munoz decisions made",
-   "body": "Our Liverpool writers select their starting line-ups for Saturday night's Premier League clash against Tottenham Hotspur at Anfield",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-line-ups-tottenham-tough-35077559",
-   "tier": 3,
-   "ts": "2026-12-19T08:00:00Z",
+   "title": "Liverpool 2 Tottenham 1 – Gakpo's value, Solanke's finishing woes, and Nyoni tackle",
+   "body": "The Athletic's Gregg Evans, Elias Burke, and Graham Scott break down the key talking points",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7865754/2026/12/19/liverpool-tottenham-result-report-analysis-cody-gakpo/",
+   "tier": 2,
+   "ts": "2026-12-19T19:23:59Z",
    "auto": true
   },
   {
@@ -980,32 +1065,12 @@
   },
   {
    "date": "18 Dec",
-   "title": "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
-   "body": "Liverpool midfielder Trey Nyoni has said he is \"ahead of schedule\" in his development after enjoying a breakout season at Anfield.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50817840/trey-nyoni-liverpool-breakout-season",
-   "tier": 2,
-   "ts": "2026-12-18T17:05:49Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
    "title": "Liverpool star pays community centre surprise Christmas visit",
    "body": "Szoboszlai visited Southdene Community Centre, Kirkby, bringing toys, pyjamas and selection boxes.",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/news/articles/cmj4r4x5x8yyo",
    "tier": 2,
    "ts": "2026-12-18T16:47:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Virgil van Dijk unlikely to make Liverpool injury return against Tottenham, says Andoni Iraola",
-   "body": "Ryan Gravenberch is also yet to resume training while he deals with a heel injury.",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7872892/2026/12/18/van-dijk-injury-liverpool-tottenham-gravenberch/",
-   "tier": 2,
-   "ts": "2026-12-18T14:45:56Z",
    "auto": true
   },
   {
@@ -1086,66 +1151,12 @@
    "auto": true
   },
   {
-   "date": "17 Dec",
-   "title": "Victor Munoz just established himself as Liverpool's best alternative to Alexander Isak",
-   "body": "The Spanish forward was electric leading the line against Bournemouth in the Carabao Cup — Andoni Iraola may have hit the jackpot",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7869103/2026/12/17/liverpool-bournemouth-victor-munoz-isak/",
-   "tier": 2,
-   "ts": "2026-12-17T06:36:26Z",
-   "auto": true
-  },
-  {
-   "date": "17 Dec",
-   "title": "Iraola sees new options as youngsters shine, put Liverpool in cup semis",
-   "body": "Andoni Iraola heaped praise on youngsters Víctor Muñoz, James McConnell and Trey Nyoni after the trio provided the goals in Liverpool's 4-2 victory over Bournemouth at Anfield on Wednesday.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50803339/iraola-liverpool-carabao-cup-semifinals",
-   "tier": 2,
-   "ts": "2026-12-17T00:15:03Z",
-   "auto": true
-  },
-  {
    "date": "16 Dec",
    "title": "Liverpool 4-2 Bournemouth: into the Carabao Cup semi-finals",
    "body": "McConnell scored and set one up, Muñoz scored twice and Nyoni added a fourth before Bournemouth pulled two back. Araujo (4') and McConnell (52') were booked, their second cup yellows, so both miss the semi-final first leg. Mac Allister was also booked. Wirtz, Szoboszlai, Gakpo and Koumas came off the bench with Spurs on Saturday.",
    "src": "ESPN match centre",
    "url": "https://www.espn.co.uk/football/match/_/gameId/401932187",
    "tier": 2
-  },
-  {
-   "date": "16 Dec",
-   "title": "Confirmed: Mamardashvili starts, Wirtz and Isak rested",
-   "body": "Iraola's cup XI: Mamardashvili; Frimpong, Gomez, Araujo, Tsimikas; McConnell, Mac Allister, Nyoni; Muñoz, Barcola, Ngumoha. Wirtz, Isak, Jacquet and Kerkez are rested with Spurs on Saturday.",
-   "src": "ESPN match centre",
-   "url": "https://www.espn.co.uk/football/match/_/gameId/401932187",
-   "tier": 2
-  },
-  {
-   "date": "16 Dec",
-   "title": "Van Dijk misses the Bournemouth tie",
-   "body": "Knee problem; he has missed the last two games. Iraola: \"let's see after Bournemouth if he feels comfortable again to go.\" Mamardashvili starts in goal, Danns is fit, and Barcola and Mac Allister are back from bans.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-v-bournemouth-carabao-cup-team-news",
-   "tier": 1
-  },
-  {
-   "date": "16 Dec",
-   "title": "Alisson and Van Dijk enter the last six months of their deals",
-   "body": "Both are out of contract in June 2027. Sky also lists centre-back, full-back and goalkeeper as 2027 priorities, with most of that work expected in the summer.",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-   "tier": 2
-  },
-  {
-   "date": "16 Dec",
-   "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-   "body": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo",
-   "tier": 2,
-   "ts": "2026-12-16T23:56:54Z",
-   "auto": true
   }
  ],
  "rumours": [
@@ -2108,5 +2119,5 @@
   ]
  },
  "researchUpdated": "2026-12-18T14:40:00Z",
- "outUpdated": "2026-12-18T18:27:56Z"
+ "outUpdated": "2026-12-19T21:45:13Z"
 }

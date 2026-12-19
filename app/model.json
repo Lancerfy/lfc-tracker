@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:14+00:00",
+ "updated": "2026-12-19T21:46+00:00",
  "games": 25,
  "accuracy": 83,
  "baseline": 80,
@@ -186,12 +186,6 @@
      82
     ],
     [
-     "Araujo",
-     86,
-     72,
-     71
-    ],
-    [
      "Kerkez",
      14,
      72,
@@ -226,10 +220,16 @@
      62,
      77,
      42
+    ],
+    [
+     "Gomez",
+     86,
+     72,
+     38
     ]
    ],
    "bench": [
-    "Gomez",
+    "Araujo",
     "Mamardashvili",
     "Frimpong",
     "Tsimikas",
@@ -243,7 +243,7 @@
     "Van Dijk"
    ],
    "outs": [
-    "Gomez"
+    "Araujo"
    ]
   },
   {
@@ -266,12 +266,6 @@
      30,
      52,
      92
-    ],
-    [
-     "Araujo",
-     86,
-     72,
-     88
     ],
     [
      "Isak",
@@ -314,6 +308,12 @@
      84,
      30,
      49
+    ],
+    [
+     "Tsimikas",
+     86,
+     72,
+     22
     ]
    ],
    "bench": [],
@@ -321,14 +321,14 @@
     "Alisson",
     "Jacquet",
     "Wirtz",
-    "Araujo",
     "Isak",
     "Kerkez",
     "Szoboszlai",
     "Mac Allister",
     "Barcola",
     "Van Dijk",
-    "Gakpo"
+    "Gakpo",
+    "Tsimikas"
    ],
    "outs": []
   }

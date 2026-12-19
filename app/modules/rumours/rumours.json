@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:55:38Z",
+ "updated": "2026-12-19T21:46:12Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -652,10 +652,10 @@
    "id": "auto-dijk",
    "player": "Van Dijk",
    "direction": "out",
-   "headline": "Barcelona dealt winter blow as Fabrizio Romano deems Virgil van Dijk Liverpool exit 'impossible' in January",
+   "headline": "Liverpool: Romano reveals Van Dijk's 'first choice' option as Barcelona decide on January deal",
    "status": "denied",
    "original_source": "romano",
-   "first_reported_by": "Tribuna.com",
+   "first_reported_by": "Football365",
    "date": "2026-12-17",
    "score": 75,
    "show_in_app": false,
@@ -663,16 +663,16 @@
    "backed_by": [],
    "links": [
     {
-     "title": "Fabrizio Romano via Tribuna.com: Barcelona dealt winter blow as Fabrizio Romano deems Virgil van Dijk Liverpool exit 'impossible' in January",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmlPUEk2UC1PQWFnWHhqclI1RlozcmsyMkR0Y3JYeGFFWFB1MkpqZmpSREkzMlF0eC1sbU9USmwxYVdUT1hBbmdaNGNoVGlIakpfcld6TFVkTVVlZ212U0F4eHFnbzVVVVlEMVZhUjl3UTJ2eHdERUQwZTBoLWVuTnEzN0tjV09uOFRiYmQ0TnBnRjBPSlNxRERQQnRWVWNuRmFHb20wQ3JSdEFFNkhGSHoxVmwtQ0tHZk00em4zZ2UwV0tlY1hQStIBzgFBVV95cUxPNENDUWVRZWc0QUtvbllFMUxVTjhmMV91c0JkYmw0Ykp4QVFHTEowcldKS3d5ekdrVVhDSXFTcURHWUZLbXFwUGcxZzh3a1pCNnp4RXVZQmdyUG1DWGYyYS0yY2ZmSW5oN2dnLVc3TmlZQW10VXpFdXo5MGU3Y2FrMXlyd1lad1k4YTdiUk0tbU44TjVEUXBOaDZRYnA0Z3VRVkMxNFpHSkVzXzFCcExzZ3ZSbW5mY1RVWjk4bldlbFloRFdJOV9ZS0w2UTczdw?oc=5"
-    },
-    {
      "title": "Fabrizio Romano via Football365: Liverpool: Romano reveals Van Dijk's 'first choice' option as Barcelona decide on January deal",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObGpMZGhVZG9oU2huRWJ2OWp0M1N0LWJ6VWZjLWItWUl5blF5WWlrUmdvVDhRS2FVSnhjWlEzTnhSZV9hRlFjRHB0YnNoSTFlN18yOGdnQUpLX3ItZFRfT21yM3haeUVVVWt0WjdFbVBES0FCX0JCYzdrLVpWNzdPaGNuRG9HcElLRVRINXJkaV9YZw?oc=5"
+    },
+    {
+     "title": "Fabrizio Romano via Tribuna.com: Barcelona dealt winter blow as Fabrizio Romano deems Virgil van Dijk Liverpool exit 'impossible' in January",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmlPUEk2UC1PQWFnWHhqclI1RlozcmsyMkR0Y3JYeGFFWFB1MkpqZmpSREkzMlF0eC1sbU9USmwxYVdUT1hBbmdaNGNoVGlIakpfcld6TFVkTVVlZ212U0F4eHFnbzVVVVlEMVZhUjl3UTJ2eHdERUQwZTBoLWVuTnEzN0tjV09uOFRiYmQ0TnBnRjBPSlNxRERQQnRWVWNuRmFHb20wQ3JSdEFFNkhGSHoxVmwtQ0tHZk00em4zZ2UwV0tlY1hQStIBzgFBVV95cUxPNENDUWVRZWc0QUtvbllFMUxVTjhmMV91c0JkYmw0Ykp4QVFHTEowcldKS3d5ekdrVVhDSXFTcURHWUZLbXFwUGcxZzh3a1pCNnp4RXVZQmdyUG1DWGYyYS0yY2ZmSW5oN2dnLVc3TmlZQW10VXpFdXo5MGU3Y2FrMXlyd1lad1k4YTdiUk0tbU44TjVEUXBOaDZRYnA0Z3VRVkMxNFpHSkVzXzFCcExzZ3ZSbW5mY1RVWjk4bldlbFloRFdJOV9ZS0w2UTczdw?oc=5"
     }
    ],
    "auto": true,
-   "last_seen": "2026-12-17T08:14:57Z"
+   "last_seen": "2026-12-17T09:42:54Z"
   },
   {
    "id": "auto-barcola",
@@ -717,28 +717,6 @@
    ],
    "auto": true,
    "last_seen": "2026-12-15T13:03:06Z"
-  },
-  {
-   "id": "auto-elliott",
-   "player": "Harvey Elliott",
-   "direction": "in",
-   "headline": "Valencia, Liverpool in talks to cut Harvey Elliott's loan spell short - sources",
-   "status": "single_source",
-   "original_source": "ESPN",
-   "first_reported_by": "ESPN",
-   "date": "2026-12-11",
-   "score": 65,
-   "show_in_app": true,
-   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "ESPN: Valencia, Liverpool in talks to cut Harvey Elliott's loan spell short - sources",
-     "url": "https://www.espn.com/soccer/story/_/id/50753168/valencia-liverpool-talks-cut-harvey-elliott-loan-spell-short-sources"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-11T17:59:38Z"
   },
   {
    "id": "auto-nyoni",
@@ -805,28 +783,6 @@
    ],
    "auto": true,
    "last_seen": "2026-12-18T12:05:23Z"
-  },
-  {
-   "id": "auto-barnes",
-   "player": "John Barnes",
-   "direction": "in",
-   "headline": "'Let's spend £2billion!' - John Barnes offers withering response to Liverpool January transfer claim",
-   "status": "single_source",
-   "original_source": "Liverpool Echo",
-   "first_reported_by": "Liverpool Echo",
-   "date": "2026-12-18",
-   "score": 65,
-   "show_in_app": true,
-   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "Liverpool Echo: 'Let's spend £2billion!' - John Barnes offers withering response to Liverpool January transfer claim",
-     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/lets-spend-2billion-john-barnes-35067825"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-18T06:00:00Z"
   }
  ],
  "caveats": [

@@ -39,6 +39,11 @@
 "retry": false,
 "ts": "2026-12-16T22:02:10Z"
 },
+"https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city": {
+"body": "",
+"retry": false,
+"ts": "2026-12-19T18:06:58Z"
+},
 "https://www.espn.com/soccer/story/_/id/50802895/liverpool-depth-carabao-cup-bournemouth": {
 "body": "Liverpool will need their fringe players to step up over the festive period, and Wednesday's Carabao Cup quarterfinal win showed what they're capable of.",
 "retry": false,
@@ -53,6 +58,11 @@
 "body": "Liverpool midfielder Trey Nyoni has said he is \"ahead of schedule\" in his development after enjoying a breakout season at Anfield.",
 "retry": false,
 "ts": "2026-12-18T17:05:49Z"
+},
+"https://www.espn.com/soccer/story/_/id/50827613/liverpool-tottenham-live-premier-league-updates": {
+"body": "Liverpool welcome Spurs to Anfield for their fourth home game in a row. Follow live updates here, with ESPN.",
+"retry": false,
+"ts": "2026-12-19T18:13:09Z"
 },
 "https://www.liverpoolecho.co.uk/news/liverpool-news/alisson-becker-wife-welcome-new-35076164": {
 "body": "Fans are hopeful the update is a sign the Brazilian will soon put pen to paper on a new deal",
@@ -139,6 +149,11 @@
 "retry": false,
 "ts": "2026-12-18T12:05:23Z"
 },
+"https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-2-1-tottenham-hotspur": {
+"body": "Andoni Iraola believed Liverpool were fully deserving of their hard-fought victory over Tottenham Hotspur on Saturday evening.",
+"retry": false,
+"ts": "2026-12-19T20:48:00Z"
+},
 "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-tottenham-analysis-midfield-options-rotation": {
 "body": "Read a round-up of news from Andoni Iraola’s press conference ahead of Liverpool v Tottenham Hotspur.",
 "retry": false,
@@ -153,6 +168,11 @@
 "body": "Beata Olsson has won Liverpool FC Women's Standard Chartered Player of the Month award for November.",
 "retry": false,
 "ts": "2026-12-18T17:00:00Z"
+},
+"https://www.liverpoolfc.com/news/cody-gakpo-tottenham-hotspur-reaction-premier-league": {
+"body": "Cody Gakpo was pleased to help guide Liverpool to a 'very important' 2-1 win over Tottenham Hotspur in the Premier League.",
+"retry": false,
+"ts": "2026-12-19T20:14:00Z"
 },
 "https://www.liverpoolfc.com/news/four-players-confirmed-liverpool-fc-legends-v-inter-legends": {
 "body": "Four familiar faces are set to return for Liverpool FC Legends' meeting with Inter Legends at Anfield on March 27, 2027.",
@@ -209,6 +229,11 @@
 "retry": false,
 "ts": "2026-12-18T08:34:00Z"
 },
+"https://www.liverpoolfc.com/news/liverpool-2-1-tottenham-hotspur-match-report-premier-league": {
+"body": "Cody Gakpo scored twice to help Liverpool to a 2-1 victory over Tottenham Hotspur in the Premier League on Saturday evening.",
+"retry": false,
+"ts": "2026-12-19T19:31:00Z"
+},
 "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals": {
 "body": "Liverpool will take on Crystal Palace in the semi-finals of the Carabao Cup.",
 "retry": false,
@@ -259,10 +284,20 @@
 "retry": false,
 "ts": "2026-12-18T16:00:00Z"
 },
+"https://www.liverpoolfc.com/news/revealed-liverpools-carlsberg-player-of-the-match-against-tottenham-hotspur": {
+"body": "Cody Gakpo earned his second Carlsberg Player of the Match award in the 2026-27 season on Saturday.",
+"retry": false,
+"ts": "2026-12-19T20:39:00Z"
+},
 "https://www.liverpoolfc.com/news/ronald-araujo-lfc-love-idol-hidden-talent-and-painted-on-moustache": {
 "body": "Get to know more about Ronald Araujo, the footballer and person, after he answered a wide range of questions from fans around the world.",
 "retry": false,
 "ts": "2026-12-18T11:05:00Z"
+},
+"https://www.liverpoolfc.com/news/ronald-araujo-suspended-for-hull-city-v-liverpool": {
+"body": "Ronald Araujo will be suspended for Liverpool's visit to Hull City.",
+"retry": false,
+"ts": "2026-12-19T19:31:00Z"
 },
 "https://www.liverpoolfc.com/news/shaun-cooper-and-tommy-elphick-on-life-with-andoni-iraola-at-lfc": {
 "body": "First-team coaches Shaun Cooper and Tommy Elphick have seen 'really positive' signs of Liverpool's adaptation under Andoni Iraola but believe there is plenty more to come.",
@@ -324,10 +359,20 @@
 "retry": false,
 "ts": "2026-12-19T17:10:00Z"
 },
+"https://www.liverpoolfc.com/news/watch-andoni-iraola-post-tottenham-hotspur-press-conference": {
+"body": "Watch Andoni Iraola's press conference after Liverpool's 2-1 victory against Tottenham Hotspur at Anfield.",
+"retry": false,
+"ts": "2026-12-19T21:03:00Z"
+},
 "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-tottenham-press-conference": {
 "body": "Watch Andoni Iraola’s pre-Tottenham Hotspur press conference live from 1.30pm GMT on Friday.",
 "retry": false,
 "ts": "2026-12-17T13:00:00Z"
+},
+"https://www.liverpoolfc.com/news/watch-free-highlights-liverpool-tottenham-hotspur": {
+"body": "Watch bitesize highlights of Liverpool's 2-1 victory over Tottenham Hotspur for free.",
+"retry": false,
+"ts": "2026-12-19T21:30:00Z"
 },
 "https://www.liverpoolfc.com/news/watch-gareth-taylor-pre-crystal-palace-press-conference": {
 "body": "Watch Gareth Taylor's press conference before Liverpool's Barclays Women's Super League home clash with Crystal Palace on Sunday.",
