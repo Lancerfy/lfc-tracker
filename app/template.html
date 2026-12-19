@@ -198,6 +198,18 @@ th button[data-s]::after{content:" ↓";color:var(--red)}
 .chip .rt{font:700 12px/17px Barlow,sans-serif;border-radius:5px;padding:0 6px;color:#fff;background:#5c5853;box-shadow:0 0 0 1.5px #fff}
 .chip .rt.g{background:#1f8a4c}.chip .rt.a{background:#c98a00}.chip .rt.r{background:#b3261e}.chip .rt.t{background:#2f6fd1}
 .chip .cd{position:absolute;left:-5px;top:-4px;width:10px;height:14px;border-radius:2px;background:#ffd400;box-shadow:0 1px 2px rgb(0 0 0/.4)}
+/* confirmed view: shirt, then name, then one info row; nothing overlaps the shirt */
+.pitch.cvp{aspect-ratio:68/100;max-height:86vh}
+.chip.cv{gap:2px;padding:0;width:23%}
+.chip.cv .shirt{width:clamp(36px,7.2vw,48px)}
+.chip.cv .nm{font-size:12px;line-height:17px;padding:0 6px}
+.chip.cv .info{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px;max-width:100%}
+.chip.cv .info>span{position:static;font:700 10.5px/15px Barlow,sans-serif;border-radius:4px;padding:0 4px;white-space:nowrap;box-shadow:0 1px 2px rgb(0 0 0/.35)}
+.chip.cv .info .rt{box-shadow:0 0 0 1px #fff}
+.chip.cv .info .gl{background:#fff;color:#1b1214}.chip.cv .info .as{background:#2f6fd1;color:#fff}
+.chip.cv .info .so{background:#fff;color:#b3261e}.chip.cv .info .so.inj{color:#fff;background:#b3261e}
+.chip.cv .info .cd{width:9px;height:13px;padding:0;border-radius:2px}
+.chip.cv .on{font-size:10.5px;line-height:14px}
 .chip .cd.r{background:#d7191c}.chip .cd.yr{background:linear-gradient(135deg,#ffd400 50%,#d7191c 50%)}
 .chip .so{position:absolute;right:-12px;top:-6px;background:#fff;color:#b3261e;font:700 11px/17px Barlow,sans-serif;border-radius:999px;padding:0 5px;white-space:nowrap}
 .chip .so.inj{color:#fff;background:#b3261e}
@@ -755,8 +767,10 @@ let pview=null,pviewFx=null;
 function slotOf(ab){ab=String(ab||"").toUpperCase();
  const row=ab==="G"||ab==="GK"?"GK":/^(LB|RB|LWB|RWB|CB|CD|SW)/.test(ab)?"DEF":/^(DM|CDM)/.test(ab)?"DM":/^(AM|CAM)/.test(ab)?"AM":/^(F|CF|LF|RF|ST|SS|LW|RW)/.test(ab)?"FWD":"MID";
  const side=/-L$/.test(ab)?1:/-R$/.test(ab)?3:/^L/.test(ab)?0:/^R/.test(ab)?4:2;return{row,side}}
-function placeXI(list){const Y={GK:91,DEF:74,DM:62,MID:51,AM:38,FWD:22},g={};
+function placeXI(list){const g={};
  list.forEach(p=>{const s=slotOf(p.pos);(g[s.row]=g[s.row]||[]).push(Object.assign(p,{_s:s.side}))});
+ // rows spread evenly from the keeper (bottom) to the most advanced row, so chips never stack on each other
+ const used=["GK","DEF","DM","MID","AM","FWD"].filter(r=>g[r]),Y={};used.forEach((r,i)=>{Y[r]=used.length<2?50:89-i*(76/(used.length-1))});
  for(const r in g){const a=g[r].sort((x,y)=>x._s-y._s||(x.fp||0)-(y.fp||0)),n=a.length;a.forEach((p,i)=>{p.x=n===1?50:10+80*(i+.5)/n;p.y=Y[r]})}
  return list}
 function shortName(full){const nf=norm(full);return Object.keys(D.players).find(n=>nf.includes(norm(n)))||String(full).split(" ").slice(-1)[0]}
@@ -796,6 +810,13 @@ function liveLineup(f){
  const pb=(modelFx(f)&&Array.isArray(modelFx(f).bench)?modelFx(f).bench:f.bench||[]).concat((modelXI(f)||f.xi).map(r=>r[0])).filter(n=>!C.includes(n));
  const CB=Array.isArray(f.confirmedBench)?f.confirmedBench.filter(n=>typeof n==="string").slice(0,15):null;
  return{xi,bench:[],unused:CB||[...new Set(pb)],state:"post",src:"team sheet",formation:"",guess:!CB}}
+// one row under the name: booking, rating, goals, assists, substitution; nothing sits on the shirt
+function infoRow(p,rt){const g=Array.isArray(p.goals)?p.goals:[],a=Array.isArray(p.assists)?p.assists:[];
+ const parts=[p.card?`<span class="cd ${p.card==="y"?"":esc(p.card)}" title="${p.card==="y"?"Booked":"Sent off"}"></span>`:"",rt(p.rating)]
+  .concat(g.map(x=>`<span class="gl" title="${x.og?"Own goal":x.pen?"Penalty":"Goal"} ${esc(x.min)}">⚽${x.og?"OG ":x.pen?"P ":""}${esc(x.min)}</span>`))
+  .concat(a.map(x=>`<span class="as" title="Assist ${esc(x.min)}">A ${esc(x.min)}</span>`))
+  .concat(p.off?[`<span class="so ${p.off.inj?"inj":""}">${p.off.inj?"✚ ":"↓ "}${esc(p.off.min)}</span>`]:[]).filter(Boolean);
+ return parts.length?`<span class="info">${parts.join("")}</span>`:""}
 function evl(p,inline){const g=Array.isArray(p.goals)?p.goals:[],a=Array.isArray(p.assists)?p.assists:[];if(!g.length&&!a.length)return "";
  const parts=g.map(x=>`<span class="gl" title="${x.og?"Own goal":x.pen?"Penalty":"Goal"} ${esc(x.min)}">⚽${x.og?"OG ":x.pen?"P ":""}${esc(x.min)}</span>`).concat(a.map(x=>`<span class="as" title="Assist ${esc(x.min)}">A ${esc(x.min)}</span>`));
  return `<span class="evs${inline?" in":""}">${parts.join("")}</span>`}
@@ -805,10 +826,10 @@ function drawPitch(f){
  const LL=liveLineup(f),view=LL?(pview||"conf"):"pred";
  $("xit").hidden=!LL;$("xit").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v===view)));
  const sb=$("subsbar");
- $("ticknote").hidden=true;$("cfkey").hidden=true;
+ $("ticknote").hidden=true;$("cfkey").hidden=true;$("xvdiff").style.display=view==="conf"?"none":"";pitch.classList.toggle("cvp",view==="conf");
  if(view==="conf"){
   const rt=r=>r==null?"":`<span class="rt ${rcls(r)}">${r.toFixed(1)}</span>`;
-  pitch.insertAdjacentHTML("beforeend",LL.xi.map(p=>`<button type="button" class="chip ${p.gk?"gk":""}" style="left:${(+p.x).toFixed(1)}%;top:${(+p.y).toFixed(1)}%" data-n="${esc(p.n)}" aria-pressed="false" aria-label="${esc(p.full)}${p.rating!=null?", rated "+p.rating.toFixed(1):""}${p.card?", booked":""}${p.off?", subbed off "+esc(p.off.min):""}"><span class="shirt">${SHIRT}<b>${esc(p.no)}</b>${p.card?`<span class="cd ${p.card==="y"?"":esc(p.card)}"></span>`:""}${p.off?`<span class="so ${p.off.inj?"inj":""}">${p.off.inj?"✚ ":"↓ "}${esc(p.off.min)}</span>`:""}</span><span class="nm">${esc(p.n)}</span>${rt(p.rating)}${evl(p)}${p.off?`<span class="on">↑ ${esc(shortName(p.off.on))}</span>`:""}</button>`).join(""));
+  pitch.insertAdjacentHTML("beforeend",LL.xi.map(p=>`<button type="button" class="chip cv ${p.gk?"gk":""}" style="left:${(+p.x).toFixed(1)}%;top:${(+p.y).toFixed(1)}%" data-n="${esc(p.n)}" aria-pressed="false" aria-label="${esc(p.full)}${p.rating!=null?", rated "+p.rating.toFixed(1):""}${p.card?", booked":""}${p.off?", subbed off "+esc(p.off.min):""}"><span class="shirt">${SHIRT}<b>${esc(p.no)}</b></span><span class="nm">${esc(p.n)}</span>${infoRow(p,rt)}${p.off?`<span class="on">↑ ${esc(shortName(p.off.on))}</span>`:""}</button>`).join(""));
   sb.hidden=!LL.bench.length;
   sb.innerHTML=LL.bench.length?`<p class="lab" style="width:100%;margin:0">Came on</p>`+LL.bench.map(p=>`<button type="button" data-n="${esc(p.n)}"><span class="up">↑ ${esc(p.on.min)}</span> ${esc(p.n)} <span class="note">for ${esc(shortName(p.on.off))}${p.on.inj?" (injury)":""}</span>${p.card?" 🟨":""}${rt(p.rating)}${evl(p,1)}</button>`).join(""):"";
   $("benchH").textContent="Bench";

@@ -7,6 +7,7 @@ const SRC = path.join(path.dirname(url.fileURLToPath(import.meta.url)), ".."), T
 for (const f of ["template.html", "data.json", "model.json", "projections.json", "oppauto.json", "ratings.json", "reports.json", "academy.json", "build.py", "ics.py", "sw.template.js"]) if (fs.existsSync(path.join(SRC, f))) fs.copyFileSync(path.join(SRC, f), path.join(T, f));
 fs.cpSync(path.join(SRC, "site"), path.join(T, "site"), { recursive: true }); fs.cpSync(path.join(SRC, "modules"), path.join(T, "modules"), { recursive: true }); fs.mkdirSync(path.join(T, "push"));
 const W = "https://lfc-alerts.test.workers.dev"; fs.writeFileSync(path.join(T, "push", "config.json"), JSON.stringify({ url: W }));
+{ const dp = path.join(T, "data.json"), d = JSON.parse(fs.readFileSync(dp, "utf8")); d.fixtures = d.fixtures.filter(f => Date.parse(f.ko) > Date.now()); fs.writeFileSync(dp, JSON.stringify(d)); }   // as on a day with no game in progress
 cp.execFileSync("python3", ["-I", path.join(T, "build.py")]);
 const SITE = path.join(T, "site"), data = JSON.parse(fs.readFileSync(path.join(SITE, "data.json"), "utf8"));
 const fx = data.fixtures.find(f => f.espn && Date.parse(f.ko) > Date.now()), KO = Date.parse(fx.ko), EID = String(fx.espn.id);
