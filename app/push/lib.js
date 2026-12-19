@@ -212,7 +212,9 @@ async function handle(req, env) {
     const last = +(await env.SUBS.get("cc:t") || 0); if (Date.now() - last < 5 * 60e3) return json({ error: "try again in a few minutes" }, 429, h);
     await env.SUBS.put("cc:t", String(Date.now()), { expirationTtl: 3600 });
     try { const r = await fetch(LFC + "/news", { headers: { "User-Agent": "Mozilla/5.0 (compatible; lfc-tracker; +" + CONTACT + ")" } }); const t = r.ok ? await r.text() : "";
-      return json({ status: r.status, bytes: t.length, newsLinks: (t.match(/href="\/news\//g) || []).length }, 200, h); }
+      const a = t.match(/href="(\/news\/team-news-confirmed-liverpool-line-up-v-[a-z0-9-]{2,80})"/);
+      let sheet = null; if (a) { const ar = await fetch(LFC + a[1], { headers: { "User-Agent": "Mozilla/5.0 (compatible; lfc-tracker; +" + CONTACT + ")" } }); const p = ar.ok ? parseSheet(await ar.text()) : null; sheet = { url: a[1], status: ar.status, xi: p ? p.xi.length : 0, subs: p ? p.subs.length : 0, pub: p ? p.pub : null }; }
+      return json({ status: r.status, bytes: t.length, newsLinks: (t.match(/href="\/news\//g) || []).length, latestSheet: sheet }, 200, h); }
     catch (e) { return json({ status: 0, error: String(e).slice(0, 80) }, 200, h); }
   }
   if (req.method === "GET" && url.pathname === "/lineup") {
