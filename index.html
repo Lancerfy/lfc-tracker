@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lBXilgYII1mhYOy6Jg4zBjXVnx76+UrVtD9uXAndm54=' 'sha256-ogVQvZT47PNRmYYK8xPG4jsyuO7vtoSH63YnQVsTPCA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com https://lfc-alerts.lancerfy.workers.dev; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lBXilgYII1mhYOy6Jg4zBjXVnx76+UrVtD9uXAndm54=' 'sha256-iGJgCWm87A+wFftKloED4uYGRd65xgvhjmruxWwf/74='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com https://lfc-alerts.lancerfy.workers.dev; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <script>try{const t=localStorage.getItem("lfc-theme");if(t==="dark"||t==="light")document.documentElement.style.colorScheme=t}catch(e){}</script>
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -676,7 +676,7 @@ footer li{margin:4px 0;font-size:15px}
   </ul>
   <p class="note" style="color:#f0dadd">Squawka lists Barcola as suspended for Spurs, but the club says his ban was served against Leeds.</p>
   <p class="note" style="color:#f0dadd">Liverpool FC Tracker is an unofficial fan app. It isn't made by or connected to Liverpool Football Club.</p>
-  <p class="note">App version 19 Dec 16:37</p>
+  <p class="note">App version 19 Dec 16:39</p>
  </div>
 </footer>
 
@@ -766,8 +766,8 @@ function rating(st,row,lead){const v=k=>Number.isFinite(+st[k])?+st[k]:0;
  r+=lead>0?.3:lead<0?-.3:0;return Math.max(3,Math.min(10,Math.round(r*10)/10))}
 function rcls(r){return r>=8.5?"t":r>=7?"g":r>=6?"a":"r"}
 function liveLineup(f){
- const d=SITE?eData[f.id]:null;
- if(d){const c=d.header?.competitions?.[0]||{},state=c.status?.type?.state||"pre";
+ const d=SITE?eData[f.id]:null,T0=d&&(d.rosters||[]).find(t=>/Liverpool/.test(t.team?.displayName||""));
+ if(d&&Array.isArray(T0?.roster)&&T0.roster.filter(p=>p&&p.starter).length>=11){const c=d.header?.competitions?.[0]||{},state=c.status?.type?.state||"pre";
   const T=(d.rosters||[]).find(t=>/Liverpool/.test(t.team?.displayName||""));const R=Array.isArray(T?.roster)?T.roster:[];
   if(R.filter(p=>p&&p.starter).length<11)return null;
   const me=(c.competitors||[]).find(x=>/Liverpool/.test(x.team?.displayName||"")),them=(c.competitors||[]).find(x=>x!==me);
