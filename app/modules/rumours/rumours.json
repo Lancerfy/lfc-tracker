@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:28:59Z",
+ "updated": "2026-12-19T10:55:38Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -675,6 +675,28 @@
    "last_seen": "2026-12-17T08:14:57Z"
   },
   {
+   "id": "auto-barcola",
+   "player": "Barcola",
+   "direction": "out",
+   "headline": "Bye-bye Barcola: Fabrizio Romano confirms Liverpool talks to sign Real Madrid star",
+   "status": "single_source",
+   "original_source": "romano",
+   "first_reported_by": "Football FanCast",
+   "date": "2026-12-18",
+   "score": 75,
+   "show_in_app": true,
+   "verdict": "Talks or a bid reported. Real, but deals can still collapse. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "Fabrizio Romano via Football FanCast: Bye-bye Barcola: Fabrizio Romano confirms Liverpool talks to sign Real Madrid star",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUo3ZmphYzF6aHRpdzZJSktrN0xkUWt3T2JCOE5yMm5SRE9IdmFJaHNCTXN6a21SbUJQVm80MU56Nlp6WUR1NklPRFRTVDJ3M1RXUE9TbnFGaEk3OVU5VW5TWnVVYjFtcVZIN1BiaE1zVXZzS3V0VlVjV3kwVUthSGlEYUIxMHY2ZlkzMUx2bzhwSm8?oc=5"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-18T20:40:12Z"
+  },
+  {
    "id": "auto-alisson",
    "player": "Alisson",
    "direction": "out",
@@ -717,6 +739,28 @@
    ],
    "auto": true,
    "last_seen": "2026-12-11T17:59:38Z"
+  },
+  {
+   "id": "auto-nyoni",
+   "player": "Nyoni",
+   "direction": "out",
+   "headline": "Andoni Iraola on what made Liverpool change Trey Nyoni plan before £30m interest",
+   "status": "single_source",
+   "original_source": "Liverpool Echo",
+   "first_reported_by": "Liverpool Echo",
+   "date": "2026-12-19",
+   "score": 65,
+   "show_in_app": true,
+   "verdict": "Early stage: interest only. Most of these never happen. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "Liverpool Echo: Andoni Iraola on what made Liverpool change Trey Nyoni plan before £30m interest",
+     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-what-made-liverpool-35077102"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-19T07:00:00Z"
   },
   {
    "id": "auto-zerbi",

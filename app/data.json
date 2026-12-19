@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T18:28:36Z",
- "updatedLabel": "Fri 18 Dec, 6:28pm",
+ "updated": "2026-12-19T10:55:04Z",
+ "updatedLabel": "Sat 19 Dec, 10:55am",
  "fixtures": [
   {
    "id": "tottenham",
@@ -933,6 +933,66 @@
  ],
  "news": [
   {
+   "date": "19 Dec",
+   "title": "WSL pre-match stat pack: Liverpool v Crystal Palace",
+   "body": "Read a statistical preview of Liverpool's clash with Crystal Palace in the Barclays Women's Super League on Sunday.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/wsl-pre-match-stat-pack-liverpool-v-crystal-palace",
+   "tier": 1,
+   "ts": "2026-12-19T10:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Andoni Iraola programme notes | Spurs clash, performance levels and Christmas message",
+   "body": "Read the column Liverpool head coach Andoni Iraola has penned in today's official matchday programme.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-programme-notes-spurs-clash-performance-levels-christmas-message",
+   "tier": 1,
+   "ts": "2026-12-19T09:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Liverpool line-ups for Tottenham as tough Alexander Isak and Victor Munoz decisions made",
+   "body": "Our Liverpool writers select their starting line-ups for Saturday night's Premier League clash against Tottenham Hotspur at Anfield",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-line-ups-tottenham-tough-35077559",
+   "tier": 3,
+   "ts": "2026-12-19T08:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Andoni Iraola on what made Liverpool change Trey Nyoni plan before £30m interest",
+   "body": "Andoni Iraola on Trey Nyoni's rise at Liverpool and why a decision to keep him was taken during the pre-season period",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-what-made-liverpool-35077102",
+   "tier": 3,
+   "ts": "2026-12-19T07:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Andoni Iraola explains Liverpool January transfer plans as contract point made",
+   "body": "Andoni Iraola on Liverpool's January plans and his two-year Anfield contract",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-explains-liverpool-january-35076993",
+   "tier": 3,
+   "ts": "2026-12-19T06:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "18 Dec",
+   "title": "Virgil van Dijk's 2026 reflections and message ahead of Liverpool v Spurs",
+   "body": "Virgil van Dijk has offered his reflections on 2026 and wants to see Liverpool finish it by delivering victories consistently.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/virgil-van-dijk-2026-reflections-and-message-ahead-of-liverpool-v-tottenham-hotspur",
+   "tier": 1,
+   "ts": "2026-12-18T18:30:00Z",
+   "auto": true
+  },
+  {
    "date": "18 Dec",
    "title": "Liverpool v Tottenham Hotspur: Team news",
    "body": "Andoni Iraola revealed it is 'going to be difficult' for Virgil van Dijk to feature against Tottenham Hotspur in the Premier League - but refused to rule out the centre-back completely.",
@@ -940,16 +1000,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026",
    "tier": 1,
    "ts": "2026-12-18T18:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Roberto De Zerbi drops cryptic hint about Tottenham interest in Liverpool star",
-   "body": "Tottenham Hotspur head coach Roberto De Zerbi was speaking in his pre-match press conference as his side prepare to face Liverpool at Anfield",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/roberto-de-zerbi-drops-cryptic-35076325",
-   "tier": 3,
-   "ts": "2026-12-18T17:29:54Z",
    "auto": true
   },
   {
@@ -984,16 +1034,6 @@
   },
   {
    "date": "18 Dec",
-   "title": "Alisson Becker and wife welcome new family addition as 'dream come true'",
-   "body": "Fans are hopeful the update is a sign the Brazilian will soon put pen to paper on a new deal",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/alisson-becker-wife-welcome-new-35076164",
-   "tier": 3,
-   "ts": "2026-12-18T16:49:53Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
    "title": "Liverpool star pays community centre surprise Christmas visit",
    "body": "Szoboszlai visited Southdene Community Centre, Kirkby, bringing toys, pyjamas and selection boxes.",
    "src": "BBC Sport",
@@ -1010,46 +1050,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-v-aston-villa-subway-players-cup-fixture-details",
    "tier": 1,
    "ts": "2026-12-18T16:30:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "The opposition lowdown: Tottenham Hotspur",
-   "body": "Get the lowdown on Tottenham Hotspur ahead of Liverpool’s hosting of Roberto De Zerbi’s team in the Premier League on Saturday.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/opposition-lowdown-tottenham-hotspur-premier-league",
-   "tier": 1,
-   "ts": "2026-12-18T16:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Watch Gareth Taylor's pre-Crystal Palace press conference",
-   "body": "Watch Gareth Taylor's press conference before Liverpool's Barclays Women's Super League home clash with Crystal Palace on Sunday.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/watch-gareth-taylor-pre-crystal-palace-press-conference",
-   "tier": 1,
-   "ts": "2026-12-18T15:18:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Andoni Iraola refuses to rule out Liverpool January transfers and responds to Lamine Camara question",
-   "body": "Liverpool head coach Andoni Iraola was speaking in his pre-match press conference ahead of Saturday's game against Tottenham Hotspur",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-refuses-rule-out-35075453",
-   "tier": 3,
-   "ts": "2026-12-18T15:16:24Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Internazionale v Liverpool: Champions League ticket details",
-   "body": "View the away ticket sales details for Liverpool’s Champions League fixture against Internazionale.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/internazionale-v-liverpool-champions-league-ticket-details-202627",
-   "tier": 1,
-   "ts": "2026-12-18T15:04:00Z",
    "auto": true
   },
   {
@@ -1075,7 +1075,7 @@
   {
    "date": "18 Dec",
    "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-   "body": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+   "body": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool.",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
    "tier": 2,
@@ -1137,16 +1137,6 @@
    "url": "https://www.skysports.com/football/news/11669/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
    "tier": 2,
    "ts": "2026-12-17T13:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "17 Dec",
-   "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
-   "body": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/11669/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
-   "tier": 2,
-   "ts": "2026-12-17T12:00:00Z",
    "auto": true
   },
   {
@@ -1219,6 +1209,16 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo",
    "tier": 2,
    "ts": "2026-12-16T23:56:54Z",
+   "auto": true
+  },
+  {
+   "date": "16 Dec",
+   "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
+   "body": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
+   "tier": 2,
+   "ts": "2026-12-16T23:11:00Z",
    "auto": true
   }
  ],
