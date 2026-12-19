@@ -109,6 +109,16 @@
 "retry": false,
 "ts": "2026-12-19T08:00:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/lucas-leiva-makes-liverpool-title-35076685": {
+"body": "The former Liverpool favourite hails Trey Nyoni, praises Florian Wirtz's character and backs the club's under-fire full-backs to succeed",
+"retry": false,
+"ts": "2026-12-19T12:58:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/newcastle-star-named-ideal-liverpool-35074542": {
+"body": "Stephen Warnock has offered advice for Milos Kerkez to improve his game but feels his old club could upgrade in the transfer market",
+"retry": false,
+"ts": "2026-12-19T10:58:00Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/roberto-de-zerbi-drops-cryptic-35076325": {
 "body": "Tottenham Hotspur head coach Roberto De Zerbi was speaking in his pre-match press conference as his side prepare to face Liverpool at Anfield",
 "retry": false,
@@ -264,6 +274,11 @@
 "retry": false,
 "ts": "2026-12-17T16:30:00Z"
 },
+"https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur": {
+"body": "Liverpool make seven changes for tonight’s visit of Tottenham Hotspur to Anfield.",
+"retry": false,
+"ts": "2026-12-19T16:14:00Z"
+},
 "https://www.liverpoolfc.com/news/training-photos-lfc-women-prepare-for-final-game-of-2026-against-palace": {
 "body": "View photos of Liverpool FC Women working towards their final outing in 2026.",
 "retry": false,
@@ -273,6 +288,16 @@
 "body": "Trey Nyoni humbly insisted his focus is on consistency after a ‘nice’ goal in Liverpool’s 4-2 win against AFC Bournemouth.",
 "retry": false,
 "ts": "2026-12-17T10:56:00Z"
+},
+"https://www.liverpoolfc.com/news/u18s-match-report-liverpool-4-0-newcastle-united": {
+"body": "Liverpool U18s rounded off the year with a comprehensive 4-0 win over Newcastle United.",
+"retry": false,
+"ts": "2026-12-19T15:30:00Z"
+},
+"https://www.liverpoolfc.com/news/u21s-match-report-giovanni-leoni-plays-90-minutes-as-liverpool-edged-out-by-aston-villa": {
+"body": "Giovanni Leoni played the full match as Liverpool U21s were beaten 1-0 by Aston Villa in Premier League 2.",
+"retry": false,
+"ts": "2026-12-19T14:09:00Z"
 },
 "https://www.liverpoolfc.com/news/u21s-team-news-giovanni-leoni-starts-against-aston-villa": {
 "body": "Giovanni Leoni continues his return to match action with a start for Liverpool U21s today.",
@@ -293,6 +318,11 @@
 "body": "Virgil van Dijk is a major doubt for Liverpool's Premier League meeting with Tottenham Hotspur on Saturday and Ryan Gravenberch has been ruled out.",
 "retry": false,
 "ts": "2026-12-18T13:50:00Z"
+},
+"https://www.liverpoolfc.com/news/vote-liverpool-player-of-the-match-tottenham": {
+"body": "Cast your vote for Liverpool’s Carlsberg Player of the Match against Tottenham Hotspur.",
+"retry": false,
+"ts": "2026-12-19T17:10:00Z"
 },
 "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-tottenham-press-conference": {
 "body": "Watch Andoni Iraola’s pre-Tottenham Hotspur press conference live from 1.30pm GMT on Friday.",

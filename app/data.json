@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T16:37:13Z",
- "updatedLabel": "Sat 19 Dec, 1:39pm",
+ "updated": "2026-12-19T18:36:09Z",
+ "updatedLabel": "Sat 19 Dec, 6:36pm",
  "fixtures": [
   {
    "id": "tottenham",
@@ -966,6 +966,66 @@
  "news": [
   {
    "date": "19 Dec",
+   "title": "Liverpool vs. Tottenham LIVE: Premier League score, updates and commentary",
+   "body": "Liverpool welcome Spurs to Anfield for their fourth home game in a row. Follow live updates here, with ESPN.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50827613/liverpool-tottenham-live-premier-league-updates",
+   "tier": 2,
+   "ts": "2026-12-19T18:13:09Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Premier League live updates: Liverpool host Spurs; Man City beat Hull; more",
+   "body": "",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
+   "tier": 2,
+   "ts": "2026-12-19T18:06:58Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Vote: Liverpool's Carlsberg Player of the Match against Tottenham",
+   "body": "Cast your vote for Liverpool’s Carlsberg Player of the Match against Tottenham Hotspur.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/vote-liverpool-player-of-the-match-tottenham",
+   "tier": 1,
+   "ts": "2026-12-19T17:10:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
+   "body": "Liverpool make seven changes for tonight’s visit of Tottenham Hotspur to Anfield.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur",
+   "tier": 1,
+   "ts": "2026-12-19T16:14:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "U18s match report: Liverpool 4-0 Newcastle United",
+   "body": "Liverpool U18s rounded off the year with a comprehensive 4-0 win over Newcastle United.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/u18s-match-report-liverpool-4-0-newcastle-united",
+   "tier": 1,
+   "ts": "2026-12-19T15:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "U21s match report: Giovanni Leoni plays 90 minutes as Liverpool edged out by Aston Villa",
+   "body": "Giovanni Leoni played the full match as Liverpool U21s were beaten 1-0 by Aston Villa in Premier League 2.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/u21s-match-report-giovanni-leoni-plays-90-minutes-as-liverpool-edged-out-by-aston-villa",
+   "tier": 1,
+   "ts": "2026-12-19T14:09:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
    "title": "Lucas Leiva makes Liverpool title prediction as he hails 'fantastic' young talent",
    "body": "The former Liverpool favourite hails Trey Nyoni, praises Florian Wirtz's character and backs the club's under-fire full-backs to succeed",
    "src": "Liverpool Echo",
@@ -982,16 +1042,6 @@
    "url": "https://www.liverpoolfc.com/news/get-your-lfc-women-v-crystal-palace-matchday-programme",
    "tier": 1,
    "ts": "2026-12-19T12:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "U21s team news: Giovanni Leoni starts against Aston Villa",
-   "body": "Giovanni Leoni continues his return to match action with a start for Liverpool U21s today.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/u21s-team-news-giovanni-leoni-starts-against-aston-villa",
-   "tier": 1,
-   "ts": "2026-12-19T11:00:00Z",
    "auto": true
   },
   {
@@ -1016,42 +1066,12 @@
   },
   {
    "date": "19 Dec",
-   "title": "Andoni Iraola programme notes | Spurs clash, performance levels and Christmas message",
-   "body": "Read the column Liverpool head coach Andoni Iraola has penned in today's official matchday programme.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/andoni-iraola-programme-notes-spurs-clash-performance-levels-christmas-message",
-   "tier": 1,
-   "ts": "2026-12-19T09:30:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
    "title": "Liverpool line-ups for Tottenham as tough Alexander Isak and Victor Munoz decisions made",
    "body": "Our Liverpool writers select their starting line-ups for Saturday night's Premier League clash against Tottenham Hotspur at Anfield",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-line-ups-tottenham-tough-35077559",
    "tier": 3,
    "ts": "2026-12-19T08:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Virgil van Dijk's 2026 reflections and message ahead of Liverpool v Spurs",
-   "body": "Virgil van Dijk has offered his reflections on 2026 and wants to see Liverpool finish it by delivering victories consistently.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/virgil-van-dijk-2026-reflections-and-message-ahead-of-liverpool-v-tottenham-hotspur",
-   "tier": 1,
-   "ts": "2026-12-18T18:30:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Liverpool v Tottenham Hotspur: Team news",
-   "body": "Andoni Iraola revealed it is 'going to be difficult' for Virgil van Dijk to feature against Tottenham Hotspur in the Premier League - but refused to rule out the centre-back completely.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026",
-   "tier": 1,
-   "ts": "2026-12-18T18:00:00Z",
    "auto": true
   },
   {
@@ -1192,16 +1212,6 @@
    "auto": true
   },
   {
-   "date": "17 Dec",
-   "title": "Liverpool flex the strength in depth they'll need for holiday fixtures",
-   "body": "Liverpool will need their fringe players to step up over the festive period, and Wednesday's Carabao Cup quarterfinal win showed what they're capable of.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50802895/liverpool-depth-carabao-cup-bournemouth",
-   "tier": 2,
-   "ts": "2026-12-17T00:09:29Z",
-   "auto": true
-  },
-  {
    "date": "16 Dec",
    "title": "Liverpool 4-2 Bournemouth: into the Carabao Cup semi-finals",
    "body": "McConnell scored and set one up, Muñoz scored twice and Nyoni added a fourth before Bournemouth pulled two back. Araujo (4') and McConnell (52') were booked, their second cup yellows, so both miss the semi-final first leg. Mac Allister was also booked. Wirtz, Szoboszlai, Gakpo and Koumas came off the bench with Spurs on Saturday.",
@@ -1241,16 +1251,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo",
    "tier": 2,
    "ts": "2026-12-16T23:56:54Z",
-   "auto": true
-  },
-  {
-   "date": "16 Dec",
-   "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
-   "body": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/11669/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
-   "tier": 2,
-   "ts": "2026-12-16T23:11:00Z",
    "auto": true
   }
  ],
@@ -1392,16 +1392,6 @@
  ],
  "fixtureList": [
   {
-   "date": "Sat 19 Dec",
-   "time": "5:30pm",
-   "opp": "Tottenham",
-   "ha": "H",
-   "comp": "Premier League",
-   "tv": "Sky Sports",
-   "tix": "no",
-   "tixText": "Additional Members Sale, 4+ credits only"
-  },
-  {
    "date": "Sat 26 Dec",
    "time": "5:30pm",
    "opp": "Hull City",
@@ -1490,6 +1480,16 @@
    "tv": "",
    "tix": "watch",
    "tixText": "Check the club's ticket pages for sale dates"
+  },
+  {
+   "date": "Wed 27 Jan",
+   "time": "8pm",
+   "opp": "Lens",
+   "ha": "H",
+   "comp": "Champions League",
+   "tv": "",
+   "tix": "watch",
+   "tixText": "Check the club's ticket pages for sale dates"
   }
  ],
  "table": [
@@ -1504,12 +1504,12 @@
   ],
   [
    "Man City",
-   15,
-   8,
+   16,
+   9,
    4,
    3,
-   10,
-   28
+   11,
+   31
   ],
   [
    "Brighton",
@@ -1518,6 +1518,15 @@
    3,
    4,
    17,
+   27
+  ],
+  [
+   "Leeds",
+   16,
+   7,
+   6,
+   3,
+   10,
    27
   ],
   [
@@ -1531,29 +1540,29 @@
   ],
   [
    "Brentford",
-   15,
+   16,
    6,
    7,
-   2,
-   15,
+   3,
+   12,
+   25
+  ],
+  [
+   "Newcastle",
+   16,
+   7,
+   4,
+   5,
+   4,
    25
   ],
   [
    "Hull City",
-   15,
+   16,
    6,
    6,
-   3,
-   7,
-   24
-  ],
-  [
-   "Leeds",
-   15,
+   4,
    6,
-   6,
-   3,
-   7,
    24
   ],
   [
@@ -1566,30 +1575,21 @@
    23
   ],
   [
+   "Bournemouth",
+   16,
+   6,
+   5,
+   5,
+   0,
+   23
+  ],
+  [
    "Aston Villa",
    15,
    5,
    7,
    3,
    4,
-   22
-  ],
-  [
-   "Newcastle",
-   15,
-   6,
-   4,
-   5,
-   1,
-   22
-  ],
-  [
-   "Bournemouth",
-   15,
-   6,
-   4,
-   5,
-   0,
    22
   ],
   [
@@ -1611,6 +1611,15 @@
    18
   ],
   [
+   "Coventry",
+   16,
+   5,
+   1,
+   10,
+   -17,
+   16
+  ],
+  [
    "Nottm Forest",
    15,
    3,
@@ -1620,21 +1629,12 @@
    15
   ],
   [
-   "Coventry",
-   15,
-   5,
-   0,
-   10,
-   -17,
-   15
-  ],
-  [
    "Fulham",
-   15,
+   16,
    2,
    7,
-   6,
-   -5,
+   7,
+   -8,
    13
   ],
   [
@@ -1827,15 +1827,6 @@
   "url": "#lineups"
  },
  "calendar": [
-  {
-   "id": "401879200",
-   "ko": "2026-12-19T17:30:00Z",
-   "opp": "Tottenham Hotspur",
-   "ha": "H",
-   "comp": "Premier League",
-   "venue": "Anfield",
-   "tbc": false
-  },
   {
    "id": "401878733",
    "ko": "2026-12-26T17:30:00Z",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:38:47Z",
+ "updated": "2026-12-19T18:35:14Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -705,18 +705,6 @@
  ],
  "sales": [
   {
-   "id": "aston-villa-20261230-f821d4f7",
-   "match": "Aston Villa (A), Premier League",
-   "opens": "2026-12-17T15:00:00Z",
-   "who": "Season Ticket Holders and All Red Members, 2+ away league credits",
-   "note": "Buy online from 3pm Thursday 17 December until 8am Friday 18 December.",
-   "url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
-   "zero_credits": false,
-   "status": "sale-ended",
-   "auto": true,
-   "date": "2026-12-30"
-  },
-  {
    "id": "aston-villa-20261230-b5e0ced9",
    "match": "Aston Villa (A), Premier League",
    "opens": "2026-12-18T08:15:00Z",
@@ -727,30 +715,6 @@
    "status": "buy-now",
    "auto": true,
    "date": "2026-12-30"
-  },
-  {
-   "id": "tottenham-20261219-32cca900",
-   "match": "Tottenham (H), Premier League",
-   "opens": "2026-12-19T12:30:00Z",
-   "who": "Additional Members Sale: All Red Members",
-   "note": "Buy online from 12.30pm Saturday 19 December.",
-   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
-   "zero_credits": true,
-   "status": "buy-now",
-   "auto": true,
-   "date": "2026-12-19"
-  },
-  {
-   "id": "tottenham-20261219-76fb226c",
-   "match": "Tottenham (H), Premier League",
-   "opens": "2026-12-19T12:30:00Z",
-   "who": "All Red Members, wheelchair bay / ambulant seats only",
-   "note": "Buy online from 12.30pm Saturday 19 December.",
-   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
-   "zero_credits": false,
-   "status": "buy-now",
-   "auto": true,
-   "date": "2026-12-19"
   },
   {
    "id": "nottingham-forest-20270109-d9db0807",

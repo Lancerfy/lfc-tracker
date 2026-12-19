@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:39+00:00",
+ "updated": "2026-12-19T18:36+00:00",
  "games": 24,
  "accuracy": 83,
  "baseline": 80,
@@ -342,6 +342,12 @@
    "news": 8,
    "stats": 6,
    "blend": 8
+  },
+  {
+   "match": "Tottenham",
+   "news": 9,
+   "stats": 9,
+   "blend": 9
   }
  ],
  "load": {
