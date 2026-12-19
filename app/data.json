@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T10:55:04Z",
- "updatedLabel": "Sat 19 Dec, 10:55am",
+ "updated": "2026-12-19T13:39:23Z",
+ "updatedLabel": "Sat 19 Dec, 1:39pm",
  "fixtures": [
   {
    "id": "tottenham",
@@ -934,6 +934,46 @@
  "news": [
   {
    "date": "19 Dec",
+   "title": "Lucas Leiva makes Liverpool title prediction as he hails 'fantastic' young talent",
+   "body": "The former Liverpool favourite hails Trey Nyoni, praises Florian Wirtz's character and backs the club's under-fire full-backs to succeed",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/lucas-leiva-makes-liverpool-title-35076685",
+   "tier": 3,
+   "ts": "2026-12-19T12:58:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Get your LFC Women v Crystal Palace matchday programme",
+   "body": "The official matchday programme is the perfect souvenir for Liverpool's Barclays Women's Super League clash with Crystal Palace on Sunday.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/get-your-lfc-women-v-crystal-palace-matchday-programme",
+   "tier": 1,
+   "ts": "2026-12-19T12:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "U21s team news: Giovanni Leoni starts against Aston Villa",
+   "body": "Giovanni Leoni continues his return to match action with a start for Liverpool U21s today.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/u21s-team-news-giovanni-leoni-starts-against-aston-villa",
+   "tier": 1,
+   "ts": "2026-12-19T11:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Newcastle star named as ideal Liverpool transfer solution as £40m man given advice",
+   "body": "Stephen Warnock has offered advice for Milos Kerkez to improve his game but feels his old club could upgrade in the transfer market",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/newcastle-star-named-ideal-liverpool-35074542",
+   "tier": 3,
+   "ts": "2026-12-19T10:58:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
    "title": "WSL pre-match stat pack: Liverpool v Crystal Palace",
    "body": "Read a statistical preview of Liverpool's clash with Crystal Palace in the Barclays Women's Super League on Sunday.",
    "src": "Liverpool FC",
@@ -960,26 +1000,6 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-line-ups-tottenham-tough-35077559",
    "tier": 3,
    "ts": "2026-12-19T08:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Andoni Iraola on what made Liverpool change Trey Nyoni plan before £30m interest",
-   "body": "Andoni Iraola on Trey Nyoni's rise at Liverpool and why a decision to keep him was taken during the pre-season period",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-what-made-liverpool-35077102",
-   "tier": 3,
-   "ts": "2026-12-19T07:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Andoni Iraola explains Liverpool January transfer plans as contract point made",
-   "body": "Andoni Iraola on Liverpool's January plans and his two-year Anfield contract",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-explains-liverpool-january-35076993",
-   "tier": 3,
-   "ts": "2026-12-19T06:00:00Z",
    "auto": true
   },
   {
@@ -1024,32 +1044,12 @@
   },
   {
    "date": "18 Dec",
-   "title": "Beata Olsson wins Liverpool FC Women Player of the Month award",
-   "body": "Beata Olsson has won Liverpool FC Women's Standard Chartered Player of the Month award for November.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/beata-olsson-wins-liverpool-fc-women-player-of-the-month-award",
-   "tier": 1,
-   "ts": "2026-12-18T17:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
    "title": "Liverpool star pays community centre surprise Christmas visit",
    "body": "Szoboszlai visited Southdene Community Centre, Kirkby, bringing toys, pyjamas and selection boxes.",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/news/articles/cmj4r4x5x8yyo",
    "tier": 2,
    "ts": "2026-12-18T16:47:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Liverpool v Aston Villa: Subway Players Cup fixture details",
-   "body": "Fixture details for Liverpool FC Women’s Subway Players Cup quarter-final tie against Aston Villa have been confirmed.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-v-aston-villa-subway-players-cup-fixture-details",
-   "tier": 1,
-   "ts": "2026-12-18T16:30:00Z",
    "auto": true
   },
   {

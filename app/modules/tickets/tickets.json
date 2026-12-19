@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:53:45Z",
+ "updated": "2026-12-19T13:38:47Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -142,14 +142,14 @@
    "competition": "Premier League",
    "kickoff_confirmed": true,
    "chance_at_0_credits": "low",
-   "sale_status": "On now: Additional Members Sale, registered members only (opened 10:30am Sat 19 Dec). Open to you at 0 credits: Additional Members Sale, registered members only.",
+   "sale_status": "On now: Additional Members Sale: All Red Members (opened 12:30pm Sat 19 Dec). Open to you at 0 credits: Additional Members Sale: All Red Members.",
    "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
    "what_to_watch": "0 credits allowed) opens about two weeks before each home league match.",
    "buy_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
    "sources": [
     "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219"
    ],
-   "sale_status_auto": "2026-12-19T10:53:45Z"
+   "sale_status_auto": "2026-12-19T13:38:47Z"
   },
   {
    "date": "2026-12-26",
@@ -705,30 +705,6 @@
  ],
  "sales": [
   {
-   "id": "aston-villa-20261230-ff7c889a",
-   "match": "Aston Villa (A), Premier League",
-   "opens": "2026-12-17T11:00:00Z",
-   "who": "Season Ticket Holders and All Red Members, 4+ away league credits",
-   "note": "Buy online from 11am until 12.45pm Thursday 17 December.",
-   "url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
-   "zero_credits": false,
-   "status": "sale-ended",
-   "auto": true,
-   "date": "2026-12-30"
-  },
-  {
-   "id": "aston-villa-20261230-d3be8307",
-   "match": "Aston Villa (A), Premier League",
-   "opens": "2026-12-17T13:00:00Z",
-   "who": "Season Ticket Holders and All Red Members, 3+ away league credits",
-   "note": "Buy online from 1pm until 2.45pm Thursday 17 December.",
-   "url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
-   "zero_credits": false,
-   "status": "sale-ended",
-   "auto": true,
-   "date": "2026-12-30"
-  },
-  {
    "id": "aston-villa-20261230-f821d4f7",
    "match": "Aston Villa (A), Premier League",
    "opens": "2026-12-17T15:00:00Z",
@@ -753,13 +729,25 @@
    "date": "2026-12-30"
   },
   {
-   "id": "tottenham-20261219-5e623d56",
+   "id": "tottenham-20261219-32cca900",
    "match": "Tottenham (H), Premier League",
-   "opens": "2026-12-19T10:30:00Z",
-   "who": "Additional Members Sale, registered members only",
-   "note": "Buy online from 10.30am Saturday 19 December.",
+   "opens": "2026-12-19T12:30:00Z",
+   "who": "Additional Members Sale: All Red Members",
+   "note": "Buy online from 12.30pm Saturday 19 December.",
    "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
    "zero_credits": true,
+   "status": "buy-now",
+   "auto": true,
+   "date": "2026-12-19"
+  },
+  {
+   "id": "tottenham-20261219-76fb226c",
+   "match": "Tottenham (H), Premier League",
+   "opens": "2026-12-19T12:30:00Z",
+   "who": "All Red Members, wheelchair bay / ambulant seats only",
+   "note": "Buy online from 12.30pm Saturday 19 December.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-tottenham-hotspur-english-premier-league-20261219",
+   "zero_credits": false,
    "status": "buy-now",
    "auto": true,
    "date": "2026-12-19"
