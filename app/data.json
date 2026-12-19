@@ -109,7 +109,39 @@
     "league": "eng.1",
     "id": "401879200"
    },
-   "unavailable": []
+   "unavailable": [],
+   "confirmed": [
+    "Alisson",
+    "Szoboszlai",
+    "Araujo",
+    "Jacquet",
+    "Kerkez",
+    "Mac Allister",
+    "Nyoni",
+    "Gakpo",
+    "Wirtz",
+    "Barcola",
+    "Isak"
+   ],
+   "confirmedPos": {
+    "Szoboszlai": "RB",
+    "Araujo": "CD",
+    "Nyoni": "CM",
+    "Gakpo": "RF",
+    "Barcola": "LF",
+    "Wirtz": "AM"
+   },
+   "confirmedBench": [
+    "Mamardashvili",
+    "Gomez",
+    "Chiesa",
+    "Tsimikas",
+    "Muñoz",
+    "Frimpong",
+    "McConnell",
+    "Koumas",
+    "Ngumoha"
+   ]
   },
   {
    "id": "hull",

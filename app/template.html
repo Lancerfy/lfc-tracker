@@ -790,10 +790,12 @@ function liveLineup(f){
   return{xi,bench,unused,state,src:"ESPN",formation:T.formation||""}}
  const C=Array.isArray(f.confirmed)&&f.confirmed.length===11?f.confirmed:null;if(!C)return null;
  const pr=Object.fromEntries((modelXI(f)||f.xi).map(r=>[r[0],r]));
- const grp=n=>{const t=((D.players[n]||{}).pos||"").toLowerCase();return /goalkeeper/.test(t)?"G":/left-back/.test(t)?"LB":/right-back/.test(t)?"RB":/back|defender/.test(t)?"CD":/left wing/.test(t)?"LF":/right wing/.test(t)?"RF":/wing|striker|forward/.test(t)?"F":/number 10/.test(t)?"AM":"CM"};
+ const CP=f.confirmedPos&&typeof f.confirmedPos==="object"?f.confirmedPos:{};
+ const grp=n=>{if(Object.prototype.hasOwnProperty.call(CP,n)&&/^(G|LB|RB|CD|CM|AM|LF|RF|F)$/.test(CP[n]))return CP[n];const t=((D.players[n]||{}).pos||"").toLowerCase();return /goalkeeper/.test(t)?"G":/left-back/.test(t)?"LB":/right-back/.test(t)?"RB":/back|defender/.test(t)?"CD":/left wing/.test(t)?"LF":/right wing/.test(t)?"RF":/wing|striker|forward/.test(t)?"F":/number 10/.test(t)?"AM":"CM"};
  const xi=placeXI(C.map(n=>({full:n,n,no:(D.players[n]||{}).n||"",pos:grp(n),gk:grp(n)==="G",rating:null,card:"",off:null,on:null})));
  const pb=(modelFx(f)&&Array.isArray(modelFx(f).bench)?modelFx(f).bench:f.bench||[]).concat((modelXI(f)||f.xi).map(r=>r[0])).filter(n=>!C.includes(n));
- return{xi,bench:[],unused:[...new Set(pb)],state:"post",src:"team sheet",formation:"",guess:true}}
+ const CB=Array.isArray(f.confirmedBench)?f.confirmedBench.filter(n=>typeof n==="string").slice(0,15):null;
+ return{xi,bench:[],unused:CB||[...new Set(pb)],state:"post",src:"team sheet",formation:"",guess:!CB}}
 function evl(p,inline){const g=Array.isArray(p.goals)?p.goals:[],a=Array.isArray(p.assists)?p.assists:[];if(!g.length&&!a.length)return "";
  const parts=g.map(x=>`<span class="gl" title="${x.og?"Own goal":x.pen?"Penalty":"Goal"} ${esc(x.min)}">⚽${x.og?"OG ":x.pen?"P ":""}${esc(x.min)}</span>`).concat(a.map(x=>`<span class="as" title="Assist ${esc(x.min)}">A ${esc(x.min)}</span>`));
  return `<span class="evs${inline?" in":""}">${parts.join("")}</span>`}
