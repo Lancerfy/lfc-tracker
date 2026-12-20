@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:22+00:00",
+ "updated": "2026-12-20T16:27+00:00",
  "games": 25,
  "accuracy": 83,
  "baseline": 80,
@@ -77,189 +77,7 @@
      "Alisson",
      50,
      92,
-     94
-    ],
-    [
-     "Wirtz",
-     50,
-     36,
-     88
-    ],
-    [
-     "Jacquet",
-     38,
-     77,
-     86
-    ],
-    [
-     "Isak",
-     50,
-     14,
-     85
-    ],
-    [
-     "Kerkez",
-     14,
-     72,
-     79
-    ],
-    [
-     "Szoboszlai",
-     35,
-     55,
-     76
-    ],
-    [
-     "Mac Allister",
-     65,
-     55,
-     71
-    ],
-    [
-     "Barcola",
-     16,
-     34,
-     65
-    ],
-    [
-     "Muñoz",
-     84,
-     34,
-     55
-    ],
-    [
-     "Van Dijk",
-     62,
-     77,
-     42
-    ],
-    [
-     "Gomez",
-     86,
-     72,
-     41
-    ]
-   ],
-   "bench": [
-    "Araujo",
-    "Mamardashvili",
-    "Frimpong",
-    "Tsimikas",
-    "Nyoni",
-    "McConnell",
-    "Gakpo",
-    "Ngumoha",
-    "Koumas"
-   ],
-   "ins": [
-    "Van Dijk"
-   ],
-   "outs": [
-    "Araujo"
-   ]
-  },
-  {
-   "id": "villa",
-   "xi": [
-    [
-     "Alisson",
-     50,
-     92,
-     91
-    ],
-    [
-     "Wirtz",
-     50,
-     36,
-     85
-    ],
-    [
-     "Jacquet",
-     38,
-     77,
-     83
-    ],
-    [
-     "Isak",
-     50,
-     14,
-     82
-    ],
-    [
-     "Kerkez",
-     14,
-     72,
-     70
-    ],
-    [
-     "Szoboszlai",
-     35,
-     55,
-     67
-    ],
-    [
-     "Mac Allister",
-     65,
-     55,
-     62
-    ],
-    [
-     "Barcola",
-     16,
-     34,
-     62
-    ],
-    [
-     "Muñoz",
-     84,
-     34,
-     52
-    ],
-    [
-     "Van Dijk",
-     62,
-     77,
-     42
-    ],
-    [
-     "Gomez",
-     86,
-     72,
-     38
-    ]
-   ],
-   "bench": [
-    "Araujo",
-    "Mamardashvili",
-    "Frimpong",
-    "Tsimikas",
-    "Nyoni",
-    "McConnell",
-    "Gakpo",
-    "Ngumoha",
-    "Koumas"
-   ],
-   "ins": [
-    "Van Dijk"
-   ],
-   "outs": [
-    "Araujo"
-   ]
-  },
-  {
-   "id": "coventry",
-   "xi": [
-    [
-     "Alisson",
-     50,
-     92,
      99
-    ],
-    [
-     "Jacquet",
-     38,
-     77,
-     94
     ],
     [
      "Wirtz",
@@ -272,12 +90,6 @@
      50,
      16,
      85
-    ],
-    [
-     "Kerkez",
-     14,
-     72,
-     78
     ],
     [
      "Szoboszlai",
@@ -298,10 +110,90 @@
      73
     ],
     [
-     "Van Dijk",
+     "Gakpo",
+     84,
+     30,
+     49
+    ],
+    [
+     "Jacquet",
+     38,
+     77,
+     94
+    ],
+    [
+     "Kerkez",
+     14,
+     72,
+     78
+    ],
+    [
+     "Gomez",
      62,
      77,
-     67
+     21
+    ],
+    [
+     "Frimpong",
+     86,
+     72,
+     18
+    ]
+   ],
+   "bench": [],
+   "ins": [
+    "Alisson",
+    "Wirtz",
+    "Isak",
+    "Szoboszlai",
+    "Mac Allister",
+    "Barcola",
+    "Gakpo",
+    "Jacquet",
+    "Kerkez",
+    "Gomez",
+    "Frimpong"
+   ],
+   "outs": []
+  },
+  {
+   "id": "villa",
+   "xi": [
+    [
+     "Alisson",
+     50,
+     92,
+     99
+    ],
+    [
+     "Wirtz",
+     30,
+     52,
+     92
+    ],
+    [
+     "Isak",
+     50,
+     16,
+     85
+    ],
+    [
+     "Szoboszlai",
+     50,
+     56,
+     78
+    ],
+    [
+     "Mac Allister",
+     70,
+     52,
+     73
+    ],
+    [
+     "Barcola",
+     16,
+     30,
+     73
     ],
     [
      "Gakpo",
@@ -310,25 +202,129 @@
      49
     ],
     [
-     "Tsimikas",
+     "Jacquet",
+     62,
+     77,
+     94
+    ],
+    [
+     "Araujo",
+     38,
+     77,
+     88
+    ],
+    [
+     "Kerkez",
+     14,
+     72,
+     78
+    ],
+    [
+     "Gomez",
      86,
      72,
-     22
+     21
     ]
    ],
    "bench": [],
    "ins": [
     "Alisson",
-    "Jacquet",
     "Wirtz",
     "Isak",
-    "Kerkez",
     "Szoboszlai",
     "Mac Allister",
     "Barcola",
-    "Van Dijk",
     "Gakpo",
-    "Tsimikas"
+    "Jacquet",
+    "Araujo",
+    "Kerkez",
+    "Gomez"
+   ],
+   "outs": []
+  },
+  {
+   "id": "coventry",
+   "xi": [
+    [
+     "Alisson",
+     50,
+     92,
+     99
+    ],
+    [
+     "Wirtz",
+     30,
+     52,
+     92
+    ],
+    [
+     "Isak",
+     50,
+     16,
+     85
+    ],
+    [
+     "Szoboszlai",
+     50,
+     56,
+     78
+    ],
+    [
+     "Mac Allister",
+     70,
+     52,
+     73
+    ],
+    [
+     "Barcola",
+     16,
+     30,
+     73
+    ],
+    [
+     "Gakpo",
+     84,
+     30,
+     49
+    ],
+    [
+     "Jacquet",
+     62,
+     77,
+     94
+    ],
+    [
+     "Araujo",
+     38,
+     77,
+     88
+    ],
+    [
+     "Kerkez",
+     14,
+     72,
+     78
+    ],
+    [
+     "Gomez",
+     86,
+     72,
+     21
+    ]
+   ],
+   "bench": [],
+   "ins": [
+    "Alisson",
+    "Wirtz",
+    "Isak",
+    "Szoboszlai",
+    "Mac Allister",
+    "Barcola",
+    "Gakpo",
+    "Jacquet",
+    "Araujo",
+    "Kerkez",
+    "Gomez"
    ],
    "outs": []
   }
@@ -338,7 +334,7 @@
   {
    "match": "Bournemouth",
    "news": 8,
-   "stats": 6,
+   "stats": 7,
    "blend": 8
   },
   {

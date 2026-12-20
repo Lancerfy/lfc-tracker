@@ -23,6 +23,7 @@ python3 -I test/ics_test.py "$D/site"
 python3 -I test/injuries_test.py
 python3 -I test/watchdog_test.py
 python3 -I test/bookings_test.py
+python3 -I test/lineup_rules_test.py
 python3 -I test/clubsite_test.py
 python3 -I test/newsfeed_test.py
 grep -q "id=\"calapple\" href=\"webcal://lancerfy.github.io/lfc-tracker/fixtures.ics\"" site/index.html || { echo "FAIL calendar button missing"; exit 1; }

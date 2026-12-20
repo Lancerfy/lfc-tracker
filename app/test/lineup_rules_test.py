@@ -1,0 +1,69 @@
+# Predicted line-ups: old hand-set team news expires on its own, return dates are honoured per game,
+# and no banned or ruled-out player can ever appear in a predicted XI that the app shows.
+import json, sys, datetime as dt
+from pathlib import Path
+A = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(A))
+import model as M
+fails = []
+def check(c, msg):
+    if not c: fails.append(msg)
+
+XI = [["Alisson", 50, 92, 90], ["Araujo", 62, 77, 75]]
+# first run under the rule: undated XIs count as old and are dropped
+fx = [{"id": "a", "xi": [r[:] for r in XI], "bench": ["X"], "why": "old"}, {"id": "b", "xi": [], "why": "w"}]
+d = M.expire_stale_news(fx, "2026-12-19T17:30Z", "2026-12-20T16:00Z", first_run=True)
+check(d == ["a"] and fx[0]["xi"] == [] and fx[0]["whyAuto"], "undated XI not dropped on first run")
+# later: team news set after the last game is kept, and survives re-runs
+fx[1]["xi"] = [r[:] for r in XI]
+d = M.expire_stale_news(fx, "2026-12-19T17:30Z", "2026-12-25T14:40Z")
+check(d == [] and fx[1]["xi"] and fx[1]["xiAt"] == "2026-12-25T14:40Z", "fresh team news was dropped")
+d = M.expire_stale_news(fx, "2026-12-19T17:30Z", "2026-12-25T18:00Z")
+check(d == [] and fx[1]["xiAt"] == "2026-12-25T14:40Z", "re-run restamped unchanged team news")
+# once another game is played, that news is old and goes
+d = M.expire_stale_news(fx, "2026-12-26T17:30Z", "2026-12-27T08:00Z")
+check(d == ["b"] and fx[1]["xi"] == [], "stale team news survived a newer game")
+# a new fixture given news straight away (no stamp yet) is not treated as old after the first run
+fx.append({"id": "c", "xi": [r[:] for r in XI]})
+check(M.expire_stale_news(fx, "2026-12-26T17:30Z", "2026-12-27T09:00Z") == [], "new fixture's news dropped")
+
+# return dates, across the new year
+check(M.back_by("Suspended until 30 Dec (Premier League)", dt.date(2027, 1, 2)) == dt.date(2026, 12, 30), "year rollover")
+check(M.back_by("Expected back 3 Jan", dt.date(2026, 12, 26)) == dt.date(2027, 1, 3), "year rollover forward")
+check(M.back_by("Knee injury - Unknown return date", dt.date(2026, 12, 26)) is None, "no date")
+out = [["Ronald Araujo", "out", "Suspended until 30 Dec"], ["Conor Bradley", "out", "Unknown return date"], ["Virgil van Dijk", "doubt", "25% chance of playing"]]
+check("Ronald Araujo" in M.out_for({"ko": "2026-12-26T17:30Z"}, out), "ban ignored before return date")
+check("Ronald Araujo" not in M.out_for({"ko": "2026-12-30T19:30Z"}, out), "ban applied after return date")
+check("Conor Bradley" in M.out_for({"ko": "2027-03-01T15:00Z"}, out), "undated injury not applied")
+check("Virgil van Dijk" not in M.out_for({"ko": "2026-12-26T17:30Z"}, out), "doubt treated as out")
+
+# the data the app actually ships: nobody banned or ruled out is in a predicted XI
+site = A / "site" / "data.json"
+D = json.loads(site.read_text()) if site.exists() else json.loads((A / "data.json").read_text())
+model = D.get("model") or json.loads((A / "model.json").read_text())
+pred = {m["id"]: [r[0] for r in m.get("xi", [])] for m in model.get("fixtures", [])}
+def same(a, b): a, b = M.norm(a), M.norm(b); return a == b or a.endswith(" " + b) or b.endswith(" " + a)
+for f in D["fixtures"]:
+    if f.get("confirmed"): continue
+    xi = pred.get(f["id"], [])
+    check(len(xi) == 11, f"{f['id']}: predicted XI has {len(xi)} players")
+    for n in M.out_for(f, D.get("out", [])) + list(f.get("suspended", [])):
+        bad = [p for p in xi if same(p, n)]
+        check(not bad, f"{f['id']}: {n} is ruled out but in the predicted XI")
+    # the back four is a real back line: left-back, right-back and two centre-backs, each in a position he plays
+    import itertools
+    def rl(k):
+        t = (D["players"].get(k, {}).get("pos") or "").lower(); r = set()
+        if "left-back" in t or "left wing-back" in t: r.add("L")
+        if "right-back" in t or "right wing-back" in t: r.add("R")
+        if "centre-back" in t or t.strip() == "defender": r.add("C")
+        return r or {"C"}
+    back = [m for m in model.get("fixtures", []) if m["id"] == f["id"]]
+    ds = [r[0] for r in (back[0]["xi"] if back else []) if 65 <= r[2] < 85]
+    if len(ds) == 4:
+        check(any("L" in rl(ds[a]) and "R" in rl(ds[b]) and "C" in rl(ds[c]) and "C" in rl(ds[d]) for a, b, c, d in itertools.permutations(range(4))), f"{f['id']}: back four {ds} isn't a real back line")
+    if not f.get("xi"):
+        check(f.get("why") and not str(f["why"]).startswith("Ten days away") and "sharpen this after" not in str(f["why"]), f"{f['id']}: old hand-written reason left on a model pick")
+
+print("\n".join(fails) if fails else "LINEUP RULES PASS")
+sys.exit(1 if fails else 0)
