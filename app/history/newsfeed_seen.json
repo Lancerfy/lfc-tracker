@@ -34,6 +34,11 @@
 "retry": false,
 "ts": "2026-12-16T11:34:08Z"
 },
+"https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o": {
+"body": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+"retry": false,
+"ts": "2026-12-19T21:58:13Z"
+},
 "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo": {
 "body": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
 "retry": false,
@@ -74,10 +79,20 @@
 "retry": false,
 "ts": "2026-12-19T18:13:09Z"
 },
+"https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo": {
+"body": "Plenty of teams wanted Cody Gakpo last summer but he remained in Liverpool and showed Saturday just why he's so vital for Andoni Iraola as they defeated a resurgent Spurs.",
+"retry": false,
+"ts": "2026-12-19T22:07:20Z"
+},
 "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi": {
 "body": "Tottenham Hotspur head coach Roberto De Zerbi has lamented the decision not to award his side a \"clear penalty\" in his team's 2-1 defeat to Liverpool.",
 "retry": false,
 "ts": "2026-12-19T20:55:22Z"
+},
+"https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai": {
+"body": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
+"retry": false,
+"ts": "2026-12-20T10:06:35Z"
 },
 "https://www.liverpoolecho.co.uk/news/liverpool-news/alisson-becker-wife-welcome-new-35076164": {
 "body": "Fans are hopeful the update is a sign the Brazilian will soon put pen to paper on a new deal",
@@ -98,6 +113,11 @@
 "body": "Andoni Iraola on Liverpool's January plans and his two-year Anfield contract",
 "retry": false,
 "ts": "2026-12-19T06:00:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-cody-gakpo-35079820": {
+"body": "Andoni Iraola was speaking to the media after Liverpool's 2-1 home win over Tottenham Hotspur in the Premier League",
+"retry": false,
+"ts": "2026-12-20T01:00:00Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-new-liverpool-luxury-35068149": {
 "body": "A look at how Liverpool could line-up when they host Tottenham Hotspur in the Premier League this weekend",
@@ -123,6 +143,11 @@
 "body": "Andoni Iraola on Trey Nyoni's rise at Liverpool and why a decision to keep him was taken during the pre-season period",
 "retry": false,
 "ts": "2026-12-19T07:00:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/cody-gakpo-reminds-liverpool-what-35079675": {
+"body": "Morgan King with the talking points from Liverpool's Premier League home win over Tottenham Hotspur on Saturday evening",
+"retry": false,
+"ts": "2026-12-20T06:00:00Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063": {
 "body": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League",
@@ -169,6 +194,11 @@
 "retry": false,
 "ts": "2026-12-17T19:01:15Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfer-news-alex-scott-35078042": {
+"body": "Liverpool could be active in the January transfer market with a midfielder possibly on the agenda to strengthen Andoni Iraola's ranks at Anfield",
+"retry": false,
+"ts": "2026-12-20T05:00:00Z"
+},
 "https://www.liverpoolecho.co.uk/whats-on/shopping/anfield-stadium-tour-drops-22-35073692": {
 "body": "Get a behind-the-scenes look at the pitch, tunnel and dressing rooms as well as a visit to the LFC Museum",
 "retry": false,
@@ -213,6 +243,11 @@
 "body": "Four familiar faces are set to return for Liverpool FC Legends' meeting with Inter Legends at Anfield on March 27, 2027.",
 "retry": false,
 "ts": "2026-12-18T10:00:00Z"
+},
+"https://www.liverpoolfc.com/news/gallery-lfc-women-tommy-hilfiger-matchday-fits": {
+"body": "View our photo gallery of Liverpool FC Women’s TOMMY HILFIGER matchday styles today.",
+"retry": false,
+"ts": "2026-12-20T12:46:00Z"
 },
 "https://www.liverpoolfc.com/news/get-your-lfc-women-v-crystal-palace-matchday-programme": {
 "body": "The official matchday programme is the perfect souvenir for Liverpool's Barclays Women's Super League clash with Crystal Palace on Sunday.",
@@ -308,6 +343,11 @@
 "body": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad. ​​​​​​Last updated on December 11.",
 "retry": false,
 "ts": "2026-12-18T14:02:00Z"
+},
+"https://www.liverpoolfc.com/news/meant-the-world-to-me-andy-robertson-sends-thanks-for-anfield-reception": {
+"body": "Andy Robertson said the reception he was given at Anfield on Saturday ‘meant the world’.",
+"retry": false,
+"ts": "2026-12-20T14:51:00Z"
 },
 "https://www.liverpoolfc.com/news/nottingham-forest-v-liverpool-fa-cup-tie-ticket-details": {
 "body": "Away ticket details have been announced for Liverpool’s Emirates FA Cup tie at Nottingham Forest.",
@@ -439,6 +479,11 @@
 "retry": false,
 "ts": "2026-12-19T10:00:00Z"
 },
+"https://www.liverpoolfc.com/news/wsl-team-news-confirmed-liverpool-line-up-against-crystal-palace": {
+"body": "Liverpool name an unchanged Barclays Women’s Super League line-up for today’s clash with Crystal Palace.",
+"retry": false,
+"ts": "2026-12-20T13:00:00Z"
+},
 "https://www.nytimes.com/athletic/7863106/2026/12/16/liverpool-munoz-mcconnell-nyoni/": {
 "body": "Andoni Iraola's side reached the Carabao Cup semi-finals with victory over his old club at Anfield",
 "retry": false,
@@ -488,6 +533,11 @@
 "body": "The Liverpool captain's return would be timely with Ronald Araujo banned after his yellow card against Tottenham.",
 "retry": false,
 "ts": "2026-12-19T21:21:40Z"
+},
+"https://www.nytimes.com/athletic/7875592/2026/12/20/cody-gakpo-liverpool-manchester-city-tottenham/": {
+"body": "The Netherlands forward almost left Liverpool in the summer. He's now integral to Andoni Iraola's team",
+"retry": false,
+"ts": "2026-12-20T05:28:43Z"
 },
 "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600": {
 "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
