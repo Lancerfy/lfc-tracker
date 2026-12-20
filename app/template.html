@@ -122,8 +122,9 @@ ul{padding-left:20px}
 .mp h4{margin:0 0 4px;font:700 18px "Barlow Condensed",sans-serif}
 .mp .sc{font:800 30px "Barlow Condensed",sans-serif;margin:2px 0 8px}
 .wdl{display:flex;height:26px;border-radius:6px;overflow:hidden;font:600 13px Barlow,sans-serif;color:#fff}
-.wdl span{display:flex;align-items:center;justify-content:center;min-width:2.6em;white-space:nowrap}
+.wdl span{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
 .wdl .w{background:var(--red)}.wdl .d{background:#8a8580}.wdl .l{background:#1b1214}
+.wdl .l{box-shadow:inset 0 0 0 1px #5a4a4d}.wdlkey{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px;font:600 13px Barlow,sans-serif}.wdlkey span{display:flex;align-items:center;gap:5px;white-space:nowrap}.wdlkey i{width:10px;height:10px;border-radius:2px;display:inline-block}.wdlkey i.w{background:var(--red)}.wdlkey i.d{background:#8a8580}.wdlkey i.l{background:#1b1214;box-shadow:inset 0 0 0 1px #8a8580}
 .strip{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:8px 0 4px}
 .strip span{display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--mute);text-align:center;line-height:1.2;overflow:hidden}
 .strip b{display:grid;place-items:center;width:100%;height:28px;border-radius:6px;font:700 12px Barlow,sans-serif;color:#fff;background:#d9d4ce;margin-bottom:2px}
@@ -758,9 +759,9 @@ function mpred(f){
  if(!P||![P.win,P.draw,P.loss].every(Number.isFinite)){el.hidden=true;return}
  el.hidden=false;
  const opp=f.opponent||f.tab,sc=String(P.score||"").split("-"),[a,b]=f.home===false?[opp,"Liverpool"]:["Liverpool",opp],[x,y]=f.home===false?[sc[1],sc[0]]:[sc[0],sc[1]];
- const seg=(c,v,t)=>v>0?`<span class="${c}" style="width:${+v}%" title="${t}">${v>=9?`${t} ${+v}%`:""}</span>`:"";
+ const seg=(c,v,t)=>v>0?`<span class="${c}" style="width:${+v}%" title="${t} ${+v}%">${v>=13?`${+v}%`:""}</span>`:"",key=(c,v,t)=>`<span><i class="${c}"></i>${t} ${+v}%</span>`;
  const ed=SITE?eData[f.id]:null,ec=ed?.header?.competitions?.[0],done=f.result?String(f.result.score||""):ec?.status?.type?.completed?(()=>{const c=ec.competitors||[],h=c.find(x=>x.homeAway==="home"),a=c.find(x=>x.homeAway==="away");return h&&a?`${h.team?.shortDisplayName||h.team?.displayName||""} ${h.score??""}–${a.score??""} ${a.team?.shortDisplayName||a.team?.displayName||""}`:""})():"";
- el.innerHTML=(done?`<p class="note" style="margin:0 0 4px"><b>Final score:</b> ${esc(done)}</p>`:"")+`<h4>${done?"What the stats predicted":"Stats prediction"}</h4><div class="sc">${esc(a)} ${esc(x)}–${esc(y)} ${esc(b)}</div><div class="wdl" role="img" aria-label="Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%">${seg("w",P.win,"Win")}${seg("d",P.draw,"Draw")}${seg("l",P.loss,"Loss")}</div><p class="note">Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%. Expected goals ${(+P.xgFor).toFixed(1)} v ${(+P.xgAgainst).toFixed(1)}, from both teams' scoring and conceding this season${f.home===false?"":" and home advantage"}. ${esc(P.note||"")}</p>`;
+ el.innerHTML=(done?`<p class="note" style="margin:0 0 4px"><b>Final score:</b> ${esc(done)}</p>`:"")+`<h4>${done?"What the stats predicted":"Stats prediction"}</h4><div class="sc">${esc(a)} ${esc(x)}–${esc(y)} ${esc(b)}</div><div class="wdl" role="img" aria-label="Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%">${seg("w",P.win,"Win")}${seg("d",P.draw,"Draw")}${seg("l",P.loss,"Loss")}</div><div class="wdlkey" aria-hidden="true">${key("w",P.win,"Win")}${key("d",P.draw,"Draw")}${key("l",P.loss,"Loss")}</div><p class="note">Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%. Expected goals ${(+P.xgFor).toFixed(1)} v ${(+P.xgAgainst).toFixed(1)}, from both teams' scoring and conceding this season${f.home===false?"":" and home advantage"}. ${esc(P.note||"")}</p>`;
 }
 // ---- Confirmed line-up, live ratings and match events (from ESPN on the site; from the saved team sheet otherwise)
 let pview=null,pviewFx=null;

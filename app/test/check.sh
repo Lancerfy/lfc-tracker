@@ -29,6 +29,7 @@ grep -q "id=\"calapple\" href=\"webcal://lancerfy.github.io/lfc-tracker/fixtures
 NODE_PATH="$(npm root -g)" timeout 170 node test/smoke.js "$D/site"
 NODE_PATH="$(npm root -g)" timeout 60 node test/offline.js "$D/site"
 NODE_PATH="$(npm root -g)" timeout 60 node test/positions.js "$D/site"
+NODE_PATH="$(npm root -g)" timeout 90 node test/predbar.js "$D/site"
 NODE_PATH="$(npm root -g)" timeout 120 node test/clubsheet.js
 NODE_PATH="$(npm root -g)" timeout 120 node test/bookingslive.js
 node test/push.test.mjs
