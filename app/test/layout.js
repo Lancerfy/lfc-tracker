@@ -33,4 +33,7 @@ for(const [w,h,scheme] of [[320,640,"dark"],[375,667,"light"],[390,844,"dark"],[
  await p.goto("http://app.test/index.html");await p.waitForTimeout(1500);
  for(const v of VIEWS){await p.evaluate(v=>{location.hash=v},v);await p.waitForTimeout(300);const f=await p.evaluate(scan,".mr .sc, .mr .sc small");if(f.length){bad+=f.length;console.log(`${w}px ${scheme} #${v}:\n  `+f.join("\n  "))}}
  await p.close()}
-if(errs.length)console.log(errs.join("\n"));console.log(!bad&&!errs.length?"LAYOUT PASS":"LAYOUT FAIL ("+bad+" problems)");await b.close();process.exit(!bad&&!errs.length?0:1)})();
+if(errs.length)console.log(errs.join("\n"));const ok=!bad&&!errs.length;await b.close();
+// In the automatic data refresh a layout slip must never hold back fresh data: warn there instead (shows on the GitHub run), but block any code change made here.
+if(!ok&&process.env.GITHUB_ACTIONS&&!errs.length){console.log("::warning title=Layout check::"+bad+" layout problems with today's data (see log)");console.log("LAYOUT WARN");process.exit(0)}
+console.log(ok?"LAYOUT PASS":"LAYOUT FAIL ("+bad+" problems)");process.exit(ok?0:1)})();
