@@ -102,7 +102,9 @@ ul{padding-left:20px}
 .col .f{background:var(--red)}.col .a{background:var(--mute);opacity:.55;border-radius:0 0 3px 3px}
 .col.cup .f{background:var(--teal)}
 .axis{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;color:var(--mute)}
-.axis span{writing-mode:vertical-rl;transform:rotate(180deg);height:56px;text-align:left;white-space:nowrap;overflow:hidden;font-size:12px}
+.axis span{writing-mode:vertical-rl;transform:rotate(180deg);height:92px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px;line-height:20px;justify-self:center;padding-bottom:4px}
+.xgscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.xgin{min-width:100%}
 .key{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:8px 0 0}
 .key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 #tip{min-height:26px;font-size:15px;margin:6px 0}
@@ -117,6 +119,7 @@ ul{padding-left:20px}
 .br em,.cr em{font-style:normal;text-align:right}
 .cr{display:grid;grid-template-columns:7.5em minmax(0,1fr) 6.5em;gap:8px;align-items:center;font-size:15px;margin:4px 0}
 .cr i{display:block;height:14px;border-radius:3px;background:var(--red)}
+.cr.mk{grid-template-columns:7.5em minmax(0,1fr) 8.5em}
 .live .mp{border:0;padding:0;margin:0;background:none}
 .mp{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0;background:var(--card)}
 .mp h4{margin:0 0 4px;font:700 18px "Barlow Condensed",sans-serif}
@@ -456,18 +459,15 @@ footer li{margin:4px 0;font-size:15px}
 
 <section class="view band" id="v-stats">
  <div class="wrap">
-  <h2>Creating plenty, finishing little</h2>
-  <div class="figs">
-   <div><b>4th</b><span>Premier League, 26 pts from 15 (W7 D5 L3)</span></div>
-   <div><b>1.73</b><span>xG per league game, 6th in the division</span></div>
-   <div><b>+1.7</b><span>Points above the xG table (26 actual v 24.3 expected)</span></div>
-   <div><b>1 in 5</b><span>Wins in the last five games, all competitions</span></div>
-  </div>
+  <h2 id="sthead">Season so far</h2>
+  <div class="figs" id="stfigs"></div>
+  <p class="note" id="stupd"></p>
   <h3>Expected goals, every game this season</h3>
   <p id="tip" class="note">Tap a bar for the match.</p>
-  <div class="chart" id="chart"></div>
-  <div class="axis" id="axis"></div>
-  <div class="key"><span><i style="background:var(--red)"></i>Liverpool xG, league and Europe</span><span><i style="background:var(--teal)"></i>Liverpool xG, Carabao Cup</span><span><i style="background:var(--mute);opacity:.55"></i>Opponent xG (below the line)</span></div>
+  <div class="xgscroll" id="xgscroll"><div class="xgin" id="xgin"><div class="chart" id="chart"></div>
+  <div class="axis" id="axis"></div></div></div>
+  <p class="note" id="xghint">Swipe the chart sideways for earlier games.</p>
+  <div class="key"><span><i style="background:var(--red)"></i>Liverpool xG, league and Europe</span><span><i style="background:var(--teal)"></i>Liverpool xG, domestic cups</span><span><i style="background:var(--mute);opacity:.55"></i>Opponent xG (below the line)</span></div>
 
   <div class="sec">
    <h3>Form: five-game rolling average</h3>
@@ -511,23 +511,17 @@ footer li{margin:4px 0;font-size:15px}
    <div class="two"><div><h3>What it has learned about Iraola</h3><ul id="mlearn"></ul></div><div><h3>League starts this season</h3><div id="mstarts"></div></div></div>
   </div>
 
-  <div class="sec">
-   <h2>Iraola's side presses harder and goes direct</h2>
-   <div class="figs">
-    <div><b>130</b><span>Sprints per game, up from 123 last season</span></div>
-    <div><b>9.7</b><span>Opponent passes per defensive action (PPDA). Lower means harder pressing; 11.5 last season</span></div>
-    <div><b>35</b><span>Direct attacks, the most in the league (Brentford next on about 29)</span></div>
-    <div><b>52.9%</b><span>Possession, down from 59.3% under Slot</span></div>
-   </div>
+  <div class="sec" id="stylesec" hidden>
+   <h2>How they play</h2>
    <div class="two">
     <div>
-     <h3>Three seasons compared, per game</h3>
-     <p class="note">Klopp's last season, Slot's last season and Iraola's first 10 league games. The longest bar in each row is the biggest number.</p>
+     <h3>This season v the last five games, per game</h3>
+     <p class="note" id="stylenote"></p>
      <div id="press"></div>
     </div>
     <div>
-     <h3>Who carries the ball forward</h3>
-     <p class="note">Total league progressive carry distance in metres, with each player's rank among all league players.</p>
+     <h3>Who's getting the chances</h3>
+     <p class="note">Premier League expected goals (xG) plus expected assists (xA) this season, from the Premier League's own Opta data.</p>
      <div id="carry"></div>
     </div>
    </div>
@@ -535,7 +529,7 @@ footer li{margin:4px 0;font-size:15px}
 
   <div class="sec">
    <h2>Squad numbers and workload</h2>
-   <p class="note">Tap a heading to sort. Apps and goals are all competitions to 5 December; league goals and assists are Premier League; xG is all competitions, rounded by the source. Starts counts the last three games.</p>
+   <p class="note">Tap a heading to sort. Apps and goals are all competitions, counted from every team sheet. League goals, assists, xG, xA and minutes are Premier League only. Starts counts the last three games. Updated on its own after every game.</p>
    <div class="scroll"><table id="tbl"><thead><tr></tr></thead><tbody></tbody></table></div>
   </div>
  </div>
@@ -1101,11 +1095,14 @@ function stats(){
  ratings();
  proj();
  const M=D.xg,mx=Math.max(4.5,...M.map(m=>m[3]));
- $("chart").innerHTML=M.map((m,i)=>`<div class="col ${m[5]==="EFL"?"cup":""}" data-i="${i}" tabindex="0"><i class="f" style="height:${m[3]/mx*60}%"></i><i class="a" style="height:${m[4]/mx*40}%"></i></div>`).join("");
+ $("chart").innerHTML=M.map((m,i)=>`<div class="col ${m[5]==="EFL"||m[5]==="FAC"?"cup":""}" data-i="${i}" tabindex="0"><i class="f" style="height:${m[3]/mx*60}%"></i><i class="a" style="height:${m[4]/mx*40}%"></i></div>`).join("");
  $("axis").innerHTML=M.map(m=>`<span>${esc(m[1])}</span>`).join("");
- tip(M.length-1);
+ $("xgin").style.minWidth=Math.max(0,M.length*26)+"px";const xs=$("xgscroll");requestAnimationFrame(()=>{xs.scrollLeft=xs.scrollWidth;$("xghint").hidden=xs.scrollWidth<=xs.clientWidth+2});
+ if(M.length)tip(M.length-1);
+ seasonFigs();styleSec();
  form();formRO.observe($("form"));
- const rows=Object.entries(D.players).map(([name,p])=>({name,pos:String(p.pos).split(" /")[0],apps:p.apps,g:p.g,pg:p.pg,pa:p.pa,xg:p.xg,d:p.xg?+(p.g-p.xg).toFixed(1):null,s3:(p.st||[]).filter(v=>v===1).length}));
+ const nm=v=>typeof v==="number"&&isFinite(v)?v:null;
+ const rows=Object.entries(D.players).map(([name,p])=>({name,pos:String(p.pos).split(" /")[0],apps:nm(p.apps),g:nm(p.g),pg:nm(p.pg),pa:nm(p.pa),xg:nm(p.xg),xa:nm(p.xa),d:nm(p.xg)!=null&&nm(p.pg)!=null?+(p.pg-p.xg).toFixed(1):null,min:nm(p.min),s3:(p.st||[]).filter(v=>v===1).length}));
  table(rows);
  const MD=D.model;$("modelsec").hidden=!MD;
  if(MD){
@@ -1135,7 +1132,31 @@ function form(){
 }
 const formRO=new ResizeObserver(()=>form());
 function tip(i){const m=D.xg[i];$("tip").innerHTML=`<b>${esc(m[0])}, ${esc(m[1])} (${esc(m[2])}), ${esc(m[5])}${m[6]?", "+esc(m[6]):""}</b>: Liverpool ${(+m[3]).toFixed(2)} xG, opponent ${(+m[4]).toFixed(2)}`}
-const cols=[["Player","name"],["Pos","pos"],["Apps","apps"],["Goals","g"],["League G","pg"],["League A","pa"],["xG","xg"],["Goals − xG","d"],["Starts (last 3)","s3"]];
+const cols=[["Player","name"],["Pos","pos"],["Apps","apps"],["Goals","g"],["League G","pg"],["League A","pa"],["League xG","xg"],["League xA","xa"],["League G − xG","d"],["League mins","min"],["Starts (last 3)","s3"]];
+const ord=n=>{n=+n;return n+(n%100>=11&&n%100<=13?"th":["th","st","nd","rd"][n%10]||"th")};
+function seasonFigs(){
+ const S=D.season&&typeof D.season==="object"?D.season:{},L=S.league&&typeof S.league==="object"?S.league:{},n=v=>typeof v==="number"&&isFinite(v)?v:null;
+ const T=Array.isArray(D.table)?D.table:[],i=T.findIndex(r=>Array.isArray(r)&&r[0]==="Liverpool"),r=i>=0?T[i]:null,f=[];
+ if(r)f.push([ord(i+1),`Premier League, ${+r[6]} pts from ${+r[1]} (W${+r[2]} D${+r[3]} L${+r[4]})`]);
+ const g=n(L.xgGames),xf=n(L.xgf),xa=n(L.xga);
+ if(g&&xf!=null&&xa!=null)f.push([(xf/g).toFixed(2),`xG per league game, ${(xa/g).toFixed(2)} against`]);
+ if(n(L.xpts)!=null&&n(L.pts)!=null){const d=L.pts-L.xpts;f.push([(d>0?"+":"")+d.toFixed(1),`Points ${d>=0?"above":"below"} what the chances deserved (${+L.pts} actual v ${L.xpts.toFixed(1)} expected)`])}
+ const F=Array.isArray(S.last5)?S.last5.filter(Array.isArray):[];
+ if(F.length){const w=F.filter(x=>x[4]==="W").length;f.push([`${w} in ${F.length}`,`Wins in the last ${F.length===5?"five":F.length} games, all competitions (${F.map(x=>String(x[4])).join(" ")})`])}
+ $("stfigs").innerHTML=f.map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+ let h="Season so far";
+ if(g&&xf!=null&&n(L.gfx)!=null){const d=L.gfx-xf;h=d<=-2?"Creating plenty, finishing little":d>=2?"Scoring more than the chances deserve":"Scoring about what the chances deserve"}
+ $("sthead").textContent=h;
+ $("stupd").textContent=S.updated?`Updated on its own after every game (last ${new Date(S.updated).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/London"})}). xG is ESPN's Opta figure for each game.`:"";
+}
+function styleSec(){
+ const S=D.season&&typeof D.season==="object"?D.season:{},st=(Array.isArray(S.style)?S.style:[]).filter(r=>Array.isArray(r)&&typeof r[1]==="number"&&typeof r[2]==="number"),mk=(Array.isArray(S.makers)?S.makers:[]).filter(r=>Array.isArray(r)&&typeof r[1]==="number"&&typeof r[2]==="number");
+ $("stylesec").hidden=!st.length;if(!st.length)return;
+ $("stylenote").textContent=`Averages from all ${+S.games||0} games this season, and from the last five. The longer bar in each row is the bigger number.`;
+ $("press").innerHTML=st.map(([l,a,b,low])=>{const m=Math.max(a,b)||1,better=low?b<a:b>a;return `<div class="pr"><b>${esc(l)}</b>${[["Season",a],["Last five",b]].map(([s,x],i)=>`<div class="br ${i?"now":""}"><span>${s}</span><i style="width:${(x/m*100).toFixed(1)}%"></i><em>${(+x).toFixed(1)}</em></div>`).join("")}</div>`}).join("");
+ const top=Math.max(...mk.map(m=>m[1]+m[2]),.1);
+ $("carry").innerHTML=mk.length?mk.map(([nme,xg,xa,mins])=>`<div class="cr mk"><span>${esc(nme)}</span><i style="width:${((xg+xa)/top*100).toFixed(1)}%"></i><em>${(+xg).toFixed(1)} xG + ${(+xa).toFixed(1)} xA</em></div>`).join(""):`<p class="note">Waiting for the Premier League's player data.</p>`;
+}
 let R=[];
 function table(rows){
  if(rows)R=rows;
@@ -1143,7 +1164,7 @@ function table(rows){
  t.tHead.rows[0].innerHTML=cols.map(([l,k])=>`<th><button type="button" data-k="${k}" ${k===sk?"data-s":""}>${l}</button></th>`).join("");
  const v=x=>typeof x==="number"?x:-1;
  const r=[...R].sort((a,b)=>sk==="name"||sk==="pos"?String(a[sk]).localeCompare(b[sk]):v(b[sk])-v(a[sk]));
- t.tBodies[0].innerHTML=r.map(o=>`<tr>${cols.map(([,k])=>{let x=o[k];if(x==null)x="—";if(k==="xg"&&typeof x==="number")x=x.toFixed(1);if(k==="d"&&typeof x==="number")x=(x>0?"+":"")+x;return `<td${k==="s3"&&o.s3===3?' class="hl"':""}>${esc(x)}</td>`}).join("")}</tr>`).join("");
+ t.tBodies[0].innerHTML=r.map(o=>`<tr>${cols.map(([,k])=>{let x=o[k];if(x==null)x="—";if((k==="xg"||k==="xa")&&typeof x==="number")x=x.toFixed(1);if(k==="d"&&typeof x==="number")x=(x>0?"+":"")+x;return `<td${k==="s3"&&o.s3===3?' class="hl"':""}>${esc(x)}</td>`}).join("")}</tr>`).join("");
 }
 
 const tierName=["","Tier 1","Tier 2","Tier 3"];
@@ -1369,11 +1390,6 @@ $("xseg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){
 $("filtered").addEventListener("change",e=>{if(e.target.id==="weak"){weak=e.target.checked;rumours()}});
 $("tbl").addEventListener("click",e=>{const b=e.target.closest("th button");if(b){sk=b.dataset.k;table()}});
 
-const PR=[["Sprints",124.1,123.2,130.1],["PPDA (lower = harder press)",8.9,11.5,9.7],["High turnovers",10.3,7.5,7.8],["Shots from high turnovers",1.9,1.4,1.2],["Tackles",17.8,13,15.6],["Interceptions",7.7,6.9,10.1],["Possession %",61.6,59.3,52.9],["Distance (km)",115.1,111.7,111.2]];
-const SE=["Klopp 23/24","Slot 25/26","Iraola 26/27"];
-$("press").innerHTML=PR.map(([l,...v])=>{const m=Math.max(...v),lo=/^(Distance|Possession|Sprints)/.test(l)?Math.min(...v)*.9:0;return `<div class="pr"><b>${l}</b>${v.map((x,i)=>`<div class="br ${i===2?"now":""}"><span>${SE[i]}</span><i style="width:${((x-lo)/(m-lo)*100).toFixed(1)}%"></i><em>${x}</em></div>`).join("")}</div>`}).join("");
-const CA=[["Jacquet",1209,18],["Van Dijk",1184,21],["Muñoz",1124,27],["Ngumoha",930,41],["Szoboszlai",920,43],["Barcola",888,48],["Wirtz",715,73],["Kerkez",639,93],["Gakpo",638,94],["Mac Allister",571,118],["Araujo",401,178],["Nyoni",368,192],["Isak",265,247],["Frimpong",226,266]];
-$("carry").innerHTML=CA.map(([n,m,r])=>`<div class="cr"><span>${n}</span><i style="width:${(m/1209*100).toFixed(1)}%"></i><em>${m.toLocaleString("en-GB")} m · #${r}</em></div>`).join("")+`<p class="note">League leader for context: Van Hecke (Spurs), 2,631 m.</p>`;
 
 const views=["lineups","injuries","stats","news","fixtures","more","predictor","reports","rumours","academy","settings"],UNDER_MORE=["predictor","reports","rumours","academy","settings"];
 function route(){

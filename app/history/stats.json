@@ -1,0 +1,4728 @@
+{
+"401878743": {
+"id": "401878743",
+"lg": "eng.1",
+"ko": "2026-12-12T15:00Z",
+"date": "2026-12-12",
+"code": "PL",
+"opp": "Leeds United",
+"ha": "H",
+"gf": 0,
+"ga": 0,
+"xg": [
+2.35,
+1.1
+],
+"team": {
+"foulsCommitted": [
+17.0,
+8.0
+],
+"offsides": [
+2.0,
+7.0
+],
+"wonCorners": [
+9.0,
+3.0
+],
+"saves": [
+1.0,
+6.0
+],
+"possessionPct": [
+51.4,
+48.6
+],
+"totalShots": [
+18.0,
+12.0
+],
+"shotsOnTarget": [
+7.0,
+1.0
+],
+"accuratePasses": [
+344.0,
+324.0
+],
+"totalPasses": [
+439.0,
+416.0
+],
+"accurateCrosses": [
+5.0,
+3.0
+],
+"totalCrosses": [
+20.0,
+18.0
+],
+"totalLongBalls": [
+48.0,
+61.0
+],
+"effectiveTackles": [
+7.0,
+9.0
+],
+"totalTackles": [
+13.0,
+16.0
+],
+"interceptions": [
+8.0,
+11.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+1,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+2,
+1
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+2,
+0
+],
+"Joe Gomez": [
+1,
+0,
+0,
+0,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+0,
+4,
+2
+],
+"Trey Nyoni": [
+1,
+0,
+0,
+1,
+0
+],
+"Dominik Szoboszlai": [
+1,
+0,
+0,
+1,
+1
+],
+"Alexander Isak": [
+1,
+0,
+0,
+2,
+1
+],
+"Cody Gakpo": [
+1,
+0,
+0,
+3,
+0
+],
+"Víctor Muñoz": [
+1,
+0,
+0,
+1,
+1
+],
+"Jeremie Frimpong": [
+0,
+0,
+0,
+0,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+1,
+1
+],
+"Rio Ngumoha": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401879213": {
+"id": "401879213",
+"lg": "eng.1",
+"ko": "2026-12-05T12:30Z",
+"date": "2026-12-05",
+"code": "PL",
+"opp": "Chelsea",
+"ha": "A",
+"gf": 0,
+"ga": 3,
+"xg": [
+0.65,
+2.73
+],
+"team": {
+"foulsCommitted": [
+13.0,
+13.0
+],
+"offsides": [
+2.0,
+1.0
+],
+"wonCorners": [
+3.0,
+7.0
+],
+"saves": [
+7.0,
+2.0
+],
+"possessionPct": [
+46.1,
+53.9
+],
+"totalShots": [
+9.0,
+23.0
+],
+"shotsOnTarget": [
+2.0,
+10.0
+],
+"accuratePasses": [
+341.0,
+411.0
+],
+"totalPasses": [
+420.0,
+488.0
+],
+"accurateCrosses": [
+5.0,
+2.0
+],
+"totalCrosses": [
+9.0,
+15.0
+],
+"totalLongBalls": [
+68.0,
+51.0
+],
+"effectiveTackles": [
+10.0,
+7.0
+],
+"totalTackles": [
+21.0,
+17.0
+],
+"interceptions": [
+8.0,
+10.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+0,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+0,
+1,
+1
+],
+"Dominik Szoboszlai": [
+1,
+0,
+0,
+4,
+1
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+0,
+0
+],
+"Alexander Isak": [
+1,
+0,
+0,
+1,
+0
+],
+"Bradley Barcola": [
+1,
+0,
+0,
+1,
+0
+],
+"Víctor Muñoz": [
+1,
+0,
+0,
+1,
+0
+],
+"Trey Nyoni": [
+0,
+0,
+0,
+0,
+0
+],
+"Rio Ngumoha": [
+0,
+0,
+0,
+0,
+0
+],
+"James McConnell": [
+0,
+0,
+0,
+0,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+0,
+0
+],
+"Joe Gomez": [
+0,
+0,
+0,
+1,
+0
+]
+}
+},
+"401879219": {
+"id": "401879219",
+"lg": "eng.1",
+"ko": "2026-12-02T19:30Z",
+"date": "2026-12-02",
+"code": "PL",
+"opp": "Sunderland",
+"ha": "H",
+"gf": 2,
+"ga": 1,
+"xg": [
+2.79,
+0.76
+],
+"team": {
+"foulsCommitted": [
+6.0,
+8.0
+],
+"offsides": [
+1.0,
+2.0
+],
+"wonCorners": [
+10.0,
+2.0
+],
+"saves": [
+1.0,
+3.0
+],
+"possessionPct": [
+69.3,
+30.7
+],
+"totalShots": [
+27.0,
+10.0
+],
+"shotsOnTarget": [
+7.0,
+2.0
+],
+"accuratePasses": [
+473.0,
+163.0
+],
+"totalPasses": [
+561.0,
+254.0
+],
+"accurateCrosses": [
+8.0,
+5.0
+],
+"totalCrosses": [
+40.0,
+12.0
+],
+"totalLongBalls": [
+45.0,
+63.0
+],
+"effectiveTackles": [
+11.0,
+12.0
+],
+"totalTackles": [
+12.0,
+21.0
+],
+"interceptions": [
+9.0,
+14.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+2,
+1
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+2,
+1
+],
+"Kostas Tsimikas": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+2,
+0
+],
+"Florian Wirtz": [
+1,
+1,
+0,
+2,
+2
+],
+"Trey Nyoni": [
+1,
+0,
+0,
+4,
+0
+],
+"Dominik Szoboszlai": [
+1,
+0,
+0,
+6,
+1
+],
+"Alexander Isak": [
+1,
+0,
+0,
+1,
+0
+],
+"Rio Ngumoha": [
+1,
+0,
+0,
+0,
+0
+],
+"Víctor Muñoz": [
+1,
+0,
+1,
+3,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+1,
+1
+],
+"Jeremie Frimpong": [
+0,
+0,
+0,
+0,
+0
+],
+"Bradley Barcola": [
+0,
+1,
+0,
+3,
+1
+],
+"Alexis Mac Allister": [
+0,
+0,
+0,
+1,
+0
+],
+"Milos Kerkez": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401879229": {
+"id": "401879229",
+"lg": "eng.1",
+"ko": "2026-11-29T12:00Z",
+"date": "2026-11-29",
+"code": "PL",
+"opp": "Everton",
+"ha": "A",
+"gf": 1,
+"ga": 1,
+"xg": [
+1.49,
+0.71
+],
+"team": {
+"foulsCommitted": [
+8.0,
+13.0
+],
+"offsides": [
+2.0,
+2.0
+],
+"wonCorners": [
+9.0,
+5.0
+],
+"saves": [
+3.0,
+2.0
+],
+"possessionPct": [
+63.9,
+36.1
+],
+"totalShots": [
+21.0,
+14.0
+],
+"shotsOnTarget": [
+3.0,
+4.0
+],
+"accuratePasses": [
+518.0,
+265.0
+],
+"totalPasses": [
+578.0,
+325.0
+],
+"accurateCrosses": [
+8.0,
+2.0
+],
+"totalCrosses": [
+30.0,
+17.0
+],
+"totalLongBalls": [
+43.0,
+43.0
+],
+"effectiveTackles": [
+10.0,
+10.0
+],
+"totalTackles": [
+16.0,
+23.0
+],
+"interceptions": [
+10.0,
+7.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+1,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+1,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+0,
+0
+],
+"Jeremie Frimpong": [
+1,
+0,
+0,
+1,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+1,
+4,
+2
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+4,
+0
+],
+"Dominik Szoboszlai": [
+1,
+1,
+0,
+1,
+1
+],
+"Alexander Isak": [
+1,
+0,
+0,
+3,
+0
+],
+"Bradley Barcola": [
+1,
+0,
+0,
+2,
+0
+],
+"Rio Ngumoha": [
+1,
+0,
+0,
+2,
+0
+],
+"Víctor Muñoz": [
+0,
+0,
+0,
+0,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+0,
+0
+],
+"Trey Nyoni": [
+0,
+0,
+0,
+1,
+0
+],
+"Ronald Araujo": [
+0,
+0,
+0,
+1,
+0
+]
+}
+},
+"401878755": {
+"id": "401878755",
+"lg": "eng.1",
+"ko": "2026-11-22T16:30Z",
+"date": "2026-11-22",
+"code": "PL",
+"opp": "Manchester United",
+"ha": "H",
+"gf": 4,
+"ga": 0,
+"xg": [
+4.38,
+0.63
+],
+"team": {
+"foulsCommitted": [
+15.0,
+7.0
+],
+"offsides": [
+2.0,
+2.0
+],
+"wonCorners": [
+15.0,
+5.0
+],
+"saves": [
+4.0,
+7.0
+],
+"possessionPct": [
+63.8,
+36.2
+],
+"totalShots": [
+28.0,
+10.0
+],
+"shotsOnTarget": [
+11.0,
+3.0
+],
+"accuratePasses": [
+509.0,
+252.0
+],
+"totalPasses": [
+575.0,
+327.0
+],
+"accurateCrosses": [
+4.0,
+3.0
+],
+"totalCrosses": [
+24.0,
+12.0
+],
+"totalLongBalls": [
+34.0,
+51.0
+],
+"effectiveTackles": [
+8.0,
+12.0
+],
+"totalTackles": [
+12.0,
+18.0
+],
+"interceptions": [
+9.0,
+9.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+2,
+1
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+0,
+0
+],
+"Florian Wirtz": [
+1,
+1,
+1,
+2,
+1
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+2,
+1
+],
+"Dominik Szoboszlai": [
+1,
+1,
+0,
+7,
+3
+],
+"Alexander Isak": [
+1,
+0,
+0,
+6,
+3
+],
+"Rio Ngumoha": [
+1,
+1,
+1,
+4,
+1
+],
+"Bradley Barcola": [
+1,
+0,
+1,
+3,
+0
+],
+"Víctor Muñoz": [
+0,
+1,
+0,
+1,
+1
+],
+"Jeremie Frimpong": [
+0,
+0,
+0,
+0,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+0,
+0
+],
+"Joe Gomez": [
+0,
+0,
+0,
+0,
+0
+],
+"Trey Nyoni": [
+0,
+0,
+0,
+1,
+0
+]
+}
+},
+"401879243": {
+"id": "401879243",
+"lg": "eng.1",
+"ko": "2026-11-08T14:00Z",
+"date": "2026-11-08",
+"code": "PL",
+"opp": "Crystal Palace",
+"ha": "A",
+"gf": 3,
+"ga": 1,
+"xg": [
+2.65,
+2.38
+],
+"team": {
+"foulsCommitted": [
+18.0,
+10.0
+],
+"offsides": [
+0.0,
+3.0
+],
+"wonCorners": [
+7.0,
+4.0
+],
+"saves": [
+6.0,
+5.0
+],
+"possessionPct": [
+46.9,
+53.1
+],
+"totalShots": [
+20.0,
+19.0
+],
+"shotsOnTarget": [
+8.0,
+7.0
+],
+"accuratePasses": [
+275.0,
+328.0
+],
+"totalPasses": [
+353.0,
+410.0
+],
+"accurateCrosses": [
+9.0,
+6.0
+],
+"totalCrosses": [
+22.0,
+22.0
+],
+"totalLongBalls": [
+63.0,
+61.0
+],
+"effectiveTackles": [
+4.0,
+7.0
+],
+"totalTackles": [
+10.0,
+13.0
+],
+"interceptions": [
+14.0,
+7.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+1,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+2,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+2,
+1
+],
+"Florian Wirtz": [
+1,
+1,
+1,
+4,
+2
+],
+"Alexis Mac Allister": [
+1,
+1,
+0,
+3,
+2
+],
+"Dominik Szoboszlai": [
+1,
+0,
+1,
+1,
+0
+],
+"Alexander Isak": [
+1,
+1,
+0,
+3,
+2
+],
+"Bradley Barcola": [
+1,
+0,
+1,
+3,
+0
+],
+"Cody Gakpo": [
+1,
+0,
+0,
+0,
+0
+],
+"Trey Nyoni": [
+0,
+0,
+0,
+0,
+0
+],
+"Joe Gomez": [
+0,
+0,
+0,
+0,
+0
+],
+"Víctor Muñoz": [
+0,
+0,
+0,
+0,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+0,
+0
+],
+"Rio Ngumoha": [
+0,
+0,
+0,
+1,
+1
+]
+}
+},
+"401879246": {
+"id": "401879246",
+"lg": "eng.1",
+"ko": "2026-11-01T16:30Z",
+"date": "2026-11-01",
+"code": "PL",
+"opp": "Arsenal",
+"ha": "H",
+"gf": 0,
+"ga": 1,
+"xg": [
+null,
+0.96
+],
+"team": {
+"foulsCommitted": [
+18.0,
+10.0
+],
+"offsides": [
+2.0,
+3.0
+],
+"wonCorners": [
+7.0,
+4.0
+],
+"saves": [
+2.0,
+0.0
+],
+"possessionPct": [
+56.4,
+43.6
+],
+"totalShots": [
+17.0,
+10.0
+],
+"shotsOnTarget": [
+0.0,
+3.0
+],
+"accuratePasses": [
+377.0,
+269.0
+],
+"totalPasses": [
+461.0,
+370.0
+],
+"accurateCrosses": [
+5.0,
+4.0
+],
+"totalCrosses": [
+33.0,
+10.0
+],
+"totalLongBalls": [
+46.0,
+67.0
+],
+"effectiveTackles": [
+11.0,
+16.0
+],
+"totalTackles": [
+17.0,
+23.0
+],
+"interceptions": [
+10.0,
+6.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+2,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+1,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+2,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+0,
+3,
+0
+],
+"Trey Nyoni": [
+1,
+0,
+0,
+0,
+0
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+2,
+0
+],
+"Alexander Isak": [
+1,
+0,
+0,
+2,
+0
+],
+"Bradley Barcola": [
+1,
+0,
+0,
+1,
+0
+],
+"Cody Gakpo": [
+1,
+0,
+0,
+1,
+0
+],
+"Kostas Tsimikas": [
+0,
+0,
+0,
+0,
+0
+],
+"Víctor Muñoz": [
+0,
+0,
+0,
+1,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+0,
+0
+],
+"Rio Ngumoha": [
+0,
+0,
+0,
+2,
+0
+],
+"Dominik Szoboszlai": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401878765": {
+"id": "401878765",
+"lg": "eng.1",
+"ko": "2026-10-25T14:00Z",
+"date": "2026-10-25",
+"code": "PL",
+"opp": "Brighton & Hove Albion",
+"ha": "H",
+"gf": 2,
+"ga": 0,
+"xg": [
+0.87,
+1.35
+],
+"team": {
+"foulsCommitted": [
+13.0,
+9.0
+],
+"offsides": [
+3.0,
+3.0
+],
+"wonCorners": [
+4.0,
+2.0
+],
+"saves": [
+1.0,
+3.0
+],
+"possessionPct": [
+35.6,
+64.4
+],
+"totalShots": [
+13.0,
+17.0
+],
+"shotsOnTarget": [
+4.0,
+1.0
+],
+"accuratePasses": [
+224.0,
+486.0
+],
+"totalPasses": [
+324.0,
+576.0
+],
+"accurateCrosses": [
+2.0,
+6.0
+],
+"totalCrosses": [
+5.0,
+24.0
+],
+"totalLongBalls": [
+57.0,
+66.0
+],
+"effectiveTackles": [
+9.0,
+6.0
+],
+"totalTackles": [
+18.0,
+11.0
+],
+"interceptions": [
+5.0,
+16.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+1,
+1
+],
+"Florian Wirtz": [
+1,
+0,
+0,
+1,
+0
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+1,
+0
+],
+"Ryan Gravenberch": [
+1,
+0,
+0,
+0,
+0
+],
+"Alexander Isak": [
+1,
+1,
+0,
+3,
+1
+],
+"Cody Gakpo": [
+1,
+0,
+0,
+6,
+2
+],
+"Bradley Barcola": [
+1,
+0,
+1,
+1,
+0
+],
+"Rio Ngumoha": [
+0,
+0,
+0,
+0,
+0
+],
+"Trey Nyoni": [
+0,
+0,
+0,
+0,
+0
+],
+"Kostas Tsimikas": [
+0,
+0,
+0,
+0,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401879262": {
+"id": "401879262",
+"lg": "eng.1",
+"ko": "2026-10-17T14:00Z",
+"date": "2026-10-17",
+"code": "PL",
+"opp": "Brentford",
+"ha": "A",
+"gf": 2,
+"ga": 1,
+"xg": [
+1.51,
+0.85
+],
+"team": {
+"foulsCommitted": [
+13.0,
+7.0
+],
+"offsides": [
+2.0,
+1.0
+],
+"wonCorners": [
+9.0,
+3.0
+],
+"saves": [
+1.0,
+3.0
+],
+"possessionPct": [
+59.9,
+40.1
+],
+"totalShots": [
+21.0,
+10.0
+],
+"shotsOnTarget": [
+5.0,
+2.0
+],
+"accuratePasses": [
+413.0,
+244.0
+],
+"totalPasses": [
+499.0,
+329.0
+],
+"accurateCrosses": [
+2.0,
+2.0
+],
+"totalCrosses": [
+15.0,
+16.0
+],
+"totalLongBalls": [
+45.0,
+61.0
+],
+"effectiveTackles": [
+8.0,
+10.0
+],
+"totalTackles": [
+14.0,
+16.0
+],
+"interceptions": [
+9.0,
+15.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+1,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+1,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+0,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+1,
+1,
+0
+],
+"Dominik Szoboszlai": [
+1,
+0,
+0,
+1,
+0
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+4,
+1
+],
+"Alexander Isak": [
+1,
+1,
+0,
+2,
+1
+],
+"Bradley Barcola": [
+1,
+0,
+1,
+4,
+0
+],
+"Víctor Muñoz": [
+1,
+1,
+0,
+3,
+2
+],
+"Rio Ngumoha": [
+0,
+0,
+0,
+1,
+0
+],
+"Jeremie Frimpong": [
+0,
+0,
+0,
+0,
+0
+],
+"Joe Gomez": [
+0,
+0,
+0,
+0,
+0
+],
+"Trey Nyoni": [
+0,
+0,
+0,
+2,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+1,
+1
+]
+}
+},
+"401879264": {
+"id": "401879264",
+"lg": "eng.1",
+"ko": "2026-10-11T15:30Z",
+"date": "2026-10-11",
+"code": "PL",
+"opp": "Manchester City",
+"ha": "H",
+"gf": 0,
+"ga": 3,
+"xg": [
+0.85,
+1.3
+],
+"team": {
+"foulsCommitted": [
+19.0,
+14.0
+],
+"offsides": [
+2.0,
+2.0
+],
+"wonCorners": [
+5.0,
+6.0
+],
+"saves": [
+1.0,
+6.0
+],
+"possessionPct": [
+35.4,
+64.6
+],
+"totalShots": [
+13.0,
+15.0
+],
+"shotsOnTarget": [
+6.0,
+4.0
+],
+"accuratePasses": [
+238.0,
+489.0
+],
+"totalPasses": [
+296.0,
+551.0
+],
+"accurateCrosses": [
+2.0,
+2.0
+],
+"totalCrosses": [
+13.0,
+12.0
+],
+"totalLongBalls": [
+40.0,
+50.0
+],
+"effectiveTackles": [
+12.0,
+6.0
+],
+"totalTackles": [
+15.0,
+10.0
+],
+"interceptions": [
+12.0,
+4.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+1,
+1
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+0,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+0,
+2,
+0
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+4,
+1
+],
+"Ryan Gravenberch": [
+1,
+0,
+0,
+2,
+2
+],
+"Lewis Koumas": [
+1,
+0,
+0,
+1,
+1
+],
+"Bradley Barcola": [
+1,
+0,
+0,
+1,
+0
+],
+"Víctor Muñoz": [
+1,
+0,
+0,
+2,
+1
+],
+"Rio Ngumoha": [
+0,
+0,
+0,
+0,
+0
+],
+"Trey Nyoni": [
+0,
+0,
+0,
+0,
+0
+],
+"Jeremie Frimpong": [
+0,
+0,
+0,
+0,
+0
+],
+"Federico Chiesa": [
+0,
+0,
+0,
+0,
+0
+],
+"Joe Gomez": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401879276": {
+"id": "401879276",
+"lg": "eng.1",
+"ko": "2026-09-20T13:00Z",
+"date": "2026-09-20",
+"code": "PL",
+"opp": "AFC Bournemouth",
+"ha": "A",
+"gf": 1,
+"ga": 0,
+"xg": [
+1.57,
+0.76
+],
+"team": {
+"foulsCommitted": [
+13.0,
+11.0
+],
+"offsides": [
+2.0,
+4.0
+],
+"wonCorners": [
+3.0,
+3.0
+],
+"saves": [
+2.0,
+2.0
+],
+"possessionPct": [
+53.8,
+46.2
+],
+"totalShots": [
+12.0,
+9.0
+],
+"shotsOnTarget": [
+3.0,
+2.0
+],
+"accuratePasses": [
+384.0,
+297.0
+],
+"totalPasses": [
+474.0,
+382.0
+],
+"accurateCrosses": [
+1.0,
+6.0
+],
+"totalCrosses": [
+13.0,
+27.0
+],
+"totalLongBalls": [
+60.0,
+53.0
+],
+"effectiveTackles": [
+10.0,
+11.0
+],
+"totalTackles": [
+17.0,
+17.0
+],
+"interceptions": [
+8.0,
+6.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+1,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+0,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+0,
+2,
+0
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+0,
+0
+],
+"Dominik Szoboszlai": [
+1,
+0,
+0,
+2,
+0
+],
+"Alexander Isak": [
+1,
+1,
+0,
+3,
+1
+],
+"Bradley Barcola": [
+1,
+0,
+0,
+1,
+1
+],
+"Cody Gakpo": [
+1,
+0,
+0,
+2,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+1,
+1
+],
+"Ryan Gravenberch": [
+0,
+0,
+0,
+0,
+0
+],
+"Víctor Muñoz": [
+0,
+0,
+0,
+0,
+0
+],
+"Trey Nyoni": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401879279": {
+"id": "401879279",
+"lg": "eng.1",
+"ko": "2026-09-12T14:00Z",
+"date": "2026-09-12",
+"code": "PL",
+"opp": "Fulham",
+"ha": "H",
+"gf": 0,
+"ga": 0,
+"xg": [
+1.13,
+0.71
+],
+"team": {
+"foulsCommitted": [
+11.0,
+8.0
+],
+"offsides": [
+1.0,
+1.0
+],
+"wonCorners": [
+5.0,
+8.0
+],
+"saves": [
+3.0,
+3.0
+],
+"possessionPct": [
+56.1,
+43.9
+],
+"totalShots": [
+14.0,
+10.0
+],
+"shotsOnTarget": [
+3.0,
+4.0
+],
+"accuratePasses": [
+413.0,
+303.0
+],
+"totalPasses": [
+495.0,
+394.0
+],
+"accurateCrosses": [
+5.0,
+3.0
+],
+"totalCrosses": [
+25.0,
+16.0
+],
+"totalLongBalls": [
+52.0,
+60.0
+],
+"effectiveTackles": [
+10.0,
+11.0
+],
+"totalTackles": [
+12.0,
+15.0
+],
+"interceptions": [
+11.0,
+9.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+0,
+0
+],
+"Kostas Tsimikas": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+0,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+0,
+3,
+0
+],
+"Ryan Gravenberch": [
+1,
+0,
+0,
+1,
+0
+],
+"Dominik Szoboszlai": [
+1,
+0,
+0,
+2,
+1
+],
+"Alexander Isak": [
+1,
+0,
+0,
+3,
+1
+],
+"Bradley Barcola": [
+1,
+0,
+0,
+1,
+0
+],
+"Víctor Muñoz": [
+1,
+0,
+0,
+1,
+1
+],
+"Jeremie Frimpong": [
+0,
+0,
+0,
+0,
+0
+],
+"Rio Ngumoha": [
+0,
+0,
+0,
+1,
+0
+],
+"Alexis Mac Allister": [
+0,
+0,
+0,
+1,
+0
+],
+"Milos Kerkez": [
+0,
+0,
+0,
+0,
+0
+],
+"Cody Gakpo": [
+0,
+0,
+0,
+1,
+0
+]
+}
+},
+"401879288": {
+"id": "401879288",
+"lg": "eng.1",
+"ko": "2026-09-04T19:00Z",
+"date": "2026-09-04",
+"code": "PL",
+"opp": "Ipswich Town",
+"ha": "A",
+"gf": 2,
+"ga": 0,
+"xg": [
+0.66,
+0.73
+],
+"team": {
+"foulsCommitted": [
+13.0,
+6.0
+],
+"offsides": [
+4.0,
+5.0
+],
+"wonCorners": [
+3.0,
+4.0
+],
+"saves": [
+5.0,
+5.0
+],
+"possessionPct": [
+54.9,
+45.1
+],
+"totalShots": [
+10.0,
+14.0
+],
+"shotsOnTarget": [
+7.0,
+5.0
+],
+"accuratePasses": [
+462.0,
+356.0
+],
+"totalPasses": [
+523.0,
+427.0
+],
+"accurateCrosses": [
+3.0,
+4.0
+],
+"totalCrosses": [
+11.0,
+15.0
+],
+"totalLongBalls": [
+56.0,
+41.0
+],
+"effectiveTackles": [
+12.0,
+10.0
+],
+"totalTackles": [
+16.0,
+18.0
+],
+"interceptions": [
+4.0,
+9.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+0,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+0,
+2,
+1
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+2,
+1
+],
+"Dominik Szoboszlai": [
+1,
+0,
+0,
+3,
+3
+],
+"Alexander Isak": [
+1,
+2,
+0,
+2,
+2
+],
+"Cody Gakpo": [
+1,
+0,
+2,
+1,
+0
+],
+"Víctor Muñoz": [
+1,
+0,
+0,
+0,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+0,
+0
+],
+"Trey Nyoni": [
+0,
+0,
+0,
+0,
+0
+],
+"Bradley Barcola": [
+0,
+0,
+0,
+0,
+0
+],
+"Ryan Gravenberch": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401879314": {
+"id": "401879314",
+"lg": "eng.1",
+"ko": "2026-08-29T11:30Z",
+"date": "2026-08-29",
+"code": "PL",
+"opp": "Nottingham Forest",
+"ha": "H",
+"gf": 2,
+"ga": 2,
+"xg": [
+1.61,
+2.3
+],
+"team": {
+"foulsCommitted": [
+13.0,
+10.0
+],
+"offsides": [
+3.0,
+0.0
+],
+"wonCorners": [
+3.0,
+5.0
+],
+"saves": [
+1.0,
+2.0
+],
+"possessionPct": [
+69.6,
+30.4
+],
+"totalShots": [
+13.0,
+12.0
+],
+"shotsOnTarget": [
+4.0,
+3.0
+],
+"accuratePasses": [
+556.0,
+192.0
+],
+"totalPasses": [
+626.0,
+280.0
+],
+"accurateCrosses": [
+5.0,
+2.0
+],
+"totalCrosses": [
+30.0,
+7.0
+],
+"totalLongBalls": [
+47.0,
+73.0
+],
+"effectiveTackles": [
+9.0,
+13.0
+],
+"totalTackles": [
+22.0,
+23.0
+],
+"interceptions": [
+10.0,
+6.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+0,
+0
+],
+"Jeremie Frimpong": [
+1,
+0,
+0,
+0,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+1,
+2,
+1
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+0,
+0
+],
+"Dominik Szoboszlai": [
+1,
+0,
+0,
+3,
+0
+],
+"Alexander Isak": [
+1,
+1,
+0,
+3,
+1
+],
+"Víctor Muñoz": [
+1,
+1,
+0,
+4,
+1
+],
+"Cody Gakpo": [
+1,
+0,
+1,
+0,
+0
+],
+"Kostas Tsimikas": [
+0,
+0,
+0,
+1,
+1
+],
+"Rio Ngumoha": [
+0,
+0,
+0,
+0,
+0
+],
+"Ryan Gravenberch": [
+0,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+0,
+0,
+0,
+0,
+0
+],
+"Trey Nyoni": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401879319": {
+"id": "401879319",
+"lg": "eng.1",
+"ko": "2026-08-23T15:30Z",
+"date": "2026-08-23",
+"code": "PL",
+"opp": "Newcastle United",
+"ha": "A",
+"gf": 2,
+"ga": 2,
+"xg": [
+2.73,
+1.43
+],
+"team": {
+"foulsCommitted": [
+15.0,
+16.0
+],
+"offsides": [
+1.0,
+2.0
+],
+"wonCorners": [
+6.0,
+2.0
+],
+"saves": [
+3.0,
+5.0
+],
+"possessionPct": [
+60.8,
+39.2
+],
+"totalShots": [
+27.0,
+13.0
+],
+"shotsOnTarget": [
+7.0,
+4.0
+],
+"accuratePasses": [
+370.0,
+222.0
+],
+"totalPasses": [
+440.0,
+293.0
+],
+"accurateCrosses": [
+7.0,
+1.0
+],
+"totalCrosses": [
+27.0,
+8.0
+],
+"totalLongBalls": [
+47.0,
+51.0
+],
+"effectiveTackles": [
+8.0,
+7.0
+],
+"totalTackles": [
+16.0,
+19.0
+],
+"interceptions": [
+6.0,
+4.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+2,
+1
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+2,
+1
+],
+"Jeremie Frimpong": [
+1,
+0,
+0,
+1,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+0,
+3,
+1
+],
+"Ryan Gravenberch": [
+1,
+0,
+1,
+2,
+0
+],
+"Dominik Szoboszlai": [
+1,
+1,
+0,
+3,
+1
+],
+"Alexander Isak": [
+1,
+0,
+0,
+4,
+2
+],
+"Cody Gakpo": [
+1,
+1,
+0,
+6,
+1
+],
+"Rio Ngumoha": [
+1,
+0,
+0,
+1,
+0
+],
+"Víctor Muñoz": [
+0,
+0,
+0,
+2,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+1,
+0
+],
+"Alexis Mac Allister": [
+0,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401915369": {
+"id": "401915369",
+"lg": "uefa.champions",
+"ko": "2026-12-09T20:00Z",
+"date": "2026-12-09",
+"code": "UCL",
+"opp": "FC Porto",
+"ha": "H",
+"gf": 1,
+"ga": 2,
+"xg": [
+2.13,
+1.44
+],
+"team": {
+"foulsCommitted": [
+16.0,
+9.0
+],
+"offsides": [
+2.0,
+2.0
+],
+"wonCorners": [
+8.0,
+3.0
+],
+"saves": [
+1.0,
+6.0
+],
+"possessionPct": [
+58.8,
+41.2
+],
+"totalShots": [
+21.0,
+14.0
+],
+"shotsOnTarget": [
+7.0,
+3.0
+],
+"accuratePasses": [
+358.0,
+230.0
+],
+"totalPasses": [
+421.0,
+297.0
+],
+"accurateCrosses": [
+4.0,
+1.0
+],
+"totalCrosses": [
+25.0,
+13.0
+],
+"totalLongBalls": [
+47.0,
+32.0
+],
+"effectiveTackles": [
+13.0,
+12.0
+],
+"totalTackles": [
+19.0,
+18.0
+],
+"interceptions": [
+11.0,
+11.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+1,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+1,
+0
+],
+"Kostas Tsimikas": [
+1,
+0,
+0,
+1,
+0
+],
+"Joe Gomez": [
+1,
+0,
+0,
+2,
+0
+],
+"Florian Wirtz": [
+1,
+1,
+0,
+5,
+3
+],
+"Trey Nyoni": [
+1,
+0,
+0,
+1,
+0
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+2,
+1
+],
+"Lewis Koumas": [
+1,
+0,
+0,
+2,
+0
+],
+"Bradley Barcola": [
+1,
+0,
+1,
+3,
+2
+],
+"Rio Ngumoha": [
+1,
+0,
+0,
+1,
+1
+],
+"Dominik Szoboszlai": [
+0,
+0,
+0,
+0,
+0
+],
+"Cody Gakpo": [
+0,
+0,
+0,
+0,
+0
+],
+"Alexander Isak": [
+0,
+0,
+0,
+2,
+0
+],
+"Víctor Muñoz": [
+0,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401915292": {
+"id": "401915292",
+"lg": "uefa.champions",
+"ko": "2026-11-25T20:00Z",
+"date": "2026-11-25",
+"code": "UCL",
+"opp": "Club Brugge",
+"ha": "A",
+"gf": 3,
+"ga": 0,
+"xg": [
+1.97,
+1.15
+],
+"team": {
+"foulsCommitted": [
+13.0,
+9.0
+],
+"offsides": [
+0.0,
+3.0
+],
+"wonCorners": [
+4.0,
+8.0
+],
+"saves": [
+5.0,
+1.0
+],
+"possessionPct": [
+46.5,
+53.5
+],
+"totalShots": [
+13.0,
+17.0
+],
+"shotsOnTarget": [
+4.0,
+5.0
+],
+"accuratePasses": [
+387.0,
+459.0
+],
+"totalPasses": [
+471.0,
+542.0
+],
+"accurateCrosses": [
+5.0,
+6.0
+],
+"totalCrosses": [
+13.0,
+20.0
+],
+"totalLongBalls": [
+45.0,
+46.0
+],
+"effectiveTackles": [
+7.0,
+16.0
+],
+"totalTackles": [
+11.0,
+23.0
+],
+"interceptions": [
+12.0,
+6.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+1,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+1,
+0
+],
+"Jeremie Frimpong": [
+1,
+0,
+0,
+0,
+0
+],
+"Florian Wirtz": [
+1,
+1,
+0,
+1,
+1
+],
+"Trey Nyoni": [
+1,
+0,
+0,
+0,
+0
+],
+"Dominik Szoboszlai": [
+1,
+0,
+1,
+1,
+1
+],
+"Alexander Isak": [
+1,
+2,
+0,
+5,
+2
+],
+"Bradley Barcola": [
+1,
+0,
+0,
+2,
+0
+],
+"Víctor Muñoz": [
+1,
+0,
+0,
+2,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+0,
+0,
+0,
+0,
+0
+],
+"Luke Chambers": [
+0,
+0,
+0,
+0,
+0
+],
+"Alexis Mac Allister": [
+0,
+0,
+0,
+0,
+0
+],
+"Rio Ngumoha": [
+0,
+0,
+1,
+1,
+0
+]
+}
+},
+"401915382": {
+"id": "401915382",
+"lg": "uefa.champions",
+"ko": "2026-11-04T17:45Z",
+"date": "2026-11-04",
+"code": "UCL",
+"opp": "Fenerbahce",
+"ha": "A",
+"gf": 2,
+"ga": 3,
+"xg": [
+1.57,
+1.7
+],
+"team": {
+"foulsCommitted": [
+12.0,
+13.0
+],
+"offsides": [
+2.0,
+2.0
+],
+"wonCorners": [
+12.0,
+4.0
+],
+"saves": [
+3.0,
+4.0
+],
+"possessionPct": [
+67.6,
+32.4
+],
+"totalShots": [
+22.0,
+17.0
+],
+"shotsOnTarget": [
+6.0,
+6.0
+],
+"accuratePasses": [
+475.0,
+186.0
+],
+"totalPasses": [
+529.0,
+260.0
+],
+"accurateCrosses": [
+11.0,
+2.0
+],
+"totalCrosses": [
+42.0,
+10.0
+],
+"totalLongBalls": [
+44.0,
+49.0
+],
+"effectiveTackles": [
+4.0,
+12.0
+],
+"totalTackles": [
+7.0,
+16.0
+],
+"interceptions": [
+10.0,
+11.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+3,
+2
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+2,
+0
+],
+"Kostas Tsimikas": [
+1,
+0,
+0,
+0,
+0
+],
+"Joe Gomez": [
+1,
+0,
+0,
+1,
+0
+],
+"Dominik Szoboszlai": [
+1,
+0,
+0,
+2,
+0
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+1,
+1
+],
+"Trey Nyoni": [
+1,
+1,
+0,
+1,
+1
+],
+"Bradley Barcola": [
+1,
+0,
+0,
+3,
+1
+],
+"Rio Ngumoha": [
+1,
+0,
+0,
+2,
+0
+],
+"Víctor Muñoz": [
+1,
+0,
+0,
+3,
+0
+],
+"Milos Kerkez": [
+0,
+0,
+0,
+0,
+0
+],
+"Cody Gakpo": [
+0,
+0,
+1,
+1,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+0,
+0
+],
+"Alexander Isak": [
+0,
+1,
+0,
+3,
+1
+],
+"Florian Wirtz": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401915397": {
+"id": "401915397",
+"lg": "uefa.champions",
+"ko": "2026-10-20T19:00Z",
+"date": "2026-10-20",
+"code": "UCL",
+"opp": "Villarreal",
+"ha": "H",
+"gf": 4,
+"ga": 3,
+"xg": [
+2.37,
+1.58
+],
+"team": {
+"foulsCommitted": [
+12.0,
+10.0
+],
+"offsides": [
+2.0,
+4.0
+],
+"wonCorners": [
+8.0,
+2.0
+],
+"saves": [
+2.0,
+4.0
+],
+"possessionPct": [
+52.5,
+47.5
+],
+"totalShots": [
+22.0,
+14.0
+],
+"shotsOnTarget": [
+7.0,
+5.0
+],
+"accuratePasses": [
+464.0,
+417.0
+],
+"totalPasses": [
+542.0,
+499.0
+],
+"accurateCrosses": [
+3.0,
+1.0
+],
+"totalCrosses": [
+20.0,
+8.0
+],
+"totalLongBalls": [
+43.0,
+50.0
+],
+"effectiveTackles": [
+11.0,
+8.0
+],
+"totalTackles": [
+22.0,
+15.0
+],
+"interceptions": [
+13.0,
+14.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+1,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+0,
+0
+],
+"Kostas Tsimikas": [
+1,
+0,
+1,
+1,
+0
+],
+"Ronald Araujo": [
+1,
+1,
+0,
+1,
+1
+],
+"Ryan Gravenberch": [
+1,
+0,
+0,
+2,
+1
+],
+"Trey Nyoni": [
+1,
+0,
+0,
+1,
+0
+],
+"Alexis Mac Allister": [
+1,
+2,
+0,
+5,
+2
+],
+"Lewis Koumas": [
+1,
+0,
+0,
+0,
+0
+],
+"Cody Gakpo": [
+1,
+0,
+1,
+3,
+1
+],
+"Rio Ngumoha": [
+1,
+0,
+2,
+2,
+0
+],
+"Florian Wirtz": [
+0,
+1,
+0,
+4,
+2
+],
+"Alexander Isak": [
+0,
+0,
+0,
+2,
+0
+],
+"Joe Gomez": [
+0,
+0,
+0,
+0,
+0
+],
+"Bradley Barcola": [
+0,
+0,
+0,
+0,
+0
+],
+"James McConnell": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401915415": {
+"id": "401915415",
+"lg": "uefa.champions",
+"ko": "2026-10-14T16:45Z",
+"date": "2026-10-14",
+"code": "UCL",
+"opp": "LASK Linz",
+"ha": "A",
+"gf": 6,
+"ga": 3,
+"xg": [
+3.34,
+2.02
+],
+"team": {
+"foulsCommitted": [
+4.0,
+7.0
+],
+"offsides": [
+6.0,
+3.0
+],
+"wonCorners": [
+11.0,
+3.0
+],
+"saves": [
+1.0,
+2.0
+],
+"possessionPct": [
+64.2,
+35.8
+],
+"totalShots": [
+26.0,
+12.0
+],
+"shotsOnTarget": [
+9.0,
+4.0
+],
+"accuratePasses": [
+524.0,
+251.0
+],
+"totalPasses": [
+576.0,
+310.0
+],
+"accurateCrosses": [
+7.0,
+3.0
+],
+"totalCrosses": [
+19.0,
+17.0
+],
+"totalLongBalls": [
+41.0,
+35.0
+],
+"effectiveTackles": [
+5.0,
+10.0
+],
+"totalTackles": [
+5.0,
+17.0
+],
+"interceptions": [
+12.0,
+6.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+1,
+0
+],
+"Ronald Araujo": [
+1,
+1,
+0,
+3,
+1
+],
+"Kostas Tsimikas": [
+1,
+0,
+2,
+0,
+0
+],
+"Jeremie Frimpong": [
+1,
+1,
+2,
+2,
+1
+],
+"Florian Wirtz": [
+1,
+0,
+1,
+6,
+2
+],
+"Trey Nyoni": [
+1,
+0,
+0,
+1,
+0
+],
+"Ryan Gravenberch": [
+1,
+0,
+0,
+2,
+0
+],
+"Lewis Koumas": [
+1,
+1,
+1,
+3,
+1
+],
+"Bradley Barcola": [
+1,
+3,
+0,
+5,
+4
+],
+"Rio Ngumoha": [
+1,
+0,
+0,
+1,
+0
+],
+"Luke Chambers": [
+0,
+0,
+0,
+0,
+0
+],
+"Víctor Muñoz": [
+0,
+0,
+0,
+1,
+0
+],
+"Alexis Mac Allister": [
+0,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+0,
+0,
+0,
+1,
+0
+],
+"Joe Gomez": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401915446": {
+"id": "401915446",
+"lg": "uefa.champions",
+"ko": "2026-09-09T19:00Z",
+"date": "2026-09-09",
+"code": "UCL",
+"opp": "Atlético Madrid",
+"ha": "H",
+"gf": 2,
+"ga": 1,
+"xg": [
+1.69,
+0.81
+],
+"team": {
+"foulsCommitted": [
+11.0,
+10.0
+],
+"offsides": [
+3.0,
+5.0
+],
+"wonCorners": [
+7.0,
+5.0
+],
+"saves": [
+3.0,
+3.0
+],
+"possessionPct": [
+45.3,
+54.7
+],
+"totalShots": [
+14.0,
+9.0
+],
+"shotsOnTarget": [
+5.0,
+4.0
+],
+"accuratePasses": [
+355.0,
+438.0
+],
+"totalPasses": [
+421.0,
+515.0
+],
+"accurateCrosses": [
+3.0,
+4.0
+],
+"totalCrosses": [
+17.0,
+15.0
+],
+"totalLongBalls": [
+50.0,
+54.0
+],
+"effectiveTackles": [
+10.0,
+9.0
+],
+"totalTackles": [
+14.0,
+21.0
+],
+"interceptions": [
+9.0,
+8.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+1,
+3,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+0,
+0,
+0
+],
+"Alexis Mac Allister": [
+1,
+1,
+0,
+2,
+1
+],
+"Dominik Szoboszlai": [
+1,
+1,
+0,
+1,
+1
+],
+"Alexander Isak": [
+1,
+0,
+1,
+2,
+0
+],
+"Rio Ngumoha": [
+1,
+0,
+0,
+2,
+0
+],
+"Bradley Barcola": [
+1,
+0,
+0,
+3,
+2
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+0,
+0
+],
+"Kostas Tsimikas": [
+0,
+0,
+0,
+0,
+0
+],
+"Víctor Muñoz": [
+0,
+0,
+0,
+1,
+1
+],
+"Jeremie Frimpong": [
+0,
+0,
+0,
+0,
+0
+],
+"Ryan Gravenberch": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401921842": {
+"id": "401921842",
+"lg": "eng.league_cup",
+"ko": "2026-10-28T20:00Z",
+"date": "2026-10-28",
+"code": "EFL",
+"opp": "Chelsea",
+"ha": "H",
+"gf": 1,
+"ga": 1,
+"xg": [
+2.1,
+1.82
+],
+"team": {
+"foulsCommitted": [
+12.0,
+9.0
+],
+"offsides": [
+1.0,
+3.0
+],
+"wonCorners": [
+7.0,
+5.0
+],
+"saves": [
+3.0,
+3.0
+],
+"possessionPct": [
+51.7,
+48.3
+],
+"totalShots": [
+10.0,
+11.0
+],
+"shotsOnTarget": [
+4.0,
+4.0
+],
+"accuratePasses": [
+347.0,
+334.0
+],
+"totalPasses": [
+441.0,
+422.0
+],
+"accurateCrosses": [
+5.0,
+2.0
+],
+"totalCrosses": [
+21.0,
+12.0
+],
+"totalLongBalls": [
+56.0,
+43.0
+],
+"effectiveTackles": [
+6.0,
+12.0
+],
+"totalTackles": [
+12.0,
+15.0
+],
+"interceptions": [
+12.0,
+4.0
+]
+},
+"pl": {
+"Giorgi Mamardashvili": [
+1,
+0,
+0,
+0,
+0
+],
+"Virgil van Dijk": [
+1,
+0,
+0,
+1,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+3,
+1
+],
+"Kostas Tsimikas": [
+1,
+0,
+0,
+0,
+0
+],
+"Joe Gomez": [
+1,
+0,
+0,
+0,
+0
+],
+"James McConnell": [
+1,
+0,
+0,
+0,
+0
+],
+"Trey Nyoni": [
+1,
+0,
+0,
+1,
+0
+],
+"Ryan Gravenberch": [
+1,
+0,
+0,
+0,
+0
+],
+"Cody Gakpo": [
+1,
+1,
+0,
+2,
+2
+],
+"Rio Ngumoha": [
+1,
+0,
+0,
+0,
+0
+],
+"Lewis Koumas": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+0,
+0,
+0,
+0,
+0
+],
+"Florian Wirtz": [
+0,
+0,
+0,
+1,
+0
+],
+"Bradley Barcola": [
+0,
+0,
+0,
+2,
+1
+],
+"Alexander Isak": [
+0,
+0,
+0,
+0,
+0
+],
+"Alexis Mac Allister": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401914257": {
+"id": "401914257",
+"lg": "eng.league_cup",
+"ko": "2026-09-15T19:00Z",
+"date": "2026-09-15",
+"code": "EFL",
+"opp": "Tottenham Hotspur",
+"ha": "H",
+"gf": 3,
+"ga": 1,
+"xg": [
+1.53,
+2.34
+],
+"team": {
+"foulsCommitted": [
+15.0,
+11.0
+],
+"offsides": [
+1.0,
+3.0
+],
+"wonCorners": [
+5.0,
+9.0
+],
+"saves": [
+5.0,
+2.0
+],
+"possessionPct": [
+43.6,
+56.4
+],
+"totalShots": [
+12.0,
+17.0
+],
+"shotsOnTarget": [
+5.0,
+6.0
+],
+"accuratePasses": [
+305.0,
+413.0
+],
+"totalPasses": [
+370.0,
+476.0
+],
+"accurateCrosses": [
+3.0,
+3.0
+],
+"totalCrosses": [
+14.0,
+20.0
+],
+"totalLongBalls": [
+53.0,
+36.0
+],
+"effectiveTackles": [
+17.0,
+12.0
+],
+"totalTackles": [
+23.0,
+19.0
+],
+"interceptions": [
+14.0,
+7.0
+]
+},
+"pl": {
+"Giorgi Mamardashvili": [
+1,
+0,
+0,
+0,
+0
+],
+"Joe Gomez": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+0,
+0
+],
+"Jeremie Frimpong": [
+1,
+0,
+0,
+0,
+0
+],
+"James McConnell": [
+1,
+0,
+0,
+0,
+0
+],
+"Alexis Mac Allister": [
+1,
+1,
+1,
+4,
+1
+],
+"Trey Nyoni": [
+1,
+0,
+0,
+1,
+0
+],
+"Lewis Koumas": [
+1,
+0,
+0,
+3,
+1
+],
+"Cody Gakpo": [
+1,
+1,
+1,
+1,
+1
+],
+"Rio Ngumoha": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+0,
+0,
+0,
+0,
+0
+],
+"Ryan Gravenberch": [
+0,
+0,
+0,
+0,
+0
+],
+"Bradley Barcola": [
+0,
+0,
+0,
+0,
+0
+],
+"Dominik Szoboszlai": [
+0,
+1,
+0,
+2,
+2
+],
+"Alexander Isak": [
+0,
+0,
+0,
+1,
+0
+]
+}
+},
+"401932187": {
+"id": "401932187",
+"lg": "eng.league_cup",
+"ko": "2026-12-16T20:00Z",
+"date": "2026-12-16",
+"code": "EFL",
+"opp": "AFC Bournemouth",
+"ha": "H",
+"gf": 4,
+"ga": 2,
+"xg": [
+1.8,
+2.92
+],
+"team": {
+"foulsCommitted": [
+14.0,
+6.0
+],
+"offsides": [
+3.0,
+0.0
+],
+"wonCorners": [
+3.0,
+6.0
+],
+"saves": [
+5.0,
+1.0
+],
+"possessionPct": [
+41.5,
+58.5
+],
+"totalShots": [
+17.0,
+22.0
+],
+"shotsOnTarget": [
+5.0,
+7.0
+],
+"accuratePasses": [
+330.0,
+505.0
+],
+"totalPasses": [
+429.0,
+614.0
+],
+"accurateCrosses": [
+4.0,
+7.0
+],
+"totalCrosses": [
+16.0,
+16.0
+],
+"totalLongBalls": [
+73.0,
+64.0
+],
+"effectiveTackles": [
+7.0,
+10.0
+],
+"totalTackles": [
+11.0,
+14.0
+],
+"interceptions": [
+12.0,
+6.0
+]
+},
+"pl": {
+"Giorgi Mamardashvili": [
+1,
+0,
+0,
+0,
+0
+],
+"Joe Gomez": [
+1,
+0,
+0,
+0,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+0,
+0
+],
+"Kostas Tsimikas": [
+1,
+0,
+0,
+0,
+0
+],
+"Jeremie Frimpong": [
+1,
+0,
+0,
+0,
+0
+],
+"Trey Nyoni": [
+1,
+1,
+0,
+1,
+1
+],
+"James McConnell": [
+1,
+1,
+1,
+2,
+1
+],
+"Alexis Mac Allister": [
+1,
+0,
+1,
+3,
+0
+],
+"Víctor Muñoz": [
+1,
+2,
+1,
+4,
+2
+],
+"Rio Ngumoha": [
+1,
+0,
+0,
+3,
+0
+],
+"Bradley Barcola": [
+1,
+0,
+0,
+3,
+0
+],
+"Cody Gakpo": [
+0,
+0,
+0,
+0,
+0
+],
+"Luke Chambers": [
+0,
+0,
+0,
+0,
+0
+],
+"Florian Wirtz": [
+0,
+0,
+0,
+1,
+1
+],
+"Dominik Szoboszlai": [
+0,
+0,
+0,
+0,
+0
+],
+"Lewis Koumas": [
+0,
+0,
+0,
+0,
+0
+]
+}
+},
+"401879200": {
+"id": "401879200",
+"lg": "eng.1",
+"ko": "2026-12-19T17:30Z",
+"date": "2026-12-19",
+"code": "PL",
+"opp": "Tottenham Hotspur",
+"ha": "H",
+"gf": 2,
+"ga": 1,
+"xg": [
+1.67,
+1.47
+],
+"team": {
+"foulsCommitted": [
+13.0,
+13.0
+],
+"offsides": [
+2.0,
+1.0
+],
+"wonCorners": [
+7.0,
+5.0
+],
+"saves": [
+6.0,
+5.0
+],
+"possessionPct": [
+47.0,
+53.0
+],
+"totalShots": [
+21.0,
+18.0
+],
+"shotsOnTarget": [
+7.0,
+7.0
+],
+"accuratePasses": [
+360.0,
+420.0
+],
+"totalPasses": [
+431.0,
+479.0
+],
+"accurateCrosses": [
+3.0,
+5.0
+],
+"totalCrosses": [
+16.0,
+19.0
+],
+"totalLongBalls": [
+46.0,
+32.0
+],
+"effectiveTackles": [
+7.0,
+10.0
+],
+"totalTackles": [
+11.0,
+16.0
+],
+"interceptions": [
+10.0,
+8.0
+]
+},
+"pl": {
+"Alisson Becker": [
+1,
+0,
+0,
+0,
+0
+],
+"Jérémy Jacquet": [
+1,
+0,
+0,
+1,
+0
+],
+"Ronald Araujo": [
+1,
+0,
+0,
+0,
+0
+],
+"Milos Kerkez": [
+1,
+0,
+0,
+0,
+0
+],
+"Dominik Szoboszlai": [
+1,
+0,
+0,
+1,
+0
+],
+"Florian Wirtz": [
+1,
+0,
+1,
+3,
+1
+],
+"Trey Nyoni": [
+1,
+0,
+0,
+0,
+0
+],
+"Alexis Mac Allister": [
+1,
+0,
+0,
+4,
+1
+],
+"Alexander Isak": [
+1,
+0,
+0,
+4,
+3
+],
+"Cody Gakpo": [
+1,
+2,
+0,
+6,
+2
+],
+"Bradley Barcola": [
+1,
+0,
+1,
+1,
+0
+],
+"Víctor Muñoz": [
+0,
+0,
+0,
+0,
+0
+],
+"Rio Ngumoha": [
+0,
+0,
+0,
+0,
+0
+],
+"Joe Gomez": [
+0,
+0,
+0,
+0,
+0
+],
+"Jeremie Frimpong": [
+0,
+0,
+0,
+1,
+0
+],
+"James McConnell": [
+0,
+0,
+0,
+0,
+0
+]
+}
+}
+}

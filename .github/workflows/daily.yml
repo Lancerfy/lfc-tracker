@@ -71,6 +71,8 @@ jobs:
           python3 -I opponents.py
           python3 -I ratings.py
           python3 -I reports.py || echo "::warning::match reports skipped this run"
+          # every stat on the Stats tab: xG per game, season and last-five averages, player apps/goals/xG
+          python3 -I stats.py || echo "::warning::season stats skipped this run"
           # bookings and suspensions from the games' events; suspended players are left out of the predicted XI
           python3 -I bookings.py && python3 -I model.py && python3 -I projections.py || echo "::warning::suspension watch skipped this run"
           python3 -I academy.py || echo "::warning::academy & loans skipped this run"

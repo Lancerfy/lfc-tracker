@@ -255,7 +255,7 @@
   "Alisson": {
    "n": 1,
    "pos": "Goalkeeper",
-   "apps": "—",
+   "apps": 22,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -265,12 +265,15 @@
     1,
     1
    ],
-   "note": "6 clean sheets (5 league, 1 Europe). Started every league game. Contract ends June 2027."
+   "note": "6 clean sheets (5 league, 1 Europe). Started every league game. Contract ends June 2027.",
+   "starts": 22,
+   "a": 1,
+   "sh": 0
   },
   "Mamardashvili": {
    "n": 25,
    "pos": "Goalkeeper",
-   "apps": "—",
+   "apps": 3,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -280,12 +283,15 @@
     0,
     0
    ],
-   "note": "Iraola confirmed he starts the Carabao Cup quarter-final."
+   "note": "Iraola confirmed he starts the Carabao Cup quarter-final.",
+   "starts": 3,
+   "a": 0,
+   "sh": 0
   },
   "Gomez": {
    "n": 2,
    "pos": "Right-back / centre-back",
-   "apps": "—",
+   "apps": 14,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -295,12 +301,15 @@
     1,
     1
    ],
-   "note": "Captained the side against Porto. First choice at right-back while Bradley recovers."
+   "note": "Captained the side against Porto. First choice at right-back while Bradley recovers.",
+   "starts": 6,
+   "a": 0,
+   "sh": 4
   },
   "Araujo": {
    "n": 33,
    "pos": "Centre-back / right-back",
-   "apps": 20,
+   "apps": 24,
    "g": 2,
    "pg": 0,
    "pa": 0,
@@ -310,12 +319,15 @@
     1,
     1
    ],
-   "note": "On loan from Barcelona. Booked against Bournemouth, so suspended for the cup semi-final first leg."
+   "note": "On loan from Barcelona. Booked against Bournemouth, so suspended for the cup semi-final first leg.",
+   "starts": 21,
+   "a": 1,
+   "sh": 21
   },
   "Jacquet": {
    "n": 5,
    "pos": "Centre-back",
-   "apps": "—",
+   "apps": 24,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -325,12 +337,15 @@
     1,
     1
    ],
-   "note": "£55m from Rennes. Started all 15 league games; 270 of the last 270 minutes. Carries the ball forward further than any teammate."
+   "note": "£55m from Rennes. Started all 15 league games; 270 of the last 270 minutes. Carries the ball forward further than any teammate.",
+   "starts": 22,
+   "a": 0,
+   "sh": 13
   },
   "Kerkez": {
    "n": 6,
    "pos": "Left-back",
-   "apps": "—",
+   "apps": 21,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -340,12 +355,15 @@
     0.5,
     1
    ],
-   "note": "Started every league game. One yellow from a cup semi-final ban."
+   "note": "Started every league game. One yellow from a cup semi-final ban.",
+   "starts": 17,
+   "a": 0,
+   "sh": 7
   },
   "Tsimikas": {
    "n": 21,
    "pos": "Left-back",
-   "apps": "—",
+   "apps": 12,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -355,12 +373,15 @@
     1,
     0
    ],
-   "note": "The cup and Europe left-back; started against Porto."
+   "note": "The cup and Europe left-back; started against Porto.",
+   "starts": 8,
+   "a": 3,
+   "sh": 3
   },
   "Frimpong": {
    "n": 30,
    "pos": "Right-back / wing-back",
-   "apps": 12,
+   "apps": 15,
    "g": 1,
    "pg": 0,
    "pa": 0,
@@ -370,12 +391,15 @@
     0,
     0.5
    ],
-   "note": "Late sub against Leeds. One yellow from a cup semi-final ban."
+   "note": "Late sub against Leeds. One yellow from a cup semi-final ban.",
+   "starts": 7,
+   "a": 2,
+   "sh": 5
   },
   "Chambers": {
    "n": 44,
    "pos": "Defender",
-   "apps": "—",
+   "apps": 3,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -385,12 +409,15 @@
     0,
     0
    ],
-   "note": "Unused sub in the last two league games."
+   "note": "Unused sub in the last two league games.",
+   "starts": 0,
+   "a": 0,
+   "sh": 0
   },
   "Szoboszlai": {
    "n": 8,
    "pos": "Midfield",
-   "apps": 16,
+   "apps": 20,
    "g": 5,
    "pg": 3,
    "pa": 1,
@@ -400,12 +427,15 @@
     0.5,
     1
    ],
-   "note": "Scored in the 4-0 over Man Utd. Played 90 at Chelsea and against Leeds."
+   "note": "Scored in the 4-0 over Man Utd. Played 90 at Chelsea and against Leeds.",
+   "starts": 16,
+   "a": 2,
+   "sh": 41
   },
   "Mac Allister": {
    "n": 10,
    "pos": "Midfield",
-   "apps": 21,
+   "apps": 24,
    "g": 5,
    "pg": 1,
    "pa": 0,
@@ -415,12 +445,15 @@
     1,
     0
    ],
-   "note": "Back from a one-match league ban, so fresh legs. Two goals against Villarreal."
+   "note": "Back from a one-match league ban, so fresh legs. Two goals against Villarreal.",
+   "starts": 18,
+   "a": 2,
+   "sh": 45
   },
   "Nyoni": {
    "n": 42,
    "pos": "Midfield",
-   "apps": 18,
+   "apps": 22,
    "g": 2,
    "pg": 0,
    "pa": 0,
@@ -430,12 +463,15 @@
     1,
     1
    ],
-   "note": "Scored against Bournemouth; three straight starts while Gravenberch is out."
+   "note": "Scored against Bournemouth; three straight starts while Gravenberch is out.",
+   "starts": 12,
+   "a": 0,
+   "sh": 16
   },
   "McConnell": {
    "n": 53,
    "pos": "Midfield",
-   "apps": "—",
+   "apps": 6,
    "g": 1,
    "pg": 0,
    "pa": 0,
@@ -445,44 +481,53 @@
     0,
     0
    ],
-   "note": "Scored and assisted against Bournemouth. Booked, so suspended for the cup semi-final first leg."
+   "note": "Scored and assisted against Bournemouth. Booked, so suspended for the cup semi-final first leg.",
+   "starts": 3,
+   "a": 1,
+   "sh": 2
   },
   "Wirtz": {
    "n": 7,
    "pos": "Number 10",
-   "apps": 20,
-   "g": 5,
+   "apps": 24,
+   "g": 6,
    "pg": 3,
-   "pa": 5,
+   "pa": 6,
    "xg": 4,
    "st": [
     1,
     1,
     1
    ],
-   "note": "8 goal involvements in his last 7 games, the most of any league player since 8 Nov (Opta). 47 chances created in the league."
+   "note": "8 goal involvements in his last 7 games, the most of any league player since 8 Nov (Opta). 47 chances created in the league.",
+   "starts": 20,
+   "a": 7,
+   "sh": 57
   },
   "Barcola": {
    "n": 29,
    "pos": "Left wing",
-   "apps": 19,
+   "apps": 22,
    "g": 4,
    "pg": 1,
-   "pa": 4,
+   "pa": 5,
    "xg": 3,
    "st": [
     1,
     1,
     0
    ],
-   "note": "£106m from PSG. Sent off at Chelsea; the ban was served against Leeds. Second for league assists."
+   "note": "£106m from PSG. Sent off at Chelsea; the ban was served against Leeds. Second for league assists.",
+   "starts": 17,
+   "a": 6,
+   "sh": 43
   },
   "Gakpo": {
    "n": 18,
    "pos": "Left wing",
-   "apps": 12,
-   "g": 3,
-   "pg": 1,
+   "apps": 16,
+   "g": 5,
+   "pg": 3,
    "pa": 3,
    "xg": 2,
    "st": [
@@ -490,12 +535,15 @@
     0.5,
     1
    ],
-   "note": "Started against Leeds with Barcola banned. 3 league assists in 8 games."
+   "note": "Started against Leeds with Barcola banned. 3 league assists in 8 games.",
+   "starts": 12,
+   "a": 6,
+   "sh": 33
   },
   "Muñoz": {
    "n": 23,
    "pos": "Right wing",
-   "apps": 17,
+   "apps": 21,
    "g": 5,
    "pg": 3,
    "pa": 1,
@@ -505,12 +553,15 @@
     0.5,
     1
    ],
-   "note": "Two goals and an assist against Bournemouth (4-2). Joint second top league scorer with 3."
+   "note": "Two goals and an assist against Bournemouth (4-2). Joint second top league scorer with 3.",
+   "starts": 11,
+   "a": 2,
+   "sh": 30
   },
   "Isak": {
    "n": 9,
    "pos": "Striker",
-   "apps": 19,
+   "apps": 22,
    "g": 10,
    "pg": 7,
    "pa": 0,
@@ -520,12 +571,15 @@
     0.5,
     1
    ],
-   "note": "0.52 xG per game. 38 league shots, 15 on target. 10 goals from 11.0 xG: a slight underperformance."
+   "note": "0.52 xG per game. 38 league shots, 15 on target. 10 goals from 11.0 xG: a slight underperformance.",
+   "starts": 17,
+   "a": 1,
+   "sh": 57
   },
   "Koumas": {
    "n": 67,
    "pos": "Forward",
-   "apps": 19,
+   "apps": 22,
    "g": 1,
    "pg": 0,
    "pa": 0,
@@ -535,12 +589,15 @@
     1,
     0.5
    ],
-   "note": "Iraola picks him ahead of Chiesa. One yellow from a cup semi-final ban."
+   "note": "Iraola picks him ahead of Chiesa. One yellow from a cup semi-final ban.",
+   "starts": 6,
+   "a": 1,
+   "sh": 14
   },
   "Ngumoha": {
    "n": 73,
    "pos": "Left wing",
-   "apps": 19,
+   "apps": 23,
    "g": 1,
    "pg": 1,
    "pa": 1,
@@ -550,7 +607,10 @@
     1,
     0.5
    ],
-   "note": "Youngest player in club history to 50 appearances. Scored against Man Utd. Romano says he is staying, with a new contract being pushed."
+   "note": "Youngest player in club history to 50 appearances. Scored against Man Utd. Romano says he is staying, with a new contract being pushed.",
+   "starts": 12,
+   "a": 4,
+   "sh": 24
   },
   "Chiesa": {
    "n": 14,
@@ -565,12 +625,15 @@
     0,
     0
    ],
-   "note": "Behind Koumas in the pecking order, per Iraola. Linked with a move back to Italy."
+   "note": "Behind Koumas in the pecking order, per Iraola. Linked with a move back to Italy.",
+   "starts": 0,
+   "a": 0,
+   "sh": 0
   },
   "Danns": {
    "n": 76,
    "pos": "Striker",
-   "apps": "—",
+   "apps": 0,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -580,12 +643,15 @@
     0,
     0
    ],
-   "note": "Fit again. Iraola: \"available and ready to go\"."
+   "note": "Fit again. Iraola: \"available and ready to go\".",
+   "starts": 0,
+   "a": 0,
+   "sh": 0
   },
   "Van Dijk": {
    "n": 4,
    "pos": "Centre-back",
-   "apps": "—",
+   "apps": 20,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -595,7 +661,10 @@
     0,
     0
    ],
-   "note": "Knee. Out tonight; Spurs is a doubt. Contract ends June 2027."
+   "note": "Knee. Out tonight; Spurs is a doubt. Contract ends June 2027.",
+   "starts": 18,
+   "a": 0,
+   "sh": 17
   }
  },
  "out": [
@@ -660,16 +729,17 @@
    "23 Aug",
    "Newcastle",
    "A",
-   2.23,
-   1.42,
-   "PL"
+   2.73,
+   1.43,
+   "PL",
+   "2-2"
   ],
   [
    "29 Aug",
    "Forest",
    "H",
    1.61,
-   2.43,
+   2.3,
    "PL",
    "2-2"
   ],
@@ -679,7 +749,8 @@
    "A",
    0.66,
    0.73,
-   "PL"
+   "PL",
+   "2-0"
   ],
   [
    "9 Sep",
@@ -687,7 +758,8 @@
    "H",
    1.69,
    0.81,
-   "UCL"
+   "UCL",
+   "2-1"
   ],
   [
    "12 Sep",
@@ -702,9 +774,10 @@
    "15 Sep",
    "Spurs",
    "H",
-   1.41,
-   2.45,
-   "EFL"
+   1.53,
+   2.34,
+   "EFL",
+   "3-1"
   ],
   [
    "20 Sep",
@@ -712,13 +785,14 @@
    "A",
    1.57,
    0.76,
-   "PL"
+   "PL",
+   "1-0"
   ],
   [
    "11 Oct",
    "Man City",
    "H",
-   0.86,
+   0.85,
    1.3,
    "PL",
    "0-3"
@@ -729,7 +803,8 @@
    "A",
    3.34,
    2.02,
-   "UCL"
+   "UCL",
+   "6-3"
   ],
   [
    "17 Oct",
@@ -737,7 +812,8 @@
    "A",
    1.51,
    0.85,
-   "PL"
+   "PL",
+   "2-1"
   ],
   [
    "20 Oct",
@@ -745,7 +821,8 @@
    "H",
    2.37,
    1.58,
-   "UCL"
+   "UCL",
+   "4-3"
   ],
   [
    "25 Oct",
@@ -760,9 +837,10 @@
    "28 Oct",
    "Chelsea",
    "H",
-   2.35,
-   1.92,
-   "EFL"
+   2.1,
+   1.82,
+   "EFL",
+   "1-1"
   ],
   [
    "1 Nov",
@@ -779,7 +857,8 @@
    "A",
    1.57,
    1.7,
-   "UCL"
+   "UCL",
+   "2-3"
   ],
   [
    "8 Nov",
@@ -787,7 +866,8 @@
    "A",
    2.65,
    2.38,
-   "PL"
+   "PL",
+   "3-1"
   ],
   [
    "22 Nov",
@@ -860,6 +940,15 @@
    2.92,
    "EFL",
    "4-2"
+  ],
+  [
+   "19 Dec",
+   "Spurs",
+   "H",
+   1.67,
+   1.47,
+   "PL",
+   "2-1"
   ]
  ],
  "news": [
