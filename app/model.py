@@ -382,6 +382,13 @@ def main():
     log = json.loads(logf.read_text()) if logf.exists() else []
     spos = {}
     for n, g in pos.items(): spos[short(n)] = g
+    side_pref = {}  # forwards: starts on the left, right or through the middle (ESPN position codes)
+    for g in games:
+        for p in g["players"]:
+            c = str(p.get("pos") or "")
+            if not p["start"] or not c: continue
+            sd = "L" if c.endswith("-L") or c == "LF" else "R" if c.endswith("-R") or c == "RF" else "C" if c in ("F", "CF") else None
+            if sd: d_ = side_pref.setdefault(short(p["name"]), {}); d_[sd] = d_.get(sd, 0) + 1
     def model_probs(f):
         when = dt.datetime.fromisoformat(f["ko"].replace("Z", "+00:00"))
         c = f.get("comp", "")
@@ -439,7 +446,12 @@ def main():
                 if not f["xi"] and g == "FWD":  # striker through the middle, wingers wide
                     cen = [i for i, q in enumerate(free[g]) if q[0] == 50]
                     wide = [i for i, q in enumerate(free[g]) if q[0] != 50]
-                    j = (cen or wide)[0] if "striker" in ptxt else (wide or cen)[0]
+                    sd = side_pref.get(k, {})
+                    if wide and sd:  # put a winger on the side he has started on most this season
+                        want = "L" if sd.get("L", 0) >= sd.get("R", 0) else "R"
+                        wide = sorted(wide, key=lambda i: (free[g][i][0] < 50) != (want == "L"))
+                    striker = "striker" in ptxt or (sd.get("C", 0) > sd.get("L", 0) + sd.get("R", 0))
+                    j = (cen or wide)[0] if striker else (wide or cen)[0]
                 xy = free[g].pop(j)
             else: rest.append((k, v)); continue
             out.append([k, xy[0], xy[1], round(min(v, 0.99) * 100)])

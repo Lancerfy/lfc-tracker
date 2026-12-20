@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:17+00:00",
+ "updated": "2026-12-20T17:22+00:00",
  "games": 25,
  "accuracy": 84,
  "baseline": 80,
@@ -117,15 +117,15 @@
      63
     ],
     [
-     "Jacquet",
-     38,
-     77,
-     99
-    ],
-    [
      "Kerkez",
      14,
      72,
+     99
+    ],
+    [
+     "Jacquet",
+     38,
+     77,
      99
     ],
     [
@@ -182,8 +182,8 @@
     "Mac Allister": "MID",
     "Barcola": "FWD",
     "Muñoz": "FWD",
-    "Jacquet": "DEF",
     "Kerkez": "DEF",
+    "Jacquet": "DEF",
     "Gomez": "DEF",
     "Frimpong": "DEF"
    },
@@ -195,8 +195,8 @@
     "Mac Allister",
     "Barcola",
     "Muñoz",
-    "Jacquet",
     "Kerkez",
+    "Jacquet",
     "Gomez",
     "Frimpong"
    ],
@@ -248,9 +248,9 @@
      63
     ],
     [
-     "Jacquet",
-     62,
-     77,
+     "Kerkez",
+     14,
+     72,
      99
     ],
     [
@@ -260,9 +260,9 @@
      99
     ],
     [
-     "Kerkez",
-     14,
-     72,
+     "Jacquet",
+     62,
+     77,
      99
     ],
     [
@@ -313,9 +313,9 @@
     "Mac Allister": "MID",
     "Barcola": "FWD",
     "Muñoz": "FWD",
-    "Jacquet": "DEF",
-    "Araujo": "DEF",
     "Kerkez": "DEF",
+    "Araujo": "DEF",
+    "Jacquet": "DEF",
     "Gomez": "DEF"
    },
    "ins": [
@@ -326,9 +326,9 @@
     "Mac Allister",
     "Barcola",
     "Muñoz",
-    "Jacquet",
-    "Araujo",
     "Kerkez",
+    "Araujo",
+    "Jacquet",
     "Gomez"
    ],
    "outs": []
@@ -379,9 +379,9 @@
      63
     ],
     [
-     "Jacquet",
-     62,
-     77,
+     "Kerkez",
+     14,
+     72,
      99
     ],
     [
@@ -391,9 +391,9 @@
      99
     ],
     [
-     "Kerkez",
-     14,
-     72,
+     "Jacquet",
+     62,
+     77,
      99
     ],
     [
@@ -444,9 +444,9 @@
     "Mac Allister": "MID",
     "Barcola": "FWD",
     "Muñoz": "FWD",
-    "Jacquet": "DEF",
-    "Araujo": "DEF",
     "Kerkez": "DEF",
+    "Araujo": "DEF",
+    "Jacquet": "DEF",
     "Gomez": "DEF"
    },
    "ins": [
@@ -457,9 +457,9 @@
     "Mac Allister",
     "Barcola",
     "Muñoz",
-    "Jacquet",
-    "Araujo",
     "Kerkez",
+    "Araujo",
+    "Jacquet",
     "Gomez"
    ],
    "outs": []
