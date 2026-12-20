@@ -360,6 +360,10 @@ def main():
         sc = full_scores(past, when, comp, gap, best, pos)
         unavailable = out_names + [norm(u) for u in f.get("unavailable", [])]
         bl = blend(news_probs(f), model_probs(f), W if f.get("xi") else 0.0)  # no team news yet: patterns only
+        ruled = [norm(u) for u in out_for(f, data.get("out", []))]
+        for k in bl:  # anyone ruled out for this game can't be picked, even if he isn't in the squad list
+            nk = norm(k)
+            if any(nk == u or u.endswith(" " + nk) or nk.endswith(" " + u) for u in ruled): bl[k] = 0
         if not f.get("xi"):  # a doubt with a published chance of playing (Premier League injury feed) is scaled by it
             for k in bl:
                 c = doubt_chance.get(norm(k).split()[-1])
@@ -390,7 +394,17 @@ def main():
         for (k, v), xy in zip(rest, left): out.append([k, xy[0], xy[1], round(min(v, 0.99) * 100)])
         out = fit_back_line(out)
         ins = [k for k in names if k not in coords]; outs = [r[0] for r in f["xi"] if r[0] not in names]
-        bench = [k for k in outs + f.get("bench", []) if k not in names]
+        bench = [k for k in outs + f.get("bench", []) if k not in names and bl.get(k, 0) > 0]
+        # fill the rest of the 9-man bench from the model: next most likely available players, always with a back-up keeper
+        def avail(k):
+            nk = norm(k); return not any(nk == u or u.endswith(" " + nk) or nk.endswith(" " + u) for u in ruled)
+        spare = [k for k, v in sorted(bl.items(), key=lambda kv: -kv[1]) if v > 0 and k not in names and k not in bench]
+        spare += sorted((k for k in keys if k not in names and k not in bench and k not in spare and avail(k)), key=lambda k: -(data["players"][k].get("apps") if isinstance(data["players"][k].get("apps"), (int, float)) else 0))
+        if not any(kgroup(k, spos.get(k, "MID")) == "GK" for k in bench):
+            gk = [k for k in spare if kgroup(k, spos.get(k, "MID")) == "GK" or "goalkeeper" in (data["players"].get(k, {}).get("pos") or "").lower()]
+            if gk: bench.append(gk[0]); spare.remove(gk[0])
+        bench += spare[:max(0, 9 - len(bench))]
+        bench = bench[:9]
         fx.append({"id": f["id"], "xi": out, "bench": list(dict.fromkeys(bench)), "ins": ins, "outs": outs})
     # what the model learned
     lg = [g for g in games if kind(g["lg"]) == "league"]

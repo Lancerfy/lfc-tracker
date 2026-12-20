@@ -62,6 +62,10 @@ for f in D["fixtures"]:
     ds = [r[0] for r in (back[0]["xi"] if back else []) if 65 <= r[2] < 85]
     if len(ds) == 4:
         check(any("L" in rl(ds[a]) and "R" in rl(ds[b]) and "C" in rl(ds[c]) and "C" in rl(ds[d]) for a, b, c, d in itertools.permutations(range(4))), f"{f['id']}: back four {ds} isn't a real back line")
+    bn = back[0].get("bench", []) if back else []
+    check(len(bn) == 9 and not set(bn) & set(xi), f"{f['id']}: predicted bench has {len(bn)} players or repeats a starter")
+    for n in M.out_for(f, D.get("out", [])) + list(f.get("suspended", [])):
+        check(not [p for p in bn if same(p, n)], f"{f['id']}: {n} is ruled out but on the predicted bench")
     if not f.get("xi"):
         check(f.get("why") and not str(f["why"]).startswith("Ten days away") and "sharpen this after" not in str(f["why"]), f"{f['id']}: old hand-written reason left on a model pick")
 

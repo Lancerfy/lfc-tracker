@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:27+00:00",
+ "updated": "2026-12-20T16:55+00:00",
  "games": 25,
  "accuracy": 83,
  "baseline": 80,
@@ -140,7 +140,17 @@
      18
     ]
    ],
-   "bench": [],
+   "bench": [
+    "Mamardashvili",
+    "Nyoni",
+    "Muñoz",
+    "Ngumoha",
+    "Tsimikas",
+    "Van Dijk",
+    "Koumas",
+    "McConnell",
+    "Chiesa"
+   ],
    "ins": [
     "Alisson",
     "Wirtz",
@@ -226,7 +236,17 @@
      21
     ]
    ],
-   "bench": [],
+   "bench": [
+    "Mamardashvili",
+    "Nyoni",
+    "Muñoz",
+    "Ngumoha",
+    "Tsimikas",
+    "Frimpong",
+    "Van Dijk",
+    "Koumas",
+    "McConnell"
+   ],
    "ins": [
     "Alisson",
     "Wirtz",
@@ -312,7 +332,17 @@
      21
     ]
    ],
-   "bench": [],
+   "bench": [
+    "Mamardashvili",
+    "Nyoni",
+    "Muñoz",
+    "Ngumoha",
+    "Tsimikas",
+    "Frimpong",
+    "Van Dijk",
+    "Koumas",
+    "McConnell"
+   ],
    "ins": [
     "Alisson",
     "Wirtz",
