@@ -16,6 +16,7 @@ D = pathlib.Path(__file__).parent
 HIST = D / "history"; HIST.mkdir(exist_ok=True)
 import sys; sys.path.insert(0, str(D))
 import predict as PR  # noqa: E402
+import stale  # noqa: E402
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/"
 LEAGUES = ["eng.1", "uefa.champions", "eng.league_cup", "eng.fa"]
 
@@ -287,6 +288,8 @@ def auto_why(f, prev, injured, league_changes=None, doubts=()):
 def main():
     games = fetch_history()
     data = json.loads((D / "data.json").read_text())
+    # researched notes written before a game must not still talk about it once it's played
+    for who, _, after in stale.prune(data, games): print("stale note trimmed:", who, "->", after[:60])
     # tune parameters on the season so far
     FORM.update(load_form())
     grid = itertools.product([3, 5, 8, 12], [0, 0.2, 0.4, 0.6], [0, 0.2, 0.4], [0.3, 0.6, 1.0], [0, 0.15, 0.3, 0.5], [0, 0.1, 0.2, 0.35])

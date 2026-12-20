@@ -69,7 +69,15 @@ def main():
         print("injuries skipped: Liverpool not in the data"); return
     data = json.loads((D / "data.json").read_text())
     new = merge_out(data.get("out"), auto)
-    if new != data.get("out"):
+    # notes written before a game that has now been played ("before Spurs", "out tonight") are trimmed
+    import sys; sys.path.insert(0, str(D))
+    import stale
+    hist = D / "history" / "games.json"
+    games = list(json.loads(hist.read_text()).values()) if hist.exists() else []
+    probe = dict(data, out=new)
+    trimmed = stale.prune(probe, games)
+    new = probe["out"]
+    if trimmed or new != data.get("out"):
         data["out"] = new
         data["outUpdated"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         (D / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
