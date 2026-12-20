@@ -25,6 +25,7 @@ python3 -I test/watchdog_test.py
 python3 -I test/selfcheck_test.py
 python3 -I test/bookings_test.py
 python3 -I test/lineup_rules_test.py
+python3 -I test/football_rules_test.py
 python3 -I test/clubsite_test.py
 python3 -I test/newsfeed_test.py
 python3 -I test/stats_test.py

@@ -1,15 +1,81 @@
 {
- "updated": "2026-12-20T17:55+00:00",
+ "updated": "2026-12-20T19:10+00:00",
  "games": 25,
- "accuracy": 84,
- "baseline": 80,
+ "accuracy": 77,
+ "baseline": 70,
+ "backtestGames": 19,
+ "calibration": [
+  [
+   0.0,
+   0.02,
+   0.02,
+   142
+  ],
+  [
+   0.1,
+   0.14,
+   0.21,
+   34
+  ],
+  [
+   0.2,
+   0.25,
+   0.35,
+   34
+  ],
+  [
+   0.3,
+   0.34,
+   0.46,
+   35
+  ],
+  [
+   0.4,
+   0.45,
+   0.32,
+   28
+  ],
+  [
+   0.5,
+   0.55,
+   0.68,
+   31
+  ],
+  [
+   0.6,
+   0.66,
+   0.66,
+   35
+  ],
+  [
+   0.7,
+   0.75,
+   0.72,
+   54
+  ],
+  [
+   0.8,
+   0.86,
+   0.81,
+   64
+  ],
+  [
+   0.9,
+   0.92,
+   0.9,
+   30
+  ]
+ ],
  "params": {
   "half_life_games": 8,
   "rest_penalty": 0.4,
   "big_game_next_penalty": 0,
   "other_comp_weight": 0.3,
   "form_weight": 0.3,
-  "league_rest_penalty": 0.35
+  "fatigue": 0.15,
+  "congestion": 0.1,
+  "spread": 0.7,
+  "role_half_life": 8
  },
  "cupChanges": 5.4,
  "leagueStarts": [
@@ -80,114 +146,155 @@
      "Alisson",
      50,
      92,
-     99
-    ],
-    [
-     "Wirtz",
-     50,
-     38,
-     85
-    ],
-    [
-     "Isak",
-     50,
-     15,
-     78
-    ],
-    [
-     "Mac Allister",
-     35,
-     58,
-     70
-    ],
-    [
-     "Barcola",
-     14,
-     36,
-     69
-    ],
-    [
-     "Muñoz",
-     86,
-     36,
-     57
-    ],
-    [
-     "Nyoni",
-     65,
-     58,
-     51
+     92
     ],
     [
      "Kerkez",
      14,
      72,
-     99
-    ],
-    [
-     "Jacquet",
-     62,
-     77,
-     99
-    ],
-    [
-     "Szoboszlai",
-     86,
-     72,
-     71
+     85
     ],
     [
      "Gomez",
      38,
      77,
-     54
+     79
+    ],
+    [
+     "Jacquet",
+     62,
+     77,
+     93
+    ],
+    [
+     "Szoboszlai",
+     86,
+     72,
+     82
+    ],
+    [
+     "Nyoni",
+     35,
+     58,
+     59
+    ],
+    [
+     "Mac Allister",
+     65,
+     58,
+     77
+    ],
+    [
+     "Wirtz",
+     50,
+     38,
+     90
+    ],
+    [
+     "Barcola",
+     14,
+     36,
+     68
+    ],
+    [
+     "Muñoz",
+     86,
+     36,
+     59
+    ],
+    [
+     "Isak",
+     50,
+     15,
+     81
     ]
    ],
    "bench": [
     "Mamardashvili",
-    "Tsimikas",
     "Gakpo",
     "Frimpong",
-    "Van Dijk",
     "Ngumoha",
+    "Van Dijk",
     "McConnell",
+    "Tsimikas",
     "Koumas",
     "Chambers"
    ],
    "benchPct": {
-    "Mamardashvili": 0,
-    "Tsimikas": 57,
-    "Gakpo": 54,
-    "Frimpong": 47,
-    "Van Dijk": 44,
-    "Ngumoha": 33,
-    "McConnell": 22,
-    "Koumas": 9,
-    "Chambers": 0
+    "Mamardashvili": 7,
+    "Gakpo": 49,
+    "Frimpong": 44,
+    "Ngumoha": 32,
+    "Van Dijk": 26,
+    "McConnell": 25,
+    "Tsimikas": 14,
+    "Koumas": 7,
+    "Chambers": 6
    },
-   "benchGroup": {
-    "Mamardashvili": "GK",
-    "Tsimikas": "DEF",
-    "Gakpo": "FWD",
-    "Frimpong": "DEF",
-    "Van Dijk": "DEF",
-    "Ngumoha": "FWD",
-    "McConnell": "MID",
-    "Koumas": "FWD",
-    "Chambers": "DEF"
-   },
-   "xiGroup": {
+   "roles": {
     "Alisson": "GK",
-    "Wirtz": "MID",
-    "Isak": "FWD",
-    "Mac Allister": "MID",
-    "Barcola": "FWD",
-    "Muñoz": "FWD",
-    "Nyoni": "MID",
-    "Kerkez": "DEF",
-    "Jacquet": "DEF",
-    "Szoboszlai": "DEF",
-    "Gomez": "DEF"
+    "Kerkez": "LB",
+    "Gomez": "CB",
+    "Jacquet": "CB",
+    "Szoboszlai": "RB",
+    "Nyoni": "DM",
+    "Mac Allister": "DM",
+    "Wirtz": "AM",
+    "Barcola": "W",
+    "Muñoz": "W",
+    "Isak": "ST"
+   },
+   "benchRoles": {
+    "Mamardashvili": {
+     "GK": 3
+    },
+    "Gakpo": {
+     "W": 3,
+     "ST": 1
+    },
+    "Frimpong": {
+     "RB": 4
+    },
+    "Ngumoha": {
+     "W": 8
+    },
+    "Van Dijk": {
+     "CB": 4
+    },
+    "McConnell": {
+     "AM": 2,
+     "DM": 1
+    },
+    "Tsimikas": {
+     "LB": 6
+    },
+    "Koumas": {
+     "ST": 4,
+     "W": 1
+    },
+    "Chambers": {}
+   },
+   "reasons": {
+    "Alisson": "Started 9 of the last 10 games in goal.",
+    "Kerkez": "Started 7 of the last 10 games at left-back.",
+    "Gomez": "Started 1 of the last 10 games at centre-back.",
+    "Jacquet": "Started 9 of the last 10 games at centre-back.",
+    "Szoboszlai": "Started 1 of the last 10 games at right-back.",
+    "Nyoni": "Started 6 of the last 10 games in holding midfield; 1 goal/assist in his last two games.",
+    "Mac Allister": "Started 7 of the last 10 games in holding midfield; 1 goal/assist in his last two games.",
+    "Wirtz": "Started 9 of the last 10 games as the 10; 1 goal/assist in his last two games.",
+    "Barcola": "Started 8 of the last 10 games on the wing; 1 goal/assist in his last two games.",
+    "Muñoz": "Started 4 of the last 10 games on the wing; 3 goals/assists in his last two games.",
+    "Isak": "Started 8 of the last 10 games up front.",
+    "Mamardashvili": "Started 1 of the last 10 games.",
+    "Gakpo": "Started 3 of the last 10 games; 2 goals/assists in his last two games.",
+    "Frimpong": "Started 3 of the last 10 games.",
+    "Ngumoha": "Started 5 of the last 10 games.",
+    "Van Dijk": "Started 5 of the last 10 games; just back from injury; doubtful (25% chance of being fit).",
+    "McConnell": "Started 1 of the last 10 games; 2 goals/assists in his last two games.",
+    "Tsimikas": "Started 3 of the last 10 games.",
+    "Koumas": "Started 1 of the last 10 games.",
+    "Chambers": "No starts in the last 10 games."
    },
    "ins": [],
    "outs": []
@@ -200,114 +307,154 @@
      "Alisson",
      50,
      92,
-     99
+     92
+    ],
+    [
+     "Kerkez",
+     14,
+     72,
+     86
+    ],
+    [
+     "Gomez",
+     38,
+     77,
+     44
+    ],
+    [
+     "Jacquet",
+     62,
+     77,
+     89
+    ],
+    [
+     "Araujo",
+     86,
+     72,
+     82
+    ],
+    [
+     "Mac Allister",
+     35,
+     58,
+     69
+    ],
+    [
+     "Szoboszlai",
+     65,
+     58,
+     79
     ],
     [
      "Wirtz",
      50,
      38,
-     90
+     92
+    ],
+    [
+     "Barcola",
+     14,
+     36,
+     71
+    ],
+    [
+     "Muñoz",
+     86,
+     36,
+     54
     ],
     [
      "Isak",
      50,
      15,
      83
-    ],
-    [
-     "Barcola",
-     14,
-     36,
-     75
-    ],
-    [
-     "Mac Allister",
-     35,
-     58,
-     74
-    ],
-    [
-     "Gakpo",
-     86,
-     36,
-     52
-    ],
-    [
-     "Nyoni",
-     65,
-     58,
-     54
-    ],
-    [
-     "Kerkez",
-     14,
-     72,
-     99
-    ],
-    [
-     "Jacquet",
-     38,
-     77,
-     99
-    ],
-    [
-     "Araujo",
-     62,
-     77,
-     99
-    ],
-    [
-     "Szoboszlai",
-     86,
-     72,
-     77
     ]
    ],
    "bench": [
     "Mamardashvili",
-    "Muñoz",
-    "Gomez",
-    "Ngumoha",
-    "Tsimikas",
-    "Frimpong",
+    "Nyoni",
+    "Gakpo",
     "Van Dijk",
+    "Ngumoha",
+    "Frimpong",
+    "Tsimikas",
     "Koumas",
-    "McConnell"
+    "Danns"
    ],
    "benchPct": {
-    "Mamardashvili": 0,
-    "Muñoz": 51,
-    "Gomez": 39,
-    "Ngumoha": 30,
-    "Tsimikas": 25,
-    "Frimpong": 20,
-    "Van Dijk": 19,
-    "Koumas": 8,
-    "McConnell": 5
+    "Mamardashvili": 7,
+    "Nyoni": 60,
+    "Gakpo": 51,
+    "Van Dijk": 32,
+    "Ngumoha": 31,
+    "Frimpong": 28,
+    "Tsimikas": 12,
+    "Koumas": 7,
+    "Danns": 0
    },
-   "benchGroup": {
-    "Mamardashvili": "GK",
-    "Muñoz": "FWD",
-    "Gomez": "DEF",
-    "Ngumoha": "FWD",
-    "Tsimikas": "DEF",
-    "Frimpong": "DEF",
-    "Van Dijk": "DEF",
-    "Koumas": "FWD",
-    "McConnell": "MID"
-   },
-   "xiGroup": {
+   "roles": {
     "Alisson": "GK",
-    "Wirtz": "MID",
-    "Isak": "FWD",
-    "Barcola": "FWD",
-    "Mac Allister": "MID",
-    "Gakpo": "FWD",
-    "Nyoni": "MID",
-    "Kerkez": "DEF",
-    "Jacquet": "DEF",
-    "Araujo": "DEF",
-    "Szoboszlai": "DEF"
+    "Kerkez": "LB",
+    "Gomez": "CB",
+    "Jacquet": "CB",
+    "Araujo": "RB",
+    "Mac Allister": "DM",
+    "Szoboszlai": "DM",
+    "Wirtz": "AM",
+    "Barcola": "W",
+    "Muñoz": "W",
+    "Isak": "ST"
+   },
+   "benchRoles": {
+    "Mamardashvili": {
+     "GK": 3
+    },
+    "Nyoni": {
+     "DM": 9
+    },
+    "Gakpo": {
+     "W": 3,
+     "ST": 1
+    },
+    "Van Dijk": {
+     "CB": 4
+    },
+    "Ngumoha": {
+     "W": 8
+    },
+    "Frimpong": {
+     "RB": 4
+    },
+    "Tsimikas": {
+     "LB": 6
+    },
+    "Koumas": {
+     "ST": 4,
+     "W": 1
+    },
+    "Danns": {}
+   },
+   "reasons": {
+    "Alisson": "Started 9 of the last 10 games in goal.",
+    "Kerkez": "Started 7 of the last 10 games at left-back.",
+    "Gomez": "Started 1 of the last 10 games at centre-back.",
+    "Jacquet": "Started 9 of the last 10 games at centre-back.",
+    "Araujo": "Started 4 of the last 10 games at right-back.",
+    "Mac Allister": "Started 7 of the last 10 games in holding midfield.",
+    "Szoboszlai": "Started 7 of the last 10 games in holding midfield.",
+    "Wirtz": "Started 9 of the last 10 games as the 10; 1 goal/assist in his last two games.",
+    "Barcola": "Started 8 of the last 10 games on the wing; 1 goal/assist in his last two games.",
+    "Muñoz": "Started 4 of the last 10 games on the wing.",
+    "Isak": "Started 8 of the last 10 games up front.",
+    "Mamardashvili": "Started 1 of the last 10 games.",
+    "Nyoni": "Started 6 of the last 10 games.",
+    "Gakpo": "Started 3 of the last 10 games; 2 goals/assists in his last two games.",
+    "Van Dijk": "Started 5 of the last 10 games; just back from injury; doubtful (62% chance of being fit).",
+    "Ngumoha": "Started 5 of the last 10 games.",
+    "Frimpong": "Started 3 of the last 10 games.",
+    "Tsimikas": "Started 3 of the last 10 games.",
+    "Koumas": "Started 1 of the last 10 games.",
+    "Danns": "No starts in the last 10 games."
    },
    "ins": [],
    "outs": []
@@ -320,114 +467,155 @@
      "Alisson",
      50,
      92,
-     99
-    ],
-    [
-     "Wirtz",
-     50,
-     38,
-     87
-    ],
-    [
-     "Isak",
-     50,
-     15,
-     77
-    ],
-    [
-     "Mac Allister",
-     35,
-     58,
-     73
-    ],
-    [
-     "Barcola",
-     14,
-     36,
-     69
-    ],
-    [
-     "Muñoz",
-     86,
-     36,
-     63
-    ],
-    [
-     "Nyoni",
-     65,
-     58,
-     57
-    ],
-    [
-     "Jacquet",
-     38,
-     77,
-     99
+     92
     ],
     [
      "Kerkez",
      14,
      72,
-     92
+     84
+    ],
+    [
+     "Jacquet",
+     38,
+     77,
+     85
     ],
     [
      "Araujo",
      62,
      77,
-     88
+     83
     ],
     [
      "Szoboszlai",
      86,
      72,
-     77
+     75
+    ],
+    [
+     "Nyoni",
+     35,
+     58,
+     64
+    ],
+    [
+     "Mac Allister",
+     65,
+     58,
+     69
+    ],
+    [
+     "Wirtz",
+     50,
+     38,
+     90
+    ],
+    [
+     "Barcola",
+     14,
+     36,
+     71
+    ],
+    [
+     "Muñoz",
+     86,
+     36,
+     56
+    ],
+    [
+     "Isak",
+     50,
+     15,
+     84
     ]
    ],
    "bench": [
     "Mamardashvili",
     "Gomez",
     "Gakpo",
-    "Ngumoha",
-    "Tsimikas",
-    "Frimpong",
     "Van Dijk",
+    "Ngumoha",
+    "Frimpong",
+    "Tsimikas",
     "Koumas",
-    "McConnell"
+    "Chiesa"
    ],
    "benchPct": {
-    "Mamardashvili": 0,
-    "Gomez": 46,
+    "Mamardashvili": 7,
+    "Gomez": 44,
     "Gakpo": 43,
-    "Ngumoha": 38,
-    "Tsimikas": 29,
-    "Frimpong": 24,
-    "Van Dijk": 22,
-    "Koumas": 10,
-    "McConnell": 6
+    "Van Dijk": 39,
+    "Ngumoha": 34,
+    "Frimpong": 25,
+    "Tsimikas": 14,
+    "Koumas": 7,
+    "Chiesa": 0
    },
-   "benchGroup": {
-    "Mamardashvili": "GK",
-    "Gomez": "DEF",
-    "Gakpo": "FWD",
-    "Ngumoha": "FWD",
-    "Tsimikas": "DEF",
-    "Frimpong": "DEF",
-    "Van Dijk": "DEF",
-    "Koumas": "FWD",
-    "McConnell": "MID"
-   },
-   "xiGroup": {
+   "roles": {
     "Alisson": "GK",
-    "Wirtz": "MID",
-    "Isak": "FWD",
-    "Mac Allister": "MID",
-    "Barcola": "FWD",
-    "Muñoz": "FWD",
-    "Nyoni": "MID",
-    "Jacquet": "DEF",
-    "Kerkez": "DEF",
-    "Araujo": "DEF",
-    "Szoboszlai": "DEF"
+    "Kerkez": "LB",
+    "Jacquet": "CB",
+    "Araujo": "CB",
+    "Szoboszlai": "RB",
+    "Nyoni": "DM",
+    "Mac Allister": "DM",
+    "Wirtz": "AM",
+    "Barcola": "W",
+    "Muñoz": "W",
+    "Isak": "ST"
+   },
+   "benchRoles": {
+    "Mamardashvili": {
+     "GK": 3
+    },
+    "Gomez": {
+     "RB": 3,
+     "CB": 2
+    },
+    "Gakpo": {
+     "W": 3,
+     "ST": 1
+    },
+    "Van Dijk": {
+     "CB": 4
+    },
+    "Ngumoha": {
+     "W": 8
+    },
+    "Frimpong": {
+     "RB": 4
+    },
+    "Tsimikas": {
+     "LB": 6
+    },
+    "Koumas": {
+     "ST": 4,
+     "W": 1
+    },
+    "Chiesa": {}
+   },
+   "reasons": {
+    "Alisson": "Started 9 of the last 10 games in goal; 170 minutes in the 7 days before; would be his 3rd start in 8 days.",
+    "Kerkez": "Started 7 of the last 10 games at left-back; 170 minutes in the 7 days before; would be his 3rd start in 8 days.",
+    "Jacquet": "Started 9 of the last 10 games at centre-back; 170 minutes in the 7 days before; would be his 3rd start in 8 days.",
+    "Araujo": "Started 5 of the last 10 games at centre-back; only a few days since his last start.",
+    "Szoboszlai": "Started 1 of the last 10 games at right-back; 170 minutes in the 7 days before; would be his 3rd start in 8 days.",
+    "Nyoni": "Started 6 of the last 10 games in holding midfield.",
+    "Mac Allister": "Started 7 of the last 10 games in holding midfield; 170 minutes in the 7 days before; would be his 3rd start in 8 days.",
+    "Wirtz": "Started 9 of the last 10 games as the 10; 170 minutes in the 7 days before; would be his 3rd start in 8 days.",
+    "Barcola": "Started 8 of the last 10 games on the wing; 170 minutes in the 7 days before; would be his 3rd start in 8 days.",
+    "Muñoz": "Started 4 of the last 10 games on the wing; 170 minutes in the 7 days before; would be his 3rd start in 8 days.",
+    "Isak": "Started 8 of the last 10 games up front; 170 minutes in the 7 days before; would be his 3rd start in 8 days.",
+    "Mamardashvili": "Started 1 of the last 10 games.",
+    "Gomez": "Started 3 of the last 10 games; 170 minutes in the 7 days before; would be his 3rd start in 8 days.",
+    "Gakpo": "Started 3 of the last 10 games.",
+    "Van Dijk": "Started 5 of the last 10 games; just back from injury; doubtful (81% chance of being fit).",
+    "Ngumoha": "Started 5 of the last 10 games.",
+    "Frimpong": "Started 3 of the last 10 games.",
+    "Tsimikas": "Started 3 of the last 10 games.",
+    "Koumas": "Started 1 of the last 10 games.",
+    "Chiesa": "No starts in the last 10 games."
    },
    "ins": [],
    "outs": []
@@ -443,7 +631,7 @@
   },
   {
    "match": "Tottenham",
-   "news": 9,
+   "news": 10,
    "stats": 10,
    "blend": 10
   }

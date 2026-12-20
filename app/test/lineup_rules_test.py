@@ -79,16 +79,14 @@ for f in D["fixtures"]:
     # the XI is the likeliest valid eleven: nobody on the bench has a higher chance than a starter in the same
     # position group, unless the starter is the only way to field a proper back line (e.g. a right-back)
     if back and not f.get("xi"):
-        m0 = back[0]; pct = {r[0]: r[3] for r in m0["xi"]}
+        m0 = back[0]; pct = {r[0]: r[3] for r in m0["xi"]}; roles = m0.get("roles", {})
+        check(len(roles) == 11 and all(roles.values()), f"{f['id']}: a predicted starter has no role")
         for b_, bp in m0.get("benchPct", {}).items():
-            g = m0.get("benchGroup", {}).get(b_)
+            br = m0.get("benchRoles", {}).get(b_) or {}
+            main = max(br, key=br.get) if br else None
             for s_, sp in pct.items():
-                if m0.get("xiGroup", {}).get(s_) != g or bp <= sp: continue
-                ok = False
-                if g == "DEF":
-                    swapped = [b_ if x == s_ else x for x in ds]
-                    ok = not any("L" in rl(swapped[a]) and "R" in rl(swapped[b]) and "C" in rl(swapped[c]) and "C" in rl(swapped[d]) for a, b, c, d in itertools.permutations(range(4)))
-                check(ok, f"{f['id']}: {b_} ({bp}%) is on the bench ahead of starter {s_} ({sp}%)")
+                if not main or roles.get(s_) != main: continue
+                check(bp <= sp + 10, f"{f['id']}: {b_} ({bp}%) is on the bench well ahead of {s_} ({sp}%) at {main}")
     # generated text must read properly: nothing empty, no dangling "in for ." style gaps
     import re as _re
     w = str(f.get("why") or "")

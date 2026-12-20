@@ -14,6 +14,8 @@ import hashlib, json, re, pathlib, subprocess, time, datetime as dt, itertools, 
 
 D = pathlib.Path(__file__).parent
 HIST = D / "history"; HIST.mkdir(exist_ok=True)
+import sys; sys.path.insert(0, str(D))
+import predict as PR  # noqa: E402
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/"
 LEAGUES = ["eng.1", "uefa.champions", "eng.league_cup", "eng.fa"]
 
@@ -455,90 +457,56 @@ def main():
     ws = [round(x * 0.1, 1) for x in range(11)]
     W = max(ws, key=lambda w: (sum(hits(e, w) for e in log), -abs(w - 0.6))) if log else 0.6
     learned = [{"match": e["match"], "news": hits(e, 1.0), "stats": hits(e, 0.0), "blend": hits(e, W)} for e in log]
+    # ---- role-based prediction (predict.py): honest back-test, calibrated chances, workload across the run of games ----
+    hist = [dict(g, id=gid) for gid, g in json.loads((HIST / "games.json").read_text()).items()]
+    repf = HIST / "reports.json"
+    reports = json.loads(repf.read_text()) if repf.exists() else {}
+    eng = PR.Engine(hist, data["players"], reports, FORM)
+    tune = []
+    # few quick turnarounds this season, so workload settings the data can't separate default to a realistic middle
+    for hl, oc, fm, fat, cg in itertools.product([5, 8, 12], [0.3, 0.6], [0, 0.3], [0.15, 0.3], [0.1, 0.2, 0.3]):
+        eng.P.update(half_life=hl, other_comp=oc, form=fm, fatigue=fat, congest=cg)
+        tune.append((eng.backtest()["hit"], -abs(fat - 0.15) - abs(cg - 0.2), (hl, oc, fm, fat, cg)))
+    hl, oc, fm, fat, cg = max(tune)[2]
+    eng.P.update(half_life=hl, other_comp=oc, form=fm, fatigue=fat, congest=cg)
+    cal = []
+    for sg in (0.2, 0.35, 0.5, 0.7):
+        eng.P["sigma"] = sg
+        cal.append((eng.backtest(sims=40)["loglik"], sg))
+    eng.P["sigma"] = max(cal)[1]
+    raw = eng.backtest(sims=80)
+    eng.P["cal"] = eng.fit_calibration(raw["calibration"])
+    bt = eng.backtest(sims=80)
+    doubt_g = PR.doubt_by_game(data.get("out", []), sched)
+    virtual = []
     for f in sched:
-        when = dt.datetime.fromisoformat(f["ko"].replace("Z", "+00:00"))
-        c = f.get("comp", "")
-        comp = "league" if "Premier" in c else "europe" if "Champions" in c else "cup"
-        later = [x for x in sched if x["ko"] > f["ko"] and "Premier" in x.get("comp", "")]
-        gap = (dt.datetime.fromisoformat(later[0]["ko"].replace("Z", "+00:00")) - when).days if later else None
-        past = [g for g in games if g["date"] < f["ko"]]
-        sc = full_scores(past, when, comp, gap, best, pos)
-        unavailable = out_names + [norm(u) for u in f.get("unavailable", [])]
-        bl = blend(news_probs(f), model_probs(f), W if f.get("xi") else 0.0)  # no team news yet: patterns only
-        ruled = [norm(u) for u in out_for(f, data.get("out", []))]
-        for k in bl:  # anyone ruled out for this game can't be picked, even if he isn't in the squad list
-            nk = norm(k)
-            if any(nk == u or u.endswith(" " + nk) or nk.endswith(" " + u) for u in ruled): bl[k] = 0
-        if not f.get("xi"):  # a doubt with a published chance of playing (Premier League injury feed) is scaled by it
-            for k in bl:
-                c = doubt_chance.get(norm(k).split()[-1])
-                if c is not None: bl[k] *= c
-        if not f.get("xi"):
-            bl = fill_slots(bl, lambda k: kgroup(k, spos.get(k, "MID")))
-        xi = pick(bl, spos)
-        names = [k for k, _, _ in xi]
-        coords = {r[0]: (r[1], r[2]) for r in f["xi"]}
-        free = {}
-        for r in f["xi"]:
-            if r[0] not in names: free.setdefault(kgroup(r[0], "MID"), []).append((r[1], r[2]))
-        if not f["xi"]:  # no team news: lay the XI out in his most-used shape this season
-            if shape == "4-2-3-1":  # two holding midfielders, a 10 behind the striker, wide men either side of the 10
-                free = {"GK": [(50, 92)], "DEF": [(14, 72), (38, 77), (62, 77), (86, 72)], "MID": [(35, 58), (65, 58), (50, 38)], "FWD": [(14, 36), (86, 36), (50, 15)]}
-            else:
-                free = {"GK": [(50, 92)], "DEF": [(14, 72), (38, 77), (62, 77), (86, 72)], "MID": [(30, 52), (50, 56), (70, 52)], "FWD": [(16, 30), (84, 30), (50, 16)]}
-        rest = []
-        out = []
-        # the striker's slot goes to the picked forward who has started through the middle most (ties: listed as a striker, then likeliest)
-        fw = [(k, v) for k, v, g in xi if g == "FWD" and k not in coords]
-        mids = [k for k, v, g in xi if g == "MID" and k not in coords]
-        the_ten = max(mids, key=lambda k: (mid_pref.get(k, {}).get("AM", 0), bl.get(k, 0))) if mids else None
-        centre_fwd = max(fw, key=lambda kv: (side_pref.get(kv[0], {}).get("C", 0), "striker" in (data["players"].get(kv[0], {}).get("pos") or "").lower(), kv[1]))[0] if fw else None
-        for k, v, g in xi:
-            if k in coords: xy = coords[k]
-            elif free.get(g):
-                ptxt = (data["players"].get(k, {}).get("pos") or "").lower()
-                j = 0
-                if not f["xi"] and g == "FWD":  # striker through the middle, wingers wide
-                    cen = [i for i, q in enumerate(free[g]) if q[0] == 50]
-                    wide = [i for i, q in enumerate(free[g]) if q[0] != 50]
-                    sd = side_pref.get(k, {})
-                    if wide and sd:  # put a winger on the side he has started on most this season
-                        want = "L" if sd.get("L", 0) >= sd.get("R", 0) else "R"
-                        wide = sorted(wide, key=lambda i: (free[g][i][0] < 50) != (want == "L"))
-                    striker = k == centre_fwd
-                    j = (cen or wide)[0] if striker else (wide or cen)[0]
-                if not f["xi"] and g == "MID" and shape == "4-2-3-1":
-                    ten = [i for i, q in enumerate(free[g]) if q[0] == 50]
-                    hold = sorted([i for i, q in enumerate(free[g]) if q[0] != 50], key=lambda i: free[g][i][0])
-                    mp = mid_pref.get(k, {})
-                    if k == the_ten and ten: j = ten[0]
-                    elif hold: j = hold[0] if mp.get("L", 0) >= mp.get("R", 0) else hold[-1]
-                    else: j = 0
-                xy = free[g].pop(j)
-            else: rest.append((k, v)); continue
-            out.append([k, xy[0], xy[1], round(min(v, 0.99) * 100)])
-        left = [xy for l in free.values() for xy in l]
-        for (k, v), xy in zip(rest, left): out.append([k, xy[0], xy[1], round(min(v, 0.99) * 100)])
-        out = fit_back_line(out)
-        # what the learned patterns changed from hand-set team news (nothing to compare when there is none)
-        ins = [k for k in names if k not in coords] if f["xi"] else []; outs = [r[0] for r in f["xi"] if r[0] not in names]
-        bench = [k for k in outs + f.get("bench", []) if k not in names and bl.get(k, 0) > 0]
-        # fill the rest of the 9-man bench from the model: next most likely available players, always with a back-up keeper
-        def avail(k):
-            nk = norm(k); return not any(nk == u or u.endswith(" " + nk) or nk.endswith(" " + u) for u in ruled)
-        spare = [k for k, v in sorted(bl.items(), key=lambda kv: -kv[1]) if v > 0 and k not in names and k not in bench]
-        spare += sorted((k for k in keys if k not in names and k not in bench and k not in spare and avail(k)), key=lambda k: -(data["players"][k].get("apps") if isinstance(data["players"][k].get("apps"), (int, float)) else 0))
-        if not any(kgroup(k, spos.get(k, "MID")) == "GK" for k in bench):
-            gk = [k for k in spare if kgroup(k, spos.get(k, "MID")) == "GK" or "goalkeeper" in (data["players"].get(k, {}).get("pos") or "").lower()]
-            if gk: bench.append(gk[0]); spare.remove(gk[0])
-        bench += spare[:max(0, 9 - len(bench))]
-        bench = bench[:9]
-        bench = list(dict.fromkeys(bench))
-        full_of = {short(n): n for n in pos}
-        virtual.append({"lg": {"Premier": "eng.1", "Champions": "uefa.champions"}.get(next((w for w in ("Premier", "Champions") if w in f.get("comp", "")), ""), "eng.league_cup"),
-                        "date": f["ko"], "name": "predicted", "players": [{"name": full_of.get(r[0], r[0]), "start": True, "pos": ""} for r in out]})
-        fx.append({"id": f["id"], "formation": shape if not f["xi"] else None, "xi": out, "bench": bench, "benchPct": {k: round(min(bl.get(k, 0), 0.99) * 100) for k in bench},
-                   "benchGroup": {k: kgroup(k, spos.get(k, "MID")) for k in bench}, "xiGroup": {k: g for k, _, g in xi}, "ins": ins, "outs": outs})
+        ruled = out_for(f, data.get("out", [])) + list(f.get("suspended", []))
+        dz = {}
+        for full, c in doubt_g.get(f["id"], {}).items():
+            k = next((q for q in data["players"] if PR.same(q, full)), short_name(full))
+            dz[k] = c
+        r = eng.predict(f, ruled, dz, virtual, shape=shape)
+        pct = r["pct"]
+        out = r["xi"]; ins, outs = [], []
+        if f.get("xi"):  # fresh team news: its XI and positions, chances blended with the model
+            news = {q[0]: q[3] / 100 for q in f["xi"]}
+            out = [[q[0], q[1], q[2], round(min(PR.CAP, W * news[q[0]] + (1 - W) * pct.get(q[0], 0)) * 100)] for q in f["xi"]]
+            mod = {q[0] for q in r["xi"]}
+            ins = [q for q in mod if q not in news]; outs = [q for q in news if q not in mod]
+            outs, ins = ins, outs  # "the model would have" vs "team news": show what news changed
+            ins, outs = [], []
+        names = [q[0] for q in out]
+        bench = [k for k in r["bench"] if k not in names][:9]
+        code = {"GK": "G", "LB": "LB", "CBL": "CD-L", "CBR": "CD-R", "RB": "RB", "DML": "LM", "DMR": "RM", "AM": "AM", "WL": "AM-L", "WR": "AM-R", "ST": "F"}
+        lg = "eng.1" if "Premier" in f.get("comp", "") else "uefa.champions" if "Champions" in f.get("comp", "") else "eng.league_cup"
+        virtual.append({"id": "v-" + f["id"], "virtual": True, "lg": lg, "date": f["ko"], "name": "predicted",
+                        "players": [{"name": eng.name_of.get(k, k), "start": True, "pos": code.get(r["slot"].get(k, ""), "")} for k in names],
+                        "mins": {k: 85 for k in names}})
+        fx.append({"id": f["id"], "formation": shape if not f.get("xi") else None, "xi": out, "bench": bench,
+                   "benchPct": {k: round(pct.get(k, 0) * 100) for k in bench},
+                   "roles": {k: r["role"].get(k) for k in names}, "benchRoles": {k: eng.role_starts([g for g in hist if g["date"] < f["ko"]]).get(k, {}).get("recent", {}) for k in bench},
+                   "reasons": {k: v for k, v in r["reasons"].items() if k in names or k in bench},
+                   "ins": ins, "outs": outs})
     # what the model learned
     lg = [g for g in games if kind(g["lg"]) == "league"]
     changes = []
@@ -571,8 +539,8 @@ def main():
     model = {
         "updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
         "games": len(games),
-        "accuracy": round(acc * 100), "baseline": round(naive * 100),
-        "params": {"half_life_games": best[0], "rest_penalty": best[1], "big_game_next_penalty": best[2], "other_comp_weight": best[3], "form_weight": best[4], "league_rest_penalty": best[5]},
+        "accuracy": round(bt["hit"] * 100), "baseline": round(bt["naive"] * 100), "backtestGames": bt["games"], "calibration": bt["calibration"],
+        "params": {"half_life_games": best[0], "rest_penalty": best[1], "big_game_next_penalty": best[2], "other_comp_weight": best[3], "form_weight": eng.P["form"], "fatigue": eng.P["fatigue"], "congestion": eng.P["congest"], "spread": eng.P["sigma"], "role_half_life": eng.P["half_life"]},
         "cupChanges": round(sum(changes) / len(changes), 1) if changes else None,
         "leagueStarts": sorted(starts.items(), key=lambda kv: -kv[1])[:14],
         "leagueGames": len(lg),
