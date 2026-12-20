@@ -89,6 +89,12 @@ for f in D["fixtures"]:
                     swapped = [b_ if x == s_ else x for x in ds]
                     ok = not any("L" in rl(swapped[a]) and "R" in rl(swapped[b]) and "C" in rl(swapped[c]) and "C" in rl(swapped[d]) for a, b, c, d in itertools.permutations(range(4)))
                 check(ok, f"{f['id']}: {b_} ({bp}%) is on the bench ahead of starter {s_} ({sp}%)")
+    # generated text must read properly: nothing empty, no dangling "in for ." style gaps
+    import re as _re
+    w = str(f.get("why") or "")
+    check(len(w) > 40 and not _re.search(r"\bfor\s*\.|\bin for\s*[.,]|[,:]\s*\.|\s\.|\.\.|\bNone\b|\bnan\b|undefined", w), f"{f['id']}: garbled reason text: {w[:80]}")
+    if back:
+        check(len(back[0].get("ins", [])) == len(back[0].get("outs", [])), f"{f['id']}: 'changed from team news' lists {len(back[0].get('ins', []))} in but {len(back[0].get('outs', []))} out")
     if not f.get("xi"):
         check(f.get("why") and not str(f["why"]).startswith("Ten days away") and "sharpen this after" not in str(f["why"]), f"{f['id']}: old hand-written reason left on a model pick")
 

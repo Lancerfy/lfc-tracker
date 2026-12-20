@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:38+00:00",
+ "updated": "2026-12-20T17:44+00:00",
  "games": 25,
  "accuracy": 84,
  "baseline": 80,
@@ -73,6 +73,7 @@
  "fixtures": [
   {
    "id": "hull",
+   "formation": "4-2-3-1",
    "xi": [
     [
      "Alisson",
@@ -82,50 +83,50 @@
     ],
     [
      "Wirtz",
-     30,
-     52,
+     50,
+     38,
      81
     ],
     [
      "Isak",
      50,
-     16,
+     15,
      73
     ],
     [
      "Mac Allister",
-     50,
-     56,
+     35,
+     58,
      68
     ],
     [
      "Barcola",
-     16,
-     30,
+     14,
+     36,
      67
     ],
     [
      "Muñoz",
-     84,
-     30,
+     86,
+     36,
      63
     ],
     [
      "Nyoni",
-     70,
-     52,
+     65,
+     58,
      51
-    ],
-    [
-     "Jacquet",
-     62,
-     77,
-     99
     ],
     [
      "Kerkez",
      14,
      72,
+     99
+    ],
+    [
+     "Jacquet",
+     62,
+     77,
      99
     ],
     [
@@ -182,28 +183,17 @@
     "Barcola": "FWD",
     "Muñoz": "FWD",
     "Nyoni": "MID",
-    "Jacquet": "DEF",
     "Kerkez": "DEF",
+    "Jacquet": "DEF",
     "Szoboszlai": "DEF",
     "Gomez": "DEF"
    },
-   "ins": [
-    "Alisson",
-    "Wirtz",
-    "Isak",
-    "Mac Allister",
-    "Barcola",
-    "Muñoz",
-    "Nyoni",
-    "Jacquet",
-    "Kerkez",
-    "Szoboszlai",
-    "Gomez"
-   ],
+   "ins": [],
    "outs": []
   },
   {
    "id": "villa",
+   "formation": "4-2-3-1",
    "xi": [
     [
      "Alisson",
@@ -213,44 +203,44 @@
     ],
     [
      "Wirtz",
-     30,
-     52,
+     50,
+     38,
      81
     ],
     [
      "Isak",
      50,
-     16,
+     15,
      73
     ],
     [
      "Mac Allister",
-     50,
-     56,
+     35,
+     58,
      68
     ],
     [
      "Barcola",
-     16,
-     30,
+     14,
+     36,
      67
     ],
     [
      "Muñoz",
-     84,
-     30,
+     86,
+     36,
      63
     ],
     [
      "Nyoni",
-     70,
-     52,
+     65,
+     58,
      51
     ],
     [
-     "Araujo",
-     62,
-     77,
+     "Kerkez",
+     14,
+     72,
      99
     ],
     [
@@ -260,9 +250,9 @@
      99
     ],
     [
-     "Kerkez",
-     14,
-     72,
+     "Araujo",
+     62,
+     77,
      99
     ],
     [
@@ -313,28 +303,17 @@
     "Barcola": "FWD",
     "Muñoz": "FWD",
     "Nyoni": "MID",
-    "Araujo": "DEF",
-    "Jacquet": "DEF",
     "Kerkez": "DEF",
+    "Jacquet": "DEF",
+    "Araujo": "DEF",
     "Szoboszlai": "DEF"
    },
-   "ins": [
-    "Alisson",
-    "Wirtz",
-    "Isak",
-    "Mac Allister",
-    "Barcola",
-    "Muñoz",
-    "Nyoni",
-    "Araujo",
-    "Jacquet",
-    "Kerkez",
-    "Szoboszlai"
-   ],
+   "ins": [],
    "outs": []
   },
   {
    "id": "coventry",
+   "formation": "4-2-3-1",
    "xi": [
     [
      "Alisson",
@@ -344,44 +323,44 @@
     ],
     [
      "Wirtz",
-     30,
-     52,
+     50,
+     38,
      81
     ],
     [
      "Isak",
      50,
-     16,
+     15,
      73
     ],
     [
      "Mac Allister",
-     50,
-     56,
+     35,
+     58,
      68
     ],
     [
      "Barcola",
-     16,
-     30,
+     14,
+     36,
      67
     ],
     [
      "Muñoz",
-     84,
-     30,
+     86,
+     36,
      63
     ],
     [
      "Nyoni",
-     70,
-     52,
+     65,
+     58,
      51
     ],
     [
-     "Araujo",
-     62,
-     77,
+     "Kerkez",
+     14,
+     72,
      99
     ],
     [
@@ -391,9 +370,9 @@
      99
     ],
     [
-     "Kerkez",
-     14,
-     72,
+     "Araujo",
+     62,
+     77,
      99
     ],
     [
@@ -444,24 +423,12 @@
     "Barcola": "FWD",
     "Muñoz": "FWD",
     "Nyoni": "MID",
-    "Araujo": "DEF",
-    "Jacquet": "DEF",
     "Kerkez": "DEF",
+    "Jacquet": "DEF",
+    "Araujo": "DEF",
     "Szoboszlai": "DEF"
    },
-   "ins": [
-    "Alisson",
-    "Wirtz",
-    "Isak",
-    "Mac Allister",
-    "Barcola",
-    "Muñoz",
-    "Nyoni",
-    "Araujo",
-    "Jacquet",
-    "Kerkez",
-    "Szoboszlai"
-   ],
+   "ins": [],
    "outs": []
   }
  ],

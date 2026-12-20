@@ -263,7 +263,7 @@ def auto_why(f, prev, injured, league_changes=None, doubts=()):
     """Plain-English reason for a pick made from selection patterns alone."""
     ban = list(f.get("suspended", []))
     inj = [short_name(n) for n in injured if short_name(n) not in ban and n not in ban]
-    s = "No fresh team news yet, so this is the model's pick from Iraola's team selections this season."
+    s = "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual " + (f.get("_shape") or "4-2-3-1") + "."
     if ban: s += " Banned: " + ", ".join(ban) + "."
     if inj: s += " Out: " + ", ".join(inj[:6]) + "."
     if doubts: s += " Doubtful (their chance of starting is cut to match): " + ", ".join(doubts) + "."
@@ -412,6 +412,19 @@ def main():
     log = json.loads(logf.read_text()) if logf.exists() else []
     spos = {}
     for n, g in pos.items(): spos[short(n)] = g
+    # his usual shape: 4-2-3-1 when a central attacking midfielder plays behind a striker with a wide man each side
+    shapes = {}
+    for g in games:
+        cs = [str(p.get("pos") or "") for p in g["players"] if p["start"]]
+        sh = "4-2-3-1" if "AM" in cs and "AM-L" in cs and "AM-R" in cs else "4-3-3"
+        if kind(g["lg"]) == "league": shapes[sh] = shapes.get(sh, 0) + 1
+    shape = max(shapes, key=shapes.get) if shapes else "4-3-3"
+    mid_pref = {}  # midfielders: starts as the 10 (AM) or holding on the left/right (LM/RM, DM-L/DM-R)
+    for g in games:
+        for p in g["players"]:
+            c = str(p.get("pos") or "")
+            sl = "AM" if c == "AM" else "L" if c in ("LM", "DM-L", "CM-L") else "R" if c in ("RM", "DM-R", "CM-R") else None
+            if p["start"] and sl: d_ = mid_pref.setdefault(short(p["name"]), {}); d_[sl] = d_.get(sl, 0) + 1
     side_pref = {}  # forwards: starts on the left, right or through the middle (ESPN position codes)
     for g in games:
         for p in g["players"]:
@@ -464,12 +477,17 @@ def main():
         free = {}
         for r in f["xi"]:
             if r[0] not in names: free.setdefault(kgroup(r[0], "MID"), []).append((r[1], r[2]))
-        if not f["xi"]:  # no team news: lay the XI out in a 4-3-3 shape
-            free = {"GK": [(50, 92)], "DEF": [(14, 72), (38, 77), (62, 77), (86, 72)], "MID": [(30, 52), (50, 56), (70, 52)], "FWD": [(16, 30), (84, 30), (50, 16)]}
+        if not f["xi"]:  # no team news: lay the XI out in his most-used shape this season
+            if shape == "4-2-3-1":  # two holding midfielders, a 10 behind the striker, wide men either side of the 10
+                free = {"GK": [(50, 92)], "DEF": [(14, 72), (38, 77), (62, 77), (86, 72)], "MID": [(35, 58), (65, 58), (50, 38)], "FWD": [(14, 36), (86, 36), (50, 15)]}
+            else:
+                free = {"GK": [(50, 92)], "DEF": [(14, 72), (38, 77), (62, 77), (86, 72)], "MID": [(30, 52), (50, 56), (70, 52)], "FWD": [(16, 30), (84, 30), (50, 16)]}
         rest = []
         out = []
         # the striker's slot goes to the picked forward who has started through the middle most (ties: listed as a striker, then likeliest)
         fw = [(k, v) for k, v, g in xi if g == "FWD" and k not in coords]
+        mids = [k for k, v, g in xi if g == "MID" and k not in coords]
+        the_ten = max(mids, key=lambda k: (mid_pref.get(k, {}).get("AM", 0), bl.get(k, 0))) if mids else None
         centre_fwd = max(fw, key=lambda kv: (side_pref.get(kv[0], {}).get("C", 0), "striker" in (data["players"].get(kv[0], {}).get("pos") or "").lower(), kv[1]))[0] if fw else None
         for k, v, g in xi:
             if k in coords: xy = coords[k]
@@ -485,13 +503,21 @@ def main():
                         wide = sorted(wide, key=lambda i: (free[g][i][0] < 50) != (want == "L"))
                     striker = k == centre_fwd
                     j = (cen or wide)[0] if striker else (wide or cen)[0]
+                if not f["xi"] and g == "MID" and shape == "4-2-3-1":
+                    ten = [i for i, q in enumerate(free[g]) if q[0] == 50]
+                    hold = sorted([i for i, q in enumerate(free[g]) if q[0] != 50], key=lambda i: free[g][i][0])
+                    mp = mid_pref.get(k, {})
+                    if k == the_ten and ten: j = ten[0]
+                    elif hold: j = hold[0] if mp.get("L", 0) >= mp.get("R", 0) else hold[-1]
+                    else: j = 0
                 xy = free[g].pop(j)
             else: rest.append((k, v)); continue
             out.append([k, xy[0], xy[1], round(min(v, 0.99) * 100)])
         left = [xy for l in free.values() for xy in l]
         for (k, v), xy in zip(rest, left): out.append([k, xy[0], xy[1], round(min(v, 0.99) * 100)])
         out = fit_back_line(out)
-        ins = [k for k in names if k not in coords]; outs = [r[0] for r in f["xi"] if r[0] not in names]
+        # what the learned patterns changed from hand-set team news (nothing to compare when there is none)
+        ins = [k for k in names if k not in coords] if f["xi"] else []; outs = [r[0] for r in f["xi"] if r[0] not in names]
         bench = [k for k in outs + f.get("bench", []) if k not in names and bl.get(k, 0) > 0]
         # fill the rest of the 9-man bench from the model: next most likely available players, always with a back-up keeper
         def avail(k):
@@ -504,7 +530,7 @@ def main():
         bench += spare[:max(0, 9 - len(bench))]
         bench = bench[:9]
         bench = list(dict.fromkeys(bench))
-        fx.append({"id": f["id"], "xi": out, "bench": bench, "benchPct": {k: round(min(bl.get(k, 0), 0.99) * 100) for k in bench},
+        fx.append({"id": f["id"], "formation": shape if not f["xi"] else None, "xi": out, "bench": bench, "benchPct": {k: round(min(bl.get(k, 0), 0.99) * 100) for k in bench},
                    "benchGroup": {k: kgroup(k, spos.get(k, "MID")) for k in bench}, "xiGroup": {k: g for k, _, g in xi}, "ins": ins, "outs": outs})
     # what the model learned
     lg = [g for g in games if kind(g["lg"]) == "league"]
@@ -555,7 +581,9 @@ def main():
     for i, f in enumerate(sched):
         if not f.get("xi") and (f.get("whyAuto") or not f.get("why") or f["id"] in dropped or str(f.get("why")).startswith("No team news yet")):
             inj = [n for n in out_for(f, data.get("out", [])) if n not in f.get("unavailable", [])]
+            f["_shape"] = shape
             f["why"] = auto_why(f, sched[i - 1] if i else None, inj, league_changes, [short_name(o[0]) for o in data.get("out", []) if o[1] == "doubt"]); f["whyAuto"] = True
+            f.pop("_shape", None)
     (D / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
     (D / "model.json").write_text(json.dumps(model, ensure_ascii=False, indent=1))
     print(json.dumps({k: v for k, v in model.items() if k != "fixtures"}, ensure_ascii=False))
