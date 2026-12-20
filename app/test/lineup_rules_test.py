@@ -73,6 +73,19 @@ for f in D["fixtures"]:
     check(len(bn) == 9 and not set(bn) & set(xi), f"{f['id']}: predicted bench has {len(bn)} players or repeats a starter")
     for n in M.out_for(f, D.get("out", [])) + list(f.get("suspended", [])):
         check(not [p for p in bn if same(p, n)], f"{f['id']}: {n} is ruled out but on the predicted bench")
+    # the XI is the likeliest valid eleven: nobody on the bench has a higher chance than a starter in the same
+    # position group, unless the starter is the only way to field a proper back line (e.g. a right-back)
+    if back and not f.get("xi"):
+        m0 = back[0]; pct = {r[0]: r[3] for r in m0["xi"]}
+        for b_, bp in m0.get("benchPct", {}).items():
+            g = m0.get("benchGroup", {}).get(b_)
+            for s_, sp in pct.items():
+                if m0.get("xiGroup", {}).get(s_) != g or bp <= sp: continue
+                ok = False
+                if g == "DEF":
+                    swapped = [b_ if x == s_ else x for x in ds]
+                    ok = not any("L" in rl(swapped[a]) and "R" in rl(swapped[b]) and "C" in rl(swapped[c]) and "C" in rl(swapped[d]) for a, b, c, d in itertools.permutations(range(4)))
+                check(ok, f"{f['id']}: {b_} ({bp}%) is on the bench ahead of starter {s_} ({sp}%)")
     if not f.get("xi"):
         check(f.get("why") and not str(f["why"]).startswith("Ten days away") and "sharpen this after" not in str(f["why"]), f"{f['id']}: old hand-written reason left on a model pick")
 

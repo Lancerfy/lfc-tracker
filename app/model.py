@@ -458,7 +458,9 @@ def main():
             if gk: bench.append(gk[0]); spare.remove(gk[0])
         bench += spare[:max(0, 9 - len(bench))]
         bench = bench[:9]
-        fx.append({"id": f["id"], "xi": out, "bench": list(dict.fromkeys(bench)), "ins": ins, "outs": outs})
+        bench = list(dict.fromkeys(bench))
+        fx.append({"id": f["id"], "xi": out, "bench": bench, "benchPct": {k: round(min(bl.get(k, 0), 0.99) * 100) for k in bench},
+                   "benchGroup": {k: kgroup(k, spos.get(k, "MID")) for k in bench}, "xiGroup": {k: g for k, _, g in xi}, "ins": ins, "outs": outs})
     # what the model learned
     lg = [g for g in games if kind(g["lg"]) == "league"]
     changes = []
