@@ -112,4 +112,9 @@ assert r["problems"] == [] and sum(1 for c in w.calls if c[1].startswith(S.ESPN_
 # 13. an open issue someone else's check opened is reused, never duplicated
 w = World(issues=[{"number": 4, "title": S.ISSUE_TITLE, "state": "open"}]); r = go(w, FT + timedelta(hours=4), NOSPURS, why="self-repair (worker): result")
 assert len(w.issues) == 1 and r["issue"] == 4
+# 14. publishing failed (someone else pushed mid-run): one fresh full run; a repair run that fails doesn't loop
+w = World(); r = S.run({"REPO": "Lancerfy/lfc-tracker", "GH_TOKEN": "tok", "PUBLISH": "failure"}, call=w.call, sleep=w.sleep, now=FT + timedelta(hours=1), data=NOSPURS)
+d = w.dispatches("daily.yml"); assert len(d) == 1 and "publish failed" in d[0][2]["inputs"]["why"] and not w.issues, (w.calls, r)
+w = World(); S.run({"REPO": "Lancerfy/lfc-tracker", "GH_TOKEN": "tok", "PUBLISH": "failure", "WHY": "self-repair (GitHub check): publish failed"}, call=w.call, sleep=w.sleep, now=FT + timedelta(hours=5), data=GOOD)
+assert not w.dispatches()
 print("SELFCHECK PASS")

@@ -105,7 +105,11 @@ jobs:
           npm install -g playwright@1.63.0
           npx -y playwright@1.63.0 install --with-deps chromium
       - name: Test and publish
+        id: publish
         if: steps.facts.outputs.full == 'yes'
+        # a failure here (another change pushed mid-run, or a test) is repaired by the self-check below with one
+        # fresh full run, and reported as ONE issue only if that doesn't fix it, so no "run failed" emails
+        continue-on-error: true
         env:
           GIT_NAME: github-actions[bot]
           GIT_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
@@ -119,4 +123,5 @@ jobs:
           REPO: ${{ github.repository }}
           WHY: ${{ inputs.why }}
           HAS_WORKER_TOKEN: ${{ secrets.LFC_WORKER_GH_TOKEN != '' }}
+          PUBLISH: ${{ steps.publish.outcome }}
         run: python3 -I selfcheck.py

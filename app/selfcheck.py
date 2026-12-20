@@ -10,7 +10,8 @@ and checked again 5 minutes later. Only what that can't fix goes into ONE GitHub
 owner), which is closed automatically once every check passes.
 
   python3 -I selfcheck.py     needs GH_TOKEN and REPO; WHY = why this run started (a "self-repair" run won't
-                              ask for another); HAS_WORKER_TOKEN = "true" if the LFC_WORKER_GH_TOKEN secret is set.
+                              ask for another); HAS_WORKER_TOKEN = "true" if the LFC_WORKER_GH_TOKEN secret is set;
+                              PUBLISH = outcome of the publish step ("failure" -> one fresh full run).
 """
 import json, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime, timezone, timedelta
@@ -153,7 +154,11 @@ def run(env, call=http, sleep=time.sleep, now=None, data=None):
     if any(p["key"] in ("worker", "worker-token-missing") for p in wp):
         st = gh.dispatch("alerts.yml"); tried.append(f"redeployed the alert service (GitHub said {st})")
         sleep(300); h = health(); wp = worker_problems(h, game, now, has_secret)
-    if probs and not why.startswith("self-repair"):
+    if env.get("PUBLISH") == "failure" and not why.startswith("self-repair"):   # e.g. another change was pushed mid-run
+        st = gh.dispatch("daily.yml", {"mode": "full", "why": "self-repair (GitHub check): publish failed"})
+        tried.append(f"publishing failed, so asked for a fresh full refresh (GitHub said {st})")
+        probs = [p for p in probs if p["key"] not in REPAIRABLE]
+    elif probs and not why.startswith("self-repair"):
         st = gh.dispatch("daily.yml", {"mode": "full", "why": "self-repair (GitHub check): " + ",".join(p["key"] for p in probs)})
         tried.append(f"asked for a full data refresh (GitHub said {st})")
         probs = [p for p in probs if p["key"] not in REPAIRABLE]   # judged by the repair run

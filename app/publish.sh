@@ -16,7 +16,7 @@ fi
 ok=0
 for i in 1 2 3 4; do
   if ! git pull -q --rebase origin main; then git rebase --abort 2>/dev/null || true; echo "PUSH FAILED: GitHub has conflicting changes; pull, merge and rerun"; exit 1; fi
-  if git push -q origin main; then ok=1; break; fi; sleep $((i*2))
+  if git push -q origin HEAD:main; then ok=1; break; fi; sleep $((i*2))
 done
 [ "$ok" = 1 ] || { echo "PUSH FAILED"; exit 1; }
 echo "PUSHED $(git rev-parse --short HEAD)"
