@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T10:57:16Z",
- "updatedLabel": "Sun 20 Dec, 10:57am",
+ "updated": "2026-12-20T16:22:34Z",
+ "updatedLabel": "Sun 20 Dec, 4:22pm",
  "fixtures": [
   {
    "id": "hull",
@@ -12,86 +12,9 @@
     "Saturday 26 December, 5:30pm UK",
     "4-2-3-1"
    ],
-   "xi": [
-    [
-     "Alisson",
-     50,
-     92,
-     90
-    ],
-    [
-     "Gomez",
-     86,
-     72,
-     55
-    ],
-    [
-     "Araujo",
-     62,
-     77,
-     75
-    ],
-    [
-     "Jacquet",
-     38,
-     77,
-     80
-    ],
-    [
-     "Kerkez",
-     14,
-     72,
-     80
-    ],
-    [
-     "Szoboszlai",
-     35,
-     55,
-     75
-    ],
-    [
-     "Mac Allister",
-     65,
-     55,
-     70
-    ],
-    [
-     "Muñoz",
-     84,
-     34,
-     60
-    ],
-    [
-     "Wirtz",
-     50,
-     36,
-     85
-    ],
-    [
-     "Barcola",
-     16,
-     34,
-     60
-    ],
-    [
-     "Isak",
-     50,
-     14,
-     85
-    ]
-   ],
-   "bench": [
-    "Mamardashvili",
-    "Van Dijk",
-    "Frimpong",
-    "Tsimikas",
-    "Nyoni",
-    "McConnell",
-    "Gakpo",
-    "Ngumoha",
-    "Koumas"
-   ],
-   "why": "Ten days away, so this is an early guess: the strongest league side again, because Hull is followed by Aston Villa away on 30 December and Coventry at home on 2 January. Van Dijk's fitness is the big unknown, and anyone tired after Spurs could be rested. I'll sharpen this after the Spurs game.",
+   "xi": [],
+   "bench": [],
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season. Banned: Araujo. Out: Jaros, Bradley, Leoni, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Hull City (6th in the league)",
    "opp": [
     "Beat Tottenham 2-0 in their most recent league game",
@@ -112,7 +35,8 @@
    ],
    "suspended": [
     "Araujo"
-   ]
+   ],
+   "whyAuto": true
   },
   {
    "id": "villa",
@@ -124,86 +48,9 @@
     "Wednesday 30 December, 8:15pm UK",
     "4-2-3-1"
    ],
-   "xi": [
-    [
-     "Alisson",
-     50,
-     92,
-     85
-    ],
-    [
-     "Gomez",
-     86,
-     72,
-     50
-    ],
-    [
-     "Araujo",
-     62,
-     77,
-     60
-    ],
-    [
-     "Jacquet",
-     38,
-     77,
-     75
-    ],
-    [
-     "Kerkez",
-     14,
-     72,
-     65
-    ],
-    [
-     "Szoboszlai",
-     35,
-     55,
-     60
-    ],
-    [
-     "Mac Allister",
-     65,
-     55,
-     55
-    ],
-    [
-     "Muñoz",
-     84,
-     34,
-     55
-    ],
-    [
-     "Wirtz",
-     50,
-     36,
-     80
-    ],
-    [
-     "Barcola",
-     16,
-     34,
-     55
-    ],
-    [
-     "Isak",
-     50,
-     14,
-     80
-    ]
-   ],
-   "bench": [
-    "Mamardashvili",
-    "Van Dijk",
-    "Frimpong",
-    "Tsimikas",
-    "Nyoni",
-    "McConnell",
-    "Gakpo",
-    "Ngumoha",
-    "Koumas"
-   ],
-   "why": "Two weeks away, so this is a very early guess. It's the second away game in four days after Hull, so expect some rotation: Gomez, Nyoni and McConnell are the likeliest to come in. I'll sharpen it after Hull.",
+   "xi": [],
+   "bench": [],
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Aston Villa (9th in the league)",
    "opp": [
     "Kick-off and venue from the published festive schedule; times can still change",
@@ -220,7 +67,8 @@
     "id": "401879194"
    },
    "tv": "Sky Sports",
-   "unavailable": []
+   "unavailable": [],
+   "whyAuto": true
   },
   {
    "id": "coventry",
@@ -233,7 +81,7 @@
    ],
    "xi": [],
    "bench": [],
-   "why": "No team news yet, so this pick comes from Iraola's selection patterns this season alone. It's updated as team news comes in.",
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Coventry (14th in the league)",
    "opp": [
     "Kick-off and venue from ESPN's fixture list; times can still change for TV"
@@ -248,7 +96,8 @@
     "league": "eng.1",
     "id": "401879181"
    },
-   "unavailable": []
+   "unavailable": [],
+   "whyAuto": true
   }
  ],
  "players": {
@@ -954,12 +803,62 @@
  "news": [
   {
    "date": "20 Dec",
+   "title": "Isak's bending runs, Wirtz's dual role and jumping defenders: Why Liverpool's pressing is improving",
+   "body": "Andoni Iraola's team's pressing has been inconsistent at times, but the display against Tottenham suggests they may have turned a corner",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7876498/2026/12/20/liverpool-pressing-iraola-tottenham/",
+   "tier": 2,
+   "ts": "2026-12-20T15:49:49Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "'Meant the world to me' - Andy Robertson sends thanks for Anfield reception",
+   "body": "Andy Robertson said the reception he was given at Anfield on Saturday ‘meant the world’.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/meant-the-world-to-me-andy-robertson-sends-thanks-for-anfield-reception",
+   "tier": 1,
+   "ts": "2026-12-20T14:51:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
    "title": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
    "body": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
    "src": "ESPN",
    "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
    "tier": 2,
-   "ts": "2026-12-20T10:06:35Z",
+   "ts": "2026-12-20T14:28:20Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "WSL team news: Confirmed Liverpool line-up against Crystal Palace",
+   "body": "Liverpool name an unchanged Barclays Women’s Super League line-up for today’s clash with Crystal Palace.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/wsl-team-news-confirmed-liverpool-line-up-against-crystal-palace",
+   "tier": 1,
+   "ts": "2026-12-20T13:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Gallery: LFC Women's Tommy Hilfiger matchday fits",
+   "body": "View our photo gallery of Liverpool FC Women’s TOMMY HILFIGER matchday styles today.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/gallery-lfc-women-tommy-hilfiger-matchday-fits",
+   "tier": 1,
+   "ts": "2026-12-20T12:46:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Tottenham's De Zerbi slams officials in defeat: 'We're waiting for another excuse'",
+   "body": "Tottenham Hotspur head coach Roberto De Zerbi has lamented the decision not to award his side a \"clear penalty\" in his team's 2-1 defeat to Liverpool.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
+   "tier": 2,
+   "ts": "2026-12-20T11:42:52Z",
    "auto": true
   },
   {
@@ -994,16 +893,6 @@
   },
   {
    "date": "20 Dec",
-   "title": "Liverpool 2-1 Tottenham Hotspur: Watch extended highlights and full match",
-   "body": "Watch extended highlights and the whole of Liverpool's 2-1 victory against Tottenham Hotspur in the Premier League.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-tottenham-hotspur-watch-extended-highlights-full-match",
-   "tier": 1,
-   "ts": "2026-12-20T07:40:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
    "title": "Cody Gakpo reminds Liverpool what they nearly lost as Andoni Iraola changes raise big questions",
    "body": "Morgan King with the talking points from Liverpool's Premier League home win over Tottenham Hotspur on Saturday evening",
    "src": "Liverpool Echo",
@@ -1014,7 +903,7 @@
   },
   {
    "date": "20 Dec",
-   "title": "Cody Gakpo's sliding-doors moment has worked out for him and Liverpool",
+   "title": "Cody Gakpo's Sliding Doors moment has worked out for him and Liverpool",
    "body": "The Netherlands forward almost left Liverpool in the summer. He's now integral to Andoni Iraola's team",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7875592/2026/12/20/cody-gakpo-liverpool-manchester-city-tottenham/",
@@ -1074,42 +963,12 @@
   },
   {
    "date": "19 Dec",
-   "title": "Watch Andoni Iraola's press conference after Liverpool 2-1 Tottenham Hotspur",
-   "body": "Watch Andoni Iraola's press conference after Liverpool's 2-1 victory against Tottenham Hotspur at Anfield.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-post-tottenham-hotspur-press-conference",
-   "tier": 1,
-   "ts": "2026-12-19T21:03:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
    "title": "Roberto De Zerbi: Tottenham denied 'clear penalty' in Liverpool loss",
    "body": "Spurs appeals were waved away after Bradley Barcola appeared to trip Destiny Udogie.",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7875387/2026/12/19/roberto-de-zerbi-spurs-liverpool-penalty/",
    "tier": 2,
    "ts": "2026-12-19T21:02:33Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Tottenham's De Zerbi slams officials in defeat: 'We're waiting for another excuse'",
-   "body": "Tottenham Hotspur head coach Roberto De Zerbi has lamented the decision not to award his side a \"clear penalty\" in his team's 2-1 defeat to Liverpool.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
-   "tier": 2,
-   "ts": "2026-12-19T20:55:22Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Andoni Iraola press conference: 'Deserved' win over Spurs, Gakpo impact, Szoboszlai and more",
-   "body": "Andoni Iraola believed Liverpool were fully deserving of their hard-fought victory over Tottenham Hotspur on Saturday evening.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-2-1-tottenham-hotspur",
-   "tier": 1,
-   "ts": "2026-12-19T20:48:00Z",
    "auto": true
   },
   {
@@ -1200,16 +1059,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
    "tier": 2,
    "ts": "2026-12-18T09:15:33Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Has Anfield lost its fear factor?",
-   "body": "The Merseysiders' famous home has been far from a fortress in 2026",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7869796/2026/12/18/liverpool-anfield-home-record/",
-   "tier": 2,
-   "ts": "2026-12-18T05:30:35Z",
    "auto": true
   },
   {
@@ -1506,6 +1355,15 @@
    31
   ],
   [
+   "Brighton",
+   16,
+   9,
+   3,
+   4,
+   21,
+   30
+  ],
+  [
    "Liverpool",
    16,
    8,
@@ -1513,15 +1371,6 @@
    3,
    7,
    29
-  ],
-  [
-   "Brighton",
-   15,
-   8,
-   3,
-   4,
-   17,
-   27
   ],
   [
    "Leeds",
@@ -1596,12 +1445,21 @@
    20
   ],
   [
-   "Everton",
-   15,
+   "Nottm Forest",
+   16,
    4,
    6,
-   5,
+   6,
    -4,
+   18
+  ],
+  [
+   "Everton",
+   16,
+   4,
+   6,
+   6,
+   -5,
    18
   ],
   [
@@ -1614,13 +1472,13 @@
    16
   ],
   [
-   "Nottm Forest",
-   15,
+   "Sunderland",
+   16,
    3,
-   6,
-   6,
-   -5,
-   15
+   5,
+   8,
+   -11,
+   14
   ],
   [
    "Fulham",
@@ -1632,21 +1490,21 @@
    13
   ],
   [
-   "Sunderland",
-   15,
+   "Crystal Palace",
+   16,
    3,
-   4,
-   8,
-   -11,
-   13
+   3,
+   10,
+   -16,
+   12
   ],
   [
    "Ipswich",
-   15,
+   16,
    3,
    3,
-   9,
-   -13,
+   10,
+   -17,
    12
   ],
   [
@@ -1656,15 +1514,6 @@
    5,
    8,
    -13,
-   11
-  ],
-  [
-   "Crystal Palace",
-   15,
-   3,
-   2,
-   10,
-   -16,
    11
   ]
  ],
@@ -2208,5 +2057,6 @@
   ]
  },
  "researchUpdated": "2026-12-18T14:40:00Z",
- "outUpdated": "2026-12-19T21:45:13Z"
+ "outUpdated": "2026-12-19T21:45:13Z",
+ "xiRule": 1
 }

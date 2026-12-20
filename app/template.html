@@ -102,7 +102,7 @@ ul{padding-left:20px}
 .col .f{background:var(--red)}.col .a{background:var(--mute);opacity:.55;border-radius:0 0 3px 3px}
 .col.cup .f{background:var(--teal)}
 .axis{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;color:var(--mute)}
-.axis span{writing-mode:vertical-rl;transform:rotate(180deg);height:92px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px;line-height:20px;justify-self:center;padding-bottom:4px}
+.axis span{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;font-size:12px;line-height:20px;justify-self:center;align-self:start;padding-bottom:4px}
 .xgscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
 .xgin{min-width:100%}
 .key{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:8px 0 0}
@@ -125,11 +125,12 @@ ul{padding-left:20px}
 .mp h4{margin:0 0 4px;font:700 18px "Barlow Condensed",sans-serif}
 .mp .sc{font:800 30px "Barlow Condensed",sans-serif;margin:2px 0 8px}
 .wdl{display:flex;height:26px;border-radius:6px;overflow:hidden;font:600 13px Barlow,sans-serif;color:#fff}
-.wdl span{display:flex;align-items:center;justify-content:center;min-width:2.6em;white-space:nowrap}
+.wdl span{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
 .wdl .w{background:var(--red)}.wdl .d{background:#8a8580}.wdl .l{background:#1b1214}
+.wdl .l{box-shadow:inset 0 0 0 1px #5a4a4d}.wdlkey{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px;font:600 13px Barlow,sans-serif}.wdlkey span{display:flex;align-items:center;gap:5px;white-space:nowrap}.wdlkey i{width:10px;height:10px;border-radius:2px;display:inline-block}.wdlkey i.w{background:var(--red)}.wdlkey i.d{background:#8a8580}.wdlkey i.l{background:#1b1214;box-shadow:inset 0 0 0 1px #8a8580}
 .strip{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:8px 0 4px}
 .strip span{display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--mute);text-align:center;line-height:1.2;overflow:hidden}
-.strip b{display:grid;place-items:center;width:100%;height:28px;border-radius:6px;font:700 12px Barlow,sans-serif;color:#fff;background:#d9d4ce;margin-bottom:2px}
+.strip b{display:grid;place-items:center;width:100%;height:28px;border-radius:6px;font:700 clamp(9px,2.9vw,12px) Barlow,sans-serif;letter-spacing:-.2px;color:#fff;background:#d9d4ce;margin-bottom:2px}
 .strip .S b{background:var(--red)}.strip .On b{background:#e98b98}.strip .B b{background:#8a8580}
 .pj td,.pj th{text-align:right}.pj td:first-child,.pj th:first-child{text-align:left}
 .pj tr.me td{font-weight:700;color:var(--red)}
@@ -257,9 +258,9 @@ th button[data-s]::after{content:" ↓";color:var(--red)}
 .rp{border-top:1px solid var(--line)}.rp:last-child{border-bottom:1px solid var(--line)}
 .rp summary{display:grid;grid-template-columns:minmax(0,1fr) 44px 46px 96px;gap:8px;align-items:center;padding:8px 2px;cursor:pointer;list-style:none;font-size:15px}
 .rp summary::-webkit-details-marker{display:none}
-.rp summary b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rp summary b{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:4px;min-width:0}.rp summary .pn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 .rp .av{font:700 19px "Barlow Condensed",sans-serif;text-align:right}.rp .gm{color:var(--mute);font-size:13px;text-align:right}
-.rp .tr{font-size:12px;font-weight:600}.rp .tr.up{color:#1f7a3a}.rp .tr.dn{color:var(--red)}
+.rp .tr{font-size:12px;font-weight:600;flex:none;white-space:nowrap}.rp .tr.up{color:#1f7a3a}.rp .tr.dn{color:var(--red)}
 .spk{display:flex;align-items:flex-end;gap:2px;height:26px}.spk i{flex:1;min-width:3px;border-radius:2px 2px 0 0;background:var(--mute)}
 .spk i.t{background:#0f5f2c}.spk i.g{background:#1f7a3a}.spk i.a{background:#b28a1e}.spk i.r{background:var(--red)}
 .rp ol{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:4px}
@@ -275,7 +276,7 @@ th button[data-s]::after{content:" ↓";color:var(--red)}
 .mr{border-top:1px solid var(--line)}.mr:last-child{border-bottom:1px solid var(--line)}
 .mr>summary{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 2px;cursor:pointer;list-style:none}.mr>summary::-webkit-details-marker{display:none}
 .mr .res{font:700 15px "Barlow Condensed",sans-serif;color:#fff;border-radius:6px;text-align:center;padding:2px 0}.res.w{background:#1f7a3a}.res.d{background:#7a6d70}.res.l{background:var(--red)}
-.mr .sc{font-weight:600;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mr .sc small{display:block;font-weight:400;font-size:13px;color:var(--mute)}.mr .dt{font-size:13px;color:var(--mute);text-align:right}
+.mr .sc{font-weight:600;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mr .sc small{display:block;font-weight:400;font-size:13px;color:var(--mute);overflow:hidden;text-overflow:ellipsis}.mr .dt{font-size:13px;color:var(--mute);text-align:right}
 .mrb{padding:2px 2px 16px}.mrb h4{margin:14px 0 6px;font-size:14px;text-transform:uppercase;letter-spacing:.4px;color:var(--mute)}
 .tl{display:grid;gap:4px;font-size:14px}.tl div{display:grid;grid-template-columns:minmax(0,1fr) 46px minmax(0,1fr);gap:8px;align-items:baseline}.tl .l{text-align:right}.tl .m{text-align:center;color:var(--mute);font-variant-numeric:tabular-nums}
 .tl small{color:var(--mute)}.tl .hd{font-weight:700;font-size:13px}
@@ -355,7 +356,7 @@ header.band{background:var(--red);padding-top:max(10px,env(safe-area-inset-top,0
 header .hrow{flex-wrap:nowrap}
 header .brand{gap:10px}
 header .brand svg{width:34px;filter:none}
-header h1{font-size:clamp(17px,4.7vw,30px);line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header h1{font-size:clamp(15px,4.7vw,30px);line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header .brand{flex:1;min-width:0}header .brand>div{min-width:0}
 header p{margin:1px 0 0;font-size:13px;opacity:.85}
 header .btn{min-height:36px;padding:4px 11px;font-size:13px;border-width:1.5px;flex:none}
@@ -363,6 +364,7 @@ footer.band{background:var(--deep);color:#fff}
 footer a{color:#fff}
 footer li{margin:4px 0;font-size:15px}
 @media(prefers-reduced-motion:no-preference){.chip{transition:transform .25s}.chip:hover{transform:translate(-50%,-50%) scale(1.06)}}
+@media (max-width:360px){.pitch{aspect-ratio:68/100}.chip{font-size:11px;width:28%}.chip .nm{padding:1px 4px}.rp summary{grid-template-columns:minmax(0,1fr) 34px 46px 70px;gap:6px}header h1{white-space:normal}}
 </style>
 </head>
 <body>
@@ -752,9 +754,9 @@ function mpred(f){
  if(!P||![P.win,P.draw,P.loss].every(Number.isFinite)){el.hidden=true;return}
  el.hidden=false;
  const opp=f.opponent||f.tab,sc=String(P.score||"").split("-"),[a,b]=f.home===false?[opp,"Liverpool"]:["Liverpool",opp],[x,y]=f.home===false?[sc[1],sc[0]]:[sc[0],sc[1]];
- const seg=(c,v,t)=>v>0?`<span class="${c}" style="width:${+v}%" title="${t}">${v>=9?`${t} ${+v}%`:""}</span>`:"";
+ const seg=(c,v,t)=>v>0?`<span class="${c}" style="width:${+v}%" title="${t} ${+v}%">${v>=13?`${+v}%`:""}</span>`:"",key=(c,v,t)=>`<span><i class="${c}"></i>${t} ${+v}%</span>`;
  const ed=SITE?eData[f.id]:null,ec=ed?.header?.competitions?.[0],done=f.result?String(f.result.score||""):ec?.status?.type?.completed?(()=>{const c=ec.competitors||[],h=c.find(x=>x.homeAway==="home"),a=c.find(x=>x.homeAway==="away");return h&&a?`${h.team?.shortDisplayName||h.team?.displayName||""} ${h.score??""}–${a.score??""} ${a.team?.shortDisplayName||a.team?.displayName||""}`:""})():"";
- el.innerHTML=(done?`<p class="note" style="margin:0 0 4px"><b>Final score:</b> ${esc(done)}</p>`:"")+`<h4>${done?"What the stats predicted":"Stats prediction"}</h4><div class="sc">${esc(a)} ${esc(x)}–${esc(y)} ${esc(b)}</div><div class="wdl" role="img" aria-label="Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%">${seg("w",P.win,"Win")}${seg("d",P.draw,"Draw")}${seg("l",P.loss,"Loss")}</div><p class="note">Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%. Expected goals ${(+P.xgFor).toFixed(1)} v ${(+P.xgAgainst).toFixed(1)}, from both teams' scoring and conceding this season${f.home===false?"":" and home advantage"}. ${esc(P.note||"")}</p>`;
+ el.innerHTML=(done?`<p class="note" style="margin:0 0 4px"><b>Final score:</b> ${esc(done)}</p>`:"")+`<h4>${done?"What the stats predicted":"Stats prediction"}</h4><div class="sc">${esc(a)} ${esc(x)}–${esc(y)} ${esc(b)}</div><div class="wdl" role="img" aria-label="Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%">${seg("w",P.win,"Win")}${seg("d",P.draw,"Draw")}${seg("l",P.loss,"Loss")}</div><div class="wdlkey" aria-hidden="true">${key("w",P.win,"Win")}${key("d",P.draw,"Draw")}${key("l",P.loss,"Loss")}</div><p class="note">Liverpool win ${+P.win}%, draw ${+P.draw}%, ${esc(opp)} win ${+P.loss}%. Expected goals ${(+P.xgFor).toFixed(1)} v ${(+P.xgAgainst).toFixed(1)}, from both teams' scoring and conceding this season${f.home===false?"":" and home advantage"}. ${esc(P.note||"")}</p>`;
 }
 // ---- Confirmed line-up, live ratings and match events (from ESPN on the site; from the saved team sheet otherwise)
 let pview=null,pviewFx=null;
@@ -972,7 +974,7 @@ function ratings(){
  P.sort((a,b)=>(k!=="apps"?((b.apps>=3)-(a.apps>=3)):0)||key(b)-key(a)||b.apps-a.apps);
  $("ratnote").textContent=`The app's own rating for every player in all ${G.length} games so far, worked out from ESPN's match stats (goals, assists, shots, fouls, cards, saves and goals conceded, plus the result). 6.0 is an average game. Games shows starts in brackets when a player also came off the bench. Bars show the last ten games, oldest on the left. Tap a player for every game.${k!=="apps"?" Players with fewer than three games are listed last.":""}`;
  $("rat").innerHTML=`<div class="rhd"><b></b><span>Avg</span><span>Games</span><span>Last ten</span></div>`+P.map(p=>{const d=p.f5-p.avg,tr=p.L.length>=6&&Math.abs(d)>=.15?`<span class="tr ${d>0?"up":"dn"}">${d>0?"▲":"▼"} ${p.f5.toFixed(1)}</span>`:"";
-  return `<details class="rp"><summary><b>${esc(p.n)} ${tr}</b><span class="av">${p.avg.toFixed(1)}</span><span class="gm">${p.apps}${p.apps!==p.st?` <small>(${p.st})</small>`:""}</span><span class="spk" aria-hidden="true">${p.L.slice(-10).map(x=>`<i class="${rcls(x.r)}" style="height:${Math.max(8,Math.min(100,(x.r-3)/7*100)).toFixed(0)}%"></i>`).join("")}</span></summary>
+  return `<details class="rp"><summary><b><span class="pn">${esc(p.n)}</span>${tr}</b><span class="av">${p.avg.toFixed(1)}</span><span class="gm">${p.apps}${p.apps!==p.st?` <small>(${p.st})</small>`:""}</span><span class="spk" aria-hidden="true">${p.L.slice(-10).map(x=>`<i class="${rcls(x.r)}" style="height:${Math.max(8,Math.min(100,(x.r-3)/7*100)).toFixed(0)}%"></i>`).join("")}</span></summary>
   <ol>${p.L.slice().reverse().map(x=>`<li><span class="rv ${rcls(x.r)}">${x.r.toFixed(1)}</span><span>${esc(x.g.opp)} (${x.g.ha==="H"?"H":"A"}) ${num(x.g.gf)}–${num(x.g.ga)}${x.s?"":" · came on"}${x.gl?" · "+"⚽".repeat(Math.min(x.gl,5)):""}${x.as?" · "+x.as+" assist"+(x.as>1?"s":""):""}</span><em>${esc(day(x.g.date))}</em></li>`).join("")}</ol></details>`}).join("");
 }
 function reports(){
@@ -1125,7 +1127,7 @@ function form(){
  const f=roll(3),a=roll(4),mx=3,x=i=>P+(W-P-8)*(i/(M.length-1)),y=v=>H-22-(H-34)*(v/mx);
  const line=(arr,c)=>`<polyline fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round" points="${arr.map((v,i)=>v==null?"":x(i).toFixed(1)+","+y(v).toFixed(1)).filter(Boolean).join(" ")}"/>`;
  const grid=[0,1,2,3].map(v=>`<line x1="${P}" x2="${W-8}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${P-6}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${v}</text>`).join("");
- const lab=[4,Math.floor((M.length+3)/2),M.length-1].map(i=>`<text x="${x(i)}" y="${H-4}" text-anchor="middle" font-size="12" fill="var(--mute)">${esc(M[i][0])}</text>`).join("");
+ const lab=[4,Math.floor((M.length+3)/2),M.length-1].map(i=>`<text x="${x(i)}" y="${H-4}" text-anchor="${i===M.length-1?"end":"middle"}" font-size="12" fill="var(--mute)">${esc(M[i][0])}</text>`).join("");
  svg.innerHTML=grid+line(a,"var(--mute)")+line(f,"var(--red)")+lab;
  const lf=f[f.length-1],la=a[a.length-1];
  $("formnote").textContent=`Last five games: ${lf.toFixed(2)} xG for and ${la.toFixed(2)} against per game.`;

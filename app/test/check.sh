@@ -23,6 +23,7 @@ python3 -I test/ics_test.py "$D/site"
 python3 -I test/injuries_test.py
 python3 -I test/watchdog_test.py
 python3 -I test/bookings_test.py
+python3 -I test/lineup_rules_test.py
 python3 -I test/clubsite_test.py
 python3 -I test/newsfeed_test.py
 python3 -I test/stats_test.py
@@ -30,6 +31,8 @@ grep -q "id=\"calapple\" href=\"webcal://lancerfy.github.io/lfc-tracker/fixtures
 NODE_PATH="$(npm root -g)" timeout 170 node test/smoke.js "$D/site"
 NODE_PATH="$(npm root -g)" timeout 60 node test/offline.js "$D/site"
 NODE_PATH="$(npm root -g)" timeout 60 node test/positions.js "$D/site"
+NODE_PATH="$(npm root -g)" timeout 90 node test/predbar.js "$D/site"
+NODE_PATH="$(npm root -g)" timeout 400 node test/layout.js "$D/site"
 NODE_PATH="$(npm root -g)" timeout 120 node test/clubsheet.js
 NODE_PATH="$(npm root -g)" timeout 120 node test/bookingslive.js
 node test/push.test.mjs

@@ -155,6 +155,7 @@ def new_fixture(e, table, taken):
     return {"id": fid, "tab": opp_short, "sub": f"{uk_label(ko)} · {code}",
             "meta": ["Home, Anfield" if home else f"Away, {venue or opp_short}", full, uk_label(ko, long=True)],
             "xi": [], "bench": [],
+            "whyAuto": True,
             "why": "No team news yet, so this pick comes from Iraola's selection patterns this season alone. It's updated as team news comes in.",
             "oppH": f"{opp_short} ({pos}{'th' if 10 <= pos % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(pos % 10, 'th')} in the league)" if pos else opp_short,
             "opp": ["Kick-off and venue from ESPN's fixture list; times can still change for TV"],

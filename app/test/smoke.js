@@ -6,7 +6,7 @@ const sum=JSON.parse(fs.readFileSync(path.join(__dirname,"espn-sample.json"),"ut
 const X='<img src=x onerror="window.pwned=1">';
 function evil(){const d=JSON.parse(good);d.updated="2099-01-01T00:00:00Z";d.updatedLabel=X;
  d.news[0].title=X;d.news[0].url="javascript:window.pwned=1";d.news[0].tier='1" onmouseover="window.pwned=1';
- d.table[0][0]=X;d.table[0][1]=X;d.fixtures[0].xi[0][0]=X;d.fixtures[0].xi[0][1]='1;background:url(javascript:1)';d.fixtures[0].meta=[X];
+ d.table[0][0]=X;d.table[0][1]=X;if(!(d.fixtures[0].xi||[]).length)d.fixtures[0].xi=[["Alisson",50,92,90]];d.fixtures[0].xi[0][0]=X;d.fixtures[0].xi[0][1]='1;background:url(javascript:1)';d.fixtures[0].meta=[X];
  d.season={updated:X,games:X,league:{xgGames:X,xgf:X,xga:X,xpts:X,pts:X,gfx:X},last5:[[X,X,X,X,X,X],X,null],style:[[X,1,2,0],[X,X,X],X],makers:[[X,1,2,3],[X,X,X,X],X]};{const k0=Object.keys(d.players)[0];d.players[k0].xa=X;d.players[k0].min=X;d.players[k0].apps=X;}
  d.out="not an array";d.record=[{match:X,right:X,of:11,model:X}];d["__proto__"]={polluted:1};
  if(d.model){d.model.games=X;d.model.leagueStarts=[[X,X]];if(d.model.load){const k=Object.keys(d.model.load)[0];d.model.load[k]=[[X,X,"S"],[X,X,X]];}}

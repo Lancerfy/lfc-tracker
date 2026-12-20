@@ -10,7 +10,7 @@ Parameters are tuned by back-testing on the season so far; the accuracy is writt
 
 Run: python3 -I model.py  -> writes model.json next to this file.
 """
-import json, pathlib, subprocess, time, datetime as dt, itertools, unicodedata
+import hashlib, json, re, pathlib, subprocess, time, datetime as dt, itertools, unicodedata
 
 D = pathlib.Path(__file__).parent
 HIST = D / "history"; HIST.mkdir(exist_ok=True)
@@ -152,6 +152,83 @@ def backtest(games, P, start=6):
     return hits / tot if tot else 0
 
 
+
+
+MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+
+
+def back_by(note, ref):
+    """The date a player is due back from a note like 'Suspended until 30 Dec' or 'Expected back 30 Dec', or None."""
+    m = re.search(r"(?:until|back)\s+(\d{1,2})\s+([A-Za-z]{3})", str(note))
+    if not m or m.group(2).lower() not in MONTHS: return None
+    d, mo = int(m.group(1)), MONTHS[m.group(2).lower()]
+    try: c = dt.date(ref.year, mo, d)
+    except ValueError: return None
+    if (c - ref).days > 180: c = c.replace(year=c.year - 1)   # "until 30 Dec" seen on 2 Jan means last year
+    elif (ref - c).days > 180: c = c.replace(year=c.year + 1)
+    return c
+
+
+def out_for(f, out):
+    """Names ruled out of fixture f: its own unavailable list plus injury-feed 'out' entries not due back by then."""
+    day = dt.date.fromisoformat(f["ko"][:10])
+    names = list(f.get("unavailable", []))
+    for o in out:
+        if o[1] != "out": continue
+        b = back_by(o[2] if len(o) > 2 else "", day)
+        if b is None or b > day: names.append(o[0])
+    return names
+
+
+def short_name(full):
+    parts = full.split()
+    s = " ".join(parts[1:]) if len(parts) > 1 else full
+    return s[:1].upper() + s[1:]
+
+
+def xi_sig(xi):
+    return hashlib.sha256(json.dumps([r[0] for r in xi or []], ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def expire_stale_news(fixtures, last_game, now, first_run=False):
+    """Hand-set team news only counts if it was set after the most recent game was played.
+    A new or changed XI is stamped the first time it is seen (xiSig/xiAt), so nobody has to remember to date it.
+    On the very first run under this rule, existing XIs can't be dated, so they count as old. Returns the ids whose news was dropped."""
+    dropped = []
+    for f in fixtures:
+        if not f.get("xi"):
+            f.pop("xiSig", None); f.pop("xiAt", None); continue
+        sig = xi_sig(f["xi"])
+        if f.get("xiSig") != sig:
+            f["xiAt"] = "1970-01-01T00:00Z" if first_run else now
+            f["xiSig"] = sig
+        if last_game and f["xiAt"] < last_game:
+            f["xi"], f["bench"], f["whyAuto"] = [], [], True
+            f.pop("xiSig", None); f.pop("xiAt", None)
+            dropped.append(f["id"])
+    return dropped
+
+
+def auto_why(f, prev, injured, league_changes=None, doubts=()):
+    """Plain-English reason for a pick made from selection patterns alone."""
+    ban = list(f.get("suspended", []))
+    inj = [short_name(n) for n in injured if short_name(n) not in ban and n not in ban]
+    s = "No fresh team news yet, so this is the model's pick from Iraola's team selections this season."
+    if ban: s += " Banned: " + ", ".join(ban) + "."
+    if inj: s += " Out: " + ", ".join(inj[:6]) + "."
+    if doubts: s += " Doubtful (their chance of starting is cut to match): " + ", ".join(doubts) + "."
+    if "Premier" in f.get("comp", "") and league_changes is not None:
+        s += f" In recent league games he has changed about {league_changes:g} of the starting XI each time, so the league picks stay close to his strongest available side."
+    if prev:
+        try:
+            gap = (dt.datetime.fromisoformat(f["ko"].replace("Z", "+00:00")) - dt.datetime.fromisoformat(prev["ko"].replace("Z", "+00:00"))).days
+        except Exception:
+            gap = None
+        if gap is not None and gap <= 4 and "Premier" not in f.get("comp", ""):
+            s += f" It's {gap} days after {prev.get('tab') or 'the previous game'}, so players with heavy recent minutes are less likely to start."
+    return s + " It updates on its own when team news comes in."
+
+
 def main():
     games = fetch_history()
     data = json.loads((D / "data.json").read_text())
@@ -161,7 +238,15 @@ def main():
     acc = backtest(games, best)
     naive = backtest(games, (1000, 0, 0, 1.0))  # plain season start rate, no rest logic
     pos = positions(games)
+    last_game = max((g["date"] for g in games), default="")
+    dropped = expire_stale_news(data["fixtures"], last_game, dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "xiRule" not in data)
+    data["xiRule"] = 1
+    if dropped: print("old team news dropped for", dropped)
     out_names = [norm(o[0].split()[-1]) for o in data.get("out", []) if o[1] == "out"]
+    doubt_chance = {}
+    for o in data.get("out", []):
+        mm = re.findall(r"(\d{1,3})% chance of playing", str(o[2] if len(o) > 2 else ""))
+        if o[1] == "doubt" and mm: doubt_chance[norm(o[0]).split()[-1]] = min(int(mm[-1]), 100) / 100
     doubt = [norm(o[0].split()[-1]) for o in data.get("out", []) if o[1] == "doubt"]
     fx = []
     sched = sorted(data["fixtures"], key=lambda f: f.get("ko", ""))
@@ -200,7 +285,7 @@ def main():
         np_ = {k: 0.05 for k in keys}
         for k in f.get("bench", []): np_[k] = 0.25
         for r in f["xi"]: np_[r[0]] = r[3] / 100
-        for u in f.get("unavailable", []) + [o[0] for o in data.get("out", []) if o[1] == "out"]:
+        for u in out_for(f, data.get("out", [])):
             for k in keys:
                 if norm(k) in norm(u) or norm(u) in norm(k): np_[k] = 0
         return np_
@@ -216,7 +301,31 @@ def main():
         for k, v in ranked:
             if len(xi) >= 11: break
             if v > 0 and k not in [x[0] for x in xi] and kgroup(k, "MID") != "GK": xi.append((k, v, kgroup(k, "MID")))
-        return xi[:11]
+        return balance_back_four(xi[:11], ranked)
+    def roles(k):
+        t = (data["players"].get(k, {}).get("pos") or "").lower()
+        r = set()
+        if "left-back" in t or "left wing-back" in t: r.add("L")
+        if "right-back" in t or "right wing-back" in t: r.add("R")
+        if "centre-back" in t or t.strip() == "defender": r.add("C")
+        return r or {"C"}
+    def back_four_ok(ds):
+        return any(
+            "L" in roles(ds[a]) and "R" in roles(ds[b]) and "C" in roles(ds[c]) and "C" in roles(ds[d])
+            for a, b, c, d in itertools.permutations(range(4)))
+    def balance_back_four(xi, ranked):
+        """The four defenders must make a real back line: a left-back, a right-back and two centre-backs
+        (a player can cover any role his listed positions include). Keeps the likeliest such four."""
+        ds = [x for x in xi if x[2] == "DEF"]
+        if len(ds) != 4 or back_four_ok([x[0] for x in ds]): return xi
+        pool = [(k, v) for k, v in ranked if v > 0 and kgroup(k, "MID") == "DEF"][:10]
+        best = None
+        for combo in itertools.combinations(pool, 4):
+            if back_four_ok([k for k, _ in combo]):
+                sc = sum(v for _, v in combo)
+                if best is None or sc > best[0]: best = (sc, combo)
+        if not best: return xi
+        return [x for x in xi if x[2] != "DEF"] + [(k, v, "DEF") for k, v in best[1]]
     # learning log: every finished fixture with both inputs and the real XI
     logf = D / "history" / "predictions.json"
     log = json.loads(logf.read_text()) if logf.exists() else []
@@ -251,6 +360,14 @@ def main():
         sc = full_scores(past, when, comp, gap, best, pos)
         unavailable = out_names + [norm(u) for u in f.get("unavailable", [])]
         bl = blend(news_probs(f), model_probs(f), W if f.get("xi") else 0.0)  # no team news yet: patterns only
+        ruled = [norm(u) for u in out_for(f, data.get("out", []))]
+        for k in bl:  # anyone ruled out for this game can't be picked, even if he isn't in the squad list
+            nk = norm(k)
+            if any(nk == u or u.endswith(" " + nk) or nk.endswith(" " + u) for u in ruled): bl[k] = 0
+        if not f.get("xi"):  # a doubt with a published chance of playing (Premier League injury feed) is scaled by it
+            for k in bl:
+                c = doubt_chance.get(norm(k).split()[-1])
+                if c is not None: bl[k] *= c
         xi = pick(bl, spos)
         names = [k for k, _, _ in xi]
         coords = {r[0]: (r[1], r[2]) for r in f["xi"]}
@@ -277,7 +394,17 @@ def main():
         for (k, v), xy in zip(rest, left): out.append([k, xy[0], xy[1], round(min(v, 0.99) * 100)])
         out = fit_back_line(out)
         ins = [k for k in names if k not in coords]; outs = [r[0] for r in f["xi"] if r[0] not in names]
-        bench = [k for k in outs + f.get("bench", []) if k not in names]
+        bench = [k for k in outs + f.get("bench", []) if k not in names and bl.get(k, 0) > 0]
+        # fill the rest of the 9-man bench from the model: next most likely available players, always with a back-up keeper
+        def avail(k):
+            nk = norm(k); return not any(nk == u or u.endswith(" " + nk) or nk.endswith(" " + u) for u in ruled)
+        spare = [k for k, v in sorted(bl.items(), key=lambda kv: -kv[1]) if v > 0 and k not in names and k not in bench]
+        spare += sorted((k for k in keys if k not in names and k not in bench and k not in spare and avail(k)), key=lambda k: -(data["players"][k].get("apps") if isinstance(data["players"][k].get("apps"), (int, float)) else 0))
+        if not any(kgroup(k, spos.get(k, "MID")) == "GK" for k in bench):
+            gk = [k for k in spare if kgroup(k, spos.get(k, "MID")) == "GK" or "goalkeeper" in (data["players"].get(k, {}).get("pos") or "").lower()]
+            if gk: bench.append(gk[0]); spare.remove(gk[0])
+        bench += spare[:max(0, 9 - len(bench))]
+        bench = bench[:9]
         fx.append({"id": f["id"], "xi": out, "bench": list(dict.fromkeys(bench)), "ins": ins, "outs": outs})
     # what the model learned
     lg = [g for g in games if kind(g["lg"]) == "league"]
@@ -320,6 +447,16 @@ def main():
         "newsWeight": W, "learned": learned,
         "load": load,
     }
+    # a game with no fresh team news gets a reason written from the model, never an old hand-written one
+    injured = [o[0] for o in data.get("out", []) if o[1] == "out"]
+    lgs = [g for g in games if kind(g["lg"]) == "league"]
+    diffs = [len({p["name"] for p in a["players"] if p["start"]} - {p["name"] for p in b["players"] if p["start"]}) for a, b in zip(lgs, lgs[1:])]
+    league_changes = round(sum(diffs[-10:]) / len(diffs[-10:]), 1) if diffs else None
+    for i, f in enumerate(sched):
+        if not f.get("xi") and (f.get("whyAuto") or not f.get("why") or f["id"] in dropped or str(f.get("why")).startswith("No team news yet")):
+            inj = [n for n in out_for(f, data.get("out", [])) if n not in f.get("unavailable", [])]
+            f["why"] = auto_why(f, sched[i - 1] if i else None, inj, league_changes, [short_name(o[0]) for o in data.get("out", []) if o[1] == "doubt"]); f["whyAuto"] = True
+    (D / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1))
     (D / "model.json").write_text(json.dumps(model, ensure_ascii=False, indent=1))
     print(json.dumps({k: v for k, v in model.items() if k != "fixtures"}, ensure_ascii=False))
     for f in fx:
