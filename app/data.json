@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T16:22:34Z",
- "updatedLabel": "Sun 20 Dec, 4:22pm",
+ "updated": "2026-12-20T19:19:01Z",
+ "updatedLabel": "Sun 20 Dec, 7:19pm",
  "fixtures": [
   {
    "id": "hull",
@@ -108,7 +108,7 @@
    "g": 0,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 0.0,
    "st": [
     1,
     1,
@@ -117,7 +117,9 @@
    "note": "6 clean sheets (5 league, 1 Europe). Started every league game. Contract ends June 2027.",
    "starts": 22,
    "a": 1,
-   "sh": 0
+   "sh": 0,
+   "xa": 0.01,
+   "min": 1440
   },
   "Mamardashvili": {
    "n": 25,
@@ -126,7 +128,7 @@
    "g": 0,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 0.0,
    "st": [
     0,
     0,
@@ -135,7 +137,9 @@
    "note": "Iraola confirmed he starts the Carabao Cup quarter-final.",
    "starts": 3,
    "a": 0,
-   "sh": 0
+   "sh": 0,
+   "xa": 0.0,
+   "min": 0
   },
   "Gomez": {
    "n": 2,
@@ -144,7 +148,7 @@
    "g": 0,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 0.1,
    "st": [
     0.5,
     1,
@@ -153,7 +157,9 @@
    "note": "Captained the side against Porto. First choice at right-back while Bradley recovers.",
    "starts": 6,
    "a": 0,
-   "sh": 4
+   "sh": 4,
+   "xa": 0.01,
+   "min": 107
   },
   "Araujo": {
    "n": 33,
@@ -162,7 +168,7 @@
    "g": 2,
    "pg": 0,
    "pa": 0,
-   "xg": 1,
+   "xg": 1.32,
    "st": [
     1,
     1,
@@ -171,7 +177,9 @@
    "note": "On loan from Barcelona. Booked against Bournemouth, so suspended for the cup semi-final first leg.",
    "starts": 21,
    "a": 1,
-   "sh": 21
+   "sh": 21,
+   "xa": 0.44,
+   "min": 1109
   },
   "Jacquet": {
    "n": 5,
@@ -180,7 +188,7 @@
    "g": 0,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 1.1,
    "st": [
     1,
     1,
@@ -189,7 +197,9 @@
    "note": "£55m from Rennes. Started all 15 league games; 270 of the last 270 minutes. Carries the ball forward further than any teammate.",
    "starts": 22,
    "a": 0,
-   "sh": 13
+   "sh": 13,
+   "xa": 0.37,
+   "min": 1402
   },
   "Kerkez": {
    "n": 6,
@@ -198,7 +208,7 @@
    "g": 0,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 0.27,
    "st": [
     1,
     0.5,
@@ -207,7 +217,9 @@
    "note": "Started every league game. One yellow from a cup semi-final ban.",
    "starts": 17,
    "a": 0,
-   "sh": 7
+   "sh": 7,
+   "xa": 0.6,
+   "min": 1299
   },
   "Tsimikas": {
    "n": 21,
@@ -216,7 +228,7 @@
    "g": 0,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 0.04,
    "st": [
     0,
     1,
@@ -225,7 +237,9 @@
    "note": "The cup and Europe left-back; started against Porto.",
    "starts": 8,
    "a": 3,
-   "sh": 3
+   "sh": 3,
+   "xa": 0.14,
+   "min": 137
   },
   "Frimpong": {
    "n": 30,
@@ -234,7 +248,7 @@
    "g": 1,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 0.11,
    "st": [
     0,
     0,
@@ -243,7 +257,9 @@
    "note": "Late sub against Leeds. One yellow from a cup semi-final ban.",
    "starts": 7,
    "a": 2,
-   "sh": 5
+   "sh": 5,
+   "xa": 0.87,
+   "min": 311
   },
   "Chambers": {
    "n": 44,
@@ -252,7 +268,7 @@
    "g": 0,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 0.0,
    "st": [
     0,
     0,
@@ -261,7 +277,9 @@
    "note": "Unused sub in the last two league games.",
    "starts": 0,
    "a": 0,
-   "sh": 0
+   "sh": 0,
+   "xa": 0.0,
+   "min": 0
   },
   "Szoboszlai": {
    "n": 8,
@@ -270,7 +288,7 @@
    "g": 5,
    "pg": 3,
    "pa": 1,
-   "xg": 1,
+   "xg": 2.98,
    "st": [
     1,
     0.5,
@@ -279,7 +297,9 @@
    "note": "Scored in the 4-0 over Man Utd. Played 90 at Chelsea and against Leeds.",
    "starts": 16,
    "a": 2,
-   "sh": 41
+   "sh": 41,
+   "xa": 2.53,
+   "min": 1098
   },
   "Mac Allister": {
    "n": 10,
@@ -288,7 +308,7 @@
    "g": 5,
    "pg": 1,
    "pa": 0,
-   "xg": 1,
+   "xg": 1.63,
    "st": [
     1,
     1,
@@ -297,7 +317,9 @@
    "note": "Back from a one-match league ban, so fresh legs. Two goals against Villarreal.",
    "starts": 18,
    "a": 2,
-   "sh": 45
+   "sh": 45,
+   "xa": 1.75,
+   "min": 1097
   },
   "Nyoni": {
    "n": 42,
@@ -306,7 +328,7 @@
    "g": 2,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 0.31,
    "st": [
     0.5,
     1,
@@ -315,7 +337,9 @@
    "note": "Scored against Bournemouth; three straight starts while Gravenberch is out.",
    "starts": 12,
    "a": 0,
-   "sh": 16
+   "sh": 16,
+   "xa": 0.46,
+   "min": 540
   },
   "McConnell": {
    "n": 53,
@@ -324,7 +348,7 @@
    "g": 1,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 0.0,
    "st": [
     0.5,
     0,
@@ -333,7 +357,9 @@
    "note": "Scored and assisted against Bournemouth. Booked, so suspended for the cup semi-final first leg.",
    "starts": 3,
    "a": 1,
-   "sh": 2
+   "sh": 2,
+   "xa": 0.0,
+   "min": 2
   },
   "Wirtz": {
    "n": 7,
@@ -342,7 +368,7 @@
    "g": 6,
    "pg": 3,
    "pa": 6,
-   "xg": 4,
+   "xg": 3.52,
    "st": [
     1,
     1,
@@ -351,7 +377,9 @@
    "note": "8 goal involvements in his last 7 games, the most of any league player since 8 Nov (Opta). 47 chances created in the league.",
    "starts": 20,
    "a": 7,
-   "sh": 57
+   "sh": 57,
+   "xa": 3.87,
+   "min": 1321
   },
   "Barcola": {
    "n": 29,
@@ -360,7 +388,7 @@
    "g": 4,
    "pg": 1,
    "pa": 5,
-   "xg": 3,
+   "xg": 2.91,
    "st": [
     1,
     1,
@@ -369,7 +397,9 @@
    "note": "£106m from PSG. Sent off at Chelsea; the ban was served against Leeds. Second for league assists.",
    "starts": 17,
    "a": 6,
-   "sh": 43
+   "sh": 43,
+   "xa": 1.88,
+   "min": 897
   },
   "Gakpo": {
    "n": 18,
@@ -378,7 +408,7 @@
    "g": 5,
    "pg": 3,
    "pa": 3,
-   "xg": 2,
+   "xg": 1.98,
    "st": [
     0,
     0.5,
@@ -387,7 +417,9 @@
    "note": "Started against Leeds with Barcola banned. 3 league assists in 8 games.",
    "starts": 12,
    "a": 6,
-   "sh": 33
+   "sh": 33,
+   "xa": 2.52,
+   "min": 778
   },
   "Muñoz": {
    "n": 23,
@@ -396,7 +428,7 @@
    "g": 5,
    "pg": 3,
    "pa": 1,
-   "xg": null,
+   "xg": 2.0,
    "st": [
     1,
     0.5,
@@ -405,7 +437,9 @@
    "note": "Two goals and an assist against Bournemouth (4-2). Joint second top league scorer with 3.",
    "starts": 11,
    "a": 2,
-   "sh": 30
+   "sh": 30,
+   "xa": 0.68,
+   "min": 731
   },
   "Isak": {
    "n": 9,
@@ -414,7 +448,7 @@
    "g": 10,
    "pg": 7,
    "pa": 0,
-   "xg": 11,
+   "xg": 8.16,
    "st": [
     1,
     0.5,
@@ -423,7 +457,9 @@
    "note": "0.52 xG per game. 38 league shots, 15 on target. 10 goals from 11.0 xG: a slight underperformance.",
    "starts": 17,
    "a": 1,
-   "sh": 57
+   "sh": 57,
+   "xa": 0.65,
+   "min": 1229
   },
   "Koumas": {
    "n": 67,
@@ -432,7 +468,7 @@
    "g": 1,
    "pg": 0,
    "pa": 0,
-   "xg": 2,
+   "xg": 0.9,
    "st": [
     0.5,
     1,
@@ -441,7 +477,9 @@
    "note": "Iraola picks him ahead of Chiesa. One yellow from a cup semi-final ban.",
    "starts": 6,
    "a": 1,
-   "sh": 14
+   "sh": 14,
+   "xa": 0.04,
+   "min": 184
   },
   "Ngumoha": {
    "n": 73,
@@ -450,7 +488,7 @@
    "g": 1,
    "pg": 1,
    "pa": 1,
-   "xg": 1,
+   "xg": 1.07,
    "st": [
     0.5,
     1,
@@ -459,7 +497,9 @@
    "note": "Youngest player in club history to 50 appearances. Scored against Man Utd. Romano says he is staying, with a new contract being pushed.",
    "starts": 12,
    "a": 4,
-   "sh": 24
+   "sh": 24,
+   "xa": 1.92,
+   "min": 435
   },
   "Chiesa": {
    "n": 14,
@@ -468,7 +508,7 @@
    "g": 0,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 0.0,
    "st": [
     0,
     0,
@@ -477,7 +517,9 @@
    "note": "Behind Koumas in the pecking order, per Iraola. Linked with a move back to Italy.",
    "starts": 0,
    "a": 0,
-   "sh": 0
+   "sh": 0,
+   "xa": 0.0,
+   "min": 2
   },
   "Danns": {
    "n": 76,
@@ -486,7 +528,7 @@
    "g": 0,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 0.0,
    "st": [
     0,
     0,
@@ -495,7 +537,9 @@
    "note": "Fit again. Iraola: \"available and ready to go\".",
    "starts": 0,
    "a": 0,
-   "sh": 0
+   "sh": 0,
+   "xa": 0.0,
+   "min": 0
   },
   "Van Dijk": {
    "n": 4,
@@ -504,7 +548,7 @@
    "g": 0,
    "pg": 0,
    "pa": 0,
-   "xg": 0,
+   "xg": 0.75,
    "st": [
     1,
     0,
@@ -513,7 +557,9 @@
    "note": "Knee. Out tonight; Spurs is a doubt. Contract ends June 2027.",
    "starts": 18,
    "a": 0,
-   "sh": 17
+   "sh": 17,
+   "xa": 0.52,
+   "min": 1260
   }
  },
  "out": [
@@ -803,6 +849,66 @@
  "news": [
   {
    "date": "20 Dec",
+   "title": "How Liverpool FC said 'Nice One' to supporters across the weekend",
+   "body": "Liverpool FC’s ‘Nice One’ campaign this Christmas continued at both the men’s and women’s fixtures during the weekend.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/how-liverpool-fc-said-nice-one-to-supporters-across-the-weekend",
+   "tier": 1,
+   "ts": "2026-12-20T18:02:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Liverpool make fresh approach to sign Real Madrid star Endrick on January loan",
+   "body": "Liverpool have reportedly made a fresh approach to sign Real Madrid forward Endrick, with the Premier League giants exploring a potential January loan deal for the highly-rated Brazilian international.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-make-fresh-approach-to-sign-real-madrid-star-endrick-on-january-loan",
+   "tier": 1,
+   "ts": "2026-12-20T17:57:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "'Frustrating' - Gareth Taylor's verdict on Liverpool 1-1 Crystal Palace",
+   "body": "Gareth Taylor rued an ‘off-colour’ day for Liverpool FC Women as they drew 1-1 against Crystal Palace to wrap up 2026.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/frustrating-gareth-taylor-verdict-liverpool-crystal-palace-wsl",
+   "tier": 1,
+   "ts": "2026-12-20T17:35:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Liverpool treble winner says 'it was destiny' as life changed after Gerard Houllier phone call",
+   "body": "Former Liverpool player Gregory Vignal spoke to the ECHO in an exclusive interview about his connection to the city, Gerard Houllier's influence and the part he played in Gary McAllister's famous derby goal",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/liverpool-treble-winner-says-it-35074668",
+   "tier": 3,
+   "ts": "2026-12-20T17:12:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Bradley Barcola's biggest problem is masking obvious Liverpool progress",
+   "body": "Only two players have more assists than Bradley Barcola in the Premier League this season - but his biggest problem is masking his real strength, writes Paul Gorst",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcolas-biggest-problem-masking-35082051",
+   "tier": 3,
+   "ts": "2026-12-20T16:51:27Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "WSL match report: Liverpool draw 1-1 with Crystal Palace in final match of 2026",
+   "body": "Liverpool’s last Barclays Women’s Super League match of 2026 ended in a 1-1 draw with Crystal Palace.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/wsl-match-report-liverpool-crystal-palace",
+   "tier": 1,
+   "ts": "2026-12-20T16:25:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
    "title": "Isak's bending runs, Wirtz's dual role and jumping defenders: Why Liverpool's pressing is improving",
    "body": "Andoni Iraola's team's pressing has been inconsistent at times, but the display against Tottenham suggests they may have turned a corner",
    "src": "The Athletic",
@@ -843,12 +949,12 @@
   },
   {
    "date": "20 Dec",
-   "title": "Gallery: LFC Women's Tommy Hilfiger matchday fits",
-   "body": "View our photo gallery of Liverpool FC Women’s TOMMY HILFIGER matchday styles today.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/gallery-lfc-women-tommy-hilfiger-matchday-fits",
-   "tier": 1,
-   "ts": "2026-12-20T12:46:00Z",
+   "title": "Andy Robertson offers Liverpool contract hint and explains 'different factors' behind exit",
+   "body": "Former Liverpool defender Andy Robertson says there were \"different factors\" around the decision to leave as a free agent to join Tottenham Hotspur",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andy-robertson-offers-liverpool-contract-35081233",
+   "tier": 3,
+   "ts": "2026-12-20T12:00:00Z",
    "auto": true
   },
   {
@@ -863,72 +969,12 @@
   },
   {
    "date": "20 Dec",
-   "title": "Why Milos Kerkez was left feeling 'proud' after Liverpool's win over Spurs",
-   "body": "Milos Kerkez believes Liverpool players and supporters should be proud of their efforts in finding a way to win against Tottenham Hotspur.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/why-milos-kerkez-was-left-feeling-proud-after-liverpool-win-over-spurs",
-   "tier": 1,
-   "ts": "2026-12-20T10:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Photos: Anime meets Anfield with special LFC and Kodansha collaboration",
-   "body": "Anfield was lit up in unique fashion as part of a special collaboration with Kodansha on Saturday evening.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/photos-anime-meets-anfield-with-special-lfc-and-kodansha-collaboration",
-   "tier": 1,
-   "ts": "2026-12-20T09:21:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Cody Gakpo moves into top 50 of Liverpool's all-time leading goalscorers",
-   "body": "Cody Gakpo is now in the top 50 on Liverpool’s all-time top scorers list.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/cody-gakpo-moves-into-top-50-liverpool-all-time-leading-goalscorers",
-   "tier": 1,
-   "ts": "2026-12-20T08:08:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Cody Gakpo reminds Liverpool what they nearly lost as Andoni Iraola changes raise big questions",
-   "body": "Morgan King with the talking points from Liverpool's Premier League home win over Tottenham Hotspur on Saturday evening",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/cody-gakpo-reminds-liverpool-what-35079675",
-   "tier": 3,
-   "ts": "2026-12-20T06:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
    "title": "Cody Gakpo's Sliding Doors moment has worked out for him and Liverpool",
    "body": "The Netherlands forward almost left Liverpool in the summer. He's now integral to Andoni Iraola's team",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7875592/2026/12/20/cody-gakpo-liverpool-manchester-city-tottenham/",
    "tier": 2,
    "ts": "2026-12-20T05:28:43Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Liverpool have been given four transfer green lights for January targets worth £239million",
-   "body": "Liverpool could be active in the January transfer market with a midfielder possibly on the agenda to strengthen Andoni Iraola's ranks at Anfield",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfer-news-alex-scott-35078042",
-   "tier": 3,
-   "ts": "2026-12-20T05:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Andoni Iraola makes Cody Gakpo admission as he sidesteps Liverpool transfer question",
-   "body": "Andoni Iraola was speaking to the media after Liverpool's 2-1 home win over Tottenham Hotspur in the Premier League",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-cody-gakpo-35079820",
-   "tier": 3,
-   "ts": "2026-12-20T01:00:00Z",
    "auto": true
   },
   {
@@ -1338,12 +1384,12 @@
  "table": [
   [
    "Arsenal",
-   15,
-   10,
+   16,
+   11,
    4,
    1,
-   13,
-   34
+   14,
+   37
   ],
   [
    "Man City",
@@ -1509,11 +1555,11 @@
   ],
   [
    "Man Utd",
-   15,
+   16,
    2,
    5,
-   8,
-   -13,
+   9,
+   -14,
    11
   ]
  ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:22:52Z",
+ "updated": "2026-12-20T19:26:10Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -739,28 +739,6 @@
    ]
   },
   {
-   "id": "auto-gakpo",
-   "player": "Gakpo",
-   "direction": "out",
-   "headline": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-   "status": "single_source",
-   "original_source": "BBC Sport",
-   "first_reported_by": "BBC Sport",
-   "date": "2026-12-19",
-   "score": 75,
-   "show_in_app": true,
-   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "BBC Sport: Two-goal Gakpo offers Liverpool timely reminder of quality",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-19T21:58:13Z"
-  },
-  {
    "id": "auto-araujo",
    "player": "Araujo",
    "direction": "out",
@@ -834,10 +812,10 @@
    "id": "auto-ngumoha",
    "player": "Ngumoha",
    "direction": "contract",
-   "headline": "Rio Ngumoha prioritises Liverpool contract talks over Bayern Munich interest — Romano",
+   "headline": "Fabrizio Romano reveals the truth behind Rio Ngumoha’s potential Liverpool exit",
    "status": "single_source",
    "original_source": "romano",
-   "first_reported_by": "Tribuna.com",
+   "first_reported_by": "Anfield Index",
    "date": "2026-12-20",
    "score": 75,
    "show_in_app": true,
@@ -845,12 +823,16 @@
    "backed_by": [],
    "links": [
     {
+     "title": "Fabrizio Romano via Anfield Index: Fabrizio Romano reveals the truth behind Rio Ngumoha’s potential Liverpool exit",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajlzZ1Rjclg2TGlMNDJTcDFKd3RkX01yZVdrQmRhdUJpS0pyQkZMbDZLSzExd29NZGRhNjRJWHAyQUtlLVVIdkRGQUUyWVFoNDFYZlE2Z08zd1ZpM3lpSEZQaUJJRnhpOEtXQ3JncUYtRWRZSmhTY2tGeC1zQlEzTHRHYkxmOXB3VjBMTnpGNEh6ZFJXbzhqNFc2RWpJdmt1clBKdGI5S2NLWnczZkxMU05ZYnJEdw?oc=5"
+    },
+    {
      "title": "Fabrizio Romano via Tribuna.com: Rio Ngumoha prioritises Liverpool contract talks over Bayern Munich interest — Romano",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWk5aQi1EdWhMYVZLdW5WcXNuRDQ4TEVEcnFfeDE0S1ZiYUZXY1pwd0dmTGRBTEJoNkxya08zcWZHUXRseFdUT21QOW83WVhRUlBBX25uYXUyTVN2blNUSHFVUVN2TlRZcTJyQ2RZRXlydm9sRnJXeXRieFZENzI4SUd4aHNBcmFKSndrRXd3X1ctN3ZsOU1ZVHo3OFlibkVXMVh0dnlzN05TNjczQ2pxS0p0SEcxTlVqWXJ0Z3laTHPSAcYBQVVfeXFMT2JlVW42OWRtcUI3aUxNaUE2Vk5fMW5WTVVJdWpqeUZFbDkxLUZVdF9HSkxieG9ISnZpUVpFN2NTZ3JXMjZnT2pTR2VkeWhkVmdsUng2UUhJZHpZZGY0b2ZWMGpFS1hsZEJTSDU1Qnlsams1QWR4UWxYOVFjZnNsNDVqWHZCa2pVQXc5N1RJUXhqM3Z3cDBMUEJJWjRsaC1aVUEwRU83cW9KTXJKNTJGZHNVZ3ZYcmxodXQyaVdTa1FDTTg3ZXhR?oc=5"
     }
    ],
    "auto": true,
-   "last_seen": "2026-12-20T11:03:21Z"
+   "last_seen": "2026-12-20T17:53:43Z"
   },
   {
    "id": "auto-alisson",
@@ -895,6 +877,128 @@
    ],
    "auto": true,
    "last_seen": "2026-12-20T14:28:20Z"
+  },
+  {
+   "id": "auto-robertson",
+   "player": "Andy Robertson",
+   "direction": "in",
+   "headline": "Andy Robertson offers Liverpool contract hint and explains 'different factors' behind exit",
+   "status": "single_source",
+   "original_source": "Liverpool Echo",
+   "first_reported_by": "Liverpool Echo",
+   "date": "2026-12-20",
+   "score": 65,
+   "show_in_app": true,
+   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "Liverpool Echo: Andy Robertson offers Liverpool contract hint and explains 'different factors' behind exit",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnZmLWx2bFFsUzg4OGhJc0E1bHctWlZ3MHk4M3h4SjgycGVkbGltMmVVMi1IdDBpd0NhQUpUS3VJSFg4YlltQmx1WE9qcEJOODVNMGp6QUNhX0NLLWxRSWJnNUpiYUo3Y2Y3MTgzZGhHNFdvRlBsdXVKMG01NHR3ZGpRUk1NRlNpR1BLZG1TV2pTQTRYRU9kb29sRVVKeXlQM3NlN0hNc2s2TDZWN2tV0gG0AUFVX3lxTE5YeFQ1SjA4cWhNWjlHaVNtaEI2UjllcXAxdnJ3M2J3aWM4Qnl5cEpxb1loWVFJVTB3OEp2Z2xjMGxwalpCVmFtdmcxVUNDcWhrWFp6R3JoVXpSYm1fUjFLVlZVcEFFNk9YLWVLbGFWZDFTdDloeXpTLThGQVZhTFZjVjZDdHR1VWZCOVVmdEVVRFN5SEgzY0FJYkdtMEZHeUlyanRfVmp3MzNHbm9aOXotZG1VWQ?oc=5"
+    },
+    {
+     "title": "Liverpool Echo: Andy Robertson offers Liverpool contract hint and explains 'different factors' behind exit",
+     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andy-robertson-offers-liverpool-contract-35081233"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-20T12:27:39Z"
+  },
+  {
+   "id": "auto-gakpo",
+   "player": "Gakpo",
+   "direction": "out",
+   "headline": "National media highlight Liverpool's 'odd reality' as Cody Gakpo transfer point made",
+   "status": "single_source",
+   "original_source": "Liverpool Echo",
+   "first_reported_by": "Liverpool Echo",
+   "date": "2026-12-20",
+   "score": 65,
+   "show_in_app": true,
+   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "Liverpool Echo: National media highlight Liverpool's 'odd reality' as Cody Gakpo transfer point made",
+     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/national-media-highlight-liverpools-odd-35080962"
+    },
+    {
+     "title": "Liverpool Echo: Andoni Iraola makes Cody Gakpo admission as he sidesteps Liverpool transfer question",
+     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-cody-gakpo-35079820"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-20T11:27:10Z"
+  },
+  {
+   "id": "auto-nyoni",
+   "player": "Nyoni",
+   "direction": "out",
+   "headline": "Andoni Iraola on what made Liverpool change Trey Nyoni plan before £30m interest",
+   "status": "single_source",
+   "original_source": "Liverpool Echo",
+   "first_reported_by": "Liverpool Echo",
+   "date": "2026-12-19",
+   "score": 65,
+   "show_in_app": true,
+   "verdict": "Early stage: interest only. Most of these never happen. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "Liverpool Echo: Andoni Iraola on what made Liverpool change Trey Nyoni plan before £30m interest",
+     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-what-made-liverpool-35077102"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-19T07:00:00Z"
+  },
+  {
+   "id": "auto-zerbi",
+   "player": "Roberto De Zerbi",
+   "direction": "in",
+   "headline": "Roberto De Zerbi drops cryptic hint about Tottenham interest in Liverpool star",
+   "status": "single_source",
+   "original_source": "Liverpool Echo",
+   "first_reported_by": "Liverpool Echo",
+   "date": "2026-12-18",
+   "score": 65,
+   "show_in_app": true,
+   "verdict": "Early stage: interest only. Most of these never happen. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "Liverpool Echo: Roberto De Zerbi drops cryptic hint about Tottenham interest in Liverpool star",
+     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/roberto-de-zerbi-drops-cryptic-35076325"
+    },
+    {
+     "title": "Liverpool Echo: Roberto De Zerbi drops cryptic hint about Tottenham interest in Liverpool star",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOW9nSFJuLVBCYXY3dXYxZUx4VHo3S0RhbzJKY2VUdEJ2LUZmUVZoWFc0OHNaT1hLY25RMTRzTlZhdlVrbzk3VERJSGZIRDZmaTZLbEpCUW4wS1dwZEQ4RFpweGFOSHRfRnJCVU50OHplY1hMWXJWa2VNaGxyQXdfa1RDNnoyUnVGQ3k1LTdBMS0ybHVfTHp4dDBDU196WDFFQlHSAacBQVVfeXFMTzVwUzVlVVJmVy1yTkZ0TFNiQWMyeER1cjBib2sySVRrb2hKdWhJSklUM1dhSWNwUDduRnJCQTg1ZXFoNHY0RzctTG1jY1lKVnZKRkJWXzJiX2x6TWxUaFNzVTJDbklRSlBhVkRLcWpfV2xuYUphaHBwR3VmTU5UQm03cnZmYTBlcFYtQl9GdUJEX2ZiOWZ2ODFaZzY2Y1h5RENDMXlEQ00?oc=5"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-18T17:29:54Z"
+  },
+  {
+   "id": "auto-mcconnell",
+   "player": "McConnell",
+   "direction": "out",
+   "headline": "James McConnell admits he may leave Liverpool in search of more playing time",
+   "status": "single_source",
+   "original_source": "ESPN",
+   "first_reported_by": "ESPN",
+   "date": "2026-12-17",
+   "score": 65,
+   "show_in_app": true,
+   "verdict": "Exit talk: reported to want out or to be available. No deal agreed yet. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "ESPN: James McConnell admits he may leave Liverpool in search of more playing time",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlJ6b0FxWUdqT082MEh6empoYVJEbEdMd3A1dTd4alRGZmQtSm15RnJzNmM0S0hCUnZkbTNPMlkxaXFFQzBtQ2ZiOTlCelpZeFVRaWd2YXpiYUdSQjVnTFFla3pseUxnaFpQVUl0cEtFVjUwY0xfd2cyZ2hrcFB4RFJESUVraFJJbGRqNjdBODB4Q2w1Tzgw?oc=5"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-17T11:38:00Z"
   }
  ],
  "caveats": [

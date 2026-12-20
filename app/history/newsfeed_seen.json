@@ -244,6 +244,11 @@
 "retry": false,
 "ts": "2026-12-18T10:00:00Z"
 },
+"https://www.liverpoolfc.com/news/frustrating-gareth-taylor-verdict-liverpool-crystal-palace-wsl": {
+"body": "Gareth Taylor rued an ‘off-colour’ day for Liverpool FC Women as they drew 1-1 against Crystal Palace to wrap up 2026.",
+"retry": false,
+"ts": "2026-12-20T17:35:00Z"
+},
 "https://www.liverpoolfc.com/news/gallery-lfc-women-tommy-hilfiger-matchday-fits": {
 "body": "View our photo gallery of Liverpool FC Women’s TOMMY HILFIGER matchday styles today.",
 "retry": false,
@@ -258,6 +263,11 @@
 "body": "Liverpool FC Women captain Grace Fisk and goalkeeper Rachael Laws helped spread some festive cheer as they joined participants at LFC Foundation's Monday Club Christmas lunch at Anfield.",
 "retry": false,
 "ts": "2026-12-17T12:00:00Z"
+},
+"https://www.liverpoolfc.com/news/how-liverpool-fc-said-nice-one-to-supporters-across-the-weekend": {
+"body": "Liverpool FC’s ‘Nice One’ campaign this Christmas continued at both the men’s and women’s fixtures during the weekend.",
+"retry": false,
+"ts": "2026-12-20T18:02:00Z"
 },
 "https://www.liverpoolfc.com/news/inside-anfield-liverpool-4-2-bournemouth-unseen-footage-carabao-cup": {
 "body": "Take in a new view of Liverpool's victory over AFC Bournemouth in the Carabao Cup with the latest 'Inside Anfield'.",
@@ -303,6 +313,11 @@
 "body": "Cody Gakpo scored twice to help Liverpool to a 2-1 victory over Tottenham Hotspur in the Premier League on Saturday evening.",
 "retry": false,
 "ts": "2026-12-19T19:31:00Z"
+},
+"https://www.liverpoolfc.com/news/liverpool-make-fresh-approach-to-sign-real-madrid-star-endrick-on-january-loan": {
+"body": "Liverpool have reportedly made a fresh approach to sign Real Madrid forward Endrick, with the Premier League giants exploring a potential January loan deal for the highly-rated Brazilian international.",
+"retry": false,
+"ts": "2026-12-20T17:57:00Z"
 },
 "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals": {
 "body": "Liverpool will take on Crystal Palace in the semi-finals of the Carabao Cup.",
@@ -474,6 +489,11 @@
 "retry": false,
 "ts": "2026-12-20T10:00:00Z"
 },
+"https://www.liverpoolfc.com/news/wsl-match-report-liverpool-crystal-palace": {
+"body": "Liverpool’s last Barclays Women’s Super League match of 2026 ended in a 1-1 draw with Crystal Palace.",
+"retry": false,
+"ts": "2026-12-20T16:25:00Z"
+},
 "https://www.liverpoolfc.com/news/wsl-pre-match-stat-pack-liverpool-v-crystal-palace": {
 "body": "Read a statistical preview of Liverpool's clash with Crystal Palace in the Barclays Women's Super League on Sunday.",
 "retry": false,
@@ -538,6 +558,11 @@
 "body": "The Netherlands forward almost left Liverpool in the summer. He's now integral to Andoni Iraola's team",
 "retry": false,
 "ts": "2026-12-20T05:28:43Z"
+},
+"https://www.nytimes.com/athletic/7876498/2026/12/20/liverpool-pressing-iraola-tottenham/": {
+"body": "Andoni Iraola's team's pressing has been inconsistent at times, but the display against Tottenham suggests they may have turned a corner",
+"retry": false,
+"ts": "2026-12-20T15:49:49Z"
 },
 "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600": {
 "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
