@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:55+00:00",
+ "updated": "2026-12-20T17:13+00:00",
  "games": 25,
  "accuracy": 83,
  "baseline": 80,
@@ -116,40 +116,40 @@
      49
     ],
     [
-     "Jacquet",
-     38,
-     77,
-     94
-    ],
-    [
      "Kerkez",
      14,
      72,
-     78
+     99
+    ],
+    [
+     "Jacquet",
+     38,
+     77,
+     99
     ],
     [
      "Gomez",
      62,
      77,
-     21
+     54
     ],
     [
      "Frimpong",
      86,
      72,
-     18
+     47
     ]
    ],
    "bench": [
     "Mamardashvili",
+    "Tsimikas",
     "Nyoni",
     "Muñoz",
-    "Ngumoha",
-    "Tsimikas",
     "Van Dijk",
+    "Ngumoha",
     "Koumas",
     "McConnell",
-    "Chiesa"
+    "Chambers"
    ],
    "ins": [
     "Alisson",
@@ -159,8 +159,8 @@
     "Mac Allister",
     "Barcola",
     "Gakpo",
-    "Jacquet",
     "Kerkez",
+    "Jacquet",
     "Gomez",
     "Frimpong"
    ],
@@ -212,28 +212,28 @@
      49
     ],
     [
-     "Jacquet",
-     62,
-     77,
-     94
+     "Kerkez",
+     14,
+     72,
+     99
     ],
     [
      "Araujo",
      38,
      77,
-     88
+     99
     ],
     [
-     "Kerkez",
-     14,
-     72,
-     78
+     "Jacquet",
+     62,
+     77,
+     99
     ],
     [
      "Gomez",
      86,
      72,
-     21
+     28
     ]
    ],
    "bench": [
@@ -255,9 +255,9 @@
     "Mac Allister",
     "Barcola",
     "Gakpo",
-    "Jacquet",
-    "Araujo",
     "Kerkez",
+    "Araujo",
+    "Jacquet",
     "Gomez"
    ],
    "outs": []
@@ -308,28 +308,28 @@
      49
     ],
     [
-     "Jacquet",
-     62,
-     77,
-     94
+     "Kerkez",
+     14,
+     72,
+     99
     ],
     [
      "Araujo",
      38,
      77,
-     88
+     99
     ],
     [
-     "Kerkez",
-     14,
-     72,
-     78
+     "Jacquet",
+     62,
+     77,
+     99
     ],
     [
      "Gomez",
      86,
      72,
-     21
+     28
     ]
    ],
    "bench": [
@@ -351,9 +351,9 @@
     "Mac Allister",
     "Barcola",
     "Gakpo",
-    "Jacquet",
-    "Araujo",
     "Kerkez",
+    "Araujo",
+    "Jacquet",
     "Gomez"
    ],
    "outs": []

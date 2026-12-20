@@ -186,6 +186,31 @@ def short_name(full):
     return s[:1].upper() + s[1:]
 
 
+
+SLOTS = {"GK": 1, "DEF": 4, "MID": 3, "FWD": 3}
+
+
+def fill_slots(bl, group_of):
+    """Turn 'share of recent starts' into a real chance of starting this game: in each position group the
+    available players' chances must add up to the places on offer (1 keeper, 4 defenders, 3 midfielders,
+    3 forwards). So when someone is banned or injured, the players who could replace him go up.
+    Order within a group never changes; nobody goes above 99%."""
+    out = dict(bl)
+    groups = {}
+    for k, v in bl.items():
+        if v > 0: groups.setdefault(group_of(k), []).append(k)
+    for g, ks in groups.items():
+        need = SLOTS.get(g)
+        if not need or sum(bl[k] for k in ks) <= 0: continue
+        lo, hi = 0.0, 50.0
+        for _ in range(60):  # find the scale that makes the capped chances add up to the places
+            mid = (lo + hi) / 2
+            if sum(min(0.99, bl[k] * mid) for k in ks) < need: lo = mid
+            else: hi = mid
+        for k in ks: out[k] = min(0.99, bl[k] * hi)
+    return out
+
+
 def xi_sig(xi):
     return hashlib.sha256(json.dumps([r[0] for r in xi or []], ensure_ascii=False).encode()).hexdigest()[:16]
 
@@ -368,6 +393,8 @@ def main():
             for k in bl:
                 c = doubt_chance.get(norm(k).split()[-1])
                 if c is not None: bl[k] *= c
+        if not f.get("xi"):
+            bl = fill_slots(bl, lambda k: kgroup(k, spos.get(k, "MID")))
         xi = pick(bl, spos)
         names = [k for k, _, _ in xi]
         coords = {r[0]: (r[1], r[2]) for r in f["xi"]}

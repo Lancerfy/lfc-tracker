@@ -43,7 +43,7 @@
 },
 "match": "Hull",
 "ko": "2026-12-26T17:30:00Z",
-"win": 30,
+"win": 31,
 "draw": 27,
 "loss": 42,
 "score": "1-1"
@@ -70,7 +70,7 @@
 "match": "Coventry",
 "ko": "2027-01-02T15:00:00Z",
 "win": 70,
-"draw": 18,
+"draw": 17,
 "loss": 12,
 "score": "2-0"
 }

@@ -27,6 +27,13 @@ check(d == ["b"] and fx[1]["xi"] == [], "stale team news survived a newer game")
 fx.append({"id": "c", "xi": [r[:] for r in XI]})
 check(M.expire_stale_news(fx, "2026-12-26T17:30Z", "2026-12-27T09:00Z") == [], "new fixture's news dropped")
 
+# chances fill the places on offer: a banned regular's spot goes to the others, order kept, nobody over 99%
+bl = {"A": 0.94, "B": 0.78, "C": 0.22, "D": 0.21, "E": 0.18, "K": 0.99}
+grp = lambda k: "GK" if k == "K" else "DEF"
+fs = M.fill_slots(bl, grp)
+check(abs(sum(v for k, v in fs.items() if k != "K") - 4) < 0.01, "defender chances don't add up to 4")
+check(fs["C"] > fs["D"] > fs["E"] and fs["E"] > 0.18 and max(fs.values()) <= 0.99, "fill_slots order/caps wrong")
+
 # return dates, across the new year
 check(M.back_by("Suspended until 30 Dec (Premier League)", dt.date(2027, 1, 2)) == dt.date(2026, 12, 30), "year rollover")
 check(M.back_by("Expected back 3 Jan", dt.date(2026, 12, 26)) == dt.date(2027, 1, 3), "year rollover forward")
