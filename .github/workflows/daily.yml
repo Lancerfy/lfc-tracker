@@ -1,16 +1,30 @@
 # Keeps Liverpool FC Tracker up to date on its own, with no AI and nobody in the loop.
 # Every hour it checks ESPN for finished games and new fixtures; once a day (05:20 UTC) it does a full
-# refresh. Facts come from ESPN's free feed; ticket sales and UK TV channels from liverpoolfc.com (clubsite.py);
+# refresh. The alert service (Cloudflare Worker, push/health.js) starts the hourly check at :50 and a full refresh
+# 10 minutes after each final whistle, because GitHub's own hourly timer only fires a few times a day; the :35
+# timer below is the backup. Every run ends with selfcheck.py: checks, repair, and one GitHub issue only if
+# repair fails. Facts come from ESPN's free feed; ticket sales and UK TV channels from liverpoolfc.com (clubsite.py);
 # the research Claude adds (team news, rumours) is kept as it is. Nothing is published unless every test passes.
 name: Data refresh
 on:
   schedule:
     - cron: "20 5 * * *"
-    - cron: "50 * * * *"
+    - cron: "35 * * * *"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "full = refresh everything; check = only if ESPN has something new"
+        type: choice
+        options: [full, check]
+        default: full
+      why:
+        description: "Why this run started (self-repair runs don't ask for another)"
+        type: string
+        default: manual
 permissions:
   contents: write
   issues: write
+  actions: write
 concurrency:
   group: data
   cancel-in-progress: false
@@ -26,6 +40,10 @@ jobs:
       - name: Check ESPN for finished games and new fixtures
         id: facts
         working-directory: app
+        env:
+          EVENT: ${{ github.event_name }}
+          MODE: ${{ inputs.mode }}
+          SCHEDULE: ${{ github.event.schedule }}
         run: |
           set -euo pipefail
           cp data.json /tmp/before.json
@@ -39,7 +57,7 @@ jobs:
                     <(python3 -c 'import json,sys;d=json.load(open("data.json"));[d.pop(k,None) for k in ("updated","updatedLabel")];print(json.dumps(d,sort_keys=True))'); then
             changed=no; else changed=yes; fi
           full=no
-          if [ "$changed" = yes ] || [ "${{ github.event_name }}" = workflow_dispatch ] || [ "${{ github.event.schedule }}" = "20 5 * * *" ]; then full=yes; fi
+          if [ "$changed" = yes ] || { [ "$EVENT" = workflow_dispatch ] && [ "$MODE" != check ]; } || [ "$SCHEDULE" = "20 5 * * *" ]; then full=yes; fi
           if [ "$full" = no ]; then cp /tmp/before.json data.json; cp /tmp/before-tickets.json modules/tickets/tickets.json; fi
           echo "full=$full" >> "$GITHUB_OUTPUT"; echo "changed=$changed full=$full"
       - name: Warn if the match-eve research run has stopped
@@ -93,3 +111,12 @@ jobs:
           GIT_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
           COMMIT_TRAILER: "Automatic refresh from ESPN's free feed."
         run: bash app/publish.sh "Automatic data refresh"
+      - name: Self-check and repair
+        if: ${{ !cancelled() }}
+        working-directory: app
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          WHY: ${{ inputs.why }}
+          HAS_WORKER_TOKEN: ${{ secrets.LFC_WORKER_GH_TOKEN != '' }}
+        run: python3 -I selfcheck.py

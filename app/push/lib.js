@@ -6,6 +6,7 @@
 // - Every minute while Liverpool are playing: checks ESPN's free match feed and sends team news, goals,
 //   red cards and the full-time score to those who want them.
 // Alert text is encrypted for each phone (RFC 8291), so only that phone can read it. Nothing personal is stored.
+import { healthTick, health, noteFt, noteXi } from "./health.js";
 const SITE_ORIGIN = "https://lancerfy.github.io";
 const DATA_URL = "https://lancerfy.github.io/lfc-tracker/data.json";
 const ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/";
@@ -232,6 +233,7 @@ async function handle(req, env, fetcher = fetch) {
       return json({ status: r.status, bytes: t.length, newsLinks: (t.match(/href="\/news\//g) || []).length, latestSheet: sheet, plFeed }, 200, h); }
     catch (e) { return json({ status: 0, error: String(e).slice(0, 80) }, 200, h); }
   }
+  if (req.method === "GET" && url.pathname === "/health") return json(await health(env, url), 200, { ...h, "Cache-Control": "no-store" });
   if (req.method === "GET" && url.pathname === "/lineup") {
     const id = url.searchParams.get("id") || "";
     if (!/^\d{1,12}$/.test(id)) return json({ error: "id" }, 400, h);
@@ -480,7 +482,7 @@ async function live(env, fetcher = fetch, d = null, now = Date.now()) {
   if (!sheet && !seen.has("lu") && now < ko + 20 * 60e3) {
     if (fx.espn.league === "eng.1") { try { sheet = await plSheet(fetcher, ko); } catch { sheet = null; } }
     if (!sheet) sheet = await clubSheet(fetcher, ko, opp);
-    if (sheet) { sheet.at = new Date(now).toISOString(); await env.SUBS.put("xi:" + eid, JSON.stringify(sheet), { expirationTtl: 4 * 86400 }); }
+    if (sheet) { sheet.at = new Date(now).toISOString(); await env.SUBS.put("xi:" + eid, JSON.stringify(sheet), { expirationTtl: 4 * 86400 }); await noteXi(env, eid, sheet.src || "club", now); }
   }
   // 2. ESPN's match feed: line-up (backup), goals, red cards, full-time
   const lg = /^[a-z0-9.]+$/.test(fx.espn.league || "") ? fx.espn.league : "all";
@@ -506,6 +508,9 @@ async function live(env, fetcher = fetch, d = null, now = Date.now()) {
   let sent = 0;
   for (const e of fresh) { seen.add(e.id); if (!quiet) sent += (await sendAll(env, e.kind, { title: e.title, body: e.body, url: e.url, tag: e.tag }, fetcher)).sent; }
   await env.SUBS.put(key, JSON.stringify([...seen]), { expirationTtl: 7 * 86400 });
+  // for the self-checks: line-up found (ESPN backup, when the club/PL sheet wasn't), and full time -> data refresh
+  if (!sheet && fresh.some(e => e.id === "lu")) await noteXi(env, eid, "espn", now);
+  if (fresh.some(e => e.kind === "ft")) await noteFt(env, eid, now);
   return { state, sent, events: fresh.map(e => e.id), quiet };
 }
 
@@ -516,6 +521,8 @@ async function scheduled(env, when = Date.now(), fetcher = fetch) {
   if (new Date(when).getUTCMinutes() % 15 === 3) { try { out.fixtures = await fixtureNews(env, fetcher, null, when); } catch (e) { out.fixtures = String(e); } }
   if (new Date(when).getUTCMinutes() % 15 === 7) { try { out.model = await snapModel(env, await siteData(fetcher, 60), when); } catch (e) { out.model = String(e); } }
   if (new Date(when).getUTCMinutes() % 5 === 0) { try { out.tickets = await tickets(env, fetcher, null, when); } catch (e) { out.tickets = String(e); } }
+  // self-checks, heartbeat, refresh after full time and the hourly GitHub check (push/health.js)
+  try { out.health = await healthTick(env, when, fetcher, () => siteData(fetcher), out); } catch (e) { out.health = String(e); }
   return out;
 }
 

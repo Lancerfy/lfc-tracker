@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["app/push/worker.js", "app/push/lib.js", "app/test/push.test.mjs", "app/test/predictor.test.mjs", "app/push/wrangler.toml", ".github/workflows/alerts.yml"]
+    paths: ["app/push/worker.js", "app/push/lib.js", "app/push/health.js", "app/test/health.test.mjs", "app/test/push.test.mjs", "app/test/predictor.test.mjs", "app/push/wrangler.toml", ".github/workflows/alerts.yml"]
 permissions:
   contents: write
 concurrency: alerts
@@ -30,13 +30,14 @@ jobs:
       - name: Test the service before deploying
         if: steps.ready.outputs.go == 'yes'
         working-directory: app
-        run: node test/push.test.mjs && node test/predictor.test.mjs
+        run: node test/push.test.mjs && node test/predictor.test.mjs && node test/health.test.mjs
       - name: Deploy the alert service
         if: steps.ready.outputs.go == 'yes'
         working-directory: app/push
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WORKER_GH_TOKEN: ${{ secrets.LFC_WORKER_GH_TOKEN }}
         run: |
           set -euo pipefail
           W="npx --yes wrangler@4.176.0"   # exact version: this step holds the Cloudflare key
@@ -49,6 +50,8 @@ jobs:
           if ! $W secret list 2>/dev/null | grep -q VAPID_JWK; then
             node -e 'crypto.subtle.generateKey({name:"ECDSA",namedCurve:"P-256"},true,["sign"]).then(k=>crypto.subtle.exportKey("jwk",k.privateKey)).then(j=>process.stdout.write(JSON.stringify(j)))' | $W secret put VAPID_JWK
           fi
+          # optional: lets the service start GitHub refreshes and open/close the self-check issue (push/health.js)
+          if [ -n "${WORKER_GH_TOKEN:-}" ]; then printf '%s' "$WORKER_GH_TOKEN" | $W secret put GH_TOKEN >/dev/null && echo "GitHub token passed to the service"; fi
           URL=$(grep -o 'https://[a-z0-9.-]*\.workers\.dev' deploy.log | head -1)
           [ -n "$URL" ] || { echo "No workers.dev address. Open Workers & Pages in the Cloudflare dashboard once to pick one, then re-run."; exit 1; }
           for i in $(seq 1 12); do curl -fsS "$URL/vapid" >/dev/null && break; [ "$i" = 12 ] && { echo "Service not answering yet"; exit 1; }; sleep 10; done   # a new workers.dev address can take a minute to go live

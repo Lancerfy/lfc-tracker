@@ -1,0 +1,209 @@
+{
+"events": [
+{
+"id": "401915369",
+"date": "2026-12-09T20:00Z",
+"league": {
+"slug": "uefa.champions",
+"name": "UEFA Champions League"
+},
+"competitions": [
+{
+"status": {
+"type": {
+"state": "post"
+}
+},
+"competitors": [
+{
+"homeAway": "home",
+"team": {
+"id": "364",
+"displayName": "Liverpool"
+},
+"score": {
+"value": 1.0,
+"displayValue": "1"
+}
+},
+{
+"homeAway": "away",
+"team": {
+"id": "437",
+"displayName": "FC Porto"
+},
+"score": {
+"value": 2.0,
+"displayValue": "2"
+}
+}
+]
+}
+]
+},
+{
+"id": "401878743",
+"date": "2026-12-12T15:00Z",
+"league": {
+"slug": "eng.1",
+"name": "English Premier League"
+},
+"competitions": [
+{
+"status": {
+"type": {
+"state": "post"
+}
+},
+"competitors": [
+{
+"homeAway": "home",
+"team": {
+"id": "364",
+"displayName": "Liverpool"
+},
+"score": {
+"value": 0.0,
+"displayValue": "0"
+}
+},
+{
+"homeAway": "away",
+"team": {
+"id": "357",
+"displayName": "Leeds United"
+},
+"score": {
+"value": 0.0,
+"displayValue": "0"
+}
+}
+]
+}
+]
+},
+{
+"id": "401932187",
+"date": "2026-12-16T20:00Z",
+"league": {
+"slug": "eng.league_cup",
+"name": "English Carabao Cup"
+},
+"competitions": [
+{
+"status": {
+"type": {
+"state": "post"
+}
+},
+"competitors": [
+{
+"homeAway": "home",
+"team": {
+"id": "364",
+"displayName": "Liverpool"
+},
+"score": {
+"value": 4.0,
+"displayValue": "4"
+}
+},
+{
+"homeAway": "away",
+"team": {
+"id": "349",
+"displayName": "AFC Bournemouth"
+},
+"score": {
+"value": 2.0,
+"displayValue": "2"
+}
+}
+]
+}
+]
+},
+{
+"id": "401879200",
+"date": "2026-12-19T17:30Z",
+"league": {
+"slug": "eng.1",
+"name": "English Premier League"
+},
+"competitions": [
+{
+"status": {
+"type": {
+"state": "post"
+}
+},
+"competitors": [
+{
+"homeAway": "home",
+"team": {
+"id": "364",
+"displayName": "Liverpool"
+},
+"score": {
+"value": 2.0,
+"displayValue": "2"
+}
+},
+{
+"homeAway": "away",
+"team": {
+"id": "367",
+"displayName": "Tottenham Hotspur"
+},
+"score": {
+"value": 1.0,
+"displayValue": "1"
+}
+}
+]
+}
+]
+},
+{
+"id": "401869427",
+"date": "2026-07-25T22:00Z",
+"league": {
+"slug": "club.friendly",
+"name": "Club Friendly"
+},
+"competitions": [
+{
+"status": {
+"type": {
+"state": "post"
+}
+},
+"competitors": [
+{
+"homeAway": "home",
+"team": {
+"id": "364",
+"displayName": "Liverpool"
+},
+"score": {
+"value": 4.0,
+"displayValue": "4"
+}
+},
+{
+"homeAway": "away",
+"team": {
+"id": "366",
+"displayName": "Sunderland"
+},
+"score": {
+"value": 2.0,
+"displayValue": "2"
+}
+}
+]
+}
+]
+}
+]
+}
