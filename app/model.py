@@ -63,9 +63,31 @@ def kind(lg):
     return "league" if lg == "eng.1" else "europe" if lg.startswith("uefa") else "cup"
 
 
+
+FORM = {}
+
+
+def load_form():
+    """Goals and assists per Liverpool player per game date, from the cached match reports."""
+    f = D / "history" / "reports.json"
+    if not f.exists(): return {}
+    out = {}
+    try: reps = json.loads(f.read_text())
+    except Exception: return {}
+    for r in (reps.values() if isinstance(reps, dict) else reps):
+        if not isinstance(r, dict): continue
+        day = out.setdefault(str(r.get("date", ""))[:10], {})
+        for e in r.get("ev") or []:
+            if isinstance(e, list) and len(e) >= 4 and e[1] == "goal" and e[2] == "L":
+                for who in (e[3], e[4] if len(e) > 4 else ""):
+                    if who: day[who] = day.get(who, 0) + 1
+    return out
+
+
 def score_players(past, when, comp_kind, next_league_gap_days, P, gk=False):
     """Return {player: score} using only games in `past` (all before `when`)."""
-    half_life, rest_pen, bigprev_pen, cross_w = P
+    half_life, rest_pen, bigprev_pen, cross_w = P[:4]
+    form_w = P[4] if len(P) > 4 else 0.0
     if gk: cross_w = 0.0  # keepers are picked per competition (cup keeper v league keeper)
     s, w_tot, last_start = {}, 0.0, {}
     same = [g for g in past]
@@ -90,6 +112,9 @@ def score_players(past, when, comp_kind, next_league_gap_days, P, gk=False):
                 x -= rest_pen * x
             if comp_kind == "cup" and next_league_gap_days is not None and next_league_gap_days <= 3 and x > 0.7:
                 x -= bigprev_pen * x
+        if form_w:  # goals + assists in his last two games (any competition), if the season shows Iraola rewards form
+            ga = sum(FORM.get(g["date"][:10], {}).get(n, 0) for g in past[-2:])
+            x += form_w * min(ga, 3) / 3 * (1 - x)
         out[n] = x
     return out
 
@@ -258,10 +283,11 @@ def main():
     games = fetch_history()
     data = json.loads((D / "data.json").read_text())
     # tune parameters on the season so far
-    grid = itertools.product([3, 5, 8, 12], [0, 0.2, 0.4, 0.6], [0, 0.2, 0.4], [0.3, 0.6, 1.0])
+    FORM.update(load_form())
+    grid = itertools.product([3, 5, 8, 12], [0, 0.2, 0.4, 0.6], [0, 0.2, 0.4], [0.3, 0.6, 1.0], [0, 0.15, 0.3, 0.5])
     best = max(grid, key=lambda P: backtest(games, P))
     acc = backtest(games, best)
-    naive = backtest(games, (1000, 0, 0, 1.0))  # plain season start rate, no rest logic
+    naive = backtest(games, (1000, 0, 0, 1.0, 0))  # plain season start rate, no rest logic
     pos = positions(games)
     last_game = max((g["date"] for g in games), default="")
     dropped = expire_stale_news(data["fixtures"], last_game, dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "xiRule" not in data)
@@ -466,7 +492,7 @@ def main():
         "updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
         "games": len(games),
         "accuracy": round(acc * 100), "baseline": round(naive * 100),
-        "params": {"half_life_games": best[0], "rest_penalty": best[1], "big_game_next_penalty": best[2], "other_comp_weight": best[3]},
+        "params": {"half_life_games": best[0], "rest_penalty": best[1], "big_game_next_penalty": best[2], "other_comp_weight": best[3], "form_weight": best[4]},
         "cupChanges": round(sum(changes) / len(changes), 1) if changes else None,
         "leagueStarts": sorted(starts.items(), key=lambda kv: -kv[1])[:14],
         "leagueGames": len(lg),
