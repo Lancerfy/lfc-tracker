@@ -230,4 +230,15 @@ console.log("KV writes in this whole test:", env.SUBS.writes);
   env.SUBS.m.delete("m:5151"); env.SUBS.m.delete("xi:5151"); data.fixtures[0].espn.league = "eng.league_cup"; plHits.length = 0; sent = [];
   r = await live(env, fetcher, null, K - 60 * 60e3); ok(!plHits.length, "cup game: PL feed not used");
 }
+
+// test alert: only to the device that asks, only if it is signed up, at most once every 2 minutes
+{
+  const T = u => req("/test", { body: JSON.stringify({ endpoint: GOOD, keys }) });
+  sent = []; let res = await handle(T(), env, fetcher);
+  const tj = await res.json(); ok(res.status === 200 && sent.length === 1 && sent[0][0] === GOOD, "test alert to this device only " + JSON.stringify(tj));
+  const m = await decrypt(sent[0][1].body); ok(/^TEST: /.test(m.title) && /Szoboszlai/.test(m.body), "labelled as a test");
+  sent = []; res = await handle(T(), env, fetcher); ok(res.status === 429 && !sent.length, "not again straight away");
+  res = await handle(req("/test", { origin: "https://evil.com", body: JSON.stringify({ endpoint: GOOD, keys }) }), env, fetcher); ok(res.status === 403, "other sites refused");
+  res = await handle(req("/test", { body: JSON.stringify({ endpoint: "https://fcm.googleapis.com/fcm/send/not-signed-up", keys }) }), env, fetcher); ok(res.status === 403 && !sent.length, "a device that isn't signed up gets nothing");
+}
 console.log(fail ? "PUSH FAIL " + fail : "PUSH PASS"); process.exit(fail ? 1 : 0);

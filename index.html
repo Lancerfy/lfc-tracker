@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lBXilgYII1mhYOy6Jg4zBjXVnx76+UrVtD9uXAndm54=' 'sha256-luE3dQy+mknj8Ei2S7HO7FpsLbpsAXe6+aqH4d3WhLk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com https://lfc-alerts.lancerfy.workers.dev; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lBXilgYII1mhYOy6Jg4zBjXVnx76+UrVtD9uXAndm54=' 'sha256-+PHl20+ZQD+Gw8cdvOrO9owzMrbyo3OkFj5jDKamDsw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com https://lfc-alerts.lancerfy.workers.dev; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <script>try{const t=localStorage.getItem("lfc-theme");if(t==="dark"||t==="light")document.documentElement.style.colorScheme=t}catch(e){}</script>
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -688,7 +688,7 @@ footer li{margin:4px 0;font-size:15px}
   </ul>
   <p class="note" style="color:#f0dadd">Squawka lists Barcola as suspended for Spurs, but the club says his ban was served against Leeds.</p>
   <p class="note" style="color:#f0dadd">Liverpool FC Tracker is an unofficial fan app. It isn't made by or connected to Liverpool Football Club.</p>
-  <p class="note">App version 20 Dec 12:56</p>
+  <p class="note">App version 20 Dec 13:00</p>
  </div>
 </footer>
 
@@ -1420,7 +1420,11 @@ function prefs(){let p={};try{p=JSON.parse(localStorage.getItem("lfc-alert-prefs
 const subBody=(s,ex)=>{const j=s&&typeof s.toJSON==="function"?s.toJSON():{endpoint:s.endpoint};return JSON.stringify(Object.assign({endpoint:j.endpoint,keys:j.keys&&{p256dh:j.keys.p256dh,auth:j.keys.auth},prefs:prefs()},ex||{}))};
 const pushPost=(p,body)=>fetch(PUSH+p,{method:"POST",headers:{"Content-Type":"application/json"},body});
 function prefsUI(on){const box=$("pprefs");box.hidden=!on;if(!on){box.innerHTML="";return}const p=prefs();
- box.innerHTML=PK.map(([k,l])=>`<label><input type="checkbox" data-k="${k}" ${p[k]?"checked":""}> ${l}</label>`).join("");
+ box.innerHTML=PK.map(([k,l])=>`<label><input type="checkbox" data-k="${k}" ${p[k]?"checked":""}> ${l}</label>`).join("")+`<p><button type="button" class="pbtn" id="ptest">Send a test alert to this device</button> <span class="note" id="ptestst"></span></p>`;
+ $("ptest").addEventListener("click",async()=>{const t=$("ptestst"),b=$("ptest");b.disabled=true;t.textContent="Sending…";
+  try{const s=await(await navigator.serviceWorker.ready).pushManager.getSubscription();if(!s)throw new Error("Turn alerts on first");
+   const r=await pushPost("/test",subBody(s));let j={};try{j=await r.json()}catch(e){}t.textContent=r.ok?"Sent. It should arrive in a few seconds.":typeof j.error==="string"?j.error.slice(0,120):"Couldn't send it just now."}
+  catch(e){t.textContent=e&&e.message==="Turn alerts on first"?e.message:"Couldn't send it just now. Check your signal and try again."}finally{b.disabled=false}});
  box.querySelectorAll("input").forEach(i=>i.addEventListener("change",async()=>{const q=prefs();q[i.dataset.k]=i.checked;try{localStorage.setItem("lfc-alert-prefs",JSON.stringify(q))}catch(e){}
   try{const s=await(await navigator.serviceWorker.ready).pushManager.getSubscription();if(s&&!(await pushPost("/subscribe",subBody(s))).ok)throw 0}catch(e){$("pushst").textContent="Couldn't save that just now. Check your signal and try again."}}))}
 function setPush(on){const b=$("pushbtn");b.hidden=false;b.textContent=on?"Turn off alerts":"Turn on alerts";b.dataset.on=on?"1":"";prefsUI(on);

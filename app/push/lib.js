@@ -191,7 +191,7 @@ async function predictor(req, env, url, h, fetcher = fetch, now = Date.now()) {
   return json({ ok: true, match: m.id, score: pk }, 200, h);
 }
 
-async function handle(req, env) {
+async function handle(req, env, fetcher = fetch) {
   const url = new URL(req.url), h = cors(req);
   if (req.method === "OPTIONS") return new Response(null, { status: h["Access-Control-Allow-Origin"] ? 204 : 403, headers: h });
   if (req.method === "GET" && url.pathname === "/vapid") return json({ key: publicKey(env) }, 200, h);
@@ -207,6 +207,20 @@ async function handle(req, env) {
     if (!old && (await countSubs(env)) >= MAX_SUBS) return json({ error: "full" }, 429, h);
     await env.SUBS.put(id, val);
     return json({ ok: true }, 200, h);
+  }
+  if (req.method === "POST" && url.pathname === "/test") {   // a labelled test alert to this one device only (from the app's Alerts settings)
+    if (!h["Access-Control-Allow-Origin"]) return json({ error: "origin" }, 403, h);
+    if (!/^application\/json\b/.test(req.headers.get("Content-Type") || "")) return json({ error: "type" }, 415, h);
+    const sub = cleanSub(await readBody(req));
+    if (!sub || !sub.keys) return json({ error: "bad subscription" }, 400, h);
+    const id = await keyId(sub.endpoint), saved = readSub(await env.SUBS.get(id));
+    if (!saved || saved.endpoint !== sub.endpoint || !saved.keys) return json({ error: "Turn alerts on first" }, 403, h);
+    if (await env.SUBS.get("tp:" + id)) return json({ error: "A test was sent a moment ago. Try again in a couple of minutes." }, 429, h);
+    await env.SUBS.put("tp:" + id, "1", { expirationTtl: 120 });
+    const msg = { title: "TEST: Liverpool team news v Tottenham", body: "4-2-3-1: Alisson; Kerkez, Jacquet, Araujo, Szoboszlai; Nyoni, Mac Allister; Gakpo, Wirtz, Barcola; Isak. (Test only: real line-ups arrive about an hour before kick-off.)", url: "#lineups", tag: "test" };
+    const headers = { TTL: "300", Urgency: "high", Authorization: await vapidHeader(env, saved.endpoint), "Content-Encoding": "aes128gcm", "Content-Type": "application/octet-stream" };
+    const r = await fetcher(saved.endpoint, { method: "POST", headers, body: await encrypt(saved.keys, JSON.stringify(msg)) });
+    return json({ ok: r.ok, status: r.status }, r.ok ? 200 : 502, h);
   }
   if (req.method === "GET" && url.pathname === "/club-check") {   // can the alert service read the club's news page? (run after each deploy)
     const last = +(await env.SUBS.get("cc:t") || 0); if (Date.now() - last < 5 * 60e3) return json({ error: "try again in a few minutes" }, 429, h);

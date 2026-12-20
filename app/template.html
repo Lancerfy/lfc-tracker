@@ -1420,7 +1420,11 @@ function prefs(){let p={};try{p=JSON.parse(localStorage.getItem("lfc-alert-prefs
 const subBody=(s,ex)=>{const j=s&&typeof s.toJSON==="function"?s.toJSON():{endpoint:s.endpoint};return JSON.stringify(Object.assign({endpoint:j.endpoint,keys:j.keys&&{p256dh:j.keys.p256dh,auth:j.keys.auth},prefs:prefs()},ex||{}))};
 const pushPost=(p,body)=>fetch(PUSH+p,{method:"POST",headers:{"Content-Type":"application/json"},body});
 function prefsUI(on){const box=$("pprefs");box.hidden=!on;if(!on){box.innerHTML="";return}const p=prefs();
- box.innerHTML=PK.map(([k,l])=>`<label><input type="checkbox" data-k="${k}" ${p[k]?"checked":""}> ${l}</label>`).join("");
+ box.innerHTML=PK.map(([k,l])=>`<label><input type="checkbox" data-k="${k}" ${p[k]?"checked":""}> ${l}</label>`).join("")+`<p><button type="button" class="pbtn" id="ptest">Send a test alert to this device</button> <span class="note" id="ptestst"></span></p>`;
+ $("ptest").addEventListener("click",async()=>{const t=$("ptestst"),b=$("ptest");b.disabled=true;t.textContent="Sending…";
+  try{const s=await(await navigator.serviceWorker.ready).pushManager.getSubscription();if(!s)throw new Error("Turn alerts on first");
+   const r=await pushPost("/test",subBody(s));let j={};try{j=await r.json()}catch(e){}t.textContent=r.ok?"Sent. It should arrive in a few seconds.":typeof j.error==="string"?j.error.slice(0,120):"Couldn't send it just now."}
+  catch(e){t.textContent=e&&e.message==="Turn alerts on first"?e.message:"Couldn't send it just now. Check your signal and try again."}finally{b.disabled=false}});
  box.querySelectorAll("input").forEach(i=>i.addEventListener("change",async()=>{const q=prefs();q[i.dataset.k]=i.checked;try{localStorage.setItem("lfc-alert-prefs",JSON.stringify(q))}catch(e){}
   try{const s=await(await navigator.serviceWorker.ready).pushManager.getSubscription();if(s&&!(await pushPost("/subscribe",subBody(s))).ok)throw 0}catch(e){$("pushst").textContent="Couldn't save that just now. Check your signal and try again."}}))}
 function setPush(on){const b=$("pushbtn");b.hidden=false;b.textContent=on?"Turn off alerts":"Turn on alerts";b.dataset.on=on?"1":"";prefsUI(on);
