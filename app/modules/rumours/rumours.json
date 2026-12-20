@@ -404,6 +404,110 @@
      "url": "https://thefreetransfer.beehiiv.com/p/transfer-reliability-guide"
     }
    ]
+  },
+  {
+   "id": "gazzetta",
+   "name": "La Gazzetta dello Sport",
+   "aliases": [
+    "Gazzetta dello Sport",
+    "Gazzetta"
+   ],
+   "type": "outlet",
+   "score": 70,
+   "tier": 3,
+   "beat": "Serie A and Italian players abroad",
+   "notes": "Italy's biggest sports daily. Usually right on what Italian players and clubs want; less reliable on fees and timing. First reported Chiesa wanting a January exit (18 Dec).",
+   "evidence": [
+    {
+     "title": "Football Italia relaying Gazzetta on Chiesa, 18 Dec",
+     "url": "https://football-italia.net/chiesa-liverpool-exit-january-serie-a-not-only/"
+    }
+   ]
+  },
+  {
+   "id": "corriere_sport",
+   "name": "Corriere dello Sport",
+   "aliases": [
+    "Corriere dello Sport"
+   ],
+   "type": "outlet",
+   "score": 60,
+   "tier": 3,
+   "beat": "Serie A, Rome clubs",
+   "notes": "Rome-based daily. Good on Roma and Lazio, more speculative elsewhere. Needs backing from Di Marzio or Gazzetta.",
+   "evidence": []
+  },
+  {
+   "id": "tuttosport",
+   "name": "Tuttosport",
+   "aliases": [
+    "Tuttosport"
+   ],
+   "type": "outlet",
+   "score": 55,
+   "tier": 3,
+   "beat": "Juventus and Torino",
+   "notes": "Turin daily, close to Juventus. Often early but leans on wishful links.",
+   "evidence": []
+  },
+  {
+   "id": "football_italia",
+   "name": "Football Italia",
+   "aliases": [
+    "Football Italia",
+    "football-italia.net"
+   ],
+   "type": "outlet",
+   "score": 60,
+   "tier": 3,
+   "beat": "English-language relay of the Italian press",
+   "notes": "Doesn't break stories; it translates the Italian papers and names them. Scored as the papers it relays.",
+   "evidence": [
+    {
+     "title": "Chiesa exit story, crediting Gazzetta",
+     "url": "https://football-italia.net/chiesa-liverpool-exit-january-serie-a-not-only/"
+    }
+   ]
+  },
+  {
+   "id": "schira",
+   "name": "Nicolò Schira",
+   "outlet": "freelance (X)",
+   "type": "journalist",
+   "score": 45,
+   "tier": 4,
+   "beat": "Serie A",
+   "notes": "Posts a huge volume of claims; some land, many don't. Only worth noting when Gazzetta or Di Marzio say the same.",
+   "evidence": [
+    {
+     "title": "Football365 citing Schira on Lazio and Chiesa, 18 Dec",
+     "url": "https://www.football365.com/news/liverpool-star-made-up-mind-leave-january-one-request-seal-transfer-revealed"
+    }
+   ]
+  },
+  {
+   "id": "transfer_news_live",
+   "name": "Transfer News Live",
+   "aliases": [
+    "Transfer News Live",
+    "DeadlineDayLive"
+   ],
+   "outlet": "X, Instagram, YouTube, transfernewslive.com",
+   "type": "social",
+   "score": 30,
+   "tier": 4,
+   "beat": "All clubs",
+   "notes": "Big aggregator account (about 2.8m on X). Reposts other people's reports, often rewritten with no named source, plus opinion posts. Not a news-breaker: when it posts a Liverpool rumour, look for who reported it first. Not used as a source on its own.",
+   "evidence": [
+    {
+     "title": "Its own transfer page: rewritten headlines, no source named",
+     "url": "https://www.transfernewslive.com/transfer-news"
+    },
+    {
+     "title": "Profile links (accounts and site)",
+     "url": "https://linktr.ee/transfernewslive"
+    }
+   ]
   }
  ],
  "rumours": [
@@ -569,16 +673,24 @@
    "id": "chiesa_out",
    "player": "Federico Chiesa",
    "direction": "out",
-   "to_club": "Serie A return (Napoli or Juventus linked)",
+   "to_club": "Serie A: Lazio weighing a loan; Inter, Atalanta and Roma also mentioned",
    "position": "Winger",
-   "headline": "Heavily linked with a January return to Italy",
-   "status": "unsourced",
-   "original_source": "footballtransfers",
-   "date": "2026-12-15",
-   "score": 35,
-   "show_in_app": false,
-   "verdict": "Same story has run every window since 2025. No named source this month. Wait for Di Marzio.",
+   "headline": "Wants to leave in January after limited minutes",
+   "status": "single_source",
+   "original_source": "gazzetta",
+   "date": "2026-12-18",
+   "score": 70,
+   "show_in_app": true,
+   "verdict": "Gazzetta (18 Dec) says he has decided to leave in January. Schira adds Lazio are weighing a loan, but his wages are a problem. No club has opened talks with Liverpool yet. Real, but a deal isn't close.",
    "links": [
+    {
+     "title": "Football Italia (relaying Gazzetta), 18 Dec",
+     "url": "https://football-italia.net/chiesa-liverpool-exit-january-serie-a-not-only/"
+    },
+    {
+     "title": "Football365 (Gazzetta and Schira on Lazio), 18 Dec",
+     "url": "https://www.football365.com/news/liverpool-star-made-up-mind-leave-january-one-request-seal-transfer-revealed"
+    },
     {
      "title": "FootballTransfers, 15 Dec",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/andoni-iraola-liverpool-january-transfer-window"

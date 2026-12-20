@@ -58,10 +58,13 @@ check(fx is None or (fx["body"].startswith("Away ticket details") and fx["date"]
 check([n.get("ts") or "" for n in auto] == sorted([n.get("ts") or "" for n in auto], reverse=True), "automatic headlines newest first")
 
 ar = [x for x in rm["rumours"] if x.get("auto")]
-check([x for x in rm["rumours"] if not x.get("auto")] == hand_rum, "hand-checked rumours untouched")
+strip = lambda r: {k: v for k, v in r.items() if k not in ("show_in_app", "superseded")}
+check([strip(x) for x in rm["rumours"] if not x.get("auto")] == [strip(x) for x in hand_rum], "hand-checked rumours untouched (only hidden when a newer report replaces them)")
 check(0 < len(ar) <= 12, f"some automatic rumours found ({len(ar)})")
-hand_last = {str(x.get("player") or "").split()[-1].lower() for x in hand_rum if x.get("player")}
-check(not any(x["player"].split()[-1].lower() in hand_last for x in ar), "no duplicates of hand-checked rumours")
+shown = [x for x in rm["rumours"] if x.get("show_in_app")]
+lasts = [str(x.get("player") or "").split()[-1].lower() for x in shown if x.get("player")]
+check(len(lasts) == len(set(lasts)), "no player shown twice (hand-checked and automatic)")
+check(not any(x["player"].startswith("Trent") for x in ar), "a hand-checked denial is never replaced by a fan-site rerun")
 check(all(isinstance(x["score"], int) and 0 <= x["score"] <= 100 and x["show_in_app"] == (x["score"] >= 60 and x["status"] != "denied") for x in ar), "scores 0-100 and shown only at 60+")
 check(all(l["url"].startswith("https://") for x in ar for l in x["links"]), "rumour links are https")
 check(all(x["status"] in ("interest", "single_source", "denied") and "not yet checked by hand" in x["verdict"] or x["status"] == "denied" for x in ar), "automatic rumours say they're unchecked")
@@ -115,6 +118,55 @@ d3, r3 = load(w)
 check(not any(not n.get("auto") for n in d3["news"]), "hand-written news older than 14 days ages out")
 check(len([x for x in r3["rumours"] if not x.get("auto")]) == len(hand_rum), "hand-checked rumours are never deleted")
 shutil.rmtree(w)
+
+# 6. replay of a miss (18-19 Dec 2026): Gazzetta reported Chiesa wanting a January exit, relayed in English by
+# Football Italia. The only rumour about him was an old, hidden hand-checked one, which used to block every new
+# report about the same player, and outgoing stories had no Google News search of their own.
+sys.path.insert(0, str(APP)); import newsfeed as nf
+w = setup(); replay = pathlib.Path(tempfile.mkdtemp())
+for f in SAMPLES.iterdir(): shutil.copy(f, replay)
+rf = w / "modules/rumours/rumours.json"; rmj = json.loads(rf.read_text())
+for x in rmj["rumours"]:
+    if x.get("id") == "chiesa_out":     # as it stood before the fix: unsourced, 35, hidden
+        x.update(status="unsourced", original_source="footballtransfers", date="2026-12-15", score=35, show_in_app=False)
+rf.write_text(json.dumps(rmj, ensure_ascii=False, indent=1))
+def gn_item(title, outlet, when):
+    return (f"<item><title>{title} - {outlet}</title><link>https://news.google.com/rss/articles/CBMi{abs(hash(title))}</link>"
+            f"<pubDate>{when}</pubDate><source url=\"https://example.org\">{outlet}</source></item>")
+q_out = nf.GN_QUERIES[1]
+gn = nf.GN + re.sub(r"[^A-Za-z0-9:]", lambda m: "%%%02X" % ord(m.group()), q_out)
+(replay / (hashlib.sha256(gn.encode()).hexdigest()[:16] + ".txt")).write_text("<rss><channel>" + "".join([
+    gn_item("Chiesa eyes January Liverpool exit but Serie A return not his only option", "Football Italia", "Fri, 18 Dec 2026 12:12:00 GMT"),
+    gn_item("Liverpool star has had enough and decides to leave in January", "FootballTransfers.com", "Fri, 18 Dec 2026 12:54:00 GMT"),
+    gn_item("Two-goal Gakpo offers Liverpool timely reminder of quality", "Liverpool Echo", "Sat, 19 Dec 2026 08:00:00 GMT"),
+]) + "</channel></rss>")
+run(w, samples=replay, now="2026-12-19T06:00:00Z")
+rmr = json.loads(rf.read_text())
+ch = [x for x in rmr["rumours"] if x.get("auto") and "Chiesa" in x["player"]]
+check(len(ch) == 1 and ch[0]["direction"] == "out" and ch[0]["show_in_app"] and ch[0]["score"] >= 60,
+      f"replay: Chiesa's January exit is picked up as an outgoing rumour and shown ({[(x['score'], x['direction']) for x in ch]})")
+check(bool(ch) and ch[0]["original_source"] == "football_italia" and ch[0]["verdict"].startswith("Exit talk"), "replay: credited to Football Italia (relaying Gazzetta) and described as exit talk")
+check(not any(x.get("auto") and x["player"] == "Gakpo" for x in rmr["rumours"]), "replay: 'Gakpo offers a reminder of quality' is not a transfer story")
+check(not any(x.get("auto") and "star" in x["player"].lower() for x in rmr["rumours"]), "replay: a headline with no player name is skipped")
+# once a shown, current hand-checked rumour exists, the same report does not duplicate it
+x = next(x for x in rmj["rumours"] if x.get("id") == "chiesa_out")
+x.update(status="single_source", original_source="gazzetta", date="2026-12-18", score=70, show_in_app=True)
+rmj["rumours"] = [r for r in rmj["rumours"]]; rf.write_text(json.dumps(rmj, ensure_ascii=False, indent=1))
+run(w, samples=replay, now="2026-12-19T06:00:00Z")
+rmr = json.loads(rf.read_text())
+check(not any(x.get("auto") and "Chiesa" in x["player"] for x in rmr["rumours"]) and next(x for x in rmr["rumours"] if x.get("id") == "chiesa_out")["show_in_app"],
+      "replay: a current hand-checked rumour still holds back a weaker repeat of the same story")
+shutil.rmtree(w); shutil.rmtree(replay)
+
+# 7. source scores: Transfer News Live is rated low and never shown on its own; Gazzetta is recognised by name
+src = orig_r["sources"]
+tnl = next((s for s in src if s["id"] == "transfer_news_live"), None)
+check(tnl is not None and tnl["score"] < 60 and tnl.get("notes"), "Transfer News Live has a credibility score, below the 60 needed to show")
+t0 = nf.parse_time("2026-12-19T06:00:00Z")
+c = nf.credit({"title": "Chiesa wants Liverpool exit, says Transfer News Live", "body": "", "src": "Liverpool Echo", "by": "", "t": t0}, src)
+check(c is not None and c[0] == "transfer_news_live" and c[2] < 60, f"a story credited to Transfer News Live scores low ({c})")
+c = nf.credit({"title": "Chiesa set to leave Liverpool in January, Gazzetta reports", "body": "", "src": "Mirror", "by": "", "t": t0, "via_google": True}, src)
+check(c is not None and c[0] == "gazzetta" and c[2] == 60, f"Gazzetta named in a second-hand headline: its score less 10 ({c})")
 
 print("NEWSFEED TESTS", "FAILED: " + "; ".join(fails) if fails else "OK")
 sys.exit(1 if fails else 0)

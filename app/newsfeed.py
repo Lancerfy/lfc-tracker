@@ -26,6 +26,12 @@ UA = "Mozilla/5.0 (compatible; lfc-tracker; +https://lancerfy.github.io/lfc-trac
 LFC = "https://www.liverpoolfc.com"
 ROMANO_YT = "UCX1em-uaFMS02Rrk_Bowyng"
 GN = "https://news.google.com/rss/search?hl=en-GB&gl=GB&ceid=GB:en&q="
+GN_QUERIES = [
+    # incoming and general: a rated reporter named
+    "Liverpool (Ornstein OR Romano OR Pearce OR Joyce OR Bascombe OR \"Matt Law\" OR Sheth OR \"Di Marzio\" OR Plettenberg OR \"Ian Doyle\") when:7d",
+    # outgoing: Liverpool players linked with a move away, often first reported abroad (e.g. Gazzetta on Chiesa)
+    "Liverpool (exit OR leave OR loan OR sell OR departure OR \"wants out\") when:7d",
+]
 
 # name, url, kind, tier shown in the app (1 club, 2 national, 3 local), hosts its links may point to
 FEEDS = [
@@ -255,13 +261,14 @@ def merge_news(old, auto, now):
 # ---------- rumours ----------
 # Decided on the headline alone: bodies mention transfers in passing far too often.
 TRANSFER = re.compile(r"\b(transfers?|deal|links?|linked|join(s|ing|ed)?|leave|stay(s|ing)?|move|sign(s|ing|ed)?|bids?|targets?|targeted|interest(ed)?|eye(s|ing)?|monitor(s|ing)?|loan|swoop|"
-                      r"offers?|fee|talks|here we go|contract|renew(al|s)?|extension|new deal|exit|approach(es)?|enquir\w*|"
+                      r"offers? (?:for|of|from|to)|(?:made|make|submit\w*|reject\w*|accept\w*|turn\w* down) (?:an? )?offer|fee|talks|here we go|contract|renew(al|s)?|extension|new deal|exit|approach(es)?|enquir\w*|"
                       r"set to join|move to|move for|pursuit|chase|keen on|release clause|£\d+m|€\d+m|\d+m (fee|bid|offer|deal))\b", re.I)
 NOT_TRANSFER = re.compile(r"\b(injur\w*|press conference|team news|line-?ups?|ratings|report:|\d-\d|draw|tickets?|kit|director|"
                           r"coach(ing)?|staff|role|payment|prize|revenue|data breach|women|academy|u21|u18)\b", re.I)
 HERE_WE_GO = re.compile(r"here we go", re.I)
 DENIED = re.compile(r"\b(deny|denies|denied|no truth|not true|false|forget it|ruled out|not happening|no talks|impossible|won'?t leave|will not leave|not for sale|no chance|not interested|plays? down)\b", re.I)
 ADVANCED = re.compile(r"\b(advanced talks|agreement|agreed|bid (submitted|rejected|accepted)|offer (made|submitted|rejected)|medical|close to|set to sign|completes?|signs?)\b", re.I)
+EXIT = re.compile(r"\b(exit|leave|leaving|depart\w*|sell|sale|offload\w*|loan|return to|wants? out|made up his mind|available)\b", re.I)
 EARLY = re.compile(r"\b(interest(ed)?|monitor\w*|admire\w*|eye\w*|consider\w*|on the list|shortlist|scout\w*|keen|linked)\b", re.I)
 
 CLUB_WORDS = """liverpool real madrid barcelona barca bayern munich paris saint germain psg juventus juve inter milan ac napoli
@@ -316,24 +323,32 @@ def credit(item, sources):
         if s.get("type") == "journalist" and parts:
             rx = r"\b" + re.escape(parts[-1]) + r"\b" if len(parts[-1]) > 3 else r"\b" + re.escape(" ".join(parts)) + r"\b"
         else:
-            rx = r"\b" + re.escape(norm(nm)) + r"\b"
+            rx = r"\b(" + "|".join(re.escape(norm(a)) for a in [nm] + list(s.get("aliases") or []) if len(norm(a)) > 3) + r")\b"
         if re.search(rx, text) and (best is None or sc > best[2]): best = (s["id"], nm, int(sc))
     second = bool(item.get("via_google"))
     outlet = item["src"]
+    rated_outlet = None                                       # a Google News outlet we rate ourselves (e.g. Football Italia)
+    for s in sources:
+        sc = s.get("score")
+        if s.get("type") != "outlet" or not isinstance(sc, (int, float)) or sc < 55: continue
+        names = [str(s.get("name", "")).split("(")[0].split("/")[0].strip()] + list(s.get("aliases") or [])
+        if any(len(norm(a)) > 3 and norm(a) == norm(outlet) for a in names): rated_outlet = (s["id"], names[0], int(sc))
     if item.get("via_google"):
         # Google News: first-hand only when the outlet itself is the one we rate
         for name in ("The Athletic", "The New York Times", "The Times", "BBC", "Sky Sports", "ESPN", "Liverpool Echo", "The Telegraph"):
             if name.lower() in outlet.lower(): second = False
         if outlet == "The New York Times": outlet = "The Athletic"
+        if rated_outlet: second = False
     if best:
         if best[0] == "romano" and HERE_WE_GO.search(item["title"]): best = (best[0], best[1], 96)
         return best[0], best[1], best[2] - (10 if second else 0), second
+    if rated_outlet and item.get("via_google"): return rated_outlet[0], rated_outlet[1], rated_outlet[2], False
     if second: return None                                   # fan site with no named reporter: not used
     if outlet.startswith("Fabrizio Romano"): return "romano", "Fabrizio Romano", 85, False
     return outlet, outlet, OUTLET_SCORE.get(outlet, 50), False
 
 
-def status_and_verdict(group, score):
+def status_and_verdict(group, score, direction="in"):
     titles = " ".join(x["title"] for x in group)
     who = group[0]["credit_name"]
     if any(DENIED.search(x["title"]) for x in group if x["score"] >= 75):
@@ -342,6 +357,8 @@ def status_and_verdict(group, score):
         return "interest", "Romano's 'here we go': as good as done once the club announces it."
     if ADVANCED.search(titles):
         stage = "Talks or a bid reported. Real, but deals can still collapse."
+    elif direction == "out" and EXIT.search(titles):
+        stage = "Exit talk: reported to want out or to be available. No deal agreed yet."
     elif EARLY.search(titles):
         stage = "Early stage: interest only. Most of these never happen."
     else:
@@ -355,7 +372,7 @@ def build_rumours(items, rm, data, now):
     tier = {s["id"]: s.get("tier") for s in sources if isinstance(s, dict) and "id" in s}
     squad = {norm(k): k for k in (data.get("players") or {}) if len(k) > 3}
     hand = [r for r in rm.get("rumours") or [] if isinstance(r, dict) and not r.get("auto")]
-    hand_names = {norm(str(r.get("player")).split()[-1]) for r in hand if r.get("player")}
+    hand_by_key = {norm(str(r.get("player")).split()[-1]): r for r in hand if r.get("player")}
     known = dict(squad)
     for r in hand:
         if r.get("player"): known[norm(r["player"])] = r["player"]       # full names only: "Scott" alone is not Alex Scott
@@ -372,7 +389,6 @@ def build_rumours(items, rm, data, now):
         if not names: continue
         name = names[0]
         key = norm(name).split()[-1]
-        if key in hand_names: continue                           # already checked by hand
         x = dict(x, credit_id=c[0], credit_name=c[1], score=c[2], second=c[3], player=name)
         groups.setdefault(key, []).append(x)
     out = []
@@ -381,10 +397,14 @@ def build_rumours(items, rm, data, now):
         top = g[0]
         others = {x["credit_id"] for x in g[1:] if x["credit_id"] != top["credit_id"] and (tier.get(x["credit_id"]) in (1, 2) or x["score"] >= 75)}
         score = min(100, top["score"] + 5 * len(others))
-        status, verdict = status_and_verdict(g, score)
+        latest = max(x["t"] for x in g)
         full = max((x["player"] for x in g), key=len)
         insquad = key in {k.split()[-1] for k in squad}
         contract = re.search(r"\b(contract|renew|extension|new deal)\b", " ".join(x["title"] for x in g), re.I)
+        direction = ("contract" if contract else "out") if insquad else "in"
+        status, verdict = status_and_verdict(g, score, direction)
+        h = hand_by_key.get(key)
+        if h and not supersedes(h, score, latest, status): continue   # already checked by hand, and still current
         first = min(g, key=lambda x: x["t"])
         links, seen = [], set()
         for x in sorted(g, key=lambda x: -x["score"]):
@@ -395,7 +415,7 @@ def build_rumours(items, rm, data, now):
         out.append({
             "id": "auto-" + re.sub(r"[^a-z0-9]+", "-", key)[:30],
             "player": full,
-            "direction": ("contract" if contract else "out") if insquad else "in",
+            "direction": direction,
             "headline": top["title"],
             "status": status,
             "original_source": top["credit_id"],
@@ -407,16 +427,34 @@ def build_rumours(items, rm, data, now):
             "backed_by": sorted({x["credit_name"] for x in g if x["credit_id"] in others})[:4],
             "links": links[:4],
             "auto": True,
-            "last_seen": iso(max(x["t"] for x in g)),
+            "last_seen": iso(latest),
+            **({"replaces": str(h.get("id", ""))[:40]} if h and (h.get("show_in_app") or h.get("superseded")) else {}),
         })
     out.sort(key=lambda r: -r["score"])
     return out[:12]
 
 
+def supersedes(h, score, latest, status):
+    """Does a new automatic report replace a hand-checked rumour about the same player? A hidden one (weak or
+    unsourced) never holds back a new report; a shown one does until a newer, better-scored report arrives.
+    Confirmed deals, on-record quotes and hand-checked denials are never replaced (fan sites often
+    re-run a story a reporter has already denied), and a report that is itself a denial replaces nothing."""
+    if h.get("status") in ("confirmed", "on_record", "denied") or status == "denied": return False
+    if not h.get("show_in_app") and not h.get("superseded"): return True
+    hd = parse_time(h.get("date")) if re.fullmatch(r"\d{4}-\d\d-\d\d", str(h.get("date") or "")) else None
+    return score > (h.get("score") or 0) and (hd is None or latest > hd + dt.timedelta(days=1))
+
+
 def merge_rumours(rm, auto, now):
     rows = []
+    replaced = {a["replaces"] for a in auto if a.get("replaces")}
     for r in rm.get("rumours") or []:
         if not isinstance(r, dict) or r.get("auto"): continue
+        if r.get("id") in replaced and r.get("show_in_app"):
+            r = dict(r, show_in_app=False, superseded=True)       # the newer automatic report shows instead
+        elif r.get("superseded") and r.get("id") not in replaced:
+            r = {k: v for k, v in r.items() if k != "superseded"}  # that report has aged out: show the checked one again
+            r["show_in_app"] = True
         d = parse_time(r.get("date"))
         if d and r.get("status") not in ("confirmed", "on_record") and d < now - dt.timedelta(days=STALE_HAND_RUMOUR) and r.get("show_in_app"):
             r = dict(r, show_in_app=False, verdict=clean(str(r.get("verdict", "")) + " (Older than 45 days, so hidden until a new report.)", 300))
@@ -490,9 +528,9 @@ def main():
     extra = []
     try: extra += parse_youtube(fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={ROMANO_YT}"))
     except Exception as e: errors.append(clean(f"Romano YouTube: {e}", 160))
-    q = "Liverpool (Ornstein OR Romano OR Pearce OR Joyce OR Bascombe OR \"Matt Law\" OR Sheth OR \"Di Marzio\" OR Plettenberg OR \"Ian Doyle\") when:7d"
-    try: extra += parse_google_news(fetch(GN + re.sub(r"[^A-Za-z0-9:]", lambda m: "%%%02X" % ord(m.group()), q)))
-    except Exception as e: errors.append(clean(f"Google News: {e}", 160))
+    for q in GN_QUERIES:
+        try: extra += parse_google_news(fetch(GN + re.sub(r"[^A-Za-z0-9:]", lambda m: "%%%02X" % ord(m.group()), q)))
+        except Exception as e: errors.append(clean(f"Google News: {e}", 160))
     rf = D / "modules" / "rumours" / "rumours.json"
     rm = json.loads(rf.read_text())
     if items or extra:
