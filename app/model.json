@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:30+00:00",
+ "updated": "2026-12-20T17:38+00:00",
  "games": 25,
  "accuracy": 84,
  "baseline": 80,
@@ -93,15 +93,9 @@
      73
     ],
     [
-     "Szoboszlai",
+     "Mac Allister",
      50,
      56,
-     68
-    ],
-    [
-     "Mac Allister",
-     70,
-     52,
      68
     ],
     [
@@ -117,6 +111,12 @@
      63
     ],
     [
+     "Nyoni",
+     70,
+     52,
+     51
+    ],
+    [
      "Jacquet",
      62,
      77,
@@ -129,23 +129,23 @@
      99
     ],
     [
+     "Szoboszlai",
+     86,
+     72,
+     68
+    ],
+    [
      "Gomez",
      38,
      77,
      54
-    ],
-    [
-     "Frimpong",
-     86,
-     72,
-     47
     ]
    ],
    "bench": [
     "Mamardashvili",
     "Tsimikas",
     "Gakpo",
-    "Nyoni",
+    "Frimpong",
     "Van Dijk",
     "McConnell",
     "Ngumoha",
@@ -156,7 +156,7 @@
     "Mamardashvili": 0,
     "Tsimikas": 57,
     "Gakpo": 57,
-    "Nyoni": 51,
+    "Frimpong": 47,
     "Van Dijk": 44,
     "McConnell": 32,
     "Ngumoha": 31,
@@ -167,7 +167,7 @@
     "Mamardashvili": "GK",
     "Tsimikas": "DEF",
     "Gakpo": "FWD",
-    "Nyoni": "MID",
+    "Frimpong": "DEF",
     "Van Dijk": "DEF",
     "McConnell": "MID",
     "Ngumoha": "FWD",
@@ -178,27 +178,27 @@
     "Alisson": "GK",
     "Wirtz": "MID",
     "Isak": "FWD",
-    "Szoboszlai": "MID",
     "Mac Allister": "MID",
     "Barcola": "FWD",
     "Muñoz": "FWD",
+    "Nyoni": "MID",
     "Jacquet": "DEF",
     "Kerkez": "DEF",
-    "Gomez": "DEF",
-    "Frimpong": "DEF"
+    "Szoboszlai": "DEF",
+    "Gomez": "DEF"
    },
    "ins": [
     "Alisson",
     "Wirtz",
     "Isak",
-    "Szoboszlai",
     "Mac Allister",
     "Barcola",
     "Muñoz",
+    "Nyoni",
     "Jacquet",
     "Kerkez",
-    "Gomez",
-    "Frimpong"
+    "Szoboszlai",
+    "Gomez"
    ],
    "outs": []
   },
@@ -224,15 +224,9 @@
      73
     ],
     [
-     "Szoboszlai",
+     "Mac Allister",
      50,
      56,
-     68
-    ],
-    [
-     "Mac Allister",
-     70,
-     52,
      68
     ],
     [
@@ -246,6 +240,12 @@
      84,
      30,
      63
+    ],
+    [
+     "Nyoni",
+     70,
+     52,
+     51
     ],
     [
      "Araujo",
@@ -266,19 +266,19 @@
      99
     ],
     [
-     "Gomez",
+     "Szoboszlai",
      86,
      72,
-     28
+     68
     ]
    ],
    "bench": [
     "Mamardashvili",
     "Gakpo",
-    "Nyoni",
     "McConnell",
     "Ngumoha",
     "Tsimikas",
+    "Gomez",
     "Frimpong",
     "Van Dijk",
     "Koumas"
@@ -286,10 +286,10 @@
    "benchPct": {
     "Mamardashvili": 0,
     "Gakpo": 57,
-    "Nyoni": 51,
     "McConnell": 32,
     "Ngumoha": 31,
     "Tsimikas": 29,
+    "Gomez": 28,
     "Frimpong": 24,
     "Van Dijk": 22,
     "Koumas": 9
@@ -297,10 +297,10 @@
    "benchGroup": {
     "Mamardashvili": "GK",
     "Gakpo": "FWD",
-    "Nyoni": "MID",
     "McConnell": "MID",
     "Ngumoha": "FWD",
     "Tsimikas": "DEF",
+    "Gomez": "DEF",
     "Frimpong": "DEF",
     "Van Dijk": "DEF",
     "Koumas": "FWD"
@@ -309,27 +309,27 @@
     "Alisson": "GK",
     "Wirtz": "MID",
     "Isak": "FWD",
-    "Szoboszlai": "MID",
     "Mac Allister": "MID",
     "Barcola": "FWD",
     "Muñoz": "FWD",
+    "Nyoni": "MID",
     "Araujo": "DEF",
     "Jacquet": "DEF",
     "Kerkez": "DEF",
-    "Gomez": "DEF"
+    "Szoboszlai": "DEF"
    },
    "ins": [
     "Alisson",
     "Wirtz",
     "Isak",
-    "Szoboszlai",
     "Mac Allister",
     "Barcola",
     "Muñoz",
+    "Nyoni",
     "Araujo",
     "Jacquet",
     "Kerkez",
-    "Gomez"
+    "Szoboszlai"
    ],
    "outs": []
   },
@@ -355,15 +355,9 @@
      73
     ],
     [
-     "Szoboszlai",
+     "Mac Allister",
      50,
      56,
-     68
-    ],
-    [
-     "Mac Allister",
-     70,
-     52,
      68
     ],
     [
@@ -377,6 +371,12 @@
      84,
      30,
      63
+    ],
+    [
+     "Nyoni",
+     70,
+     52,
+     51
     ],
     [
      "Araujo",
@@ -397,19 +397,19 @@
      99
     ],
     [
-     "Gomez",
+     "Szoboszlai",
      86,
      72,
-     28
+     68
     ]
    ],
    "bench": [
     "Mamardashvili",
     "Gakpo",
-    "Nyoni",
     "McConnell",
     "Ngumoha",
     "Tsimikas",
+    "Gomez",
     "Frimpong",
     "Van Dijk",
     "Koumas"
@@ -417,10 +417,10 @@
    "benchPct": {
     "Mamardashvili": 0,
     "Gakpo": 57,
-    "Nyoni": 51,
     "McConnell": 32,
     "Ngumoha": 31,
     "Tsimikas": 29,
+    "Gomez": 28,
     "Frimpong": 24,
     "Van Dijk": 22,
     "Koumas": 9
@@ -428,10 +428,10 @@
    "benchGroup": {
     "Mamardashvili": "GK",
     "Gakpo": "FWD",
-    "Nyoni": "MID",
     "McConnell": "MID",
     "Ngumoha": "FWD",
     "Tsimikas": "DEF",
+    "Gomez": "DEF",
     "Frimpong": "DEF",
     "Van Dijk": "DEF",
     "Koumas": "FWD"
@@ -440,27 +440,27 @@
     "Alisson": "GK",
     "Wirtz": "MID",
     "Isak": "FWD",
-    "Szoboszlai": "MID",
     "Mac Allister": "MID",
     "Barcola": "FWD",
     "Muñoz": "FWD",
+    "Nyoni": "MID",
     "Araujo": "DEF",
     "Jacquet": "DEF",
     "Kerkez": "DEF",
-    "Gomez": "DEF"
+    "Szoboszlai": "DEF"
    },
    "ins": [
     "Alisson",
     "Wirtz",
     "Isak",
-    "Szoboszlai",
     "Mac Allister",
     "Barcola",
     "Muñoz",
+    "Nyoni",
     "Araujo",
     "Jacquet",
     "Kerkez",
-    "Gomez"
+    "Szoboszlai"
    ],
    "outs": []
   }
@@ -475,9 +475,9 @@
   },
   {
    "match": "Tottenham",
-   "news": 9,
-   "stats": 9,
-   "blend": 9
+   "news": 10,
+   "stats": 10,
+   "blend": 10
   }
  ],
  "load": {

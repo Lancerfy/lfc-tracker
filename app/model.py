@@ -323,6 +323,7 @@ def main():
             # where he has actually started this season: share of his starts in this exact slot
             slot = "LB" if xy[0] < 30 else "RB" if xy[0] > 70 else "CL" if xy[0] < 50 else "CR"
             h = back_pref.get(name, {}); tot = sum(h.values())
+            if c >= 10 and h.get(slot, 0) > 0: c = 1  # not his listed position, but he has started there this season
             return c - (3 * h.get(slot, 0) / tot if tot else 0) + (0 if abs(orig[0] - xy[0]) < 1 else 0.1)
         names = [out[i][0] for i in idx]; orig = {out[i][0]: (out[i][1], out[i][2]) for i in idx}
         best = min(itertools.permutations(slots), key=lambda perm: sum(cost(n, xy, orig[n]) for n, xy in zip(names, perm)))
@@ -356,12 +357,24 @@ def main():
             if len(xi) >= 11: break
             if v > 0 and k not in [x[0] for x in xi] and kgroup(k, "MID") != "GK": xi.append((k, v, kgroup(k, "MID")))
         return balance_back_four(xi[:11], ranked)
+    back_pref = {}  # defenders: starts at left-back, left/right centre-back, right-back (recent games count more)
+    for gi, g in enumerate(games):
+        rw = 0.5 ** ((len(games) - 1 - gi) / 5)
+        for p in g["players"]:
+            c = str(p.get("pos") or "")
+            sl = {"LB": "LB", "DL": "LB", "LWB": "LB", "CD-L": "CL", "CD-R": "CR", "RB": "RB", "DR": "RB", "RWB": "RB"}.get(c)
+            if p["start"] and sl: d_ = back_pref.setdefault(short(p["name"]), {}); d_[sl] = d_.get(sl, 0) + rw
     def roles(k):
         t = (data["players"].get(k, {}).get("pos") or "").lower()
         r = set()
         if "left-back" in t or "left wing-back" in t: r.add("L")
         if "right-back" in t or "right wing-back" in t: r.add("R")
         if "centre-back" in t or t.strip() == "defender": r.add("C")
+        # anyone who has filled in at the back recently (e.g. a midfielder at right-back) can cover that role too
+        h = back_pref.get(k, {})
+        for sl, role in (("LB", "L"), ("RB", "R"), ("CL", "C"), ("CR", "C")):
+            if h.get(sl, 0) >= 0.5: r.add(role)
+        if not r and kgroup(k, "MID") != "DEF": return set()
         return r or {"C"}
     def back_four_ok(ds):
         return any(
@@ -371,27 +384,34 @@ def main():
         """The four defenders must make a real back line: a left-back, a right-back and two centre-backs
         (a player can cover any role his listed positions include). Keeps the likeliest such four."""
         ds = [x for x in xi if x[2] == "DEF"]
-        if len(ds) != 4 or back_four_ok([x[0] for x in ds]): return xi
-        pool = [(k, v) for k, v in ranked if v > 0 and kgroup(k, "MID") == "DEF"][:10]
+        if len(ds) != 4: return xi
+        grp = {k: g for k, _, g in xi}
+        # defenders, plus anyone else who has covered at the back recently (e.g. Szoboszlai at right-back)
+        pool = [(k, v) for k, v in ranked if v > 0 and (kgroup(k, "MID") == "DEF" or (kgroup(k, "MID") != "GK" and roles(k)))][:12]
+        def refill(gone):
+            """Who comes into the XI for players moved into the back line, and how likely they are."""
+            used = set(grp) | set(gone); adds = []
+            for k in gone:
+                g = grp.get(k)
+                if not g or g == "DEF": continue
+                nxt = next(((q, v) for q, v in ranked if v > 0 and q not in used and kgroup(q, spos.get(q, "MID")) == g), None)
+                if nxt: adds.append((nxt[0], nxt[1], g)); used.add(nxt[0])
+            return adds
         best = None
         for combo in itertools.combinations(pool, 4):
-            if back_four_ok([k for k, _ in combo]):
-                sc = sum(v for _, v in combo)
-                if best is None or sc > best[0]: best = (sc, combo)
+            names = [k for k, _ in combo]
+            if not back_four_ok(names): continue
+            adds = refill([k for k in names if grp.get(k) not in (None, "DEF")])
+            sc = sum(v for _, v in combo) + sum(v for _, v, _ in adds)
+            if best is None or sc > best[0] + 1e-9: best = (sc, combo, adds)
         if not best: return xi
-        return [x for x in xi if x[2] != "DEF"] + [(k, v, "DEF") for k, v in best[1]]
+        names = [k for k, _ in best[1]]
+        return [x for x in xi if x[2] != "DEF" and x[0] not in names] + best[2] + [(k, v, "DEF") for k, v in best[1]]
     # learning log: every finished fixture with both inputs and the real XI
     logf = D / "history" / "predictions.json"
     log = json.loads(logf.read_text()) if logf.exists() else []
     spos = {}
     for n, g in pos.items(): spos[short(n)] = g
-    back_pref = {}  # defenders: starts at left-back, left/right centre-back, right-back (recent games count more)
-    for gi, g in enumerate(games):
-        rw = 0.5 ** ((len(games) - 1 - gi) / 5)
-        for p in g["players"]:
-            c = str(p.get("pos") or "")
-            sl = {"LB": "LB", "DL": "LB", "LWB": "LB", "CD-L": "CL", "CD-R": "CR", "RB": "RB", "DR": "RB", "RWB": "RB"}.get(c)
-            if p["start"] and sl: d_ = back_pref.setdefault(short(p["name"]), {}); d_[sl] = d_.get(sl, 0) + rw
     side_pref = {}  # forwards: starts on the left, right or through the middle (ESPN position codes)
     for g in games:
         for p in g["players"]:

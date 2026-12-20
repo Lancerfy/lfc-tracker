@@ -45,6 +45,7 @@ check("Conor Bradley" in M.out_for({"ko": "2027-03-01T15:00Z"}, out), "undated i
 check("Virgil van Dijk" not in M.out_for({"ko": "2026-12-26T17:30Z"}, out), "doubt treated as out")
 
 # the data the app actually ships: nobody banned or ruled out is in a predicted XI
+RECENT = sorted(json.loads((A / "history" / "games.json").read_text()).values(), key=lambda g: g["date"])[-5:]
 site = A / "site" / "data.json"
 D = json.loads(site.read_text()) if site.exists() else json.loads((A / "data.json").read_text())
 model = D.get("model") or json.loads((A / "model.json").read_text())
@@ -64,6 +65,8 @@ for f in D["fixtures"]:
         if "left-back" in t or "left wing-back" in t: r.add("L")
         if "right-back" in t or "right wing-back" in t: r.add("R")
         if "centre-back" in t or t.strip() == "defender": r.add("C")
+        for sl, role in (("LB", "L"), ("RB", "R"), ("CD-L", "C"), ("CD-R", "C")):  # filled in there in the last 5 games
+            if any(p["start"] and p.get("pos") == sl and (p["name"] == k or p["name"].endswith(" " + k)) for g in RECENT for p in g["players"]): r.add(role)
         return r or {"C"}
     back = [m for m in model.get("fixtures", []) if m["id"] == f["id"]]
     ds = [r[0] for r in (back[0]["xi"] if back else []) if 65 <= r[2] < 85]
