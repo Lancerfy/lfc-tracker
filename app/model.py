@@ -438,6 +438,9 @@ def main():
             free = {"GK": [(50, 92)], "DEF": [(14, 72), (38, 77), (62, 77), (86, 72)], "MID": [(30, 52), (50, 56), (70, 52)], "FWD": [(16, 30), (84, 30), (50, 16)]}
         rest = []
         out = []
+        # the striker's slot goes to the picked forward who has started through the middle most (ties: listed as a striker, then likeliest)
+        fw = [(k, v) for k, v, g in xi if g == "FWD" and k not in coords]
+        centre_fwd = max(fw, key=lambda kv: (side_pref.get(kv[0], {}).get("C", 0), "striker" in (data["players"].get(kv[0], {}).get("pos") or "").lower(), kv[1]))[0] if fw else None
         for k, v, g in xi:
             if k in coords: xy = coords[k]
             elif free.get(g):
@@ -450,7 +453,7 @@ def main():
                     if wide and sd:  # put a winger on the side he has started on most this season
                         want = "L" if sd.get("L", 0) >= sd.get("R", 0) else "R"
                         wide = sorted(wide, key=lambda i: (free[g][i][0] < 50) != (want == "L"))
-                    striker = "striker" in ptxt or (sd.get("C", 0) > sd.get("L", 0) + sd.get("R", 0))
+                    striker = k == centre_fwd
                     j = (cen or wide)[0] if striker else (wide or cen)[0]
                 xy = free[g].pop(j)
             else: rest.append((k, v)); continue
