@@ -88,6 +88,7 @@ def score_players(past, when, comp_kind, next_league_gap_days, P, gk=False):
     """Return {player: score} using only games in `past` (all before `when`)."""
     half_life, rest_pen, bigprev_pen, cross_w = P[:4]
     form_w = P[4] if len(P) > 4 else 0.0
+    league_rest = P[5] if len(P) > 5 else 0.0
     if gk: cross_w = 0.0  # keepers are picked per competition (cup keeper v league keeper)
     s, w_tot, last_start = {}, 0.0, {}
     same = [g for g in past]
@@ -110,6 +111,8 @@ def score_players(past, when, comp_kind, next_league_gap_days, P, gk=False):
             gap = (when - dt.datetime.fromisoformat(ls.replace("Z", "+00:00"))).days
             if comp_kind != "league" and gap <= 4:
                 x -= rest_pen * x
+            elif comp_kind == "league" and gap <= 3 and league_rest:  # quick league turnaround
+                x -= league_rest * x
             if comp_kind == "cup" and next_league_gap_days is not None and next_league_gap_days <= 3 and x > 0.7:
                 x -= bigprev_pen * x
         if form_w:  # goals + assists in his last two games (any competition), if the season shows Iraola rewards form
@@ -284,10 +287,10 @@ def main():
     data = json.loads((D / "data.json").read_text())
     # tune parameters on the season so far
     FORM.update(load_form())
-    grid = itertools.product([3, 5, 8, 12], [0, 0.2, 0.4, 0.6], [0, 0.2, 0.4], [0.3, 0.6, 1.0], [0, 0.15, 0.3, 0.5])
+    grid = itertools.product([3, 5, 8, 12], [0, 0.2, 0.4, 0.6], [0, 0.2, 0.4], [0.3, 0.6, 1.0], [0, 0.15, 0.3, 0.5], [0, 0.1, 0.2, 0.35])
     best = max(grid, key=lambda P: backtest(games, P))
     acc = backtest(games, best)
-    naive = backtest(games, (1000, 0, 0, 1.0, 0))  # plain season start rate, no rest logic
+    naive = backtest(games, (1000, 0, 0, 1.0, 0, 0))  # plain season start rate, no rest logic
     pos = positions(games)
     last_game = max((g["date"] for g in games), default="")
     dropped = expire_stale_news(data["fixtures"], last_game, dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "xiRule" not in data)
@@ -432,13 +435,14 @@ def main():
             if not p["start"] or not c: continue
             sd = "L" if c.endswith("-L") or c == "LF" else "R" if c.endswith("-R") or c == "RF" else "C" if c in ("F", "CF") else None
             if sd: d_ = side_pref.setdefault(short(p["name"]), {}); d_[sd] = d_.get(sd, 0) + 1
+    virtual = []  # predicted XIs of the games before this one, treated as played (workload for quick turnarounds)
     def model_probs(f):
         when = dt.datetime.fromisoformat(f["ko"].replace("Z", "+00:00"))
         c = f.get("comp", "")
         comp = "league" if "Premier" in c else "europe" if "Champions" in c else "cup"
         later = [x for x in sched if x["ko"] > f["ko"] and "Premier" in x.get("comp", "")]
         gap = (dt.datetime.fromisoformat(later[0]["ko"].replace("Z", "+00:00")) - when).days if later else None
-        past = [g for g in games if g["date"] < f["ko"]]
+        past = [g for g in games + virtual if g["date"] < f["ko"]]
         sc = full_scores(past, when, comp, gap, best, pos)
         mp = {}
         for n, v in sc.items(): mp[short(n)] = max(mp.get(short(n), 0), min(v, 0.99))
@@ -530,6 +534,9 @@ def main():
         bench += spare[:max(0, 9 - len(bench))]
         bench = bench[:9]
         bench = list(dict.fromkeys(bench))
+        full_of = {short(n): n for n in pos}
+        virtual.append({"lg": {"Premier": "eng.1", "Champions": "uefa.champions"}.get(next((w for w in ("Premier", "Champions") if w in f.get("comp", "")), ""), "eng.league_cup"),
+                        "date": f["ko"], "name": "predicted", "players": [{"name": full_of.get(r[0], r[0]), "start": True, "pos": ""} for r in out]})
         fx.append({"id": f["id"], "formation": shape if not f["xi"] else None, "xi": out, "bench": bench, "benchPct": {k: round(min(bl.get(k, 0), 0.99) * 100) for k in bench},
                    "benchGroup": {k: kgroup(k, spos.get(k, "MID")) for k in bench}, "xiGroup": {k: g for k, _, g in xi}, "ins": ins, "outs": outs})
     # what the model learned
@@ -565,7 +572,7 @@ def main():
         "updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
         "games": len(games),
         "accuracy": round(acc * 100), "baseline": round(naive * 100),
-        "params": {"half_life_games": best[0], "rest_penalty": best[1], "big_game_next_penalty": best[2], "other_comp_weight": best[3], "form_weight": best[4]},
+        "params": {"half_life_games": best[0], "rest_penalty": best[1], "big_game_next_penalty": best[2], "other_comp_weight": best[3], "form_weight": best[4], "league_rest_penalty": best[5]},
         "cupChanges": round(sum(changes) / len(changes), 1) if changes else None,
         "leagueStarts": sorted(starts.items(), key=lambda kv: -kv[1])[:14],
         "leagueGames": len(lg),
