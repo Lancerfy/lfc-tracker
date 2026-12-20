@@ -320,7 +320,10 @@ def main():
             if roles and roles[0] == want: c = 0
             elif want in roles or any(a in roles for a in alt): c = 1 + roles.index(want if want in roles else next(a for a in alt if a in roles))
             else: c = 10
-            return c + (0 if abs(orig[0] - xy[0]) < 1 else 0.1)
+            # where he has actually started this season: share of his starts in this exact slot
+            slot = "LB" if xy[0] < 30 else "RB" if xy[0] > 70 else "CL" if xy[0] < 50 else "CR"
+            h = back_pref.get(name, {}); tot = sum(h.values())
+            return c - (3 * h.get(slot, 0) / tot if tot else 0) + (0 if abs(orig[0] - xy[0]) < 1 else 0.1)
         names = [out[i][0] for i in idx]; orig = {out[i][0]: (out[i][1], out[i][2]) for i in idx}
         best = min(itertools.permutations(slots), key=lambda perm: sum(cost(n, xy, orig[n]) for n, xy in zip(names, perm)))
         for i, xy in zip(idx, best): out[i] = [out[i][0], xy[0], xy[1], out[i][3]]
@@ -382,6 +385,13 @@ def main():
     log = json.loads(logf.read_text()) if logf.exists() else []
     spos = {}
     for n, g in pos.items(): spos[short(n)] = g
+    back_pref = {}  # defenders: starts at left-back, left/right centre-back, right-back (recent games count more)
+    for gi, g in enumerate(games):
+        rw = 0.5 ** ((len(games) - 1 - gi) / 5)
+        for p in g["players"]:
+            c = str(p.get("pos") or "")
+            sl = {"LB": "LB", "DL": "LB", "LWB": "LB", "CD-L": "CL", "CD-R": "CR", "RB": "RB", "DR": "RB", "RWB": "RB"}.get(c)
+            if p["start"] and sl: d_ = back_pref.setdefault(short(p["name"]), {}); d_[sl] = d_.get(sl, 0) + rw
     side_pref = {}  # forwards: starts on the left, right or through the middle (ESPN position codes)
     for g in games:
         for p in g["players"]:
