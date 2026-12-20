@@ -3,8 +3,9 @@
 # refresh. The alert service (Cloudflare Worker, push/health.js) starts the hourly check at :50 and a full refresh
 # 10 minutes after each final whistle, because GitHub's own hourly timer only fires a few times a day; the :35
 # timer below is the backup. Every run ends with selfcheck.py: checks, repair, and one GitHub issue only if
-# repair fails. Facts come from ESPN's free feed; ticket sales and UK TV channels from liverpoolfc.com (clubsite.py);
-# the research Claude adds (team news, rumours) is kept as it is. Nothing is published unless every test passes.
+# repair fails. Facts come from ESPN's free feed, cross-checked with Sky Sports (sky.py, selfcheck.py); ticket sales
+# and UK TV channels from liverpoolfc.com (clubsite.py); injuries from the Premier League. Nothing is written by hand.
+# Nothing is published unless every test passes.
 name: Data refresh
 on:
   schedule:
@@ -50,8 +51,12 @@ jobs:
           cp modules/tickets/tickets.json /tmp/before-tickets.json
           python3 -I auto.py results
           python3 -I auto.py roll
+          # Sky Sports (the UK broadcaster) has the right UK kick-off time when ESPN's differs
+          python3 -I sky.py || echo "::warning::Sky Sports check skipped this run"
           python3 -I injuries.py || echo "::warning::Premier League injury feed skipped this run"
           # liverpoolfc.com: ticket sales (for the sale alerts) and UK TV channels; a site problem never stops the run
+          # the Fixtures tab's ticket list follows ESPN's fixtures (moved games, new cup ties), before the club's sale dates
+          python3 -I ticketsync.py || echo "::warning::ticket list sync skipped this run"
           python3 -I clubsite.py || echo "::warning::club site check skipped this run"
           if cmp -s /tmp/before-tickets.json modules/tickets/tickets.json && cmp -s <(python3 -c 'import json,sys;d=json.load(open("/tmp/before.json"));[d.pop(k,None) for k in ("updated","updatedLabel")];print(json.dumps(d,sort_keys=True))') \
                     <(python3 -c 'import json,sys;d=json.load(open("data.json"));[d.pop(k,None) for k in ("updated","updatedLabel")];print(json.dumps(d,sort_keys=True))'); then
@@ -60,22 +65,6 @@ jobs:
           if [ "$changed" = yes ] || { [ "$EVENT" = workflow_dispatch ] && [ "$MODE" != check ]; } || [ "$SCHEDULE" = "20 5 * * *" ]; then full=yes; fi
           if [ "$full" = no ]; then cp /tmp/before.json data.json; cp /tmp/before-tickets.json modules/tickets/tickets.json; fi
           echo "full=$full" >> "$GITHUB_OUTPUT"; echo "changed=$changed full=$full"
-      - name: Warn if the match-eve research run has stopped
-        if: github.event.schedule == '20 5 * * *' || github.event_name == 'workflow_dispatch'
-        working-directory: app
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-        run: |
-          set -uo pipefail
-          if msg=$(python3 -I watchdog.py); then echo "$msg"; exit 0; fi
-          echo "::warning::$msg"
-          title="Research run has stopped"
-          open=$(gh api "repos/$REPO/issues?state=open&per_page=100" --jq "[.[] | select(.title == \"$title\")] | length")
-          if [ "$open" = 0 ]; then
-            gh api "repos/$REPO/issues" -f title="$title" \
-              -f body="$msg Ask Claude in the project to check the Daily Liverpool app update task. The app's own data (results, fixtures, injuries) keeps updating either way. Close this issue once it is running again."
-          fi
       - name: Learn from results, predict, project the season, scout opponents
         if: steps.facts.outputs.full == 'yes'
         working-directory: app
@@ -95,6 +84,8 @@ jobs:
           python3 -I bookings.py && python3 -I model.py && python3 -I projections.py || echo "::warning::suspension watch skipped this run"
           python3 -I academy.py || echo "::warning::academy & loans skipped this run"
           python3 -I newsfeed.py || echo "::warning::news & rumours skipped this run"
+          # the "Big news" phone alert: a signing, departure or new contract the club has announced
+          python3 -I bignews.py || echo "::warning::big news alert skipped this run"
       - uses: actions/setup-node@v4
         if: steps.facts.outputs.full == 'yes'
         with:

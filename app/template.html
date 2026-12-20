@@ -674,15 +674,14 @@ footer li{margin:4px 0;font-size:15px}
 <footer class="band">
  <div class="wrap">
   <h2>Sources</h2>
+  <p class="note" style="color:#f0dadd">The app updates itself from these sources, every hour and after every game.</p>
   <ul>
-   <li><a href="https://www.liverpoolfc.com/news/liverpool-v-bournemouth-carabao-cup-team-news">Liverpool FC: Bournemouth team news</a> and <a href="https://www.liverpoolfc.com/news/andoni-iraola-press-conference-carabao-cup-afc-bournemouth">Iraola press conference</a></li>
-   <li><a href="https://www.liverpoolfc.com/news/match-report-chelsea-liverpool-premier-league-dec-2026">Chelsea 3-0 Liverpool</a>, <a href="https://www.liverpoolfc.com/news/champions-league-match-report-porto-anfield">Liverpool 1-2 Porto</a>, <a href="https://www.espn.co.uk/football/match/_/gameId/401878743">Liverpool 0-0 Leeds (ESPN)</a></li>
-   <li><a href="https://www.espn.com/soccer/team/stats/_/id/364/liverpool">ESPN season stats</a>, <a href="https://statz.ai/team/liverpool/expected-goals">Statz xG</a>, <a href="https://statz.ai/competitions/premier-league/stats/players/progressive-carry-distance">Statz carries</a>, <a href="https://theanalyst.com/articles/liverpool-vs-porto-stats-champions-league-december-2026">Opta Analyst</a></li>
-   <li><a href="https://www.skysports.com/football/news/13613875/andoni-iraolas-liverpool-start-assessed-creating-chaos-going-direct-and-fixing-leaky-defence">Sky Sports: pressing figures to 19 Nov</a>, <a href="https://tacticalfootballanalysis.com/andoni-iraola-tactics-liverpool-2026-2027-data-analysis/">direct attacks</a></li>
-   <li><a href="https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/">Squawka</a> and <a href="https://www.rotowire.com/soccer/article/liverpool-vs-tottenham-prediction-predicted-lineups-team-news-151842">RotoWire</a> Spurs previews, <a href="https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule">SI festive schedule</a></li>
-   <li><a href="https://www.liverpoolfc.com/tickets/members-ticket-sale">Liverpool FC members' ticket sale</a>, <a href="https://accessanfield.com/liverpool-match-credits-explained/">Access Anfield credits guide</a> (unofficial), <a href="https://illfc.net/how-to-get-liverpool-tickets-2026/">ILLFC ticket guide</a> (unofficial)</li>
+   <li><a href="https://www.espn.co.uk/football/team/_/id/364/liverpool">ESPN</a>: fixtures, results, line-ups, match stats, the table and the live score.</li>
+   <li><a href="https://www.skysports.com/liverpool">Sky Sports</a>: results and team news, checked against ESPN.</li>
+   <li><a href="https://www.premierleague.com/">Premier League</a>: confirmed line-ups and formations, and the injury and suspension list.</li>
+   <li><a href="https://www.liverpoolfc.com/">Liverpool FC</a>: team sheets, ticket sales, UK TV channels and club news.</li>
+   <li>News and rumours: the outlets listed in "Who to trust", each scored for how reliable it is.</li>
   </ul>
-  <p class="note" style="color:#f0dadd">Squawka lists Barcola as suspended for Spurs, but the club says his ban was served against Leeds.</p>
   <p class="note" style="color:#f0dadd">Liverpool FC Tracker is an unofficial fan app. It isn't made by or connected to Liverpool Football Club.</p>
   <p class="note">App version __BUILD__</p>
  </div>
@@ -864,7 +863,7 @@ function drawPitch(f){
   const MX=modelXI(f),XI=MX||f.xi,C=f.confirmed||f._live||null;
   pitch.insertAdjacentHTML("beforeend",XI.map(([n,x,y,c])=>`<button type="button" class="chip ${(D.players[n]||{}).pos==="Goalkeeper"?"gk":""} ${c>=80?"hi":c>=50?"mid":"lo"}" style="left:${+x}%;top:${+y}%" data-n="${esc(n)}" data-c="${+c}" aria-pressed="false" aria-label="${esc(n)}, ${+c}% to start"><span class="shirt">${SHIRT}<b>${esc((D.players[n]||{}).n??"")}</b><span class="cf">${+c}%</span>${C?`<span class="ok ${C.includes(n)?"":"x"}">${C.includes(n)?"✓":"✗"}</span>`:""}</span><span class="nm">${esc(n)}</span></button>`).join(""));
   $("ticknote").hidden=!C;$("cfkey").hidden=!!C;
-  $("pnote").textContent="Percentages are the chance of each player starting. They combine the latest team news (injuries, bans, what Iraola has said) with what he has actually done this season, and the mix is re-tuned after every game. Not official. Tap a shirt for stats.";
+  $("pnote").textContent="Percentages are the chance of each player starting. They combine the latest team news (injuries, bans and fitness from the Premier League's injury list) with what he has actually done this season, and the mix is re-tuned after every game. Not official. Tap a shirt for stats.";
  }
  if(sel)pitch.querySelectorAll(".chip").forEach(ch=>ch.setAttribute("aria-pressed",String(ch.dataset.n===sel)));
 }

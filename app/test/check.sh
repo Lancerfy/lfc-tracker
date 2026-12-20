@@ -21,7 +21,7 @@ if grep -qiE "le11|loughborough|robrowley|@gmail|aged 27|\bRob('s)?\b" site/inde
 if grep -rIliE "le11|loughborough|robrowley|@gmail|aged 27|\bRob('s)?\b" --exclude-dir=test --exclude-dir=node_modules . ; then echo "FAIL privacy: personal details in source files"; exit 1; fi
 python3 -I test/ics_test.py "$D/site"
 python3 -I test/injuries_test.py
-python3 -I test/watchdog_test.py
+python3 -I test/automation_test.py
 python3 -I test/selfcheck_test.py
 python3 -I test/bookings_test.py
 python3 -I test/lineup_rules_test.py
@@ -41,6 +41,7 @@ NODE_PATH="$(npm root -g)" timeout 120 node test/bookingslive.js
 node test/push.test.mjs
 node test/predictor.test.mjs
 node test/health.test.mjs
+node test/sky.test.mjs
 NODE_PATH="$(npm root -g)" timeout 120 node test/predictorui.mjs
 NODE_PATH="$(npm root -g)" timeout 90 node test/pushui.js
 NODE_PATH="$(npm root -g)" timeout 90 node test/webkit.js "$D/site"

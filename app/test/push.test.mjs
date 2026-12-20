@@ -55,6 +55,7 @@ let data = {}, espn = null, sent = [], status = {};
 let club = {}; const clubHits = []; let plf = {}; const plHits = [];
 const fetcher = async (u, o) => { if (u.startsWith("https://lancerfy.github.io/")) return new Response(JSON.stringify(data));
   if (u.startsWith("https://footballapi.pulselive.com/")) { plHits.push(u); const k = /fixtures\?/.test(u) ? "list" : "one"; return plf[k] != null ? new Response(JSON.stringify(plf[k])) : new Response("{}", { status: 404 }); }
+  if (u.startsWith("https://www.skysports.com/")) return new Response("not found", { status: 404 });   // Sky: test/sky.test.mjs
   if (u.startsWith("https://www.liverpoolfc.com/")) { clubHits.push(u); return club[u] != null ? new Response(club[u]) : new Response("not found", { status: 404 }); } if (u.includes("site.api.espn.com")) return new Response(JSON.stringify(espn));
   sent.push([u, o]); return new Response("", { status: status[u] || 201 }); };
 ok((await check(env, fetcher)).skipped === "no alert", "no alert, nothing sent");

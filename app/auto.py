@@ -4,8 +4,8 @@
   python3 -I auto.py roll      drop finished games, add the next ones (always three), fixture list, table
 
 Run order (see .github/workflows/daily.yml): results -> model.py -> projections.py -> roll -> model.py
--> projections.py -> opponents.py -> build. Anything Claude's research adds (team news, why, TV,
-rumours, tickets) is kept; this only fills in what's missing and what ESPN knows for certain.
+-> projections.py -> opponents.py -> build. Hand-set notes already in data.json are kept; this only fills in
+what's missing and what ESPN knows for certain.
 Works across seasons: fixtures and the table come from whatever ESPN lists now.
 """
 import json, pathlib, re, sys, unicodedata, urllib.request, datetime as dt

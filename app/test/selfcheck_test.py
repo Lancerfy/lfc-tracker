@@ -16,8 +16,12 @@ class World:
     def __init__(self, health=None, espn=200, issues=()):
         self.health = [health if health is not None else {"ageMin": 1, "github": "ok", "lineupFound": True}]
         self.espn, self.issues, self.calls, self.slept = espn, [dict(i) for i in issues], [], 0
-    def call(self, method, url, body=None, token=None):
+    sky = None
+    def call(self, method, url, body=None, token=None, raw=False):
         self.calls.append((method, url, body))
+        if url.startswith("https://www.skysports.com/"):
+            assert raw and token is None
+            return (200, self.sky) if self.sky else (503, None)
         if url.startswith(S.ESPN_SCHED): return (200, SCHED) if self.espn == 200 else (self.espn, None)
         if url.startswith(WORKER + "/health"):
             h = self.health[0] if len(self.health) == 1 else self.health.pop(0)
@@ -117,4 +121,20 @@ w = World(); r = S.run({"REPO": "Lancerfy/lfc-tracker", "GH_TOKEN": "tok", "PUBL
 d = w.dispatches("daily.yml"); assert len(d) == 1 and "publish failed" in d[0][2]["inputs"]["why"] and not w.issues, (w.calls, r)
 w = World(); S.run({"REPO": "Lancerfy/lfc-tracker", "GH_TOKEN": "tok", "PUBLISH": "failure", "WHY": "self-repair (GitHub check): publish failed"}, call=w.call, sleep=w.sleep, now=FT + timedelta(hours=5), data=GOOD)
 assert not w.dispatches()
+# 15. Sky Sports as a cross-check (saved page, 20 Dec 2026: Liverpool 2-1 Spurs)
+import gzip, sky as SK
+SKYPAGE = gzip.open(Path(__file__).parent / "sky" / "scores-fixtures.html.gz", "rt").read()
+w = World(); w.sky = SKYPAGE; r = go(w, FT + timedelta(hours=5), GOOD)
+assert r["problems"] == [] and not w.issues, ("Sky agrees with ESPN", r)
+sky = SK.parse_matches(SKYPAGE, FT + timedelta(hours=5)); spurs = next(m for m in sky if "Tottenham" in m["opp"])
+spurs["gf"] = 3
+p = S.sky_problems(sky, SCHED["events"], FT + timedelta(hours=5))
+assert len(p) == 1 and p[0]["key"] == "sources" and "disagree" in p[0]["msg"] and "3-1" in p[0]["msg"], p
+assert S.sky_problems(sky, SCHED["events"], FT + timedelta(hours=1)) == [], "not before 3 hours after full time"
+newer = dict(spurs, gf=1, ga=0, opp="Hull City", ko=spurs["ko"] + timedelta(days=7))
+p = S.sky_problems([newer], SCHED["events"], newer["ko"] + timedelta(hours=6))
+assert len(p) == 1 and "doesn't list it" in p[0]["msg"], p
+assert S.sky_problems([dict(newer, comp="Club Friendly")], SCHED["events"], newer["ko"] + timedelta(hours=6)) == [], "friendlies ignored"
+assert S.sky_problems(None, SCHED["events"], FT) == [], "Sky down: no false alarm"
+w = World(); r = go(w, FT + timedelta(hours=5), GOOD); assert r["problems"] == [], "Sky unreachable is fine"
 print("SELFCHECK PASS")

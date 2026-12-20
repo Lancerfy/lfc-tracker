@@ -3,6 +3,7 @@
 Runs at the end of every "Data refresh" run, even a failed one. Plain code, no AI, nobody in the loop.
   1. The published data.json is under 26 hours old.
   2. The latest competitive result on ESPN is in the app with the same score, within 3 hours of full time.
+  2b. Sky Sports agrees with ESPN about that result (and has no newer result ESPN is missing).
   3. The alert service is alive: its every-minute timer ran in the last 5 minutes, its GitHub token works
      (if one was added), and it found the line-up for the last game.
 Repair first: a data or result problem asks GitHub for one more full refresh; a dead alert service is redeployed
@@ -38,15 +39,17 @@ def clean(s, n=60):
     return re.sub(r"[@<>`\[\]\\\r\n]", "", str(s if s is not None else ""))[:n]
 
 
-def http(method, url, body=None, token=None, timeout=25):
-    """(status, parsed JSON or None); never raises."""
-    h = {"User-Agent": "lfc-tracker-selfcheck", "Accept": "application/vnd.github+json" if "api.github.com" in url else "application/json"}
+def http(method, url, body=None, token=None, timeout=25, raw=False):
+    """(status, parsed JSON or None; text if raw); never raises."""
+    h = {"User-Agent": "Mozilla/5.0 (compatible; lfc-tracker-selfcheck)", "Accept": "application/vnd.github+json" if "api.github.com" in url else "application/json"}
     if token and url.startswith("https://api.github.com/"): h["Authorization"] = "Bearer " + token
     data = None
     if body is not None: data = json.dumps(body).encode(); h["Content-Type"] = "application/json"
     try:
         with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=h, method=method), timeout=timeout) as r:
-            raw = r.read(); return r.status, (json.loads(raw) if raw else None)
+            b = r.read(3_000_000)
+            if raw: return r.status, b.decode("utf-8", "replace")
+            return r.status, (json.loads(b) if b else None)
     except urllib.error.HTTPError as e: return e.code, None
     except Exception: return 0, None
 
@@ -86,6 +89,22 @@ def data_problems(data, events, now):
             if not have: out.append({"key": "result", "hard": now - ft > RESULT_MAX, "msg": f"The latest result, {label}, isn't in the app yet."})
             elif (have.get("gf"), have.get("ga")) != (g["gf"], g["ga"]):
                 out.append({"key": "result", "hard": now - ft > RESULT_MAX, "msg": f"The app shows {have.get('gf')}-{have.get('ga')} for {g['opp']}, but ESPN has {label}."})
+    return out
+
+
+def sky_problems(sky, events, now):
+    """Sky Sports as a cross-check on ESPN's latest result (sky = sky.parse_matches output, or None)."""
+    import sky as S
+    if not sky: return []
+    out, g = [], latest_game(events, now)
+    for m in sky:
+        if m.get("state") != "post" or m.get("gf") is None or "friendl" in str(m.get("comp", "")).lower() or now - m["ko"] < FT_GUESS + RESULT_MAX or now - m["ko"] > timedelta(days=7): continue
+        label = f"Liverpool {m['gf']}-{m['ga']} {clean(m['opp'])} ({m['ko']:%d %b})"
+        if g and S.same_team(g["opp"], m["opp"]) and abs(g["ko"] - m["ko"]) < timedelta(days=1):
+            if (g["gf"], g["ga"]) != (m["gf"], m["ga"]):
+                out.append({"key": "sources", "hard": True, "msg": f"ESPN and Sky Sports disagree: ESPN has Liverpool {g['gf']}-{g['ga']} {g['opp']}, Sky Sports has {label}."})
+        elif not g or m["ko"] > g["ko"] + timedelta(days=1):
+            out.append({"key": "sources", "hard": True, "msg": f"Sky Sports has {label}, but ESPN doesn't list it as finished yet."})
     return out
 
 
@@ -137,6 +156,12 @@ def run(env, call=http, sleep=time.sleep, now=None, data=None):
         if st == 200 and isinstance(j, dict): events = j.get("events"); break
         sleep(10 * (i + 1))
     game = latest_game(events, now)
+    sky = None
+    try:
+        import sky as S
+        st, page = call("GET", S.PAGE, None, None, raw=True)
+        if st == 200 and page: sky = S.parse_matches(page, now)
+    except Exception: sky = None
     try: worker = json.loads((D / "push" / "config.json").read_text()).get("url", "")
     except (OSError, ValueError): worker = ""
     if not re.fullmatch(r"https://[a-z0-9-]+(\.[a-z0-9-]+)*\.workers\.dev", worker or ""): worker = ""
@@ -146,7 +171,7 @@ def run(env, call=http, sleep=time.sleep, now=None, data=None):
         st, j = call("GET", worker + "/health" + (f"?id={game['id']}" if game and re.fullmatch(r"\d{1,12}", game["id"]) else ""), None, None)
         return j if st == 200 else None
 
-    probs = data_problems(data, events, now)
+    probs = data_problems(data, events, now) + sky_problems(sky, events, now)
     h = health(); wp = worker_problems(h, game, now, has_secret)
     if any(p["key"] == "worker" for p in wp):       # one blip? look again in 2 minutes
         sleep(120); h = health(); wp = worker_problems(h, game, now, has_secret)

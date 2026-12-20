@@ -364,8 +364,8 @@ function matchEvents(s, label) {
 }
 
 // Fixture news (kind "fixtures"): a new Liverpool fixture appears in ESPN's schedule (data.json "calendar"),
-// a kick-off moves, or a "time to be confirmed" kick-off gets confirmed; plus cup draws the daily research
-// adds to data.json "fixtureNews" [{id, title, body}] before ESPN lists the game. Each is sent once: the last
+// a kick-off moves, or a "time to be confirmed" kick-off gets confirmed (cup draws arrive this way too, once ESPN
+// lists the tie); data.json "fixtureNews" [{id, title, body}] items are sent too. Each is sent once: the last
 // calendar seen is kept in KV (fx:cal) and each fixtureNews id in fx:n:<id>. The very first run only notes
 // what is there. More than 3 calendar changes at once (a new season) become one summary alert.
 async function fixtureNews(env, fetcher = fetch, d = null, now = Date.now()) {
@@ -449,6 +449,50 @@ async function clubSheet(fetcher, ko, opp) {
 // players by row the moment line-ups are announced. Rows are listed keeper first, each row from the team's right
 // to its left; we store them left to right. Liverpool is team 10 there. Used for league games; the club article
 // and ESPN are the backups (and cover cups).
+// ---- Sky Sports: a fourth line-up source (after the Premier League feed and the club; before ESPN) ----
+// skysports.com/liverpool-scores-fixtures embeds each match card as JSON (data-state); the match's /teams page lists
+// both XIs and substitutes. The match page is looked up once per game and kept in KV (sky:<espn id>).
+const SKY = "https://www.skysports.com", SKY_UA = { "User-Agent": "Mozilla/5.0 (compatible; lfc-tracker; +" + "https://lancerfy.github.io/lfc-tracker/" + ")" };
+const unent = t => String(t).replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#x([0-9a-f]{1,6});/gi, (m, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&amp;/g, "&");
+const tnorm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\b(fc|afc|rc|cf|ac|the|city|united|town|hotspur|albion|and|hove)\b/g, " ").replace(/[^a-z]+/g, " ").trim();
+const sameTeam = (a, b) => { a = tnorm(a); b = tnorm(b); return !!a && !!b && (a === b || a.includes(b) || b.includes(a) || a.slice(0, 4) === b.slice(0, 4)); };
+function skyMatches(page) {
+  const out = [], re = /data-state="(\{&quot;[^"]{0,20000})"/g; let m;
+  while ((m = re.exec(page || ""))) {
+    let j; try { j = JSON.parse(unent(m[1])); } catch { continue; }
+    const t = j && j.teams; if (!t || !t.home || !t.away) continue;
+    const hn = ((t.home.name || {}).full) || "", an = ((t.away.name || {}).full) || "";
+    if (hn !== "Liverpool" && an !== "Liverpool") continue;
+    const url = String(j.matchURL || "").replace(/\\\//g, "/");
+    if (!/^\/football\/[a-z0-9-]{3,90}\/\d{6,25}$/.test(url)) continue;
+    out.push({ url, opp: hn === "Liverpool" ? an : hn, date: String((j.start || {}).date || ""), state: j.matchState });
+  }
+  return out;
+}
+function skyLineup(page, team = "Liverpool") {
+  for (const col of String(page || "").split('class="sdc-site-team-lineup__col"').slice(1)) {
+    const nm = /sdc-site-team-lineup__team-name">\s*([^<]{1,60}?)\s*</.exec(col); if (!nm || nm[1] !== team) continue;
+    const lists = col.split(/<dl\s+class="\s*sdc-site-team-lineup__players\b/).slice(1);
+    const players = b => { const ps = [], r = /<dd class="sdc-site-team-lineup__player-name">([\s\S]*?)<\/dd>/g; let x;
+      while ((x = r.exec(b || ""))) { const f = /player-initial"\s+title="([^"]{1,40})"/.exec(x[1]), sn = /player-surname">\s*([^<]{1,40}?)\s*</.exec(x[1]); if (sn) ps.push(unent((f ? f[1] + " " : "") + sn[1]).trim()); }
+      return ps; };
+    const xi = players(lists[0]), subs = players(lists[1]);
+    return xi.length === 11 ? { xi, subs } : null;
+  }
+  return null;
+}
+async function skySheet(env, fetcher, eid, ko, opp) {
+  let url = await env.SUBS.get("sky:" + eid);
+  if (!url) {
+    const r = await fetcher(SKY + "/liverpool-scores-fixtures", { headers: SKY_UA }); if (!r.ok) return null;
+    const d = new Date(ko), day = +d.toLocaleString("en-GB", { day: "numeric", timeZone: "Europe/London" }), mon = d.toLocaleString("en-GB", { month: "long", timeZone: "Europe/London" });
+    const m = skyMatches(await r.text()).find(x => sameTeam(x.opp, opp) && new RegExp("\\b" + day + "(st|nd|rd|th)?\\s+" + mon + "\\b", "i").test(x.date));
+    if (!m) return null;
+    url = m.url; await env.SUBS.put("sky:" + eid, url, { expirationTtl: 3 * 86400 });
+  }
+  const r = await fetcher(SKY + url.replace(/\/(\d+)$/, "/teams/$1"), { headers: SKY_UA }); if (!r.ok) return null;
+  const l = skyLineup(await r.text()); return l ? { ...l, url: SKY + url, src: "sky" } : null;
+}
 const PLAPI = "https://footballapi.pulselive.com/football/", PL_LFC = 10;
 function plRows(fx) {
   const tl = (fx && Array.isArray(fx.teamLists) ? fx.teamLists : []).find(t => t && +t.teamId === PL_LFC);
@@ -482,6 +526,7 @@ async function live(env, fetcher = fetch, d = null, now = Date.now()) {
   if (!sheet && !seen.has("lu") && now < ko + 20 * 60e3) {
     if (fx.espn.league === "eng.1") { try { sheet = await plSheet(fetcher, ko); } catch { sheet = null; } }
     if (!sheet) sheet = await clubSheet(fetcher, ko, opp);
+    if (!sheet) { try { sheet = await skySheet(env, fetcher, eid, ko, opp); } catch { sheet = null; } }
     if (sheet) { sheet.at = new Date(now).toISOString(); await env.SUBS.put("xi:" + eid, JSON.stringify(sheet), { expirationTtl: 4 * 86400 }); await noteXi(env, eid, sheet.src || "club", now); }
   }
   // 2. ESPN's match feed: line-up (backup), goals, red cards, full-time
@@ -526,4 +571,4 @@ async function scheduled(env, when = Date.now(), fetcher = fetch) {
   return out;
 }
 
-export { handle, check, live, plRows, plSheet, parseSheet, clubSheet, slugify, tickets, fixtureNews, scheduled, predictor, snapModel, points, matchEvents, encrypt, validEndpoint, cleanSub, json, cors };
+export { handle, check, live, plRows, plSheet, parseSheet, clubSheet, skyMatches, skyLineup, skySheet, slugify, tickets, fixtureNews, scheduled, predictor, snapModel, points, matchEvents, encrypt, validEndpoint, cleanSub, json, cors };
