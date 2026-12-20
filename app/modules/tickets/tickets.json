@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:35:14Z",
+ "updated": "2026-12-20T10:56:41Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -704,18 +704,6 @@
   "https://www.thefa.com/news/2026/dec/11/emiates-fa-cup-third-round-broadcast-selections-20261112"
  ],
  "sales": [
-  {
-   "id": "aston-villa-20261230-b5e0ced9",
-   "match": "Aston Villa (A), Premier League",
-   "opens": "2026-12-18T08:15:00Z",
-   "who": "Season Ticket Holders and All Red Members, 1+ away league credits",
-   "note": "Buy online from 8.15am Friday 18 December.",
-   "url": "https://www.liverpoolfc.com/tickets/match/aston-villa-v-liverpool-english-premier-league-20261230",
-   "zero_credits": false,
-   "status": "buy-now",
-   "auto": true,
-   "date": "2026-12-30"
-  },
   {
    "id": "nottingham-forest-20270109-d9db0807",
    "match": "Nottingham Forest (A), FA Cup",

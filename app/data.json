@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T21:45:48Z",
- "updatedLabel": "Sat 19 Dec, 9:45pm",
+ "updated": "2026-12-20T10:57:16Z",
+ "updatedLabel": "Sun 20 Dec, 10:57am",
  "fixtures": [
   {
    "id": "hull",
@@ -864,13 +864,113 @@
  ],
  "news": [
   {
-   "date": "19 Dec",
-   "title": "Liverpool 2-1 Tottenham Hotspur: Watch free highlights",
-   "body": "Watch bitesize highlights of Liverpool's 2-1 victory over Tottenham Hotspur for free.",
+   "date": "20 Dec",
+   "title": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
+   "body": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
+   "tier": 2,
+   "ts": "2026-12-20T10:06:35Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Why Milos Kerkez was left feeling 'proud' after Liverpool's win over Spurs",
+   "body": "Milos Kerkez believes Liverpool players and supporters should be proud of their efforts in finding a way to win against Tottenham Hotspur.",
    "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/watch-free-highlights-liverpool-tottenham-hotspur",
+   "url": "https://www.liverpoolfc.com/news/why-milos-kerkez-was-left-feeling-proud-after-liverpool-win-over-spurs",
    "tier": 1,
-   "ts": "2026-12-19T21:30:00Z",
+   "ts": "2026-12-20T10:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Photos: Anime meets Anfield with special LFC and Kodansha collaboration",
+   "body": "Anfield was lit up in unique fashion as part of a special collaboration with Kodansha on Saturday evening.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/photos-anime-meets-anfield-with-special-lfc-and-kodansha-collaboration",
+   "tier": 1,
+   "ts": "2026-12-20T09:21:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Cody Gakpo moves into top 50 of Liverpool's all-time leading goalscorers",
+   "body": "Cody Gakpo is now in the top 50 on Liverpool’s all-time top scorers list.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/cody-gakpo-moves-into-top-50-liverpool-all-time-leading-goalscorers",
+   "tier": 1,
+   "ts": "2026-12-20T08:08:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Liverpool 2-1 Tottenham Hotspur: Watch extended highlights and full match",
+   "body": "Watch extended highlights and the whole of Liverpool's 2-1 victory against Tottenham Hotspur in the Premier League.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-tottenham-hotspur-watch-extended-highlights-full-match",
+   "tier": 1,
+   "ts": "2026-12-20T07:40:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Cody Gakpo reminds Liverpool what they nearly lost as Andoni Iraola changes raise big questions",
+   "body": "Morgan King with the talking points from Liverpool's Premier League home win over Tottenham Hotspur on Saturday evening",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/cody-gakpo-reminds-liverpool-what-35079675",
+   "tier": 3,
+   "ts": "2026-12-20T06:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Cody Gakpo's sliding-doors moment has worked out for him and Liverpool",
+   "body": "The Netherlands forward almost left Liverpool in the summer. He's now integral to Andoni Iraola's team",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7875592/2026/12/20/cody-gakpo-liverpool-manchester-city-tottenham/",
+   "tier": 2,
+   "ts": "2026-12-20T05:28:43Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Liverpool have been given four transfer green lights for January targets worth £239million",
+   "body": "Liverpool could be active in the January transfer market with a midfielder possibly on the agenda to strengthen Andoni Iraola's ranks at Anfield",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-transfer-news-alex-scott-35078042",
+   "tier": 3,
+   "ts": "2026-12-20T05:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "20 Dec",
+   "title": "Andoni Iraola makes Cody Gakpo admission as he sidesteps Liverpool transfer question",
+   "body": "Andoni Iraola was speaking to the media after Liverpool's 2-1 home win over Tottenham Hotspur in the Premier League",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-cody-gakpo-35079820",
+   "tier": 3,
+   "ts": "2026-12-20T01:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Cody Gakpo shows he is vital for Liverpool as they beat Spurs",
+   "body": "Plenty of teams wanted Cody Gakpo last summer but he remained in Liverpool and showed Saturday just why he's so vital for Andoni Iraola as they defeated a resurgent Spurs.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
+   "tier": 2,
+   "ts": "2026-12-19T22:07:20Z",
+   "auto": true
+  },
+  {
+   "date": "19 Dec",
+   "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+   "body": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
+   "tier": 2,
+   "ts": "2026-12-19T21:58:13Z",
    "auto": true
   },
   {
@@ -881,16 +981,6 @@
    "url": "https://www.nytimes.com/athletic/7875459/2026/12/19/virgil-van-dijk-liverpool-hull-injury-return/",
    "tier": 2,
    "ts": "2026-12-19T21:21:40Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Andoni Iraola pays tribute to Dominik Szoboszlai for what Liverpool captain did against Tottenham",
-   "body": "Andoni Iraola hails Dominik Szoboszlai for battling through illness to captain Liverpool in their 2-1 Premier League win at home to Tottenham Hotspur",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-pays-tribute-dominik-35079816",
-   "tier": 3,
-   "ts": "2026-12-19T21:16:12Z",
    "auto": true
   },
   {
@@ -925,32 +1015,12 @@
   },
   {
    "date": "19 Dec",
-   "title": "Andoni Iraola must make big Liverpool Boxing Day decision before getting January transfer help",
-   "body": "The Paul Gorst verdict from Anfield as Liverpool go third in the Premier League table with a 2-1 win over Tottenham Hotspur",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraola-must-make-big-35079811",
-   "tier": 3,
-   "ts": "2026-12-19T20:54:16Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
    "title": "Andoni Iraola press conference: 'Deserved' win over Spurs, Gakpo impact, Szoboszlai and more",
    "body": "Andoni Iraola believed Liverpool were fully deserving of their hard-fought victory over Tottenham Hotspur on Saturday evening.",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-2-1-tottenham-hotspur",
    "tier": 1,
    "ts": "2026-12-19T20:48:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Revealed: Liverpool's Carlsberg Player of the Match against Tottenham Hotspur",
-   "body": "Cody Gakpo earned his second Carlsberg Player of the Match award in the 2026-27 season on Saturday.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/revealed-liverpools-carlsberg-player-of-the-match-against-tottenham-hotspur",
-   "tier": 1,
-   "ts": "2026-12-19T20:39:00Z",
    "auto": true
   },
   {
@@ -965,62 +1035,12 @@
   },
   {
    "date": "19 Dec",
-   "title": "Cody Gakpo: A very important win for us - we're going in the right direction",
-   "body": "Cody Gakpo was pleased to help guide Liverpool to a 'very important' 2-1 win over Tottenham Hotspur in the Premier League.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/cody-gakpo-tottenham-hotspur-reaction-premier-league",
-   "tier": 1,
-   "ts": "2026-12-19T20:14:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
    "title": "Liverpool 2-1 Tottenham: Gakpo brace extends Spurs' winless Anfield run - as it happened",
    "body": "A brace from Cody Gakpo took all three points for Liverpool to continue Spurs' winless run at Anfield.",
    "src": "ESPN",
    "url": "https://www.espn.com/soccer/story/_/id/50827613/liverpool-tottenham-live-premier-league-updates",
    "tier": 2,
    "ts": "2026-12-19T20:00:49Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Silky Gakpo double downs Spurs as Liverpool remain in title picture",
-   "body": "Cody Gakpo continued his fine scoring form against Tottenham as the Liverpool forward's brace saw off Roberto De Zerbi's spirited side.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/report/_/gameId/401879200",
-   "tier": 2,
-   "ts": "2026-12-19T19:54:39Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Liverpool player ratings as Cody Gakpo 8/10 but 5/10 star struggles in big Tottenham win",
-   "body": "Player ratings from Anfield as Liverpool beat Tottenham Hotspur 2-1 in the Premier League",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-tottenham-breaking-35079797",
-   "tier": 3,
-   "ts": "2026-12-19T19:37:58Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Premier League recap: Liverpool beat Spurs 2-1; Pulisic's 50th Milan goal",
-   "body": "Cody Gakpo scored twice as Liverpool defeated Tottenham 2-1, Man City hung on to beat Hull 2-1 with an Erling Haaland brace, and Christian Pulisic scored his 50th goal for AC Milan.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
-   "tier": 2,
-   "ts": "2026-12-19T19:36:52Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Match report: Cody Gakpo scores twice as Liverpool beat Tottenham",
-   "body": "Cody Gakpo scored twice to help Liverpool to a 2-1 victory over Tottenham Hotspur in the Premier League on Saturday evening.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-2-1-tottenham-hotspur-match-report-premier-league",
-   "tier": 1,
-   "ts": "2026-12-19T19:31:00Z",
    "auto": true
   },
   {
@@ -1104,31 +1124,11 @@
    "auto": true
   },
   {
-   "date": "18 Dec",
-   "title": "Premier League predictions: Arsenal vs Man Utd, Liverpool vs Spurs and rest of GW16",
-   "body": "Who do our writers back this week? Are they, the algorithm, a child or the subscribers top of the leaderboard? Here is The Athletic's guide",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7868726/2026/12/18/premier-league-predictions-arsenal-vs-man-utd-liverpool-vs-spurs-and-rest-of-gw16/",
-   "tier": 2,
-   "ts": "2026-12-18T05:13:01Z",
-   "auto": true
-  },
-  {
    "date": "17 Dec",
    "title": "Bournemouth xG: Liverpool 1.80, Bournemouth 2.92",
    "body": "Liverpool won 4-2 but Bournemouth created more: 22 shots to 17 and 58% of the ball. Liverpool were clinical, with four goals from five shots on target. Muñoz played centrally and scored twice, which gives Iraola another option up front over a busy festive run.",
    "src": "Yahoo Sports (EPL Index)",
    "url": "https://sports.yahoo.com/soccer/articles/liverpool-4-2-bournemouth-iraola-221800376.html"
-  },
-  {
-   "date": "17 Dec",
-   "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-   "body": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
-   "tier": 2,
-   "ts": "2026-12-17T22:30:26Z",
-   "auto": true
   },
   {
    "date": "17 Dec",

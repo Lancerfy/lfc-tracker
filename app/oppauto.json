@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:45:54Z",
+ "updated": "2026-12-20T10:57:22Z",
  "fixtures": {
   "hull": {
    "team": "Hull City",
@@ -53,15 +53,6 @@
    "form": {
     "liverpool": [
      {
-      "date": "2026-12-02",
-      "opp": "Sunderland",
-      "ha": "H",
-      "gf": 2,
-      "ga": 1,
-      "res": "W",
-      "comp": "Premier League"
-     },
-     {
       "date": "2026-12-05",
       "opp": "Chelsea",
       "ha": "A",
@@ -96,18 +87,18 @@
       "ga": 2,
       "res": "W",
       "comp": "Carabao Cup"
+     },
+     {
+      "date": "2026-12-19",
+      "opp": "Tottenham Hotspur",
+      "ha": "H",
+      "gf": 2,
+      "ga": 1,
+      "res": "W",
+      "comp": "Premier League"
      }
     ],
     "opp": [
-     {
-      "date": "2026-11-22",
-      "opp": "Brighton & Hove Albion",
-      "ha": "H",
-      "gf": 2,
-      "ga": 0,
-      "res": "W",
-      "comp": "Premier League"
-     },
      {
       "date": "2026-11-29",
       "opp": "Crystal Palace",
@@ -143,13 +134,22 @@
       "ga": 0,
       "res": "W",
       "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-19",
+      "opp": "Manchester City",
+      "ha": "A",
+      "gf": 1,
+      "ga": 2,
+      "res": "L",
+      "comp": "Premier League"
      }
     ]
    },
    "xi": {
     "formation": "5-3-2",
-    "from": "Tottenham Hotspur (H), 2-0",
-    "date": "2026-12-14",
+    "from": "Manchester City (A), 1-2",
+    "date": "2026-12-19",
     "xi": [
      {
       "name": "Konstantinos Tzolakis",
@@ -162,8 +162,8 @@
       "name": "John Egan",
       "pos": "CD",
       "fp": 5,
-      "starts": 3,
-      "conf": 70
+      "starts": 4,
+      "conf": 86
      },
      {
       "name": "Nobel Mendy",
@@ -180,14 +180,14 @@
       "conf": 100
      },
      {
-      "name": "Ryan Giles",
+      "name": "Lewie Coyle",
       "pos": "LB",
       "fp": 3,
-      "starts": 2,
-      "conf": 56
+      "starts": 3,
+      "conf": 70
      },
      {
-      "name": "Lewie Coyle",
+      "name": "Brooke Norton-Cuffy",
       "pos": "RB",
       "fp": 2,
       "starts": 3,
@@ -197,8 +197,8 @@
       "name": "Lucas Gourna-Douath",
       "pos": "CM",
       "fp": 8,
-      "starts": 3,
-      "conf": 70
+      "starts": 4,
+      "conf": 86
      },
      {
       "name": "Regan Slater",
@@ -212,35 +212,29 @@
       "pos": "CM-R",
       "fp": 7,
       "starts": 4,
-      "conf": 86
+      "conf": 89
      },
      {
       "name": "Sorba Thomas",
       "pos": "CF-L",
       "fp": 9,
-      "starts": 4,
-      "conf": 89
+      "starts": 5,
+      "conf": 100
      },
      {
-      "name": "Mohamed-Ali Cho",
+      "name": "Mohamed Belloumi",
       "pos": "CF-R",
       "fp": 10,
-      "starts": 2,
-      "conf": 36
+      "starts": 3,
+      "conf": 56
      }
     ],
-    "swaps": [
-     [
-      "Oliver McBurnie",
-      "Mohamed-Ali Cho",
-      "injured last game"
-     ]
-    ]
+    "swaps": []
    },
    "patterns": {
     "games": 5,
-    "goalsFor": 10,
-    "goalsAgainst": 3,
+    "goalsFor": 9,
+    "goalsAgainst": 5,
     "spFor": 3,
     "spAgainst": 1,
     "spForKinds": [
@@ -263,27 +257,21 @@
     "subsPerGame": 4.8,
     "mostOff": [
      [
-      "Matt Crooks",
-      3
+      "Sorba Thomas",
+      4
      ],
      [
-      "Lewie Coyle",
+      "Matt Crooks",
       3
      ]
     ],
     "topSwap": [
-     "Elliot Stroud",
-     "Ryan Giles",
+     "Oliver McBurnie",
+     "Ilyas Ansah",
      2
     ]
    },
    "recent": [
-    [
-     "2026-11-22",
-     "Brighton & Hove Albion",
-     "home",
-     "2-0"
-    ],
     [
      "2026-11-29",
      "Crystal Palace",
@@ -307,6 +295,12 @@
      "Tottenham Hotspur",
      "home",
      "2-0"
+    ],
+    [
+     "2026-12-19",
+     "Manchester City",
+     "away",
+     "1-2"
     ]
    ]
   },
@@ -362,15 +356,6 @@
    "form": {
     "liverpool": [
      {
-      "date": "2026-12-02",
-      "opp": "Sunderland",
-      "ha": "H",
-      "gf": 2,
-      "ga": 1,
-      "res": "W",
-      "comp": "Premier League"
-     },
-     {
       "date": "2026-12-05",
       "opp": "Chelsea",
       "ha": "A",
@@ -405,6 +390,15 @@
       "ga": 2,
       "res": "W",
       "comp": "Carabao Cup"
+     },
+     {
+      "date": "2026-12-19",
+      "opp": "Tottenham Hotspur",
+      "ha": "H",
+      "gf": 2,
+      "ga": 1,
+      "res": "W",
+      "comp": "Premier League"
      }
     ],
     "opp": [
@@ -630,15 +624,6 @@
    "form": {
     "liverpool": [
      {
-      "date": "2026-12-02",
-      "opp": "Sunderland",
-      "ha": "H",
-      "gf": 2,
-      "ga": 1,
-      "res": "W",
-      "comp": "Premier League"
-     },
-     {
       "date": "2026-12-05",
       "opp": "Chelsea",
       "ha": "A",
@@ -673,18 +658,18 @@
       "ga": 2,
       "res": "W",
       "comp": "Carabao Cup"
+     },
+     {
+      "date": "2026-12-19",
+      "opp": "Tottenham Hotspur",
+      "ha": "H",
+      "gf": 2,
+      "ga": 1,
+      "res": "W",
+      "comp": "Premier League"
      }
     ],
     "opp": [
-     {
-      "date": "2026-11-21",
-      "opp": "Crystal Palace",
-      "ha": "H",
-      "gf": 3,
-      "ga": 2,
-      "res": "W",
-      "comp": "Premier League"
-     },
      {
       "date": "2026-11-28",
       "opp": "Leeds United",
@@ -720,13 +705,22 @@
       "ga": 6,
       "res": "L",
       "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-19",
+      "opp": "AFC Bournemouth",
+      "ha": "A",
+      "gf": 1,
+      "ga": 1,
+      "res": "D",
+      "comp": "Premier League"
      }
     ]
    },
    "xi": {
     "formation": "3-4-2-1",
-    "from": "Aston Villa (H), 0-6",
-    "date": "2026-12-13",
+    "from": "AFC Bournemouth (A), 1-1",
+    "date": "2026-12-19",
     "xi": [
      {
       "name": "Carl Rushworth",
@@ -736,46 +730,46 @@
       "conf": 100
      },
      {
-      "name": "Ethan Pinnock",
+      "name": "Bobby Thomas",
       "pos": "CD",
       "fp": 5,
       "starts": 5,
       "conf": 100
      },
      {
-      "name": "Stephen Mfuni",
+      "name": "Ethan Pinnock",
       "pos": "CD-L",
       "fp": 4,
       "starts": 5,
       "conf": 100
      },
      {
-      "name": "Bobby Thomas",
+      "name": "Aurèle Amenda",
       "pos": "CD-R",
       "fp": 6,
-      "starts": 5,
-      "conf": 100
+      "starts": 1,
+      "conf": 31
      },
      {
       "name": "Gustavo Hamer",
       "pos": "CM-L",
       "fp": 8,
-      "starts": 2,
-      "conf": 45
+      "starts": 3,
+      "conf": 67
      },
      {
       "name": "Victor Torp",
       "pos": "CM-R",
       "fp": 7,
       "starts": 4,
-      "conf": 86
+      "conf": 89
      },
      {
-      "name": "Jay Da Silva",
+      "name": "Stephen Mfuni",
       "pos": "LM",
       "fp": 3,
-      "starts": 2,
-      "conf": 45
+      "starts": 5,
+      "conf": 100
      },
      {
       "name": "Milan van Ewijk",
@@ -788,8 +782,8 @@
       "name": "Brandon Thomas-Asante",
       "pos": "F",
       "fp": 9,
-      "starts": 3,
-      "conf": 75
+      "starts": 4,
+      "conf": 89
      },
      {
       "name": "Jack Rudoni",
@@ -799,24 +793,28 @@
       "conf": 100
      },
      {
-      "name": "Tatsuhiro Sakamoto",
+      "name": "Caleb Yirenkyi",
       "pos": "CF-R",
       "fp": 10,
-      "starts": 5,
-      "conf": 100
+      "starts": 1,
+      "conf": 31
      }
     ],
     "swaps": []
    },
    "patterns": {
     "games": 5,
-    "goalsFor": 6,
-    "goalsAgainst": 14,
-    "spFor": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 13,
+    "spFor": 2,
     "spAgainst": 2,
     "spForKinds": [
      [
       "Penalty",
+      1
+     ],
+     [
+      "Corner",
       1
      ]
     ],
@@ -834,7 +832,7 @@
     "subsPerGame": 4.2,
     "mostOff": [
      [
-      "Yann Gboho",
+      "Jack Rudoni",
       3
      ],
      [
@@ -849,12 +847,6 @@
     ]
    },
    "recent": [
-    [
-     "2026-11-21",
-     "Crystal Palace",
-     "home",
-     "3-2"
-    ],
     [
      "2026-11-28",
      "Leeds United",
@@ -878,6 +870,12 @@
      "Aston Villa",
      "home",
      "0-6"
+    ],
+    [
+     "2026-12-19",
+     "AFC Bournemouth",
+     "away",
+     "1-1"
     ]
    ]
   }
@@ -895,21 +893,21 @@
     2
    ]
   ],
-  "firstSub": 63,
+  "firstSub": 66,
   "subsPerGame": 4.6,
   "mostOff": [
    [
-    "Rio Ngumoha",
+    "Alexander Isak",
     3
    ],
    [
-    "Víctor Muñoz",
+    "Bradley Barcola",
     3
    ]
   ],
   "topSwap": [
-   "Kostas Tsimikas",
-   "Milos Kerkez",
+   "Alexander Isak",
+   "Lewis Koumas",
    2
   ]
  }

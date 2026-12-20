@@ -34,6 +34,16 @@
 "retry": false,
 "ts": "2026-12-16T11:34:08Z"
 },
+"https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo": {
+"body": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
+"retry": false,
+"ts": "2026-12-19T19:24:58Z"
+},
+"https://www.espn.com/soccer/report/_/gameId/401879200": {
+"body": "Cody Gakpo continued his fine scoring form against Tottenham as the Liverpool forward's brace saw off Roberto De Zerbi's spirited side.",
+"retry": false,
+"ts": "2026-12-19T19:54:39Z"
+},
 "https://www.espn.com/soccer/report/_/gameId/401932187": {
 "body": "Andoni Iraola's faith in his supporting cast paid off as Liverpool cruised into the Carabao Cup semifinals with an emphatic 4-2 win over Bournemouth on Wednesday.",
 "retry": false,
@@ -64,6 +74,11 @@
 "retry": false,
 "ts": "2026-12-19T18:13:09Z"
 },
+"https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi": {
+"body": "Tottenham Hotspur head coach Roberto De Zerbi has lamented the decision not to award his side a \"clear penalty\" in his team's 2-1 defeat to Liverpool.",
+"retry": false,
+"ts": "2026-12-19T20:55:22Z"
+},
 "https://www.liverpoolecho.co.uk/news/liverpool-news/alisson-becker-wife-welcome-new-35076164": {
 "body": "Fans are hopeful the update is a sign the Brazilian will soon put pen to paper on a new deal",
 "retry": false,
@@ -88,6 +103,11 @@
 "body": "A look at how Liverpool could line-up when they host Tottenham Hotspur in the Premier League this weekend",
 "retry": false,
 "ts": "2026-12-18T07:16:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-pays-tribute-dominik-35079816": {
+"body": "Andoni Iraola hails Dominik Szoboszlai for battling through illness to captain Liverpool in their 2-1 Premier League win at home to Tottenham Hotspur",
+"retry": false,
+"ts": "2026-12-19T21:16:12Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-press-conference-live-35073997": {
 "body": "Live coverage of Andoni Iraola's press conference to preview his Liverpool side's Premier League encounter at home to Tottenham Hotspur",
@@ -119,6 +139,11 @@
 "retry": false,
 "ts": "2026-12-19T08:00:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-player-ratings-tottenham-breaking-35079797": {
+"body": "Player ratings from Anfield as Liverpool beat Tottenham Hotspur 2-1 in the Premier League",
+"retry": false,
+"ts": "2026-12-19T19:37:58Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/lucas-leiva-makes-liverpool-title-35076685": {
 "body": "The former Liverpool favourite hails Trey Nyoni, praises Florian Wirtz's character and backs the club's under-fire full-backs to succeed",
 "retry": false,
@@ -133,6 +158,11 @@
 "body": "Tottenham Hotspur head coach Roberto De Zerbi was speaking in his pre-match press conference as his side prepare to face Liverpool at Anfield",
 "retry": false,
 "ts": "2026-12-18T17:29:54Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraola-must-make-big-35079811": {
+"body": "The Paul Gorst verdict from Anfield as Liverpool go third in the Premier League table with a 2-1 win over Tottenham Hotspur",
+"retry": false,
+"ts": "2026-12-19T20:54:16Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/transfer-news/liverpool-january-transfer-window-united-35072098": {
 "body": "Liverpool are looking to bank some more cash after reaching the Carabao Cup semi-finals on Wednesday night thanks to a convincing win over Bournemouth",
@@ -168,6 +198,11 @@
 "body": "Beata Olsson has won Liverpool FC Women's Standard Chartered Player of the Month award for November.",
 "retry": false,
 "ts": "2026-12-18T17:00:00Z"
+},
+"https://www.liverpoolfc.com/news/cody-gakpo-moves-into-top-50-liverpool-all-time-leading-goalscorers": {
+"body": "Cody Gakpo is now in the top 50 on Liverpool’s all-time top scorers list.",
+"retry": false,
+"ts": "2026-12-20T08:08:00Z"
 },
 "https://www.liverpoolfc.com/news/cody-gakpo-tottenham-hotspur-reaction-premier-league": {
 "body": "Cody Gakpo was pleased to help guide Liverpool to a 'very important' 2-1 win over Tottenham Hotspur in the Premier League.",
@@ -239,6 +274,11 @@
 "retry": false,
 "ts": "2026-12-17T22:24:00Z"
 },
+"https://www.liverpoolfc.com/news/liverpool-tottenham-hotspur-watch-extended-highlights-full-match": {
+"body": "Watch extended highlights and the whole of Liverpool's 2-1 victory against Tottenham Hotspur in the Premier League.",
+"retry": false,
+"ts": "2026-12-20T07:40:00Z"
+},
 "https://www.liverpoolfc.com/news/liverpool-v-aston-villa-subway-players-cup-fixture-details": {
 "body": "Fixture details for Liverpool FC Women’s Subway Players Cup quarter-final tie against Aston Villa have been confirmed.",
 "retry": false,
@@ -283,6 +323,16 @@
 "body": "Get the lowdown on Tottenham Hotspur ahead of Liverpool’s hosting of Roberto De Zerbi’s team in the Premier League on Saturday.",
 "retry": false,
 "ts": "2026-12-18T16:00:00Z"
+},
+"https://www.liverpoolfc.com/news/photos-anime-meets-anfield-with-special-lfc-and-kodansha-collaboration": {
+"body": "Anfield was lit up in unique fashion as part of a special collaboration with Kodansha on Saturday evening.",
+"retry": false,
+"ts": "2026-12-20T09:21:00Z"
+},
+"https://www.liverpoolfc.com/news/podcast-iraola-and-kerkez-reaction-analysis-and-more-from-liverpool-2-1-tottenham": {
+"body": "Our official podcast brings you reaction and analysis from Anfield after Liverpool’s 2-1 defeat of Tottenham Hotspur.",
+"retry": false,
+"ts": "2026-12-20T08:40:00Z"
 },
 "https://www.liverpoolfc.com/news/revealed-liverpools-carlsberg-player-of-the-match-against-tottenham-hotspur": {
 "body": "Cody Gakpo earned his second Carlsberg Player of the Match award in the 2026-27 season on Saturday.",
@@ -379,6 +429,11 @@
 "retry": false,
 "ts": "2026-12-18T15:18:00Z"
 },
+"https://www.liverpoolfc.com/news/why-milos-kerkez-was-left-feeling-proud-after-liverpool-win-over-spurs": {
+"body": "Milos Kerkez believes Liverpool players and supporters should be proud of their efforts in finding a way to win against Tottenham Hotspur.",
+"retry": false,
+"ts": "2026-12-20T10:00:00Z"
+},
 "https://www.liverpoolfc.com/news/wsl-pre-match-stat-pack-liverpool-v-crystal-palace": {
 "body": "Read a statistical preview of Liverpool's clash with Crystal Palace in the Barclays Women's Super League on Sunday.",
 "retry": false,
@@ -393,6 +448,11 @@
 "body": "After a difficult first season at Anfield the hope was reuniting with Andoni Iraola would spark improvement – so far, that is not the case",
 "retry": false,
 "ts": "2026-12-16T05:20:38Z"
+},
+"https://www.nytimes.com/athletic/7865754/2026/12/19/liverpool-tottenham-result-report-analysis-cody-gakpo/": {
+"body": "The Athletic's Gregg Evans, Elias Burke, and Graham Scott break down the key talking points",
+"retry": false,
+"ts": "2026-12-19T19:23:59Z"
 },
 "https://www.nytimes.com/athletic/7868155/2026/12/16/vitezslav-jaros-liverpool-goalkeeper-injury-update/": {
 "body": "The 25-year-old has been on the sidelines for ten months after sustaining a serious knee injury during a season-long loan at Ajax.",
@@ -418,6 +478,21 @@
 "body": "Ryan Gravenberch is also yet to resume training while he deals with a heel injury.",
 "retry": false,
 "ts": "2026-12-18T14:45:56Z"
+},
+"https://www.nytimes.com/athletic/7875387/2026/12/19/roberto-de-zerbi-spurs-liverpool-penalty/": {
+"body": "Spurs appeals were waved away after Bradley Barcola appeared to trip Destiny Udogie.",
+"retry": false,
+"ts": "2026-12-19T21:02:33Z"
+},
+"https://www.nytimes.com/athletic/7875459/2026/12/19/virgil-van-dijk-liverpool-hull-injury-return/": {
+"body": "The Liverpool captain's return would be timely with Ronald Araujo banned after his yellow card against Tottenham.",
+"retry": false,
+"ts": "2026-12-19T21:21:40Z"
+},
+"https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600": {
+"body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
+"retry": false,
+"ts": "2026-12-19T19:25:00Z"
 },
 "https://www.skysports.com/football/news/11669/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs": {
 "body": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
@@ -448,5 +523,10 @@
 "body": "Liverpool face Spurs, live on Sky Sports at Anfield on Saturday, in a meeting between two sides in transition.",
 "retry": false,
 "ts": "2026-12-18T11:47:00Z"
+},
+"https://www.skysports.com/football/news/11669/13625687/xxxx-premier-league-hits-and-misses": {
+"body": "",
+"retry": false,
+"ts": "2026-12-19T20:20:00Z"
 }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:46:12Z",
+ "updated": "2026-12-20T10:57:42Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -627,6 +627,32 @@
    ]
   },
   {
+   "id": "auto-gakpo",
+   "player": "Gakpo",
+   "direction": "out",
+   "headline": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+   "status": "interest",
+   "original_source": "BBC Sport",
+   "first_reported_by": "BBC Sport",
+   "date": "2026-12-19",
+   "score": 75,
+   "show_in_app": true,
+   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "BBC Sport: Two-goal Gakpo offers Liverpool timely reminder of quality",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o"
+    },
+    {
+     "title": "Liverpool Echo: Andoni Iraola makes Cody Gakpo admission as he sidesteps Liverpool transfer question",
+     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-cody-gakpo-35079820"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-20T01:00:00Z"
+  },
+  {
    "id": "auto-araujo",
    "player": "Araujo",
    "direction": "out",
@@ -719,6 +745,28 @@
    "last_seen": "2026-12-15T13:03:06Z"
   },
   {
+   "id": "auto-szoboszlai",
+   "player": "Szoboszlai",
+   "direction": "out",
+   "headline": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
+   "status": "single_source",
+   "original_source": "ESPN",
+   "first_reported_by": "ESPN",
+   "date": "2026-12-20",
+   "score": 65,
+   "show_in_app": true,
+   "verdict": "Early stage: interest only. Most of these never happen. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "ESPN: Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
+     "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-20T10:06:35Z"
+  },
+  {
    "id": "auto-nyoni",
    "player": "Nyoni",
    "direction": "out",
@@ -761,28 +809,6 @@
    ],
    "auto": true,
    "last_seen": "2026-12-18T17:29:54Z"
-  },
-  {
-   "id": "auto-fc",
-   "player": "Former FC",
-   "direction": "in",
-   "headline": "Former Liverpool FC star to join James Milner as Anfield return confirmed",
-   "status": "single_source",
-   "original_source": "Liverpool Echo",
-   "first_reported_by": "Liverpool Echo",
-   "date": "2026-12-18",
-   "score": 65,
-   "show_in_app": true,
-   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "Liverpool Echo: Former Liverpool FC star to join James Milner as Anfield return confirmed",
-     "url": "https://www.liverpoolecho.co.uk/whats-on/whats-on-news/martin-krtel-jerzy-dudek-confirmed-35073974"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-18T12:05:23Z"
   }
  ],
  "caveats": [
