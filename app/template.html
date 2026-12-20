@@ -806,10 +806,13 @@ function liveLineup(f){
  const pr=Object.fromEntries((modelXI(f)||f.xi).map(r=>[r[0],r]));
  const CP=f.confirmedPos&&typeof f.confirmedPos==="object"?f.confirmedPos:{};
  const grp=n=>{if(Object.prototype.hasOwnProperty.call(CP,n)&&/^(G|LB|RB|CD|CM|AM|LF|RF|F)$/.test(CP[n]))return CP[n];const t=((D.players[n]||{}).pos||"").toLowerCase();return /goalkeeper/.test(t)?"G":/left-back/.test(t)?"LB":/right-back/.test(t)?"RB":/back|defender/.test(t)?"CD":/left wing/.test(t)?"LF":/right wing/.test(t)?"RF":/wing|striker|forward/.test(t)?"F":/number 10/.test(t)?"AM":"CM"};
- const xi=placeXI(C.map(n=>({full:n,n,no:(D.players[n]||{}).n||"",pos:grp(n),gk:grp(n)==="G",rating:null,card:"",off:null,on:null})));
+ const CR=Array.isArray(f.confirmedRows)&&f.confirmedRows.every(r=>Array.isArray(r)&&r.every(n=>typeof n==="string"))&&f.confirmedRows.flat().length===11?f.confirmedRows:null;
+ let xi;
+ if(CR){const k=CR.length;xi=[];CR.forEach((r,i)=>r.forEach((n,j)=>xi.push({full:n,n,no:(D.players[n]||{}).n||"",gk:i===0,x:r.length===1?50:10+80*(j+.5)/r.length,y:k<2?50:89-i*(76/(k-1)),rating:null,card:"",off:null,on:null})))}
+ else xi=placeXI(C.map(n=>({full:n,n,no:(D.players[n]||{}).n||"",pos:grp(n),gk:grp(n)==="G",rating:null,card:"",off:null,on:null})));
  const pb=(modelFx(f)&&Array.isArray(modelFx(f).bench)?modelFx(f).bench:f.bench||[]).concat((modelXI(f)||f.xi).map(r=>r[0])).filter(n=>!C.includes(n));
  const CB=Array.isArray(f.confirmedBench)?f.confirmedBench.filter(n=>typeof n==="string").slice(0,15):null;
- return{xi,bench:[],unused:CB||[...new Set(pb)],state:"post",src:"team sheet",formation:"",guess:!CB}}
+ return{xi,bench:[],unused:CB||[...new Set(pb)],state:"post",src:"team sheet",formation:CR&&typeof f.confirmedFormation==="string"&&/^[0-9-]{3,12}$/.test(f.confirmedFormation)?f.confirmedFormation:"",guess:!CB}}
 // one row under the name: booking, rating, goals, assists, substitution; nothing sits on the shirt
 // Suspension watch: from each finished game's events (data.json "bookings"), plus cards shown in a league game
 // that is on now or just finished (ESPN's live feed), so a booking counts the moment it happens.
@@ -857,7 +860,7 @@ function drawPitch(f){
   sb.innerHTML=LL.bench.length?`<p class="lab" style="width:100%;margin:0">Came on</p>`+LL.bench.map(p=>`<button type="button" data-n="${esc(p.n)}"><span class="up">↑ ${esc(p.on.min)}</span> ${esc(p.n)} <span class="note">for ${esc(shortName(p.on.off))}${p.on.inj?" (injury)":""}</span>${p.card?" 🟨":""}${rt(p.rating)}${evl(p,1)}</button>`).join(""):"";
   $("benchH").textContent="Bench";
   $("bench").innerHTML=(LL.unused.length?`<p class="lab" style="width:100%">${LL.guess?"Likely on the bench (the full bench list comes from the live feed on the website)":LL.bench.length?"Unused":"Substitutes"}</p>`:"")+LL.unused.map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join("");
-  $("pnote").textContent=LL.src==="ESPN"?`The confirmed line-up${LL.formation?" ("+LL.formation+")":""} from ESPN's match feed. Ratings are the app's own, worked out live from match stats (goals, assists, shots, saves, fouls, cards and the score), not official ratings. ⚽ is a goal and A an assist, with the minute. ↓ shows a substitution, ✚ an injury substitution, and the coloured tab a booking.`:"The confirmed line-up from the official team sheet. Live ratings, subs and cards appear here during the game on the website version.";
+  $("pnote").textContent=LL.src==="ESPN"?`The confirmed line-up${LL.formation?" ("+LL.formation+")":""} from ESPN's match feed. Ratings are the app's own, worked out live from match stats (goals, assists, shots, saves, fouls, cards and the score), not official ratings. ⚽ is a goal and A an assist, with the minute. ↓ shows a substitution, ✚ an injury substitution, and the coloured tab a booking.`:`The confirmed line-up from the official team sheet${LL.formation?" ("+LL.formation+", positions from the Premier League's match centre)":""}. Live ratings, subs and cards appear here during the game on the website version.`;
  }else{
   sb.hidden=true;sb.innerHTML="";
   {const MM=modelFx(f),B=MM&&Array.isArray(MM.bench)?MM.bench:f.bench||[];$("benchH").textContent="Bench and alternatives";$("bench").innerHTML=B.map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join("")}
@@ -1310,6 +1313,7 @@ async function clubSheet(f){
   const j=await r.json(),ok=a=>Array.isArray(a)&&a.every(x=>typeof x==="string"&&x.length<=40);
   if(!ok(j.xi)||j.xi.length!==11)return;
   f.confirmed=j.xi.map(mapName);if(ok(j.subs))f.confirmedBench=j.subs.slice(0,15).map(mapName);
+  if(Array.isArray(j.rows)&&j.rows.length<=6&&j.rows.every(ok)&&j.rows.flat().length===11){f.confirmedRows=j.rows.map(r=>r.map(mapName));if(typeof j.formation==="string")f.confirmedFormation=j.formation.slice(0,12)}
   if(eF===f&&cur===f.id)drawPitch(f)}catch(e){}
 }
 function sbHtml(home,away,hs,as,txt,on){return `<div class="sb"><div class="tm">${esc(home)}</div><div><div class="sc${hs==null?" vs":""}">${hs==null?"v":esc(hs)+"–"+esc(as)}</div><div class="ck ${on?"on":"idle"}" id="lclock">${esc(txt)}</div></div><div class="tm">${esc(away)}</div></div>`}

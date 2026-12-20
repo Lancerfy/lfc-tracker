@@ -1,5 +1,5 @@
 // Unit and security tests for the alert service (push/lib.js). Run: node test/push.test.mjs
-import { parseSheet, handle, check, live, tickets, fixtureNews, scheduled, matchEvents, validEndpoint, cleanSub } from "../push/lib.js";
+import { plRows, parseSheet, handle, check, live, tickets, fixtureNews, scheduled, matchEvents, validEndpoint, cleanSub } from "../push/lib.js";
 import fs from "fs";
 let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.log("FAIL", m); } };
 class KV { constructor() { this.m = new Map(); this.writes = 0; } async get(k) { return this.m.has(k) ? this.m.get(k) : null; } async put(k, v) { this.writes++; this.m.set(k, v); } async delete(k) { this.m.delete(k); }
@@ -52,8 +52,9 @@ ok(!(await (await handle(req("/vapid", { method: "GET" }), env)).text()).include
 
 // sending
 let data = {}, espn = null, sent = [], status = {};
-let club = {}; const clubHits = [];
+let club = {}; const clubHits = []; let plf = {}; const plHits = [];
 const fetcher = async (u, o) => { if (u.startsWith("https://lancerfy.github.io/")) return new Response(JSON.stringify(data));
+  if (u.startsWith("https://footballapi.pulselive.com/")) { plHits.push(u); const k = /fixtures\?/.test(u) ? "list" : "one"; return plf[k] != null ? new Response(JSON.stringify(plf[k])) : new Response("{}", { status: 404 }); }
   if (u.startsWith("https://www.liverpoolfc.com/")) { clubHits.push(u); return club[u] != null ? new Response(club[u]) : new Response("not found", { status: 404 }); } if (u.includes("site.api.espn.com")) return new Response(JSON.stringify(espn));
   sent.push([u, o]); return new Response("", { status: status[u] || 201 }); };
 ok((await check(env, fetcher)).skipped === "no alert", "no alert, nothing sent");
@@ -205,5 +206,28 @@ console.log("KV writes in this whole test:", env.SUBS.writes);
   env.SUBS.m.delete("m:4242"); env.SUBS.m.delete("xi:4242"); club[S] = page("2026-12-26T16:30:00Z", XI); sent = [];
   const fe = async (u, o) => u.includes("site.api.espn.com") ? new Response("down", { status: 503 }) : fetcher(u, o);
   r = await live(env, fe, null, K - 60 * 60e3); ok(sent.length >= 2, "ESPN down: team sheet still sent " + JSON.stringify(r));
+}
+
+// the Premier League's own feed: formation and positions as announced (Szoboszlai at right-back v Spurs)
+{
+  const plOne = JSON.parse(fs.readFileSync(new URL("./pl-lineup-sample.json", import.meta.url))), plList = JSON.parse(fs.readFileSync(new URL("./pl-fixtures-sample.json", import.meta.url)));
+  const K = Date.parse("2026-12-19T17:30:00Z"); plList.content[0].kickoff.millis = K;
+  data = { fixtures: [{ ko: "2026-12-19T17:30:00Z", tab: "Tottenham", espn: { league: "eng.1", id: "5151" } }], calendar: [{ id: "5151", opp: "Tottenham Hotspur", ko: "2026-12-19T17:30:00Z" }] };
+  const noXI = JSON.parse(JSON.stringify(plOne)); noXI.teamLists = [];
+  const empty = JSON.parse(JSON.stringify(liveS)); empty.header.competitions[0].status.type.state = "pre"; empty.keyEvents = []; empty.rosters = [];
+  espn = empty; club = {}; plf = { list: plList, one: noXI }; sent = [];
+  r = await live(env, fetcher, null, K - 70 * 60e3); ok(!sent.length && plHits.length >= 2, "PL feed checked; no line-up yet, nothing sent");
+  plf.one = plOne; sent = []; r = await live(env, fetcher, null, K - 60 * 60e3);
+  const t = sent.length ? await decrypt(sent[0][1].body) : {};
+  ok(sent.length >= 2 && t.body.startsWith("4-2-3-1: Alisson; Kerkez, Jacquet, Araujo, Szoboszlai; Nyoni, Mac Allister; Gakpo, Wirtz, Barcola; Isak. Subs: Tsimikas"), "alert has the real formation, left to right: " + t.body);
+  const res = await handle(new Request("https://w.dev/lineup?id=5151", { headers: { Origin: "https://lancerfy.github.io" } }), env); const j = await res.json();
+  ok(j.formation === "4-2-3-1" && j.rows[1][3] === "Dominik Szoboszlai" && j.rows[1].length === 4 && j.src === "pl", "app gets rows and formation");
+  // a hostile or broken PL feed never makes a line-up
+  const bad = JSON.parse(JSON.stringify(plOne)); const tl = bad.teamLists.find(x => x.teamId === 10); tl.formation.label = "<b>"; ok(plRows(bad) === null, "bad formation label rejected");
+  const bad2 = JSON.parse(JSON.stringify(plOne)); bad2.teamLists.find(x => x.teamId === 10).formation.players[1].pop(); ok(plRows(bad2) === null, "10 players rejected");
+  ok(plRows({}) === null && plRows({ teamLists: "x" }) === null, "junk rejected");
+  // cups don't use the PL feed
+  env.SUBS.m.delete("m:5151"); env.SUBS.m.delete("xi:5151"); data.fixtures[0].espn.league = "eng.league_cup"; plHits.length = 0; sent = [];
+  r = await live(env, fetcher, null, K - 60 * 60e3); ok(!plHits.length, "cup game: PL feed not used");
 }
 console.log(fail ? "PUSH FAIL " + fail : "PUSH PASS"); process.exit(fail ? 1 : 0);

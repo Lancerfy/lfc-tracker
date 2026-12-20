@@ -214,14 +214,15 @@ async function handle(req, env) {
     try { const r = await fetch(LFC + "/news", { headers: { "User-Agent": "Mozilla/5.0 (compatible; lfc-tracker; +" + CONTACT + ")" } }); const t = r.ok ? await r.text() : "";
       const a = t.match(/href="(\/news\/team-news-confirmed-liverpool-line-up-v-[a-z0-9-]{2,80})"/);
       let sheet = null; if (a) { const ar = await fetch(LFC + a[1], { headers: { "User-Agent": "Mozilla/5.0 (compatible; lfc-tracker; +" + CONTACT + ")" } }); const p = ar.ok ? parseSheet(await ar.text()) : null; sheet = { url: a[1], status: ar.status, xi: p ? p.xi.length : 0, subs: p ? p.subs.length : 0, pub: p ? p.pub : null }; }
-      return json({ status: r.status, bytes: t.length, newsLinks: (t.match(/href="\/news\//g) || []).length, latestSheet: sheet }, 200, h); }
+      let plFeed = null; try { const pr = await fetch(`${PLAPI}fixtures?comps=1&teams=${PL_LFC}&page=0&pageSize=3&statuses=U,L&sort=asc`); const pj = pr.ok ? await pr.json() : {}; plFeed = { status: pr.status, next: ((pj.content || [])[0] || {}).id || null }; } catch (e) { plFeed = { status: 0 }; }
+      return json({ status: r.status, bytes: t.length, newsLinks: (t.match(/href="\/news\//g) || []).length, latestSheet: sheet, plFeed }, 200, h); }
     catch (e) { return json({ status: 0, error: String(e).slice(0, 80) }, 200, h); }
   }
   if (req.method === "GET" && url.pathname === "/lineup") {
     const id = url.searchParams.get("id") || "";
     if (!/^\d{1,12}$/.test(id)) return json({ error: "id" }, 400, h);
     let v = null; try { v = JSON.parse(await env.SUBS.get("xi:" + id) || "null"); } catch { v = null; }
-    return json(v ? { xi: v.xi, subs: v.subs || [], src: v.src || "club", at: v.at || null } : {}, 200, { ...h, "Cache-Control": "max-age=20" });
+    return json(v ? { xi: v.xi, subs: v.subs || [], rows: v.rows || null, formation: v.formation || null, src: v.src || "club", at: v.at || null } : {}, 200, { ...h, "Cache-Control": "max-age=20" });
   }
   const g = await predictor(req, env, url, h); if (g) return g;
   return json({ error: "not found" }, 404, h);
@@ -427,6 +428,30 @@ async function clubSheet(fetcher, ko, opp) {
   return null;
 }
 
+// ---- the Premier League's own match feed (formation and positions) ----
+// The league's public data feed (the one premierleague.com's match centre uses) has each team's formation and
+// players by row the moment line-ups are announced. Rows are listed keeper first, each row from the team's right
+// to its left; we store them left to right. Liverpool is team 10 there. Used for league games; the club article
+// and ESPN are the backups (and cover cups).
+const PLAPI = "https://footballapi.pulselive.com/football/", PL_LFC = 10;
+function plRows(fx) {
+  const tl = (fx && Array.isArray(fx.teamLists) ? fx.teamLists : []).find(t => t && +t.teamId === PL_LFC);
+  if (!tl || !tl.formation || !Array.isArray(tl.formation.players) || !Array.isArray(tl.lineup)) return null;
+  const by = {}; for (const p of tl.lineup) if (p && p.name && typeof p.name.display === "string") by[+p.id] = { name: p.name.display.slice(0, 40), no: +p.matchShirtNumber || null };
+  const rows = tl.formation.players.map(r => (Array.isArray(r) ? r : []).map(id => by[+id]).filter(Boolean).reverse());
+  if (rows.reduce((n, r) => n + r.length, 0) !== 11 || !/^[0-9-]{3,12}$/.test(String(tl.formation.label || ""))) return null;
+  const subs = (Array.isArray(tl.substitutes) ? tl.substitutes : []).map(p => p && p.name && typeof p.name.display === "string" ? p.name.display.slice(0, 40) : null).filter(Boolean).slice(0, 15);
+  return { formation: String(tl.formation.label), rows: rows.map(r => r.map(x => x.name)), nos: rows.map(r => r.map(x => x.no)), xi: rows.flat().map(x => x.name), subs, src: "pl" };
+}
+async function plSheet(fetcher, ko) {
+  const r = await fetcher(`${PLAPI}fixtures?comps=1&teams=${PL_LFC}&page=0&pageSize=3&statuses=U,L&sort=asc`);
+  if (!r.ok) return null;
+  const f = ((await r.json()).content || []).find(x => x && x.kickoff && Math.abs(+x.kickoff.millis - ko) < 3 * 36e5);
+  if (!f || !/^\d{1,9}(\.0)?$/.test(String(f.id))) return null;
+  const r2 = await fetcher(`${PLAPI}fixtures/${parseInt(f.id, 10)}`);
+  return r2.ok ? plRows(await r2.json()) : null;
+}
+
 async function live(env, fetcher = fetch, d = null, now = Date.now()) {
   d = d || await siteData(fetcher, 60);
   const fx = ((d && d.fixtures) || []).find(f => f && f.ko && f.espn && /^\d{1,12}$/.test(String(f.espn.id)) && now > Date.parse(f.ko) - 75 * 60e3 && now < Date.parse(f.ko) + 3.5 * 36e5);
@@ -439,7 +464,8 @@ async function live(env, fetcher = fetch, d = null, now = Date.now()) {
   // 1. the club's team sheet (first), until found
   let sheet = null; try { sheet = JSON.parse(await env.SUBS.get("xi:" + eid) || "null"); } catch { sheet = null; }
   if (!sheet && !seen.has("lu") && now < ko + 20 * 60e3) {
-    sheet = await clubSheet(fetcher, ko, opp);
+    if (fx.espn.league === "eng.1") { try { sheet = await plSheet(fetcher, ko); } catch { sheet = null; } }
+    if (!sheet) sheet = await clubSheet(fetcher, ko, opp);
     if (sheet) { sheet.at = new Date(now).toISOString(); await env.SUBS.put("xi:" + eid, JSON.stringify(sheet), { expirationTtl: 4 * 86400 }); }
   }
   // 2. ESPN's match feed: line-up (backup), goals, red cards, full-time
@@ -450,7 +476,9 @@ async function live(env, fetcher = fetch, d = null, now = Date.now()) {
     if (r.ok) ({ state, events } = matchEvents(await r.json(), eid)); else espnErr = "espn " + r.status;
   } catch (e) { espnErr = "espn " + String(e).slice(0, 60); }
   if (sheet && !events.some(e => e.id === "lu")) {
-    const body = ("Starting XI: " + sheet.xi.join(", ") + "." + (sheet.subs.length ? " Subs: " + sheet.subs.join(", ") + "." : "")).slice(0, 200);
+    const sn = n => surname(n);
+    const xiText = Array.isArray(sheet.rows) ? sheet.formation + ": " + sheet.rows.map(r => r.map(sn).join(", ")).join("; ") : "Starting XI: " + sheet.xi.map(sn).join(", ") + ".";
+    const body = (xiText + (sheet.subs.length ? (Array.isArray(sheet.rows) ? ". " : " ") + "Subs: " + sheet.subs.map(sn).join(", ") + "." : "")).slice(0, 200);
     events.unshift({ id: "lu", kind: "lineups", title: `Liverpool team news v ${opp || "today's opponent"}`.slice(0, 80), body, url: "#lineups", tag: "match-" + eid + "-lu" });
   } else if (sheet) { const e = events.find(x => x.id === "lu"); if (e) e.id = "lu"; }
   // 3. alarm: nothing from either source 50 minutes before kick-off
@@ -477,4 +505,4 @@ async function scheduled(env, when = Date.now(), fetcher = fetch) {
   return out;
 }
 
-export { handle, check, live, parseSheet, clubSheet, slugify, tickets, fixtureNews, scheduled, predictor, snapModel, points, matchEvents, encrypt, validEndpoint, cleanSub, json, cors };
+export { handle, check, live, plRows, plSheet, parseSheet, clubSheet, slugify, tickets, fixtureNews, scheduled, predictor, snapModel, points, matchEvents, encrypt, validEndpoint, cleanSub, json, cors };
