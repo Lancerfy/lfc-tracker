@@ -19,6 +19,7 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 D = Path(__file__).parent
+if str(D) not in sys.path: sys.path.insert(0, str(D))   # python3 -I leaves the script's folder off the path (sky.py)
 ESPN_SCHED = "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/364/schedule"
 ISSUE_TITLE = "App self-check: something needs a look"   # same title as push/health.js: one issue between them
 H = timedelta(hours=1)
@@ -203,7 +204,18 @@ def run(env, call=http, sleep=time.sleep, now=None, data=None):
     return report
 
 
+def crashed(env, err):
+    """The self-check itself broke: say so in the one issue instead of failing the run (no "run failed" email)."""
+    gh = GitHub(env.get("REPO", "Lancerfy/lfc-tracker"), env.get("GH_TOKEN", ""))
+    body = issue_body([{"msg": "The self-check script itself crashed: " + clean(err, 200) + ". Its other checks didn't run."}], [])
+    num = gh.open_issue()
+    if num: gh.req("PATCH", f"/issues/{num}", {"body": body})
+    else: gh.req("POST", "/issues", {"title": ISSUE_TITLE, "body": body})
+
+
 if __name__ == "__main__":
-    r = run(os.environ)
+    try: r = run(os.environ)
+    except Exception as e:
+        print("::warning::self-check crashed:", repr(e)[:300]); crashed(os.environ, repr(e)); sys.exit(0)
     print(json.dumps(r, default=str))
     if r["problems"]: print("::warning::self-check: " + ", ".join(r["problems"]))

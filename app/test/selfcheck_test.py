@@ -137,4 +137,10 @@ assert len(p) == 1 and "doesn't list it" in p[0]["msg"], p
 assert S.sky_problems([dict(newer, comp="Club Friendly")], SCHED["events"], newer["ko"] + timedelta(hours=6)) == [], "friendlies ignored"
 assert S.sky_problems(None, SCHED["events"], FT) == [], "Sky down: no false alarm"
 w = World(); r = go(w, FT + timedelta(hours=5), GOOD); assert r["problems"] == [], "Sky unreachable is fine"
+# 16. the way GitHub runs it (python3 -I, from another folder): the Sky module must still import
+import subprocess
+code = ("import runpy, datetime as d; m = runpy.run_path(%r, run_name='lib'); "
+        "print(m['sky_problems']([{'state': 'pre'}], None, d.datetime.now(d.timezone.utc)))") % str(Path(S.__file__))
+out = subprocess.run([sys.executable, "-I", "-c", code], cwd="/", capture_output=True, text=True)
+assert out.returncode == 0 and out.stdout.strip() == "[]", out.stderr[-500:]
 print("SELFCHECK PASS")
