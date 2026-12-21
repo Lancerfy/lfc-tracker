@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T10:54:46Z",
- "updatedLabel": "Mon 21 Dec, 10:54am",
+ "updated": "2026-12-21T11:55:49Z",
+ "updatedLabel": "Mon 21 Dec, 11:55am",
  "fixtures": [
   {
    "id": "hull",
@@ -849,6 +849,66 @@
  "news": [
   {
    "date": "21 Dec",
+   "title": "'It gave me shivers' | From Barcelona to Bill Shankly - supporters share special Kop memories",
+   "body": "",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/supporter-kop-memories-120-years-barcelona-bill-shankly",
+   "tier": 1,
+   "ts": "2026-12-21T12:05:28Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
+   "title": "Out on Wednesday: 'The Kop' – a new LFC Original celebrates 120 years of Anfield's famous stand",
+   "body": "",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/coming-soon-the-kop-a-new-lfc-original-celebrates-120-years-of-anfield-famous-stand",
+   "tier": 1,
+   "ts": "2026-12-21T12:05:28Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
+   "title": "I block critics on social media - Kerkez",
+   "body": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o",
+   "tier": 2,
+   "ts": "2026-12-21T12:01:07Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
+   "title": "Graham Scott Q&A: Ask ex-referee about Maguire penalty, Barcola on Udogie and other decisions",
+   "body": "Send your questions to The Athletic's refereeing expert about the big weekend talking points and anything else that's on your mind",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7879027/2026/12/21/premier-league-maguire-referee-var-barcola/",
+   "tier": 2,
+   "ts": "2026-12-21T12:00:38Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
+   "title": "Liverpool's Milos Kerkez blocking out social media criticism: 'I just don’t need that'",
+   "body": "The Hungary international’s form has been heavily scrutinised since his £40million move to Anfield from Bournemouth 18 months ago.",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7880450/2026/12/21/liverpool-milos-kerkez-social-media/",
+   "tier": 2,
+   "ts": "2026-12-21T12:00:22Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
+   "title": "Interview | How Armin Pecsi is maximising his loan spell away from Liverpool",
+   "body": "Armin Pecsi’s loan move to TSV Hartberg is proving to be an invaluable experience.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/interview-how-armin-pecsi-maximising-loan-spell-away-from-liverpool",
+   "tier": 1,
+   "ts": "2026-12-21T12:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
    "title": "Ronald Araujo drops Liverpool transfer hint and explains how mind has been changed",
    "body": "Ronald Araujo has been an impressive performer for Liverpool since making a loan transfer from Barcelona in the summer",
    "src": "Liverpool Echo",
@@ -909,16 +969,6 @@
   },
   {
    "date": "20 Dec",
-   "title": "WSL match report: Liverpool draw 1-1 with Crystal Palace in final match of 2026",
-   "body": "Liverpool’s last Barclays Women’s Super League match of 2026 ended in a 1-1 draw with Crystal Palace.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/wsl-match-report-liverpool-crystal-palace",
-   "tier": 1,
-   "ts": "2026-12-20T16:25:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
    "title": "Isak's bending runs, Wirtz's dual role and jumping defenders: Why Liverpool's pressing is improving",
    "body": "Andoni Iraola's team's pressing has been inconsistent at times, but the display against Tottenham suggests they may have turned a corner",
    "src": "The Athletic",
@@ -929,32 +979,12 @@
   },
   {
    "date": "20 Dec",
-   "title": "'Meant the world to me' - Andy Robertson sends thanks for Anfield reception",
-   "body": "Andy Robertson said the reception he was given at Anfield on Saturday ‘meant the world’.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/meant-the-world-to-me-andy-robertson-sends-thanks-for-anfield-reception",
-   "tier": 1,
-   "ts": "2026-12-20T14:51:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
    "title": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
    "body": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
    "src": "ESPN",
    "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
    "tier": 2,
    "ts": "2026-12-20T14:28:20Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "WSL team news: Confirmed Liverpool line-up against Crystal Palace",
-   "body": "Liverpool name an unchanged Barclays Women’s Super League line-up for today’s clash with Crystal Palace.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/wsl-team-news-confirmed-liverpool-line-up-against-crystal-palace",
-   "tier": 1,
-   "ts": "2026-12-20T13:00:00Z",
    "auto": true
   },
   {
@@ -1009,16 +1039,6 @@
   },
   {
    "date": "19 Dec",
-   "title": "Roberto De Zerbi: Tottenham denied 'clear penalty' in Liverpool loss",
-   "body": "Spurs appeals were waved away after Bradley Barcola appeared to trip Destiny Udogie.",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7875387/2026/12/19/roberto-de-zerbi-spurs-liverpool-penalty/",
-   "tier": 2,
-   "ts": "2026-12-19T21:02:33Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
    "title": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
    "body": "",
    "src": "Sky Sports",
@@ -1058,16 +1078,6 @@
    "auto": true
   },
   {
-   "date": "19 Dec",
-   "title": "Liverpool 2 Tottenham 1 – Gakpo's value, Solanke's finishing woes, and Nyoni tackle",
-   "body": "The Athletic's Gregg Evans, Elias Burke, and Graham Scott break down the key talking points",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7865754/2026/12/19/liverpool-tottenham-result-report-analysis-cody-gakpo/",
-   "tier": 2,
-   "ts": "2026-12-19T19:23:59Z",
-   "auto": true
-  },
-  {
    "date": "18 Dec",
    "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
    "body": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
@@ -1095,16 +1105,6 @@
    "url": "https://www.skysports.com/football/news/11669/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
    "tier": 2,
    "ts": "2026-12-18T11:47:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-   "body": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool.",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
-   "tier": 2,
-   "ts": "2026-12-18T09:15:33Z",
    "auto": true
   },
   {

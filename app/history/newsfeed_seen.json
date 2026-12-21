@@ -209,6 +209,11 @@
 "retry": false,
 "ts": "2026-12-18T17:29:54Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/ronald-araujo-drops-liverpool-transfer-35083612": {
+"body": "Ronald Araujo has been an impressive performer for Liverpool since making a loan transfer from Barcelona in the summer",
+"retry": false,
+"ts": "2026-12-21T10:28:00Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraola-must-make-big-35079811": {
 "body": "The Paul Gorst verdict from Anfield as Liverpool go third in the Premier League table with a 2-1 win over Tottenham Hotspur",
 "retry": false,
@@ -269,6 +274,11 @@
 "retry": false,
 "ts": "2026-12-19T20:14:00Z"
 },
+"https://www.liverpoolfc.com/news/coming-soon-the-kop-a-new-lfc-original-celebrates-120-years-of-anfield-famous-stand": {
+"body": "",
+"retry": true,
+"ts": "2026-12-21T12:05:28Z"
+},
 "https://www.liverpoolfc.com/news/four-players-confirmed-liverpool-fc-legends-v-inter-legends": {
 "body": "Four familiar faces are set to return for Liverpool FC Legends' meeting with Inter Legends at Anfield on March 27, 2027.",
 "retry": false,
@@ -308,6 +318,11 @@
 "body": "View the away ticket sales details for Liverpool’s Champions League fixture against Internazionale.",
 "retry": false,
 "ts": "2026-12-18T15:04:00Z"
+},
+"https://www.liverpoolfc.com/news/interview-how-armin-pecsi-maximising-loan-spell-away-from-liverpool": {
+"body": "Armin Pecsi’s loan move to TSV Hartberg is proving to be an invaluable experience.",
+"retry": false,
+"ts": "2026-12-21T12:00:00Z"
 },
 "https://www.liverpoolfc.com/news/is-it-really-florian-frimpong-kerkez-and-wirtz-make-surprise-calls-to-lfc-fans": {
 "body": "Watch as Jeremie Frimpong, Milos Kerkez and Florian Wirtz go undercover with surprise phone calls to Liverpool fans.",
@@ -443,6 +458,11 @@
 "body": "Watch highlights of Liverpool’s 2-0 victory at Burnley in the Subway Players Cup.",
 "retry": false,
 "ts": "2026-12-17T16:30:00Z"
+},
+"https://www.liverpoolfc.com/news/supporter-kop-memories-120-years-barcelona-bill-shankly": {
+"body": "",
+"retry": true,
+"ts": "2026-12-21T12:05:28Z"
 },
 "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur": {
 "body": "Liverpool make seven changes for tonight’s visit of Tottenham Hotspur to Anfield.",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:00:16Z",
+ "updated": "2026-12-21T12:05:28Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -662,7 +662,7 @@
    "original_source": "gazzetta",
    "date": "2026-12-18",
    "score": 70,
-   "show_in_app": false,
+   "show_in_app": true,
    "verdict": "Gazzetta (18 Dec) says he has decided to leave in January. Schira adds Lazio are weighing a loan, but his wages are a problem. No club has opened talks with Liverpool yet. Real, but a deal isn't close.",
    "links": [
     {
@@ -677,8 +677,7 @@
      "title": "FootballTransfers, 15 Dec",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/andoni-iraola-liverpool-january-transfer-window"
     }
-   ],
-   "superseded": true
+   ]
   },
   {
    "id": "kone",
@@ -722,6 +721,38 @@
    ]
   },
   {
+   "id": "auto-ngumoha",
+   "player": "Ngumoha",
+   "direction": "contract",
+   "headline": "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
+   "status": "interest",
+   "original_source": "Sky Sports",
+   "first_reported_by": "Sky Sports",
+   "date": "2026-12-20",
+   "score": 80,
+   "show_in_app": true,
+   "verdict": "Early stage: interest only. Most of these never happen. Found automatically; not yet checked by hand.",
+   "backed_by": [
+    "Fabrizio Romano"
+   ],
+   "links": [
+    {
+     "title": "Sky Sports: Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
+     "url": "https://www.skysports.com/football/live-blog/11669/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+    },
+    {
+     "title": "Fabrizio Romano via Anfield Index: Fabrizio Romano reveals the truth behind Rio Ngumoha’s potential Liverpool exit",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajlzZ1Rjclg2TGlMNDJTcDFKd3RkX01yZVdrQmRhdUJpS0pyQkZMbDZLSzExd29NZGRhNjRJWHAyQUtlLVVIdkRGQUUyWVFoNDFYZlE2Z08zd1ZpM3lpSEZQaUJJRnhpOEtXQ3JncUYtRWRZSmhTY2tGeC1zQlEzTHRHYkxmOXB3VjBMTnpGNEh6ZFJXbzhqNFc2RWpJdmt1clBKdGI5S2NLWnczZkxMU05ZYnJEdw?oc=5"
+    },
+    {
+     "title": "Fabrizio Romano via Tribuna.com: Rio Ngumoha prioritises Liverpool contract talks over Bayern Munich interest — Romano",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWk5aQi1EdWhMYVZLdW5WcXNuRDQ4TEVEcnFfeDE0S1ZiYUZXY1pwd0dmTGRBTEJoNkxya08zcWZHUXRseFdUT21QOW83WVhRUlBBX25uYXUyTVN2blNUSHFVUVN2TlRZcTJyQ2RZRXlydm9sRnJXeXRieFZENzI4SUd4aHNBcmFKSndrRXd3X1ctN3ZsOU1ZVHo3OFlibkVXMVh0dnlzN05TNjczQ2pxS0p0SEcxTlVqWXJ0Z3laTHPSAcYBQVVfeXFMT2JlVW42OWRtcUI3aUxNaUE2Vk5fMW5WTVVJdWpqeUZFbDkxLUZVdF9HSkxieG9ISnZpUVpFN2NTZ3JXMjZnT2pTR2VkeWhkVmdsUng2UUhJZHpZZGY0b2ZWMGpFS1hsZEJTSDU1Qnlsams1QWR4UWxYOVFjZnNsNDVqWHZCa2pVQXc5N1RJUXhqM3Z3cDBMUEJJWjRsaC1aVUEwRU83cW9KTXJKNTJGZHNVZ3ZYcmxodXQyaVdTa1FDTTg3ZXhR?oc=5"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-21T11:21:00Z"
+  },
+  {
    "id": "auto-dijk",
    "player": "Van Dijk",
    "direction": "out",
@@ -742,6 +773,28 @@
    ],
    "auto": true,
    "last_seen": "2026-12-17T09:42:54Z"
+  },
+  {
+   "id": "auto-nyoni",
+   "player": "Nyoni",
+   "direction": "contract",
+   "headline": "Trey Nyoni signs new Liverpool contract through June 2032, Romano reports",
+   "status": "single_source",
+   "original_source": "romano",
+   "first_reported_by": "Digg",
+   "date": "2026-12-21",
+   "score": 75,
+   "show_in_app": true,
+   "verdict": "Talks or a bid reported. Real, but deals can still collapse. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "Fabrizio Romano via Digg: Trey Nyoni signs new Liverpool contract through June 2032, Romano reports",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YOHNYenhlV1pDY254NTBlc0F2T28wVVQ3anRHbkQyMy1kRnRSMWtEWk5zQUt2akZMaUl0Q3dCZW9xenpIbHBB?oc=5"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-21T10:48:57Z"
   },
   {
    "id": "auto-barcola",
@@ -766,32 +819,6 @@
    "last_seen": "2026-12-18T20:40:12Z"
   },
   {
-   "id": "auto-ngumoha",
-   "player": "Ngumoha",
-   "direction": "contract",
-   "headline": "Fabrizio Romano reveals the truth behind Rio Ngumoha’s potential Liverpool exit",
-   "status": "single_source",
-   "original_source": "romano",
-   "first_reported_by": "Anfield Index",
-   "date": "2026-12-20",
-   "score": 75,
-   "show_in_app": true,
-   "verdict": "Early stage: interest only. Most of these never happen. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "Fabrizio Romano via Anfield Index: Fabrizio Romano reveals the truth behind Rio Ngumoha’s potential Liverpool exit",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajlzZ1Rjclg2TGlMNDJTcDFKd3RkX01yZVdrQmRhdUJpS0pyQkZMbDZLSzExd29NZGRhNjRJWHAyQUtlLVVIdkRGQUUyWVFoNDFYZlE2Z08zd1ZpM3lpSEZQaUJJRnhpOEtXQ3JncUYtRWRZSmhTY2tGeC1zQlEzTHRHYkxmOXB3VjBMTnpGNEh6ZFJXbzhqNFc2RWpJdmt1clBKdGI5S2NLWnczZkxMU05ZYnJEdw?oc=5"
-    },
-    {
-     "title": "Fabrizio Romano via Tribuna.com: Rio Ngumoha prioritises Liverpool contract talks over Bayern Munich interest — Romano",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWk5aQi1EdWhMYVZLdW5WcXNuRDQ4TEVEcnFfeDE0S1ZiYUZXY1pwd0dmTGRBTEJoNkxya08zcWZHUXRseFdUT21QOW83WVhRUlBBX25uYXUyTVN2blNUSHFVUVN2TlRZcTJyQ2RZRXlydm9sRnJXeXRieFZENzI4SUd4aHNBcmFKSndrRXd3X1ctN3ZsOU1ZVHo3OFlibkVXMVh0dnlzN05TNjczQ2pxS0p0SEcxTlVqWXJ0Z3laTHPSAcYBQVVfeXFMT2JlVW42OWRtcUI3aUxNaUE2Vk5fMW5WTVVJdWpqeUZFbDkxLUZVdF9HSkxieG9ISnZpUVpFN2NTZ3JXMjZnT2pTR2VkeWhkVmdsUng2UUhJZHpZZGY0b2ZWMGpFS1hsZEJTSDU1Qnlsams1QWR4UWxYOVFjZnNsNDVqWHZCa2pVQXc5N1RJUXhqM3Z3cDBMUEJJWjRsaC1aVUEwRU83cW9KTXJKNTJGZHNVZ3ZYcmxodXQyaVdTa1FDTTg3ZXhR?oc=5"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-20T17:53:43Z"
-  },
-  {
    "id": "auto-alisson",
    "player": "Alisson",
    "direction": "out",
@@ -814,33 +841,6 @@
    "last_seen": "2026-12-15T13:03:06Z"
   },
   {
-   "id": "auto-chiesa",
-   "player": "Federico Chiesa",
-   "direction": "out",
-   "headline": "Federico Chiesa has decided to leave Liverpool in the January transfer window - Daily Mirror",
-   "status": "interest",
-   "original_source": "Sky Sports",
-   "first_reported_by": "Sky Sports",
-   "date": "2026-12-18",
-   "score": 75,
-   "show_in_app": true,
-   "verdict": "Exit talk: reported to want out or to be available. No deal agreed yet. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "Sky Sports: Federico Chiesa has decided to leave Liverpool in the January transfer window - Daily Mirror",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaVpTblpLWnlfekNJUmlTT1FCTmIyelhZWExhRlhULXhJd0tSdG54dlF0VFU3MDFUTEU3NlZGQUQ5cmpwSWtMNEZ4dVhmeGZ5UDhzX3JCZmhISDBuOFk0SDNjMFZweUZ5QkJTZmRiUzZjVk1TbkwxanN6WlprLTQwcDExMVZhYXlmUEZXODVNZWxjNHA4OE9LRDRIb0t2UkdfUGg2YVNHUm55aFpYYUNIcXU3cTRjWlNNQ25CaGg3MGVIa2dpOW1DTW5Mbll4XzdoeVZwcnIyYmM0bjBYTFY0VkFGY0hILW9xMjYwcjZBNzRKSUdCVTV4V281SkFLdUdtRGlPYjIyOVhZZ3VqV0hYbVpB?oc=5"
-    },
-    {
-     "title": "Football Italia: Chiesa eyes January Liverpool exit but Serie A return not his only option",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQTU3dFNaajB0eG9BTEp3UzV4NncwSmRraWtJbDF5R2ZSNi1yWjA5TTNtazhwZnFISlBjQy1JaHQ0b2gzRGVRQUo3a055bmo4dmVrYW5DV0NlaUZyVGhweUU3LVRSckphZ2VuNFlSNXRjV3pZWEdWSTV0a2Z6UWg2NtIBhgFBVV95cUxNbzdfNGlRejBtMG5kUGgwaUNqeUZCZHNoeFdQTlpaV0VabUo2SkZoeDVVYzFLcDVQaDJWdHdaWHFHOHdrbFpBRThCQnV1LWFBLTg2NjhIVWtVRUtQU2ZYVVh4b09QMTd4TTdjSkk4b1lQMy1fWXhhbXR1dWlOYnpXc25GQkdhQQ?oc=5"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-20T23:51:00Z",
-   "replaces": "chiesa_out"
-  },
-  {
    "id": "auto-szoboszlai",
    "player": "Szoboszlai",
    "direction": "out",
@@ -857,10 +857,6 @@
     {
      "title": "ESPN: Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
      "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
-    },
-    {
-     "title": "ESPN: Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVZyMXBUWngtYjQ0SHA3LTlwcjF1MTA2OTc2SmY5RjQzMlMyTmZURV9ZdkJta2NtSE1ZcGNqU0l3cHRWZEV3NlU2Q3J6WHVXN0tVYnZ5LVZORVJWTWpoMXoyLThGQXhwUFptVnBVQUk0NHRrdEpqWk5nSVRRUFl6Q3NockZwenZzRklkajZYQ2V3TjRpa3ZEaEVGZ3VubUhXX2pJ?oc=5"
     }
    ],
    "auto": true,
