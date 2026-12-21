@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T11:55:49Z",
- "updatedLabel": "Mon 21 Dec, 11:55am",
+ "updated": "2026-12-21T13:21:08Z",
+ "updatedLabel": "Mon 21 Dec, 1:21pm",
  "fixtures": [
   {
    "id": "hull",
@@ -849,22 +849,12 @@
  "news": [
   {
    "date": "21 Dec",
-   "title": "'It gave me shivers' | From Barcelona to Bill Shankly - supporters share special Kop memories",
-   "body": "",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/supporter-kop-memories-120-years-barcelona-bill-shankly",
-   "tier": 1,
-   "ts": "2026-12-21T12:05:28Z",
-   "auto": true
-  },
-  {
-   "date": "21 Dec",
-   "title": "Out on Wednesday: 'The Kop' – a new LFC Original celebrates 120 years of Anfield's famous stand",
-   "body": "",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/coming-soon-the-kop-a-new-lfc-original-celebrates-120-years-of-anfield-famous-stand",
-   "tier": 1,
-   "ts": "2026-12-21T12:05:28Z",
+   "title": "Bradley Barcola told he 'has to learn' as Liverpool winger prediction made",
+   "body": "Liverpool winger Bradley Barcola and defender Jeremy Jacquet have had differing experiences since completing summer transfers to Anfield",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcola-told-has-learn-35084521",
+   "tier": 3,
+   "ts": "2026-12-21T12:30:48Z",
    "auto": true
   },
   {
@@ -909,6 +899,26 @@
   },
   {
    "date": "21 Dec",
+   "title": "Out on Wednesday: 'The Kop' – a new LFC Original celebrates 120 years of Anfield's famous stand",
+   "body": "A brand-new LFC Original film telling the most comprehensive history of Anfield’s famous Kop will be released on All Red Video on Wednesday.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/coming-soon-the-kop-a-new-lfc-original-celebrates-120-years-of-anfield-famous-stand",
+   "tier": 1,
+   "ts": "2026-12-21T11:17:00Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
+   "title": "'It gave me shivers' | From Barcelona to Bill Shankly - supporters share special Kop memories",
+   "body": "Thousands of tales have unfolded in front of Anfield's world-famous Spion Kop across its 120 years of existence.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/supporter-kop-memories-120-years-barcelona-bill-shankly",
+   "tier": 1,
+   "ts": "2026-12-21T11:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
    "title": "Ronald Araujo drops Liverpool transfer hint and explains how mind has been changed",
    "body": "Ronald Araujo has been an impressive performer for Liverpool since making a loan transfer from Barcelona in the summer",
    "src": "Liverpool Echo",
@@ -925,16 +935,6 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-camara-balde-35082308",
    "tier": 3,
    "ts": "2026-12-21T06:30:00Z",
-   "auto": true
-  },
-  {
-   "date": "21 Dec",
-   "title": "Andoni Iraola offers Rio Ngumoha update amid Bayern Munich transfer interest",
-   "body": "Rio Ngumoha has been regularly linked in German media with a move to Bayern Munich",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-offers-rio-ngumoha-35081751",
-   "tier": 3,
-   "ts": "2026-12-21T06:00:00Z",
    "auto": true
   },
   {

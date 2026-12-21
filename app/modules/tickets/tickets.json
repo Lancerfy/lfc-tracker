@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:50:22Z",
+ "updated": "2026-12-21T13:15:43Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -212,14 +212,14 @@
    "competition": "Premier League",
    "kickoff_confirmed": true,
    "chance_at_0_credits": "low",
-   "sale_status": "Next: Season Ticket Holders and All Red Members, 1+ away league credits, 1pm Mon 21 Dec. Open to you at 0 credits: Season Ticket Holders and All Red Members: Registration Period.",
+   "sale_status": "On now: Season Ticket Holders and All Red Members, 1+ away league credits (opened 1pm Mon 21 Dec). Next: Season Ticket Holders and All Red Members: Registration Period, 8:15am Tue 22 Dec. Open to you at 0 credits: Season Ticket Holders and All Red Members: Registration Period.",
    "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
    "what_to_watch": "Nothing to watch at 0 credits.",
    "buy_url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
    "sources": [
     "https://www.skysports.com/football/news/11095/13555667/liverpool-premier-league-2026-27-fixtures-and-schedule"
    ],
-   "sale_status_auto": "2026-12-18T18:27:56Z"
+   "sale_status_auto": "2026-12-21T13:15:43Z"
   },
   {
    "date": "2027-01-09",
@@ -736,7 +736,7 @@
    "note": "Buy online from 1pm Monday 21 December until 7.30am Tuesday 22 December",
    "url": "https://www.liverpoolfc.com/tickets/match/sunderland-v-liverpool-english-premier-league-20270105",
    "zero_credits": false,
-   "status": "on-sale-soon",
+   "status": "buy-now",
    "auto": true,
    "date": "2027-01-05"
   },

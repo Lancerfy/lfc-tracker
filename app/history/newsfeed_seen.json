@@ -9,6 +9,11 @@
 "retry": false,
 "ts": "2026-12-18T16:47:00Z"
 },
+"https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o": {
+"body": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
+"retry": false,
+"ts": "2026-12-21T12:01:07Z"
+},
 "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o": {
 "body": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
 "retry": false,
@@ -275,9 +280,9 @@
 "ts": "2026-12-19T20:14:00Z"
 },
 "https://www.liverpoolfc.com/news/coming-soon-the-kop-a-new-lfc-original-celebrates-120-years-of-anfield-famous-stand": {
-"body": "",
-"retry": true,
-"ts": "2026-12-21T12:05:28Z"
+"body": "A brand-new LFC Original film telling the most comprehensive history of Anfield’s famous Kop will be released on All Red Video on Wednesday.",
+"retry": false,
+"ts": "2026-12-21T11:17:00Z"
 },
 "https://www.liverpoolfc.com/news/four-players-confirmed-liverpool-fc-legends-v-inter-legends": {
 "body": "Four familiar faces are set to return for Liverpool FC Legends' meeting with Inter Legends at Anfield on March 27, 2027.",
@@ -460,9 +465,9 @@
 "ts": "2026-12-17T16:30:00Z"
 },
 "https://www.liverpoolfc.com/news/supporter-kop-memories-120-years-barcelona-bill-shankly": {
-"body": "",
-"retry": true,
-"ts": "2026-12-21T12:05:28Z"
+"body": "Thousands of tales have unfolded in front of Anfield's world-famous Spion Kop across its 120 years of existence.",
+"retry": false,
+"ts": "2026-12-21T11:00:00Z"
 },
 "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur": {
 "body": "Liverpool make seven changes for tonight’s visit of Tottenham Hotspur to Anfield.",
@@ -613,6 +618,16 @@
 "body": "Andoni Iraola's team's pressing has been inconsistent at times, but the display against Tottenham suggests they may have turned a corner",
 "retry": false,
 "ts": "2026-12-20T15:49:49Z"
+},
+"https://www.nytimes.com/athletic/7879027/2026/12/21/premier-league-maguire-referee-var-barcola/": {
+"body": "Send your questions to The Athletic's refereeing expert about the big weekend talking points and anything else that's on your mind",
+"retry": false,
+"ts": "2026-12-21T12:00:38Z"
+},
+"https://www.nytimes.com/athletic/7880450/2026/12/21/liverpool-milos-kerkez-social-media/": {
+"body": "The Hungary international’s form has been heavily scrutinised since his £40million move to Anfield from Bournemouth 18 months ago.",
+"retry": false,
+"ts": "2026-12-21T12:00:22Z"
 },
 "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600": {
 "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
