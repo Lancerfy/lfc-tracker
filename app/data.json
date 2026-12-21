@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T08:53:59Z",
- "updatedLabel": "Mon 21 Dec, 8:53am",
+ "updated": "2026-12-21T10:54:46Z",
+ "updatedLabel": "Mon 21 Dec, 10:54am",
  "fixtures": [
   {
    "id": "hull",
@@ -849,6 +849,16 @@
  "news": [
   {
    "date": "21 Dec",
+   "title": "Ronald Araujo drops Liverpool transfer hint and explains how mind has been changed",
+   "body": "Ronald Araujo has been an impressive performer for Liverpool since making a loan transfer from Barcelona in the summer",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ronald-araujo-drops-liverpool-transfer-35083612",
+   "tier": 3,
+   "ts": "2026-12-21T10:28:00Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
    "title": "How Liverpool could line up after January as green light given for transfers worth £239m",
    "body": "Liverpool would have incredible competition for places if they can land four top targets",
    "src": "Liverpool Echo",
@@ -865,16 +875,6 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-offers-rio-ngumoha-35081751",
    "tier": 3,
    "ts": "2026-12-21T06:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "21 Dec",
-   "title": "Trent Alexander-Arnold's transfer options include Liverpool return and release clause",
-   "body": "Former Liverpool defender Trent Alexander-Arnold has made just 11 appearances for Real Madrid this season under Jose Mourinho",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/trent-alexander-arnold-liverpool-transfer-35082399",
-   "tier": 3,
-   "ts": "2026-12-21T05:30:00Z",
    "auto": true
   },
   {
