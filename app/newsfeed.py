@@ -262,9 +262,19 @@ def merge_news(old, auto, now):
 # Decided on the headline alone: bodies mention transfers in passing far too often.
 TRANSFER = re.compile(r"\b(transfers?|deal|links?|linked|join(s|ing|ed)?|leave|stay(s|ing)?|move|sign(s|ing|ed)?|bids?|targets?|targeted|interest(ed)?|eye(s|ing)?|monitor(s|ing)?|loan|swoop|"
                       r"offers? (?:for|of|from|to)|(?:made|make|submit\w*|reject\w*|accept\w*|turn\w* down) (?:an? )?offer|fee|talks|here we go|contract|renew(al|s)?|extension|new deal|exit|approach(es)?|enquir\w*|"
-                      r"set to join|move to|move for|pursuit|chase|keen on|release clause|£\d+m|€\d+m|\d+m (fee|bid|offer|deal))\b", re.I)
+                      r"set to join|rejoin\w*|return to (liverpool|anfield)|(liverpool|anfield) return|move to|move for|pursuit|chase|keen on|release clause|£\d+m|€\d+m|\d+m (fee|bid|offer|deal))\b", re.I)
 NOT_TRANSFER = re.compile(r"\b(injur\w*|press conference|team news|line-?ups?|ratings|report:|\d-\d|draw|tickets?|kit|director|"
                           r"coach(ing)?|staff|role|payment|prize|revenue|data breach|women|academy|u21|u18)\b", re.I)
+# News about transfers rather than rumours: interviews and press-conference answers, looking back, punditry.
+NEWS_NOT_RUMOUR = re.compile(r"\b(opens? up|explains?|explained|reflects?|recalls?|looks? back|reveals? why|on why|behind (his|the|their) (exit|departure|move)|"
+                             r"why (he|i) (left|joined)|admission|sidesteps?|point made|odd reality|national media|pundits?|verdict|column|"
+                             r"analysis|opinion|ratings?|interview|breaks? silence|i'?m not|regrets?)\b", re.I)
+# "<Name> says/drops/admits..." at the start of a headline: someone talking (a coach, pundit or ex-player)
+SPEAKS = re.compile(r"^\s*(?:'s\s+)?(says|said|admits?|drops?|hints?|reveals?|explains?|insists?|responds?|claims?|opens? up|on (what|why|how|the|his|her|their|liverpool|[A-Z]\w+)|"
+                    r"makes?|offers?|sends?|speaks?|discusses|addresses|gives|issues|delivers|names|praises|hails|backs|reflects|recalls|sidesteps|"
+                    r"breaks silence|tells|warns|urges|questions|reacts|responds|jokes|laments|slams|blasts)\b")
+CLUB_STAFF = {"iraola", "andoni", "slot", "arne", "hughes", "edwards", "fsg"}   # Liverpool's manager and executives
+RETURN = re.compile(r"\b(return|rejoin\w*|comeback|back to (liverpool|anfield)|re-?sign\w*)\b", re.I)
 HERE_WE_GO = re.compile(r"here we go", re.I)
 DENIED = re.compile(r"\b(deny|denies|denied|no truth|not true|false|forget it|ruled out|not happening|no talks|impossible|won'?t leave|will not leave|not for sale|no chance|not interested|plays? down)\b", re.I)
 ADVANCED = re.compile(r"\b(advanced talks|agreement|agreed|bid (submitted|rejected|accepted)|offer (made|submitted|rejected)|medical|close to|set to sign|completes?|signs?)\b", re.I)
@@ -308,6 +318,31 @@ def candidate_names(title, known):
         name = " ".join(ws)
         if len(name) < 4 or name.isupper() and len(name) > 30: continue
         out.append(name.title() if name.isupper() else name)
+    return out
+
+
+def speaker_led(title, squad_keys, staff):
+    """True when a headline opens with someone talking who isn't a current Liverpool player or a rated
+    reporter: a manager in a press conference (Iraola, De Zerbi), a pundit or a former player."""
+    t = re.sub(r"^(Liverpool|LFC|Transfer news|Exclusive|Breaking)\s*[:|-]\s*", "", title.replace("’", "'"), flags=re.I)
+    m = NAME_RX.match(t)
+    if not m: return False
+    ws = m.group(1).split()
+    last = norm(ws[-1]).removesuffix("'s")
+    if last in squad_keys or last in staff: return False
+    if all(norm(w) in STOPWORDS for w in ws) and not any(norm(w) in CLUB_STAFF for w in ws): return False
+    return bool(SPEAKS.match(t[m.end():]))
+
+
+def former_players(data, squad_keys):
+    """Players who have left (confirmed permanent moves out, from modules/transfers/transfers.json)."""
+    try: t = json.loads((D / "modules" / "transfers" / "transfers.json").read_text())
+    except (OSError, ValueError): return set()
+    out = set()
+    for w in t.get("windows") or []:
+        for o in (w.get("outs") or []) if isinstance(w, dict) else []:
+            nm = norm(str((o or {}).get("player", ""))).split()
+            if nm and nm[-1] not in squad_keys and len(nm[-1]) > 3: out.add(nm[-1])
     return out
 
 
@@ -377,18 +412,24 @@ def build_rumours(items, rm, data, now):
     for r in hand:
         if r.get("player"): known[norm(r["player"])] = r["player"]       # full names only: "Scott" alone is not Alex Scott
     staff = {norm(w) for s in sources for w in str(s.get("name", "")).replace("(", " ").split()}
+    squad_keys = {k.split()[-1] for k in squad}
+    former = former_players(data, squad_keys)
+    known_keys = {k.split()[-1] for k in known}
     groups = {}
     for x in items:
         txt = x["title"] + " " + x.get("body", "")
         if x["t"] < now - dt.timedelta(days=RUMOUR_DAYS) or not TRANSFER.search(x["title"]) or NOT_TRANSFER.search(x["title"]): continue
         if x["src"] != "Fabrizio Romano (YouTube)" and "liverpool" not in norm(txt) and not x.get("liverpool_feed"): continue
         if x["src"] == "Fabrizio Romano (YouTube)" and not re.search(r"\b(liverpool|lfc)\b", norm(x["title"])): continue
+        if NEWS_NOT_RUMOUR.search(x["title"]) or speaker_led(x["title"], squad_keys, staff): continue
         c = credit(x, sources)
         if not c: continue
         names = [n for n in candidate_names(x["title"], known) if norm(n) not in staff]
         if not names: continue
         name = names[0]
         key = norm(name).split()[-1]
+        if key in former and not RETURN.search(x["title"]): continue   # a former player: news, unless he's linked with coming back
+        if key not in squad_keys and key not in known_keys and not re.search(r"\b(liverpool|lfc|reds|anfield)\b", norm(x["title"])): continue
         x = dict(x, credit_id=c[0], credit_name=c[1], score=c[2], second=c[3], player=name)
         groups.setdefault(key, []).append(x)
     out = []
@@ -458,6 +499,8 @@ def merge_rumours(rm, auto, now):
         d = parse_time(r.get("date"))
         if d and r.get("status") not in ("confirmed", "on_record") and d < now - dt.timedelta(days=STALE_HAND_RUMOUR) and r.get("show_in_app"):
             r = dict(r, show_in_app=False, verdict=clean(str(r.get("verdict", "")) + " (Older than 45 days, so hidden until a new report.)", 300))
+        if not str(r.get("player") or "").strip() and r.get("show_in_app"):
+            r = dict(r, show_in_app=False)                           # a rumour is about a player, not the club
         rows.append(r)
     return rows + auto
 

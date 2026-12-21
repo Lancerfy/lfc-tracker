@@ -168,5 +168,36 @@ check(c is not None and c[0] == "transfer_news_live" and c[2] < 60, f"a story cr
 c = nf.credit({"title": "Chiesa set to leave Liverpool in January, Gazzetta reports", "body": "", "src": "Mirror", "by": "", "t": t0, "via_google": True}, src)
 check(c is not None and c[0] == "gazzetta" and c[2] == 60, f"Gazzetta named in a second-hand headline: its score less 10 ({c})")
 
+# 8. only real transfer rumours: no coaches, interviews, punditry, former players or the club itself.
+# Headlines that reached the Rumours tab on 20 Dec, with what should happen to each.
+now8 = nf.parse_time("2026-12-20T20:00:00Z")
+cases = [
+    ("Roberto De Zerbi drops cryptic hint about Tottenham interest in Liverpool star", "Liverpool Echo", False, None),
+    ("Andy Robertson offers Liverpool contract hint and explains 'different factors' behind exit", "Liverpool Echo", False, None),
+    ("Araujo opens up on Barca struggles, sleeping tablets and Reds move", "BBC Sport", False, None),
+    ("National media highlight Liverpool's 'odd reality' as Cody Gakpo transfer point made", "Liverpool Echo", False, None),
+    ("Andoni Iraola makes Cody Gakpo admission as he sidesteps Liverpool transfer question", "Liverpool Echo", False, None),
+    ("Andoni Iraola on what made Liverpool change Trey Nyoni plan before £30m interest", "Liverpool Echo", False, None),
+    ("Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai", "ESPN", False, "Szoboszlai"),
+    ("James McConnell admits he may leave Liverpool in search of more playing time", "ESPN", False, "McConnell"),
+    ("Fabrizio Romano reveals the truth behind Rio Ngumoha's potential Liverpool exit", "Anfield Index", True, "Ngumoha"),
+    ("Alisson has 'good chance' to stay at Liverpool beyond this season despite Inter links — Romano", "Tribuna.com", True, "Alisson"),
+    ("Andy Robertson open to a sensational return to Liverpool in January", "The Athletic", False, "Robertson"),
+]
+items8 = [{"title": t, "body": "", "url": f"https://www.espn.com/x{i}", "src": src, "t": now8, "by": "", "via_google": g, "liverpool_feed": not g}
+          for i, (t, src, g, _) in enumerate(cases)]
+rm8 = dict(orig_r, rumours=[r for r in orig_r["rumours"] if not r.get("auto")])
+got = {r["headline"]: r["player"] for r in nf.build_rumours(items8, rm8, orig_d, now8)}
+for t, _, _, want in cases:
+    who = got.get(t)
+    check((who is None) if want is None else (who is not None and who.endswith(want)),
+          f"rumours: {'dropped' if want is None else 'kept as ' + want}: {t[:60]}")
+check(all(str(r.get("player") or "").strip() for r in orig_r["rumours"]), "every rumour in the file names a player (the club is never a rumour)")
+w = setup(); rf = w / "modules/rumours/rumours.json"; rmj = json.loads(rf.read_text())
+rmj["rumours"].append({"id": "club_quote", "player": None, "status": "on_record", "score": 100, "show_in_app": True, "headline": "Iraola: the club is working on the January market"})
+rf.write_text(json.dumps(rmj, ensure_ascii=False, indent=1)); run(w)
+check(not any(r.get("show_in_app") and not r.get("player") for r in json.loads(rf.read_text())["rumours"]), "a rumour with no player is hidden by the daily run")
+shutil.rmtree(w)
+
 print("NEWSFEED TESTS", "FAILED: " + "; ".join(fails) if fails else "OK")
 sys.exit(1 if fails else 0)
