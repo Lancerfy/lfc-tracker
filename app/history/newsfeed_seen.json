@@ -164,6 +164,11 @@
 "retry": false,
 "ts": "2026-12-20T12:00:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcola-told-has-learn-35084521": {
+"body": "Liverpool winger Bradley Barcola and defender Jeremy Jacquet have had differing experiences since completing summer transfers to Anfield",
+"retry": false,
+"ts": "2026-12-21T12:30:48Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcolas-biggest-problem-masking-35082051": {
 "body": "Only two players have more assists than Bradley Barcola in the Premier League this season - but his biggest problem is masking his real strength, writes Paul Gorst",
 "retry": false,
@@ -538,6 +543,11 @@
 "body": "Watch Gareth Taylor's press conference before Liverpool's Barclays Women's Super League home clash with Crystal Palace on Sunday.",
 "retry": false,
 "ts": "2026-12-18T15:18:00Z"
+},
+"https://www.liverpoolfc.com/news/watch-u18s-highlights-liverpool-4-0-newcastle-united": {
+"body": "Watch extended highlights of Liverpool U18s' 4-0 win over Newcastle United.",
+"retry": false,
+"ts": "2026-12-21T14:58:00Z"
 },
 "https://www.liverpoolfc.com/news/why-milos-kerkez-was-left-feeling-proud-after-liverpool-win-over-spurs": {
 "body": "Milos Kerkez believes Liverpool players and supporters should be proud of their efforts in finding a way to win against Tottenham Hotspur.",

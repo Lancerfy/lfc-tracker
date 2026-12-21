@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T13:21:08Z",
- "updatedLabel": "Mon 21 Dec, 1:21pm",
+ "updated": "2026-12-21T22:53:35Z",
+ "updatedLabel": "Mon 21 Dec, 10:53pm",
  "fixtures": [
   {
    "id": "hull",
@@ -849,12 +849,42 @@
  "news": [
   {
    "date": "21 Dec",
-   "title": "Bradley Barcola told he 'has to learn' as Liverpool winger prediction made",
-   "body": "Liverpool winger Bradley Barcola and defender Jeremy Jacquet have had differing experiences since completing summer transfers to Anfield",
+   "title": "Rio Ngumoha facing decision over Liverpool ambition as contract clock ticks",
+   "body": "Liverpool want Rio Ngumoha to sign a new long-term contract and the longer the situation remains unresolved the greater the fear among supporters",
    "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcola-told-has-learn-35084521",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-facing-decision-over-35086318",
    "tier": 3,
-   "ts": "2026-12-21T12:30:48Z",
+   "ts": "2026-12-21T18:40:46Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
+   "title": "Trey Nyoni is now a Liverpool certainty but Victor Munoz decision was puzzling from Andoni Iraola",
+   "body": "In his latest column, former Liverpool striker John Aldridge looks at the impact of Trey Nyoni and Victor Munoz over the past week",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-now-liverpool-certainty-35086326",
+   "tier": 3,
+   "ts": "2026-12-21T16:10:44Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
+   "title": "Watch U18s highlights: Liverpool 4-0 Newcastle United",
+   "body": "Watch extended highlights of Liverpool U18s' 4-0 win over Newcastle United.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/watch-u18s-highlights-liverpool-4-0-newcastle-united",
+   "tier": 1,
+   "ts": "2026-12-21T14:58:00Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
+   "title": "Romeo Lavia makes Liverpool transfer claim and taunts supporters - 'find it funny'",
+   "body": "Former Liverpool target Romeo Lavia has responded to comments from Reds supporters over his move to Chelsea in 2023",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/romeo-lavia-makes-liverpool-transfer-35084966",
+   "tier": 3,
+   "ts": "2026-12-21T13:58:00Z",
    "auto": true
   },
   {
@@ -918,26 +948,6 @@
    "auto": true
   },
   {
-   "date": "21 Dec",
-   "title": "Ronald Araujo drops Liverpool transfer hint and explains how mind has been changed",
-   "body": "Ronald Araujo has been an impressive performer for Liverpool since making a loan transfer from Barcelona in the summer",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ronald-araujo-drops-liverpool-transfer-35083612",
-   "tier": 3,
-   "ts": "2026-12-21T10:28:00Z",
-   "auto": true
-  },
-  {
-   "date": "21 Dec",
-   "title": "How Liverpool could line up after January as green light given for transfers worth £239m",
-   "body": "Liverpool would have incredible competition for places if they can land four top targets",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-camara-balde-35082308",
-   "tier": 3,
-   "ts": "2026-12-21T06:30:00Z",
-   "auto": true
-  },
-  {
    "date": "20 Dec",
    "title": "How Liverpool FC said 'Nice One' to supporters across the weekend",
    "body": "Liverpool FC’s ‘Nice One’ campaign this Christmas continued at both the men’s and women’s fixtures during the weekend.",
@@ -955,16 +965,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-make-fresh-approach-to-sign-real-madrid-star-endrick-on-january-loan",
    "tier": 1,
    "ts": "2026-12-20T17:57:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "'Frustrating' - Gareth Taylor's verdict on Liverpool 1-1 Crystal Palace",
-   "body": "Gareth Taylor rued an ‘off-colour’ day for Liverpool FC Women as they drew 1-1 against Crystal Palace to wrap up 2026.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/frustrating-gareth-taylor-verdict-liverpool-crystal-palace-wsl",
-   "tier": 1,
-   "ts": "2026-12-20T17:35:00Z",
    "auto": true
   },
   {
@@ -1437,6 +1437,15 @@
    25
   ],
   [
+   "Aston Villa",
+   16,
+   6,
+   7,
+   3,
+   6,
+   25
+  ],
+  [
    "Newcastle",
    16,
    7,
@@ -1456,11 +1465,11 @@
   ],
   [
    "Chelsea",
-   15,
+   16,
    7,
    2,
-   6,
-   3,
+   7,
+   1,
    23
   ],
   [
@@ -1471,15 +1480,6 @@
    5,
    0,
    23
-  ],
-  [
-   "Aston Villa",
-   15,
-   5,
-   7,
-   3,
-   4,
-   22
   ],
   [
    "Tottenham",

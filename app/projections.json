@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:26+00:00",
+ "updated": "2026-12-21T22:59+00:00",
  "matches": [
   {
    "id": "hull",
@@ -14,11 +14,11 @@
   },
   {
    "id": "villa",
-   "xgFor": 1.46,
-   "xgAgainst": 1.61,
-   "win": 35,
+   "xgFor": 1.39,
+   "xgAgainst": 1.63,
+   "win": 33,
    "draw": 24,
-   "loss": 41,
+   "loss": 43,
    "score": "1-1",
    "cup": false,
    "note": ""
@@ -40,9 +40,9 @@
    "team": "Arsenal",
    "pts": 37,
    "proj": 78,
-   "title": 55.8,
-   "top4": 97.4,
-   "top5": 99.0,
+   "title": 56.0,
+   "top4": 97.2,
+   "top5": 98.8,
    "releg": 0.0,
    "lfc": false
   },
@@ -50,9 +50,9 @@
    "team": "Brighton",
    "pts": 30,
    "proj": 75,
-   "title": 33.0,
-   "top4": 94.4,
-   "top5": 97.8,
+   "title": 33.1,
+   "top4": 94.3,
+   "top5": 97.4,
    "releg": 0.0,
    "lfc": false
   },
@@ -60,9 +60,9 @@
    "team": "Man City",
    "pts": 31,
    "proj": 68,
-   "title": 5.7,
-   "top4": 63.3,
-   "top5": 76.8,
+   "title": 6.0,
+   "top4": 63.1,
+   "top5": 76.4,
    "releg": 0.0,
    "lfc": false
   },
@@ -70,8 +70,8 @@
    "team": "Liverpool",
    "pts": 29,
    "proj": 64,
-   "title": 1.5,
-   "top4": 35.9,
+   "title": 1.4,
+   "top4": 35.2,
    "top5": 52.5,
    "releg": 0.0,
    "lfc": true
@@ -81,8 +81,8 @@
    "pts": 27,
    "proj": 64,
    "title": 1.6,
-   "top4": 37.4,
-   "top5": 54.3,
+   "top4": 37.7,
+   "top5": 54.6,
    "releg": 0.0,
    "lfc": false
   },
@@ -90,9 +90,29 @@
    "team": "Brentford",
    "pts": 25,
    "proj": 64,
-   "title": 1.8,
-   "top4": 39.0,
-   "top5": 56.3,
+   "title": 1.5,
+   "top4": 39.6,
+   "top5": 56.9,
+   "releg": 0.0,
+   "lfc": false
+  },
+  {
+   "team": "Aston Villa",
+   "pts": 25,
+   "proj": 59,
+   "title": 0.2,
+   "top4": 10.8,
+   "top5": 19.9,
+   "releg": 0.0,
+   "lfc": false
+  },
+  {
+   "team": "Newcastle",
+   "pts": 25,
+   "proj": 58,
+   "title": 0.1,
+   "top4": 7.9,
+   "top5": 15.4,
    "releg": 0.0,
    "lfc": false
   },
@@ -100,40 +120,20 @@
    "team": "Hull",
    "pts": 24,
    "proj": 58,
-   "title": 0.2,
-   "top4": 9.5,
-   "top5": 18.2,
-   "releg": 0.0,
-   "lfc": false
-  },
-  {
-   "team": "Newcastle",
-   "pts": 25,
-   "proj": 57,
    "title": 0.1,
-   "top4": 7.5,
-   "top5": 14.6,
+   "top4": 9.3,
+   "top5": 17.2,
    "releg": 0.0,
    "lfc": false
   },
   {
    "team": "Chelsea",
    "pts": 23,
-   "proj": 57,
-   "title": 0.2,
-   "top4": 8.2,
-   "top5": 15.0,
-   "releg": 0.0,
-   "lfc": false
-  },
-  {
-   "team": "Aston Villa",
-   "pts": 22,
-   "proj": 56,
+   "proj": 55,
    "title": 0.0,
-   "top4": 5.1,
-   "top5": 10.0,
-   "releg": 0.0,
+   "top4": 2.9,
+   "top5": 6.1,
+   "releg": 0.1,
    "lfc": false
   },
   {
@@ -141,8 +141,8 @@
    "pts": 23,
    "proj": 53,
    "title": 0.0,
-   "top4": 1.8,
-   "top5": 4.2,
+   "top4": 1.6,
+   "top5": 3.6,
    "releg": 0.1,
    "lfc": false
   },
@@ -152,8 +152,8 @@
    "proj": 49,
    "title": 0.0,
    "top4": 0.3,
-   "top5": 0.8,
-   "releg": 0.5,
+   "top5": 0.9,
+   "releg": 0.6,
    "lfc": false
   },
   {
@@ -161,9 +161,9 @@
    "pts": 18,
    "proj": 46,
    "title": 0.0,
-   "top4": 0.1,
+   "top4": 0.0,
    "top5": 0.2,
-   "releg": 2.3,
+   "releg": 2.1,
    "lfc": false
   },
   {
@@ -172,8 +172,8 @@
    "proj": 45,
    "title": 0.0,
    "top4": 0.1,
-   "top5": 0.2,
-   "releg": 3.7,
+   "top5": 0.1,
+   "releg": 3.8,
    "lfc": false
   },
   {
@@ -183,7 +183,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 30.7,
+   "releg": 30.3,
    "lfc": false
   },
   {
@@ -193,7 +193,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 28.7,
+   "releg": 29.3,
    "lfc": false
   },
   {
@@ -203,7 +203,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 46.2,
+   "releg": 45.9,
    "lfc": false
   },
   {
@@ -213,7 +213,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 61.0,
+   "releg": 61.6,
    "lfc": false
   },
   {
@@ -223,7 +223,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 56.1,
+   "releg": 56.3,
    "lfc": false
   },
   {
@@ -233,22 +233,22 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 70.6,
+   "releg": 69.9,
    "lfc": false
   }
  ],
  "lfcFinish": [
-  1.5,
-  5.2,
-  12.8,
-  16.3,
-  16.6,
-  14.9,
-  11.4,
+  1.4,
+  5.0,
+  12.7,
+  16.1,
+  17.3,
+  14.5,
+  11.7,
   8.8,
-  5.6,
+  6.0,
   3.6,
-  2.0,
+  1.8,
   0.8,
   0.2,
   0.1,
@@ -260,8 +260,8 @@
   0.0
  ],
  "sims": 10000,
- "remaining": 221,
- "leagueAvgGoals": 1.43,
+ "remaining": 220,
+ "leagueAvgGoals": 1.42,
  "record": [
   {
    "match": "Bournemouth",
