@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T19:19:01Z",
- "updatedLabel": "Sun 20 Dec, 7:19pm",
+ "updated": "2026-12-21T08:53:59Z",
+ "updatedLabel": "Mon 21 Dec, 8:53am",
  "fixtures": [
   {
    "id": "hull",
@@ -848,6 +848,36 @@
  ],
  "news": [
   {
+   "date": "21 Dec",
+   "title": "How Liverpool could line up after January as green light given for transfers worth £239m",
+   "body": "Liverpool would have incredible competition for places if they can land four top targets",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-camara-balde-35082308",
+   "tier": 3,
+   "ts": "2026-12-21T06:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
+   "title": "Andoni Iraola offers Rio Ngumoha update amid Bayern Munich transfer interest",
+   "body": "Rio Ngumoha has been regularly linked in German media with a move to Bayern Munich",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-offers-rio-ngumoha-35081751",
+   "tier": 3,
+   "ts": "2026-12-21T06:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
+   "title": "Trent Alexander-Arnold's transfer options include Liverpool return and release clause",
+   "body": "Former Liverpool defender Trent Alexander-Arnold has made just 11 appearances for Real Madrid this season under Jose Mourinho",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/trent-alexander-arnold-liverpool-transfer-35082399",
+   "tier": 3,
+   "ts": "2026-12-21T05:30:00Z",
+   "auto": true
+  },
+  {
    "date": "20 Dec",
    "title": "How Liverpool FC said 'Nice One' to supporters across the weekend",
    "body": "Liverpool FC’s ‘Nice One’ campaign this Christmas continued at both the men’s and women’s fixtures during the weekend.",
@@ -875,26 +905,6 @@
    "url": "https://www.liverpoolfc.com/news/frustrating-gareth-taylor-verdict-liverpool-crystal-palace-wsl",
    "tier": 1,
    "ts": "2026-12-20T17:35:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Liverpool treble winner says 'it was destiny' as life changed after Gerard Houllier phone call",
-   "body": "Former Liverpool player Gregory Vignal spoke to the ECHO in an exclusive interview about his connection to the city, Gerard Houllier's influence and the part he played in Gary McAllister's famous derby goal",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/liverpool-treble-winner-says-it-35074668",
-   "tier": 3,
-   "ts": "2026-12-20T17:12:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Bradley Barcola's biggest problem is masking obvious Liverpool progress",
-   "body": "Only two players have more assists than Bradley Barcola in the Premier League this season - but his biggest problem is masking his real strength, writes Paul Gorst",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcolas-biggest-problem-masking-35082051",
-   "tier": 3,
-   "ts": "2026-12-20T16:51:27Z",
    "auto": true
   },
   {
@@ -945,16 +955,6 @@
    "url": "https://www.liverpoolfc.com/news/wsl-team-news-confirmed-liverpool-line-up-against-crystal-palace",
    "tier": 1,
    "ts": "2026-12-20T13:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Andy Robertson offers Liverpool contract hint and explains 'different factors' behind exit",
-   "body": "Former Liverpool defender Andy Robertson says there were \"different factors\" around the decision to leave as a free agent to join Tottenham Hotspur",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andy-robertson-offers-liverpool-contract-35081233",
-   "tier": 3,
-   "ts": "2026-12-20T12:00:00Z",
    "auto": true
   },
   {
