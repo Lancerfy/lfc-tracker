@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T08:54:58Z",
- "updatedLabel": "Tue 22 Dec, 8:54am",
+ "updated": "2026-12-22T10:54:27Z",
+ "updatedLabel": "Tue 22 Dec, 10:54am",
  "fixtures": [
   {
    "id": "hull",
@@ -849,12 +849,32 @@
  "news": [
   {
    "date": "22 Dec",
-   "title": "Ex-Premier League referee and PGMOL boss disagree as Liverpool sent fresh penalty verdicts",
-   "body": "The controversy surrounding the non-penalty for Tottenham Hotspur in their 2-1 Premier League loss at Liverpool on Saturday continues to be debated",
+   "title": "Gary Neville and Jamie Carragher disagree over Ronald Araujo selection as Liverpool point made",
+   "body": "Sky Sports pundits Jamie Carragher and Gary Neville have both included Liverpool players in their Premier League team of the season so far",
    "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ex-premier-league-referee-pgmol-35087296",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/gary-neville-jamie-carragher-disagree-35088834",
    "tier": 3,
-   "ts": "2026-12-22T07:00:00Z",
+   "ts": "2026-12-22T10:14:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Vote now: Liverpool FC Women's Player of the Month in December",
+   "body": "It's time to decide Liverpool FC Women's Standard Chartered Player of the Month for December.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/vote-now-liverpool-fc-women-player-of-the-month-december",
+   "tier": 1,
+   "ts": "2026-12-22T09:35:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "'It's Liverpool in a nutshell' - Robbie Fowler on the impact of Anfield's Spion Kop",
+   "body": "Robbie Fowler felt the power of Anfield's Spion Kop in all its glory so often from the perspective of the pitch.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-in-a-nutshell-robbie-fowler-anfield-spion-kop-anniversary",
+   "tier": 1,
+   "ts": "2026-12-22T09:30:00Z",
    "auto": true
   },
   {
@@ -869,12 +889,12 @@
   },
   {
    "date": "22 Dec",
-   "title": "Fourteen players could miss Hull City vs Liverpool as injury update imminent",
-   "body": "Andoni Iraola will be without a number of his Liverpool players for the Premier League clash against Hull City on Boxing Day",
+   "title": "Ex-Premier League referee and PGMOL boss disagree as Liverpool sent fresh penalty verdicts",
+   "body": "The controversy surrounding the non-penalty for Tottenham Hotspur in their 2-1 Premier League loss at Liverpool on Saturday continues to be debated",
    "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/fourteen-players-could-miss-hull-35085108",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ex-premier-league-referee-pgmol-35087296",
    "tier": 3,
-   "ts": "2026-12-22T06:00:00Z",
+   "ts": "2026-12-22T07:00:00Z",
    "auto": true
   },
   {
@@ -885,6 +905,16 @@
    "url": "https://www.nytimes.com/athletic/7880789/2026/12/22/rio-ngumoha-liverpool-bayern-munich/",
    "tier": 2,
    "ts": "2026-12-22T05:11:36Z",
+   "auto": true
+  },
+  {
+   "date": "21 Dec",
+   "title": "Watch WSL highlights: Liverpool 1-1 Crystal Palace",
+   "body": "Watch highlights of Liverpool’s 1-1 draw with Crystal Palace in the Barclays Women’s Super League.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/watch-wsl-highlights-liverpool-1-1-crystal-palace-dec-2026",
+   "tier": 1,
+   "ts": "2026-12-21T16:42:00Z",
    "auto": true
   },
   {
@@ -945,36 +975,6 @@
    "url": "https://www.liverpoolfc.com/news/coming-soon-the-kop-a-new-lfc-original-celebrates-120-years-of-anfield-famous-stand",
    "tier": 1,
    "ts": "2026-12-21T11:17:00Z",
-   "auto": true
-  },
-  {
-   "date": "21 Dec",
-   "title": "'It gave me shivers' | From Barcelona to Bill Shankly - supporters share special Kop memories",
-   "body": "Thousands of tales have unfolded in front of Anfield's world-famous Spion Kop across its 120 years of existence.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/supporter-kop-memories-120-years-barcelona-bill-shankly",
-   "tier": 1,
-   "ts": "2026-12-21T11:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "How Liverpool FC said 'Nice One' to supporters across the weekend",
-   "body": "Liverpool FC’s ‘Nice One’ campaign this Christmas continued at both the men’s and women’s fixtures during the weekend.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/how-liverpool-fc-said-nice-one-to-supporters-across-the-weekend",
-   "tier": 1,
-   "ts": "2026-12-20T18:02:00Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Liverpool make fresh approach to sign Real Madrid star Endrick on January loan",
-   "body": "Liverpool have reportedly made a fresh approach to sign Real Madrid forward Endrick, with the Premier League giants exploring a potential January loan deal for the highly-rated Brazilian international.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-make-fresh-approach-to-sign-real-madrid-star-endrick-on-january-loan",
-   "tier": 1,
-   "ts": "2026-12-20T17:57:00Z",
    "auto": true
   },
   {

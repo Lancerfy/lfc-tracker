@@ -104,6 +104,11 @@
 "retry": false,
 "ts": "2026-12-18T16:49:53Z"
 },
+"https://www.liverpoolecho.co.uk/news/liverpool-news/dad-three-second-chance-life-35087752": {
+"body": "Fredrik travelled more than 1,000 miles to watch Liverpool FC play but ended up in city hospital",
+"retry": false,
+"ts": "2026-12-22T07:00:00Z"
+},
 "https://www.liverpoolecho.co.uk/news/liverpool-news/liverpool-treble-winner-says-it-35074668": {
 "body": "Former Liverpool player Gregory Vignal spoke to the ECHO in an exclusive interview about his connection to the city, Gerard Houllier's influence and the part he played in Gary McAllister's famous derby goal",
 "retry": false,
@@ -178,6 +183,16 @@
 "body": "Morgan King with the talking points from Liverpool's Premier League home win over Tottenham Hotspur on Saturday evening",
 "retry": false,
 "ts": "2026-12-20T06:00:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/ex-premier-league-referee-pgmol-35087296": {
+"body": "The controversy surrounding the non-penalty for Tottenham Hotspur in their 2-1 Premier League loss at Liverpool on Saturday continues to be debated",
+"retry": false,
+"ts": "2026-12-22T07:00:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/fourteen-players-could-miss-hull-35085108": {
+"body": "Andoni Iraola will be without a number of his Liverpool players for the Premier League clash against Hull City on Boxing Day",
+"retry": false,
+"ts": "2026-12-22T06:00:00Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063": {
 "body": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League",
@@ -339,6 +354,11 @@
 "retry": false,
 "ts": "2026-12-17T17:21:00Z"
 },
+"https://www.liverpoolfc.com/news/inside-anfield-the-best-views-and-unseen-footage-from-liverpool-2-1-tottenham": {
+"body": "Go behind the scenes of Liverpool’s final home game of 2026 with a new episode of ‘Inside Anfield’.",
+"retry": false,
+"ts": "2026-12-21T16:33:00Z"
+},
 "https://www.liverpoolfc.com/news/internazionale-v-liverpool-champions-league-ticket-details-202627": {
 "body": "View the away ticket sales details for Liverpool’s Champions League fixture against Internazionale.",
 "retry": false,
@@ -383,6 +403,11 @@
 "body": "Cody Gakpo scored twice to help Liverpool to a 2-1 victory over Tottenham Hotspur in the Premier League on Saturday evening.",
 "retry": false,
 "ts": "2026-12-19T19:31:00Z"
+},
+"https://www.liverpoolfc.com/news/liverpool-in-a-nutshell-robbie-fowler-anfield-spion-kop-anniversary": {
+"body": "Robbie Fowler felt the power of Anfield's Spion Kop in all its glory so often from the perspective of the pitch.",
+"retry": false,
+"ts": "2026-12-22T09:30:00Z"
 },
 "https://www.liverpoolfc.com/news/liverpool-make-fresh-approach-to-sign-real-madrid-star-endrick-on-january-loan": {
 "body": "Liverpool have reportedly made a fresh approach to sign Real Madrid forward Endrick, with the Premier League giants exploring a potential January loan deal for the highly-rated Brazilian international.",
@@ -539,6 +564,11 @@
 "retry": false,
 "ts": "2026-12-19T17:10:00Z"
 },
+"https://www.liverpoolfc.com/news/vote-now-liverpool-fc-women-player-of-the-month-december": {
+"body": "It's time to decide Liverpool FC Women's Standard Chartered Player of the Month for December.",
+"retry": false,
+"ts": "2026-12-22T09:35:00Z"
+},
 "https://www.liverpoolfc.com/news/watch-andoni-iraola-post-tottenham-hotspur-press-conference": {
 "body": "Watch Andoni Iraola's press conference after Liverpool's 2-1 victory against Tottenham Hotspur at Anfield.",
 "retry": false,
@@ -563,6 +593,11 @@
 "body": "Watch extended highlights of Liverpool U18s' 4-0 win over Newcastle United.",
 "retry": false,
 "ts": "2026-12-21T14:58:00Z"
+},
+"https://www.liverpoolfc.com/news/watch-wsl-highlights-liverpool-1-1-crystal-palace-dec-2026": {
+"body": "Watch highlights of Liverpool’s 1-1 draw with Crystal Palace in the Barclays Women’s Super League.",
+"retry": false,
+"ts": "2026-12-21T16:42:00Z"
 },
 "https://www.liverpoolfc.com/news/why-milos-kerkez-was-left-feeling-proud-after-liverpool-win-over-spurs": {
 "body": "Milos Kerkez believes Liverpool players and supporters should be proud of their efforts in finding a way to win against Tottenham Hotspur.",
@@ -653,6 +688,11 @@
 "body": "The Hungary international’s form has been heavily scrutinised since his £40million move to Anfield from Bournemouth 18 months ago.",
 "retry": false,
 "ts": "2026-12-21T12:00:22Z"
+},
+"https://www.nytimes.com/athletic/7880789/2026/12/22/rio-ngumoha-liverpool-bayern-munich/": {
+"body": "With a contract that expires in 2028 and reported interest from Bayern Munich, the England winger's future continues to be a talking point",
+"retry": false,
+"ts": "2026-12-22T05:11:36Z"
 },
 "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600": {
 "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
