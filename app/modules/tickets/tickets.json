@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:50:40Z",
+ "updated": "2026-12-22T16:50:20Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -241,20 +241,20 @@
    "sale_status_auto": "2026-12-22T15:50:40Z"
   },
   {
-   "date": "2027-01-12",
-   "date_label": "w/c 11 Jan",
-   "kickoff_uk": "Date TBC",
+   "date": "2027-01-13",
+   "kickoff_uk": "20:00",
    "opponent": "Crystal Palace",
    "venue": "H",
    "competition": "Carabao Cup semi-final, 1st leg",
-   "kickoff_confirmed": false,
+   "kickoff_confirmed": true,
    "chance_at_0_credits": "low",
-   "sale_status": "Sale details come once the date is fixed. Likely sold like the Bournemouth quarter-final: League Cup home credits first, then possibly a register-interest sale open to all members.",
+   "sale_status": "Next: All Season Ticket Holders and All Red Members: Registration Required, 10am Wed 23 Dec. Open to you at 0 credits: All Season Ticket Holders and All Red Members: Registration Required.",
    "what_to_watch": "A register-interest sale for all members, your only realistic route at 0 credits. Your ticket alert fires if one is announced.",
-   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "buy_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "sources": [
     "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals"
-   ]
+   ],
+   "sale_status_auto": "2026-12-22T16:50:20Z"
   },
   {
    "date": "2027-01-16",
@@ -346,13 +346,12 @@
    "sale_status_auto": "2026-12-18T03:46:27Z"
   },
   {
-   "date": "2027-02-02",
-   "date_label": "w/c 1 Feb",
-   "kickoff_uk": "Date TBC",
+   "date": "2027-02-03",
+   "kickoff_uk": "20:00",
    "opponent": "Crystal Palace",
    "venue": "A",
    "competition": "Carabao Cup semi-final, 2nd leg",
-   "kickoff_confirmed": false,
+   "kickoff_confirmed": true,
    "chance_at_0_credits": "none",
    "sale_status": "Away cup tickets go by League Cup away credits.",
    "what_to_watch": "Nothing to watch at 0 credits.",
@@ -362,12 +361,12 @@
    ]
   },
   {
-   "date": "2027-02-06",
-   "kickoff_uk": "15:00",
+   "date": "2027-02-07",
+   "kickoff_uk": "16:30",
    "opponent": "Arsenal",
    "venue": "A",
    "competition": "Premier League",
-   "kickoff_confirmed": false,
+   "kickoff_confirmed": true,
    "chance_at_0_credits": "none",
    "sale_status": "Away credits only.",
    "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
@@ -379,11 +378,11 @@
   },
   {
    "date": "2027-02-10",
-   "kickoff_uk": "20:00",
+   "kickoff_uk": "19:30",
    "opponent": "Coventry City",
    "venue": "A",
    "competition": "Premier League",
-   "kickoff_confirmed": false,
+   "kickoff_confirmed": true,
    "chance_at_0_credits": "none",
    "sale_status": "Away credits only.",
    "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
@@ -394,8 +393,8 @@
    ]
   },
   {
-   "date": "2027-02-20",
-   "kickoff_uk": "15:00",
+   "date": "2027-02-21",
+   "kickoff_uk": "14:00",
    "opponent": "Hull City",
    "venue": "H",
    "competition": "Premier League",
@@ -404,7 +403,7 @@
    "sale_status": "Latest sale: All Red Members, 13+ home league credits (8:15am Tue 10 Nov), now ended. Nothing for 0 credits so far.",
    "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
    "what_to_watch": "Watch the Additional Members Sale announcement. 0 credits allowed) opens about two weeks before each home league match.",
-   "buy_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-hull-city-2026-27",
+   "buy_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-hull-city-english-premier-league-20270221",
    "sources": [
     "https://www.liverpoolfc.com/tickets/match/liverpool-v-hull-city-2026-27",
     "https://www.liverpoolfc.com/info/all-members-tickets"
@@ -414,11 +413,11 @@
   },
   {
    "date": "2027-02-27",
-   "kickoff_uk": "15:00",
+   "kickoff_uk": "17:30",
    "opponent": "Tottenham Hotspur",
    "venue": "A",
    "competition": "Premier League",
-   "kickoff_confirmed": false,
+   "kickoff_confirmed": true,
    "chance_at_0_credits": "none",
    "sale_status": "Away credits only.",
    "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
@@ -789,6 +788,18 @@
    "date": "2027-01-09"
   },
   {
+   "id": "crystal-palace-20270113-026b4b05",
+   "match": "Crystal Palace (H), Carabao Cup",
+   "opens": "2026-12-23T10:00:00Z",
+   "who": "All Season Ticket Holders and All Red Members: Registration Required",
+   "note": "Registration will be open online from 10am Wednesday 23 December until 9am Thursday 24 December ONLY.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
+   "zero_credits": true,
+   "status": "register-soon",
+   "auto": true,
+   "date": "2027-01-13"
+  },
+  {
    "id": "coventry-20270102-4f804b5c",
    "match": "Coventry (H), Premier League",
    "opens": "2026-12-23T11:00:00Z",
@@ -825,6 +836,18 @@
    "date": "2027-01-19"
   },
   {
+   "id": "crystal-palace-20270113-302a3e86",
+   "match": "Crystal Palace (H), Carabao Cup",
+   "opens": "2026-12-30T10:00:00Z",
+   "who": "Local General Sale",
+   "note": "Registration: Opens 10am Wednesday 30 December until 9am Thursday 31 December.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
+   "zero_credits": false,
+   "status": "register-soon",
+   "auto": true,
+   "date": "2027-01-13"
+  },
+  {
    "id": "internazionale-20270119-ca6671ea",
    "match": "Internazionale (A), Champions League",
    "opens": "2026-12-30T11:00:00Z",
@@ -859,6 +882,78 @@
    "status": "on-sale-soon",
    "auto": true,
    "date": "2027-01-19"
+  },
+  {
+   "id": "crystal-palace-20270113-60567755",
+   "match": "Crystal Palace (H), Carabao Cup",
+   "opens": "2027-01-05T13:00:00Z",
+   "who": "Priority Right Holders",
+   "note": "Buy online from 1pm until 3pm Tuesday 5 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-13"
+  },
+  {
+   "id": "crystal-palace-20270113-98a733df",
+   "match": "Crystal Palace (H), Carabao Cup",
+   "opens": "2027-01-05T15:00:00Z",
+   "who": "Season Ticket Holders and All Red Members, 1+ home League Cup credits, wheelchair bay / ambulant seats only",
+   "note": "Buy online from 3pm Tuesday 5 January until 7.30am Wednesday 6 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-13"
+  },
+  {
+   "id": "crystal-palace-20270113-98c4303b",
+   "match": "Crystal Palace (H), Carabao Cup",
+   "opens": "2027-01-05T15:00:00Z",
+   "who": "Season Ticket Holders and All Red Members, 2+ home League Cup credits",
+   "note": "Buy online from 3pm Tuesday 5 January until 7.30am Wednesday 6 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-13"
+  },
+  {
+   "id": "crystal-palace-20270113-53bc01c9",
+   "match": "Crystal Palace (H), Carabao Cup",
+   "opens": "2027-01-06T08:15:00Z",
+   "who": "All Season Ticket Holders and All Red Members, wheelchair bay / ambulant seats only",
+   "note": "Buy online from 8.15am Wednesday 6 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-13"
+  },
+  {
+   "id": "crystal-palace-20270113-fbf2a4dc",
+   "match": "Crystal Palace (H), Carabao Cup",
+   "opens": "2027-01-06T08:15:00Z",
+   "who": "Season Ticket Holders and All Red Members, 1+ home League Cup credits",
+   "note": "Buy online from 8.15am Wednesday 6 January until 10.30am Thursday 7 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-13"
+  },
+  {
+   "id": "crystal-palace-20270113-8b87994b",
+   "match": "Crystal Palace (H), Carabao Cup",
+   "opens": "2027-01-07T11:00:00Z",
+   "who": "Season Ticket Holders & All Red Members who have registered, registered members only",
+   "note": "Buy online from 11am Thursday 7 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-13"
   }
  ],
  "sales_help": "Sales a member with 0 credits can enter (register-interest, general sale, Auto Cup Scheme ballot, All Red registration). One entry each: id (lower-case-with-dashes), match, opens (ISO UTC, exact time from liverpoolfc.com), who, note, url (liverpoolfc.com), zero_credits true. Alerts go out 24h before and when it opens."

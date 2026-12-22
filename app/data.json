@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T15:56:03Z",
- "updatedLabel": "Tue 22 Dec, 3:56pm",
+ "updated": "2026-12-22T16:54:40Z",
+ "updatedLabel": "Tue 22 Dec, 4:54pm",
  "fixtures": [
   {
    "id": "hull",
@@ -849,6 +849,66 @@
  "news": [
   {
    "date": "22 Dec",
+   "title": "Dominik Szoboszlai is back at right-back for Liverpool - should Andoni Iraola keep him there?",
+   "body": "Against Tottenham Hotspur, Dominik Szoboszlai lined up on the right of the defence for the first time under Liverpool's new head coach, Andoni Iraola",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/dominik-szoboszlai-back-right-back-35084528",
+   "tier": 3,
+   "ts": "2026-12-22T16:58:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "'Nice one' - Liverpool FC reduces ticket prices for Carabao Cup semi-final",
+   "body": "Liverpool FC continues its ‘Nice One’ Christmas campaign – football’s biggest ever thank you to fans – with specially reduced ticket pricing for the Carabao Cup semi-final against Crystal Palace on Wednesday January 13.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/nice-one-liverpool-fc-reduces-ticket-prices-for-carabao-cup-semi-final",
+   "tier": 1,
+   "ts": "2026-12-22T16:45:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
+   "body": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+   "tier": 2,
+   "ts": "2026-12-22T16:15:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Liverpool games at Arsenal and Tottenham Hotspur moved after Premier League decision",
+   "body": "Four Liverpool Premier League games have been altered following the latest raft of television changes",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-games-arsenal-tottenham-hotspur-35092045",
+   "tier": 3,
+   "ts": "2026-12-22T16:06:16Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White's future? Liverpool ownership?",
+   "body": "Our football correspondent answers readers' questions. This week's are on Old Trafford deals, an Anfield takeover and Forest's January plans",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7883242/2026/12/22/ornstein-transfers-man-utd-gibbs-white/",
+   "tier": 2,
+   "ts": "2026-12-22T16:00:31Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Premier League: Four fixture changes for Liverpool in February",
+   "body": "New dates and kick-off times for Liverpool’s four Premier League fixtures in February have been announced.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/premier-league-four-fixture-changes-for-liverpool-in-february",
+   "tier": 1,
+   "ts": "2026-12-22T16:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
    "title": "Monaco 'ready to sell' Lamine Camara to Liverpool now",
    "body": "Monaco are ‘ready to sell’ Lamine Camara to Liverpool in January, with Fabrizio Romano dropping a mammoth update on what happens now.",
    "src": "Liverpool FC",
@@ -899,52 +959,12 @@
   },
   {
    "date": "22 Dec",
-   "title": "LFC family comes together to deliver record number of Christmas food hampers",
-   "body": "Liverpool FC and LFC Foundation have delivered a record number of 4,000 Christmas food hampers to local families, helping more people in need than ever before at this time of year.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/lfc-family-comes-together-to-deliver-record-number-of-christmas-food-hampers",
-   "tier": 1,
-   "ts": "2026-12-22T13:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
    "title": "Ask the Ref: Was Maguire fouled by Gabriel? How did VAR decide on Barcola vs Udogie?",
    "body": "Our refereeing expert breaks down the biggest talking points from the weekend's Premier League football",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7883020/2026/12/22/gabriel-maguire-penalty-barcola-udogie/",
    "tier": 2,
    "ts": "2026-12-22T12:30:59Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Wednesday: Watch Andoni Iraola's pre-Hull City press conference live",
-   "body": "Watch Andoni Iraola's pre-Hull City press conference live at 2pm GMT on Wednesday.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-hull-city-liverpool-press-conference",
-   "tier": 1,
-   "ts": "2026-12-22T11:49:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Alexander Isak needs 'killer move' as Liverpool striker urged to follow Florian Wirtz - 'seems to stop'",
-   "body": "Liverpool striker Alexander Isak has been sent some advice after going six Premier League games without scoring",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/alexander-isak-needs-killer-move-35088696",
-   "tier": 3,
-   "ts": "2026-12-22T11:43:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Gary Neville and Jamie Carragher disagree over Ronald Araujo selection as Liverpool point made",
-   "body": "Sky Sports pundits Jamie Carragher and Gary Neville have both included Liverpool players in their Premier League team of the season so far",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/gary-neville-jamie-carragher-disagree-35088834",
-   "tier": 3,
-   "ts": "2026-12-22T10:14:00Z",
    "auto": true
   },
   {
@@ -985,16 +1005,6 @@
    "url": "https://www.nytimes.com/athletic/7880450/2026/12/21/liverpool-milos-kerkez-social-media/",
    "tier": 2,
    "ts": "2026-12-21T12:00:22Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Isak's bending runs, Wirtz's dual role and jumping defenders: Why Liverpool's pressing is improving",
-   "body": "Andoni Iraola's team's pressing has been inconsistent at times, but the display against Tottenham suggests they may have turned a corner",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7876498/2026/12/20/liverpool-pressing-iraola-tottenham/",
-   "tier": 2,
-   "ts": "2026-12-20T15:49:49Z",
    "auto": true
   },
   {
@@ -1321,7 +1331,7 @@
    "tixText": "FA Cup away credits needed"
   },
   {
-   "date": "Tue 12 Jan",
+   "date": "Wed 13 Jan",
    "time": "8pm",
    "opp": "Crystal Palace",
    "ha": "H",
@@ -1666,6 +1676,13 @@
    "ok": true,
    "src": "https://www.liverpoolfc.com/fixtures"
   },
+  "2027-01-13": {
+   "tv": [
+    "Sky Sports"
+   ],
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/fixtures"
+  },
   "2027-01-16": {
    "tv": [],
    "ok": true,
@@ -1699,10 +1716,46 @@
    "ok": true,
    "src": "https://www.liverpoolfc.com/fixtures"
   },
+  "2027-02-03": {
+   "tv": [
+    "ITV",
+    "Sky Sports"
+   ],
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/fixtures"
+  },
   "2027-02-06": {
    "tv": [],
    "ok": false,
    "note": "Not on UK TV unless it's moved for broadcast"
+  },
+  "2027-02-07": {
+   "tv": [
+    "Sky Sports"
+   ],
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/fixtures"
+  },
+  "2027-02-10": {
+   "tv": [
+    "TNT Sports"
+   ],
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/fixtures"
+  },
+  "2027-02-21": {
+   "tv": [
+    "Sky Sports"
+   ],
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/fixtures"
+  },
+  "2027-02-27": {
+   "tv": [
+    "Sky Sports"
+   ],
+   "ok": true,
+   "src": "https://www.liverpoolfc.com/fixtures"
   }
  },
  "ticketBottom": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
@@ -1760,12 +1813,12 @@
   },
   {
    "id": "401945378",
-   "ko": "2027-01-12T20:00:00Z",
+   "ko": "2027-01-13T20:00:00Z",
    "opp": "Crystal Palace",
    "ha": "H",
    "comp": "Carabao Cup",
    "venue": "Anfield",
-   "tbc": true
+   "tbc": false
   },
   {
    "id": "401879166",
@@ -1814,16 +1867,16 @@
   },
   {
    "id": "401945376",
-   "ko": "2027-02-02T20:00:00Z",
+   "ko": "2027-02-03T20:00:00Z",
    "opp": "Crystal Palace",
    "ha": "A",
    "comp": "Carabao Cup",
    "venue": "Selhurst Park",
-   "tbc": true
+   "tbc": false
   },
   {
    "id": "401878712",
-   "ko": "2027-02-06T15:00:00Z",
+   "ko": "2027-02-07T16:30:00Z",
    "opp": "Arsenal",
    "ha": "A",
    "comp": "Premier League",
@@ -1832,7 +1885,7 @@
   },
   {
    "id": "401879145",
-   "ko": "2027-02-10T20:00:00Z",
+   "ko": "2027-02-10T19:30:00Z",
    "opp": "Coventry City",
    "ha": "A",
    "comp": "Premier League",
@@ -1841,7 +1894,7 @@
   },
   {
    "id": "401878703",
-   "ko": "2027-02-20T15:00:00Z",
+   "ko": "2027-02-21T14:00:00Z",
    "opp": "Hull City",
    "ha": "H",
    "comp": "Premier League",
@@ -1850,7 +1903,7 @@
   },
   {
    "id": "401879129",
-   "ko": "2027-02-27T15:00:00Z",
+   "ko": "2027-02-27T17:30:00Z",
    "opp": "Tottenham Hotspur",
    "ha": "A",
    "comp": "Premier League",

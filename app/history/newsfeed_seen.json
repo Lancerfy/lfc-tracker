@@ -464,6 +464,16 @@
 "retry": false,
 "ts": "2026-12-18T16:30:00Z"
 },
+"https://www.liverpoolfc.com/news/liverpool-v-crystal-palace-carabao-cup-semi-final-fixture-details": {
+"body": "Fixture details have been confirmed for Liverpool's Carabao Cup semi-final with Crystal Palace.",
+"retry": false,
+"ts": "2026-12-22T16:00:00Z"
+},
+"https://www.liverpoolfc.com/news/liverpool-v-crystal-palace-carabao-cup-semi-final-ticket-details": {
+"body": "Ticket details have been released for the first leg of Liverpool's Carabao Cup semi-final against Crystal Palace at Anfield.",
+"retry": false,
+"ts": "2026-12-22T16:05:00Z"
+},
 "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-best-pre-match-stats": {
 "body": "Read the best facts and figures ahead of Liverpool's hosting of Tottenham Hotspur in the Premier League.",
 "retry": false,
@@ -499,6 +509,11 @@
 "retry": false,
 "ts": "2026-12-22T14:14:00Z"
 },
+"https://www.liverpoolfc.com/news/nice-one-liverpool-fc-reduces-ticket-prices-for-carabao-cup-semi-final": {
+"body": "Liverpool FC continues its ‘Nice One’ Christmas campaign – football’s biggest ever thank you to fans – with specially reduced ticket pricing for the Carabao Cup semi-final against Crystal Palace on Wednesday January 13.",
+"retry": false,
+"ts": "2026-12-22T16:45:00Z"
+},
 "https://www.liverpoolfc.com/news/nottingham-forest-v-liverpool-fa-cup-tie-ticket-details": {
 "body": "Away ticket details have been announced for Liverpool’s Emirates FA Cup tie at Nottingham Forest.",
 "retry": false,
@@ -523,6 +538,11 @@
 "body": "Our official podcast brings you reaction and analysis from Anfield after Liverpool’s 2-1 defeat of Tottenham Hotspur.",
 "retry": false,
 "ts": "2026-12-20T08:40:00Z"
+},
+"https://www.liverpoolfc.com/news/premier-league-four-fixture-changes-for-liverpool-in-february": {
+"body": "New dates and kick-off times for Liverpool’s four Premier League fixtures in February have been announced.",
+"retry": false,
+"ts": "2026-12-22T16:00:00Z"
 },
 "https://www.liverpoolfc.com/news/revealed-liverpools-carlsberg-player-of-the-match-against-tottenham-hotspur": {
 "body": "Cody Gakpo earned his second Carlsberg Player of the Match award in the 2026-27 season on Saturday.",
