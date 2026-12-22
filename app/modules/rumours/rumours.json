@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:04:40Z",
+ "updated": "2026-12-22T13:29:34Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -780,7 +780,7 @@
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kVmtNNWt1VnlYVVBLN1EwbXpYNXMwcXhtTHpGdmdodW9FNWdLT3lpR2tDNVZQclY4dzFiR3pIWkgyaG1aSWZobmVyNUMybXh4NThnRnprQ1lGaWc0Q2JwYV8yZXhRVjMxREswQmFVbFo?oc=5"
     },
     {
-     "title": "Sky Sports: Transfer news: Federico Chiesa to leave Liverpool in January as Spurs outcast Richarlison nears move to Turkey - Paper Talk",
+     "title": "Sky Sports: Federico Chiesa has decided to leave Liverpool in the January transfer window - Daily Mirror",
      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaVpTblpLWnlfekNJUmlTT1FCTmIyelhZWExhRlhULXhJd0tSdG54dlF0VFU3MDFUTEU3NlZGQUQ5cmpwSWtMNEZ4dVhmeGZ5UDhzX3JCZmhISDBuOFk0SDNjMFZweUZ5QkJTZmRiUzZjVk1TbkwxanN6WlprLTQwcDExMVZhYXlmUEZXODVNZWxjNHA4OE9LRDRIb0t2UkdfUGg2YVNHUm55aFpYYUNIcXU3cTRjWlNNQ25CaGg3MGVIa2dpOW1DTW5Mbll4XzdoeVZwcnIyYmM0bjBYTFY0VkFGY0hILW9xMjYwcjZBNzRKSUdCVTV4V281SkFLdUdtRGlPYjIyOVhZZ3VqV0hYbVpB?oc=5"
     },
     {

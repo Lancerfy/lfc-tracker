@@ -114,6 +114,11 @@
 "retry": false,
 "ts": "2026-12-20T17:12:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/alexander-isak-needs-killer-move-35088696": {
+"body": "Liverpool striker Alexander Isak has been sent some advice after going six Premier League games without scoring",
+"retry": false,
+"ts": "2026-12-22T11:43:00Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-challenge-clear-bold-35073705": {
 "body": "Our Liverpool fans' jury deliver their verdicts on the Carabao Cup win over Bournemouth and look ahead to the Premier League clash against Tottenham Hotspur",
 "retry": false,
@@ -248,6 +253,11 @@
 "body": "Ronald Araujo has been an impressive performer for Liverpool since making a loan transfer from Barcelona in the summer",
 "retry": false,
 "ts": "2026-12-21T10:28:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/trent-alexander-arnold-transfer-plea-35090219": {
+"body": "Former Liverpool winger Jermaine Pennant has urged his old club to make a move to re-sign Trent Alexander-Arnold from Real Madrid as well as look for another left-back",
+"retry": false,
+"ts": "2026-12-22T13:00:16Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-now-liverpool-certainty-35086326": {
 "body": "In his latest column, former Liverpool striker John Aldridge looks at the impact of Trey Nyoni and Victor Munoz over the past week",
@@ -703,6 +713,11 @@
 "body": "With a contract that expires in 2028 and reported interest from Bayern Munich, the England winger's future continues to be a talking point",
 "retry": false,
 "ts": "2026-12-22T05:11:36Z"
+},
+"https://www.nytimes.com/athletic/7883020/2026/12/22/gabriel-maguire-penalty-barcola-udogie/": {
+"body": "Our refereeing expert breaks down the biggest talking points from the weekend's Premier League football",
+"retry": false,
+"ts": "2026-12-22T12:30:59Z"
 },
 "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600": {
 "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
