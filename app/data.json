@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T10:54:27Z",
- "updatedLabel": "Tue 22 Dec, 10:54am",
+ "updated": "2026-12-22T12:55:03Z",
+ "updatedLabel": "Tue 22 Dec, 12:55pm",
  "fixtures": [
   {
    "id": "hull",
@@ -849,6 +849,46 @@
  "news": [
   {
    "date": "22 Dec",
+   "title": "Trent Alexander-Arnold transfer plea made as Liverpool urged to 'explore' £30m return deal",
+   "body": "Former Liverpool winger Jermaine Pennant has urged his old club to make a move to re-sign Trent Alexander-Arnold from Real Madrid as well as look for another left-back",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trent-alexander-arnold-transfer-plea-35090219",
+   "tier": 3,
+   "ts": "2026-12-22T13:00:16Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Ask the Ref: Was Maguire fouled by Gabriel? How did VAR decide on Barcola vs Udogie?",
+   "body": "Our refereeing expert breaks down the biggest talking points from the weekend's Premier League football",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7883020/2026/12/22/gabriel-maguire-penalty-barcola-udogie/",
+   "tier": 2,
+   "ts": "2026-12-22T12:30:59Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Alexander Isak needs 'killer move' as Liverpool striker urged to follow Florian Wirtz - 'seems to stop'",
+   "body": "Liverpool striker Alexander Isak has been sent some advice after going six Premier League games without scoring",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/alexander-isak-needs-killer-move-35088696",
+   "tier": 3,
+   "ts": "2026-12-22T11:43:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Training photos | Liverpool get set for Boxing Day trip to Hull",
+   "body": "See how Liverpool's session today is unfolding with our new photos from the AXA Training Centre.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/training-photos-liverpool-get-set-for-boxing-day-trip-to-hull-city",
+   "tier": 1,
+   "ts": "2026-12-22T11:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
    "title": "Gary Neville and Jamie Carragher disagree over Ronald Araujo selection as Liverpool point made",
    "body": "Sky Sports pundits Jamie Carragher and Gary Neville have both included Liverpool players in their Premier League team of the season so far",
    "src": "Liverpool Echo",
@@ -875,26 +915,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-in-a-nutshell-robbie-fowler-anfield-spion-kop-anniversary",
    "tier": 1,
    "ts": "2026-12-22T09:30:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Dad of three got 'second chance at life' thanks to Liverpool doctors",
-   "body": "Fredrik travelled more than 1,000 miles to watch Liverpool FC play but ended up in city hospital",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/dad-three-second-chance-life-35087752",
-   "tier": 3,
-   "ts": "2026-12-22T07:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Ex-Premier League referee and PGMOL boss disagree as Liverpool sent fresh penalty verdicts",
-   "body": "The controversy surrounding the non-penalty for Tottenham Hotspur in their 2-1 Premier League loss at Liverpool on Saturday continues to be debated",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ex-premier-league-referee-pgmol-35087296",
-   "tier": 3,
-   "ts": "2026-12-22T07:00:00Z",
    "auto": true
   },
   {
@@ -968,16 +988,6 @@
    "auto": true
   },
   {
-   "date": "21 Dec",
-   "title": "Out on Wednesday: 'The Kop' – a new LFC Original celebrates 120 years of Anfield's famous stand",
-   "body": "A brand-new LFC Original film telling the most comprehensive history of Anfield’s famous Kop will be released on All Red Video on Wednesday.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/coming-soon-the-kop-a-new-lfc-original-celebrates-120-years-of-anfield-famous-stand",
-   "tier": 1,
-   "ts": "2026-12-21T11:17:00Z",
-   "auto": true
-  },
-  {
    "date": "20 Dec",
    "title": "Isak's bending runs, Wirtz's dual role and jumping defenders: Why Liverpool's pressing is improving",
    "body": "Andoni Iraola's team's pressing has been inconsistent at times, but the display against Tottenham suggests they may have turned a corner",
@@ -1005,16 +1015,6 @@
    "url": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
    "tier": 2,
    "ts": "2026-12-20T11:42:52Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Cody Gakpo's Sliding Doors moment has worked out for him and Liverpool",
-   "body": "The Netherlands forward almost left Liverpool in the summer. He's now integral to Andoni Iraola's team",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7875592/2026/12/20/cody-gakpo-liverpool-manchester-city-tottenham/",
-   "tier": 2,
-   "ts": "2026-12-20T05:28:43Z",
    "auto": true
   },
   {
@@ -1122,16 +1122,6 @@
    "url": "https://www.skysports.com/football/news/11669/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
    "tier": 2,
    "ts": "2026-12-17T22:21:00Z",
-   "auto": true
-  },
-  {
-   "date": "17 Dec",
-   "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
-   "body": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back last summer.",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/11669/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
-   "tier": 2,
-   "ts": "2026-12-17T13:00:00Z",
    "auto": true
   },
   {

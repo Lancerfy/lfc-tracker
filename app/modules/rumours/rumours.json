@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:01:29Z",
+ "updated": "2026-12-22T13:04:40Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -793,6 +793,28 @@
    "replaces": "chiesa_out"
   },
   {
+   "id": "auto-isak",
+   "player": "Isak",
+   "direction": "out",
+   "headline": "Alexander Isak needs 'killer move' as Liverpool striker urged to follow Florian Wirtz - 'seems to stop'",
+   "status": "single_source",
+   "original_source": "doyle",
+   "first_reported_by": "Liverpool Echo",
+   "date": "2026-12-22",
+   "score": 75,
+   "show_in_app": true,
+   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "Ian Doyle via Liverpool Echo: Alexander Isak needs 'killer move' as Liverpool striker urged to follow Florian Wirtz - 'seems to stop'",
+     "url": "https://www.liverpoolecho.co.uk/sport/football/alexander-isak-needs-killer-move-35088696"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-22T11:43:00Z"
+  },
+  {
    "id": "auto-dijk",
    "player": "Van Dijk",
    "direction": "out",
@@ -883,28 +905,6 @@
    ],
    "auto": true,
    "last_seen": "2026-12-20T14:28:20Z"
-  },
-  {
-   "id": "auto-mcconnell",
-   "player": "McConnell",
-   "direction": "out",
-   "headline": "James McConnell admits he may leave Liverpool in search of more playing time",
-   "status": "single_source",
-   "original_source": "ESPN",
-   "first_reported_by": "ESPN",
-   "date": "2026-12-17",
-   "score": 65,
-   "show_in_app": true,
-   "verdict": "Exit talk: reported to want out or to be available. No deal agreed yet. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "ESPN: James McConnell admits he may leave Liverpool in search of more playing time",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlJ6b0FxWUdqT082MEh6empoYVJEbEdMd3A1dTd4alRGZmQtSm15RnJzNmM0S0hCUnZkbTNPMlkxaXFFQzBtQ2ZiOTlCelpZeFVRaWd2YXpiYUdSQjVnTFFla3pseUxnaFpQVUl0cEtFVjUwY0xfd2cyZ2hrcFB4RFJESUVraFJJbGRqNjdBODB4Q2w1Tzgw?oc=5"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-17T11:38:00Z"
   }
  ],
  "caveats": [
