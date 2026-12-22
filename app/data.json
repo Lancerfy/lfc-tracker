@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T22:53:35Z",
- "updatedLabel": "Mon 21 Dec, 10:53pm",
+ "updated": "2026-12-22T08:54:58Z",
+ "updatedLabel": "Tue 22 Dec, 8:54am",
  "fixtures": [
   {
    "id": "hull",
@@ -848,23 +848,43 @@
  ],
  "news": [
   {
-   "date": "21 Dec",
-   "title": "Rio Ngumoha facing decision over Liverpool ambition as contract clock ticks",
-   "body": "Liverpool want Rio Ngumoha to sign a new long-term contract and the longer the situation remains unresolved the greater the fear among supporters",
+   "date": "22 Dec",
+   "title": "Ex-Premier League referee and PGMOL boss disagree as Liverpool sent fresh penalty verdicts",
+   "body": "The controversy surrounding the non-penalty for Tottenham Hotspur in their 2-1 Premier League loss at Liverpool on Saturday continues to be debated",
    "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-facing-decision-over-35086318",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ex-premier-league-referee-pgmol-35087296",
    "tier": 3,
-   "ts": "2026-12-21T18:40:46Z",
+   "ts": "2026-12-22T07:00:00Z",
    "auto": true
   },
   {
-   "date": "21 Dec",
-   "title": "Trey Nyoni is now a Liverpool certainty but Victor Munoz decision was puzzling from Andoni Iraola",
-   "body": "In his latest column, former Liverpool striker John Aldridge looks at the impact of Trey Nyoni and Victor Munoz over the past week",
+   "date": "22 Dec",
+   "title": "Dad of three got 'second chance at life' thanks to Liverpool doctors",
+   "body": "Fredrik travelled more than 1,000 miles to watch Liverpool FC play but ended up in city hospital",
    "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-now-liverpool-certainty-35086326",
+   "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/dad-three-second-chance-life-35087752",
    "tier": 3,
-   "ts": "2026-12-21T16:10:44Z",
+   "ts": "2026-12-22T07:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Fourteen players could miss Hull City vs Liverpool as injury update imminent",
+   "body": "Andoni Iraola will be without a number of his Liverpool players for the Premier League clash against Hull City on Boxing Day",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/fourteen-players-could-miss-hull-35085108",
+   "tier": 3,
+   "ts": "2026-12-22T06:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Rio Ngumoha could be worth £100m. Liverpool hope they won't need to find out his true market value",
+   "body": "With a contract that expires in 2028 and reported interest from Bayern Munich, the England winger's future continues to be a talking point",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7880789/2026/12/22/rio-ngumoha-liverpool-bayern-munich/",
+   "tier": 2,
+   "ts": "2026-12-22T05:11:36Z",
    "auto": true
   },
   {
@@ -875,16 +895,6 @@
    "url": "https://www.liverpoolfc.com/news/watch-u18s-highlights-liverpool-4-0-newcastle-united",
    "tier": 1,
    "ts": "2026-12-21T14:58:00Z",
-   "auto": true
-  },
-  {
-   "date": "21 Dec",
-   "title": "Romeo Lavia makes Liverpool transfer claim and taunts supporters - 'find it funny'",
-   "body": "Former Liverpool target Romeo Lavia has responded to comments from Reds supporters over his move to Chelsea in 2023",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/romeo-lavia-makes-liverpool-transfer-35084966",
-   "tier": 3,
-   "ts": "2026-12-21T13:58:00Z",
    "auto": true
   },
   {
@@ -1025,16 +1035,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
    "tier": 2,
    "ts": "2026-12-19T21:58:13Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Andoni Iraola hopeful of Virgil van Dijk injury return vs. Hull",
-   "body": "The Liverpool captain's return would be timely with Ronald Araujo banned after his yellow card against Tottenham.",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7875459/2026/12/19/virgil-van-dijk-liverpool-hull-injury-return/",
-   "tier": 2,
-   "ts": "2026-12-19T21:21:40Z",
    "auto": true
   },
   {

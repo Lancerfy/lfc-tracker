@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:59:25Z",
+ "updated": "2026-12-22T09:03:14Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -760,6 +760,39 @@
    "last_seen": "2026-12-21T18:40:46Z"
   },
   {
+   "id": "auto-chiesa",
+   "player": "Federico Chiesa",
+   "direction": "out",
+   "headline": "Federico Chiesa: Winger ready to leave Liverpool says Romano",
+   "status": "interest",
+   "original_source": "romano",
+   "first_reported_by": "Dave.Sport",
+   "date": "2026-12-18",
+   "score": 80,
+   "show_in_app": true,
+   "verdict": "Exit talk: reported to want out or to be available. No deal agreed yet. Found automatically; not yet checked by hand.",
+   "backed_by": [
+    "Sky Sports"
+   ],
+   "links": [
+    {
+     "title": "Fabrizio Romano via Dave.Sport: Federico Chiesa: Winger ready to leave Liverpool says Romano",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kVmtNNWt1VnlYVVBLN1EwbXpYNXMwcXhtTHpGdmdodW9FNWdLT3lpR2tDNVZQclY4dzFiR3pIWkgyaG1aSWZobmVyNUMybXh4NThnRnprQ1lGaWc0Q2JwYV8yZXhRVjMxREswQmFVbFo?oc=5"
+    },
+    {
+     "title": "Sky Sports: Transfer news: Federico Chiesa to leave Liverpool in January as Spurs outcast Richarlison nears move to Turkey - Paper Talk",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaVpTblpLWnlfekNJUmlTT1FCTmIyelhZWExhRlhULXhJd0tSdG54dlF0VFU3MDFUTEU3NlZGQUQ5cmpwSWtMNEZ4dVhmeGZ5UDhzX3JCZmhISDBuOFk0SDNjMFZweUZ5QkJTZmRiUzZjVk1TbkwxanN6WlprLTQwcDExMVZhYXlmUEZXODVNZWxjNHA4OE9LRDRIb0t2UkdfUGg2YVNHUm55aFpYYUNIcXU3cTRjWlNNQ25CaGg3MGVIa2dpOW1DTW5Mbll4XzdoeVZwcnIyYmM0bjBYTFY0VkFGY0hILW9xMjYwcjZBNzRKSUdCVTV4V281SkFLdUdtRGlPYjIyOVhZZ3VqV0hYbVpB?oc=5"
+    },
+    {
+     "title": "Football Italia: Chiesa eyes January Liverpool exit but Serie A return not his only option",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQTU3dFNaajB0eG9BTEp3UzV4NncwSmRraWtJbDF5R2ZSNi1yWjA5TTNtazhwZnFISlBjQy1JaHQ0b2gzRGVRQUo3a055bmo4dmVrYW5DV0NlaUZyVGhweUU3LVRSckphZ2VuNFlSNXRjV3pZWEdWSTV0a2Z6UWg2NtIBhgFBVV95cUxNbzdfNGlRejBtMG5kUGgwaUNqeUZCZHNoeFdQTlpaV0VabUo2SkZoeDVVYzFLcDVQaDJWdHdaWHFHOHdrbFpBRThCQnV1LWFBLTg2NjhIVWtVRUtQU2ZYVVh4b09QMTd4TTdjSkk4b1lQMy1fWXhhbXR1dWlOYnpXc25GQkdhQQ?oc=5"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-21T13:58:14Z",
+   "replaces": "chiesa_out"
+  },
+  {
    "id": "auto-dijk",
    "player": "Van Dijk",
    "direction": "out",
@@ -780,33 +813,6 @@
    ],
    "auto": true,
    "last_seen": "2026-12-17T09:42:54Z"
-  },
-  {
-   "id": "auto-chiesa",
-   "player": "Federico Chiesa",
-   "direction": "out",
-   "headline": "Federico Chiesa: Winger ready to leave Liverpool says Romano",
-   "status": "interest",
-   "original_source": "romano",
-   "first_reported_by": "Dave.Sport",
-   "date": "2026-12-18",
-   "score": 75,
-   "show_in_app": true,
-   "verdict": "Exit talk: reported to want out or to be available. No deal agreed yet. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "Fabrizio Romano via Dave.Sport: Federico Chiesa: Winger ready to leave Liverpool says Romano",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kVmtNNWt1VnlYVVBLN1EwbXpYNXMwcXhtTHpGdmdodW9FNWdLT3lpR2tDNVZQclY4dzFiR3pIWkgyaG1aSWZobmVyNUMybXh4NThnRnprQ1lGaWc0Q2JwYV8yZXhRVjMxREswQmFVbFo?oc=5"
-    },
-    {
-     "title": "Football Italia: Chiesa eyes January Liverpool exit but Serie A return not his only option",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQTU3dFNaajB0eG9BTEp3UzV4NncwSmRraWtJbDF5R2ZSNi1yWjA5TTNtazhwZnFISlBjQy1JaHQ0b2gzRGVRQUo3a055bmo4dmVrYW5DV0NlaUZyVGhweUU3LVRSckphZ2VuNFlSNXRjV3pZWEdWSTV0a2Z6UWg2NtIBhgFBVV95cUxNbzdfNGlRejBtMG5kUGgwaUNqeUZCZHNoeFdQTlpaV0VabUo2SkZoeDVVYzFLcDVQaDJWdHdaWHFHOHdrbFpBRThCQnV1LWFBLTg2NjhIVWtVRUtQU2ZYVVh4b09QMTd4TTdjSkk4b1lQMy1fWXhhbXR1dWlOYnpXc25GQkdhQQ?oc=5"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-21T13:58:14Z",
-   "replaces": "chiesa_out"
   },
   {
    "id": "auto-nyoni",

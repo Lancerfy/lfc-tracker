@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:56:25Z",
+ "updated": "2026-12-22T08:59:05Z",
  "fixtures": {
   "hull": {
    "team": "Hull City",
@@ -403,15 +403,6 @@
     ],
     "opp": [
      {
-      "date": "2026-11-28",
-      "opp": "Ipswich Town",
-      "ha": "A",
-      "gf": 2,
-      "ga": 2,
-      "res": "D",
-      "comp": "Premier League"
-     },
-     {
       "date": "2026-12-02",
       "opp": "Everton",
       "ha": "H",
@@ -446,13 +437,22 @@
       "ga": 0,
       "res": "W",
       "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-21",
+      "opp": "Chelsea",
+      "ha": "A",
+      "gf": 2,
+      "ga": 0,
+      "res": "W",
+      "comp": "Premier League"
      }
     ]
    },
    "xi": {
     "formation": "4-2-3-1",
-    "from": "Coventry City (A), 6-0",
-    "date": "2026-12-13",
+    "from": "Chelsea (A), 2-0",
+    "date": "2026-12-21",
     "xi": [
      {
       "name": "Zion Suzuki",
@@ -462,18 +462,18 @@
       "conf": 100
      },
      {
-      "name": "Tyrone Mings",
+      "name": "Pau Torres",
       "pos": "CD-L",
       "fp": 6,
-      "starts": 1,
-      "conf": 31
+      "starts": 4,
+      "conf": 75
      },
      {
-      "name": "Pau Torres",
+      "name": "Taylor Harwood-Bellis",
       "pos": "CD-R",
       "fp": 5,
       "starts": 4,
-      "conf": 69
+      "conf": 89
      },
      {
       "name": "Ian Maatsen",
@@ -483,11 +483,11 @@
       "conf": 100
      },
      {
-      "name": "Taylor Harwood-Bellis",
+      "name": "Matty Cash",
       "pos": "RB",
       "fp": 2,
-      "starts": 4,
-      "conf": 86
+      "starts": 3,
+      "conf": 56
      },
      {
       "name": "John McGinn",
@@ -501,14 +501,14 @@
       "pos": "LM",
       "fp": 4,
       "starts": 3,
-      "conf": 44
+      "conf": 56
      },
      {
       "name": "Boubacar Kamara",
       "pos": "RM",
       "fp": 8,
       "starts": 4,
-      "conf": 81
+      "conf": 86
      },
      {
       "name": "Nicolas Jackson",
@@ -525,73 +525,56 @@
       "conf": 100
      },
      {
-      "name": "Ibrahim Mbaye",
+      "name": "Alysson",
       "pos": "AM-R",
       "fp": 7,
       "starts": 2,
-      "conf": 56
+      "conf": 42
      }
     ],
-    "swaps": [
-     [
-      "Victor Lindelöf",
-      "Pau Torres",
-      "injured last game"
-     ],
-     [
-      "Leon Goretzka",
-      "João Gomes",
-      "injured last game"
-     ]
-    ]
+    "swaps": []
    },
    "patterns": {
     "games": 5,
     "goalsFor": 14,
-    "goalsAgainst": 7,
-    "spFor": 4,
-    "spAgainst": 3,
+    "goalsAgainst": 5,
+    "spFor": 3,
+    "spAgainst": 2,
     "spForKinds": [
      [
       "Corner",
-      4
+      3
      ]
     ],
     "spAgainstKinds": [
      [
       "Corner",
-      2
+      1
      ],
      [
       "Free kick",
       1
      ]
     ],
-    "firstSub": 47,
+    "firstSub": 48,
     "subsPerGame": 4.8,
     "mostOff": [
      [
       "Johan Manzambi",
-      4
+      5
      ],
      [
-      "John McGinn",
+      "Nicolas Jackson",
       3
      ]
     ],
     "topSwap": [
-     "Nicolas Jackson",
-     "Brian Madjo",
-     3
+     "João Gomes",
+     "Leon Goretzka",
+     2
     ]
    },
    "recent": [
-    [
-     "2026-11-28",
-     "Ipswich Town",
-     "away",
-     "2-2"
-    ],
     [
      "2026-12-02",
      "Everton",
@@ -615,6 +598,12 @@
      "Coventry City",
      "away",
      "6-0"
+    ],
+    [
+     "2026-12-21",
+     "Chelsea",
+     "away",
+     "2-0"
     ]
    ]
   },
