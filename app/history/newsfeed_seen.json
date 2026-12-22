@@ -324,6 +324,11 @@
 "retry": false,
 "ts": "2026-12-20T08:08:00Z"
 },
+"https://www.liverpoolfc.com/news/cody-gakpo-nominated-for-premier-league-player-of-the-matchweek": {
+"body": "Cody Gakpo has been nominated for the latest Premier League Player of the Matchweek award.",
+"retry": false,
+"ts": "2026-12-22T13:00:00Z"
+},
 "https://www.liverpoolfc.com/news/cody-gakpo-tottenham-hotspur-reaction-premier-league": {
 "body": "Cody Gakpo was pleased to help guide Liverpool to a 'very important' 2-1 win over Tottenham Hotspur in the Premier League.",
 "retry": false,
@@ -363,6 +368,11 @@
 "body": "Liverpool FC’s ‘Nice One’ campaign this Christmas continued at both the men’s and women’s fixtures during the weekend.",
 "retry": false,
 "ts": "2026-12-20T18:02:00Z"
+},
+"https://www.liverpoolfc.com/news/hull-city-v-liverpool-referee-and-match-officials-announced": {
+"body": "The match officials for Liverpool’s Premier League fixture at Hull City have been announced.",
+"retry": false,
+"ts": "2026-12-22T13:18:00Z"
 },
 "https://www.liverpoolfc.com/news/inside-anfield-liverpool-4-2-bournemouth-unseen-footage-carabao-cup": {
 "body": "Take in a new view of Liverpool's victory over AFC Bournemouth in the Carabao Cup with the latest 'Inside Anfield'.",
@@ -404,10 +414,20 @@
 "retry": false,
 "ts": "2026-12-18T09:21:00Z"
 },
+"https://www.liverpoolfc.com/news/lfc-family-comes-together-to-deliver-record-number-of-christmas-food-hampers": {
+"body": "Liverpool FC and LFC Foundation have delivered a record number of 4,000 Christmas food hampers to local families, helping more people in need than ever before at this time of year.",
+"retry": false,
+"ts": "2026-12-22T13:00:00Z"
+},
 "https://www.liverpoolfc.com/news/lfc-women-injury-update-ceri-holland-and-anna-josendal": {
 "body": "Ceri Holland is likely to miss Liverpool FC Women's meeting with Crystal Palace at St Helens Stadium.",
 "retry": false,
 "ts": "2026-12-18T14:38:00Z"
+},
+"https://www.liverpoolfc.com/news/lfc-women-v-aston-villa-subway-players-cup-quarter-final-tickets": {
+"body": "Liverpool FC Women will take on Aston Villa in the quarter-finals of the Subway Players Cup at St Helens Stadium - book your tickets now.",
+"retry": false,
+"ts": "2026-12-22T14:00:00Z"
 },
 "https://www.liverpoolfc.com/news/live-watch-liverpool-v-crystal-palace-women-super-league": {
 "body": "Watch Liverpool’s Barclays Women’s Super League clash with Crystal Palace live for free on Sunday.",
@@ -473,6 +493,11 @@
 "body": "Andy Robertson said the reception he was given at Anfield on Saturday ‘meant the world’.",
 "retry": false,
 "ts": "2026-12-20T14:51:00Z"
+},
+"https://www.liverpoolfc.com/news/monaco-ready-to-sell-lamine-camara-to-liverpool-now": {
+"body": "Monaco are ‘ready to sell’ Lamine Camara to Liverpool in January, with Fabrizio Romano dropping a mammoth update on what happens now.",
+"retry": false,
+"ts": "2026-12-22T14:14:00Z"
 },
 "https://www.liverpoolfc.com/news/nottingham-forest-v-liverpool-fa-cup-tie-ticket-details": {
 "body": "Away ticket details have been announced for Liverpool’s Emirates FA Cup tie at Nottingham Forest.",
@@ -593,6 +618,11 @@
 "body": "Watch Andoni Iraola's press conference after Liverpool's 2-1 victory against Tottenham Hotspur at Anfield.",
 "retry": false,
 "ts": "2026-12-19T21:03:00Z"
+},
+"https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-hull-city-liverpool-press-conference": {
+"body": "Watch Andoni Iraola's pre-Hull City press conference live at 2pm GMT on Wednesday.",
+"retry": false,
+"ts": "2026-12-22T11:49:00Z"
 },
 "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-tottenham-press-conference": {
 "body": "Watch Andoni Iraola’s pre-Tottenham Hotspur press conference live from 1.30pm GMT on Friday.",

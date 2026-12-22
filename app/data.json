@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T13:22:15Z",
- "updatedLabel": "Tue 22 Dec, 1:22pm",
+ "updated": "2026-12-22T14:53:55Z",
+ "updatedLabel": "Tue 22 Dec, 2:53pm",
  "fixtures": [
   {
    "id": "hull",
@@ -849,12 +849,62 @@
  "news": [
   {
    "date": "22 Dec",
+   "title": "Monaco 'ready to sell' Lamine Camara to Liverpool now",
+   "body": "Monaco are ‘ready to sell’ Lamine Camara to Liverpool in January, with Fabrizio Romano dropping a mammoth update on what happens now.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/monaco-ready-to-sell-lamine-camara-to-liverpool-now",
+   "tier": 1,
+   "ts": "2026-12-22T14:14:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "On sale now | Tickets for LFC Women's Subway Players Cup quarter-final",
+   "body": "Liverpool FC Women will take on Aston Villa in the quarter-finals of the Subway Players Cup at St Helens Stadium - book your tickets now.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/lfc-women-v-aston-villa-subway-players-cup-quarter-final-tickets",
+   "tier": 1,
+   "ts": "2026-12-22T14:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Hull City v Liverpool: Referee and match officials announced",
+   "body": "The match officials for Liverpool’s Premier League fixture at Hull City have been announced.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-referee-and-match-officials-announced",
+   "tier": 1,
+   "ts": "2026-12-22T13:18:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
    "title": "Trent Alexander-Arnold transfer plea made as Liverpool urged to 'explore' £30m return deal",
    "body": "Former Liverpool winger Jermaine Pennant has urged his old club to make a move to re-sign Trent Alexander-Arnold from Real Madrid as well as look for another left-back",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trent-alexander-arnold-transfer-plea-35090219",
    "tier": 3,
    "ts": "2026-12-22T13:00:16Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Cody Gakpo nominated for Premier League Player of the Matchweek",
+   "body": "Cody Gakpo has been nominated for the latest Premier League Player of the Matchweek award.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/cody-gakpo-nominated-for-premier-league-player-of-the-matchweek",
+   "tier": 1,
+   "ts": "2026-12-22T13:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "LFC family comes together to deliver record number of Christmas food hampers",
+   "body": "Liverpool FC and LFC Foundation have delivered a record number of 4,000 Christmas food hampers to local families, helping more people in need than ever before at this time of year.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/lfc-family-comes-together-to-deliver-record-number-of-christmas-food-hampers",
+   "tier": 1,
+   "ts": "2026-12-22T13:00:00Z",
    "auto": true
   },
   {
@@ -869,22 +919,22 @@
   },
   {
    "date": "22 Dec",
+   "title": "Wednesday: Watch Andoni Iraola's pre-Hull City press conference live",
+   "body": "Watch Andoni Iraola's pre-Hull City press conference live at 2pm GMT on Wednesday.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-hull-city-liverpool-press-conference",
+   "tier": 1,
+   "ts": "2026-12-22T11:49:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
    "title": "Alexander Isak needs 'killer move' as Liverpool striker urged to follow Florian Wirtz - 'seems to stop'",
    "body": "Liverpool striker Alexander Isak has been sent some advice after going six Premier League games without scoring",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/alexander-isak-needs-killer-move-35088696",
    "tier": 3,
    "ts": "2026-12-22T11:43:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Training photos | Liverpool get set for Boxing Day trip to Hull",
-   "body": "See how Liverpool's session today is unfolding with our new photos from the AXA Training Centre.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/training-photos-liverpool-get-set-for-boxing-day-trip-to-hull-city",
-   "tier": 1,
-   "ts": "2026-12-22T11:30:00Z",
    "auto": true
   },
   {
@@ -899,52 +949,12 @@
   },
   {
    "date": "22 Dec",
-   "title": "Vote now: Liverpool FC Women's Player of the Month in December",
-   "body": "It's time to decide Liverpool FC Women's Standard Chartered Player of the Month for December.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/vote-now-liverpool-fc-women-player-of-the-month-december",
-   "tier": 1,
-   "ts": "2026-12-22T09:35:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "'It's Liverpool in a nutshell' - Robbie Fowler on the impact of Anfield's Spion Kop",
-   "body": "Robbie Fowler felt the power of Anfield's Spion Kop in all its glory so often from the perspective of the pitch.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-in-a-nutshell-robbie-fowler-anfield-spion-kop-anniversary",
-   "tier": 1,
-   "ts": "2026-12-22T09:30:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
    "title": "Rio Ngumoha could be worth £100m. Liverpool hope they won't need to find out his true market value",
    "body": "With a contract that expires in 2028 and reported interest from Bayern Munich, the England winger's future continues to be a talking point",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7880789/2026/12/22/rio-ngumoha-liverpool-bayern-munich/",
    "tier": 2,
    "ts": "2026-12-22T05:11:36Z",
-   "auto": true
-  },
-  {
-   "date": "21 Dec",
-   "title": "Watch WSL highlights: Liverpool 1-1 Crystal Palace",
-   "body": "Watch highlights of Liverpool’s 1-1 draw with Crystal Palace in the Barclays Women’s Super League.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/watch-wsl-highlights-liverpool-1-1-crystal-palace-dec-2026",
-   "tier": 1,
-   "ts": "2026-12-21T16:42:00Z",
-   "auto": true
-  },
-  {
-   "date": "21 Dec",
-   "title": "Watch U18s highlights: Liverpool 4-0 Newcastle United",
-   "body": "Watch extended highlights of Liverpool U18s' 4-0 win over Newcastle United.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/watch-u18s-highlights-liverpool-4-0-newcastle-united",
-   "tier": 1,
-   "ts": "2026-12-21T14:58:00Z",
    "auto": true
   },
   {
@@ -975,16 +985,6 @@
    "url": "https://www.nytimes.com/athletic/7880450/2026/12/21/liverpool-milos-kerkez-social-media/",
    "tier": 2,
    "ts": "2026-12-21T12:00:22Z",
-   "auto": true
-  },
-  {
-   "date": "21 Dec",
-   "title": "Interview | How Armin Pecsi is maximising his loan spell away from Liverpool",
-   "body": "Armin Pecsi’s loan move to TSV Hartberg is proving to be an invaluable experience.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/interview-how-armin-pecsi-maximising-loan-spell-away-from-liverpool",
-   "tier": 1,
-   "ts": "2026-12-21T12:00:00Z",
    "auto": true
   },
   {
