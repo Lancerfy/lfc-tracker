@@ -4,7 +4,7 @@ Runs at the end of every "Data refresh" run, even a failed one. Plain code, no A
   1. The published data.json is under 26 hours old.
   2. The latest competitive result on ESPN is in the app with the same score, within 3 hours of full time.
   2b. Sky Sports agrees with ESPN about that result (and has no newer result ESPN is missing).
-  3. The alert service is alive: its every-minute timer ran in the last 5 minutes, its GitHub token works
+  3. The alert service is alive: its every-minute timer reported in the last 20 minutes, its GitHub token works
      (if one was added), and it found the line-up for the last game.
 Repair first: a data or result problem asks GitHub for one more full refresh; a dead alert service is redeployed
 and checked again 5 minutes later. Only what that can't fix goes into ONE GitHub issue (GitHub emails the repo
@@ -24,7 +24,7 @@ ESPN_SCHED = "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/364
 ISSUE_TITLE = "App self-check: something needs a look"   # same title as push/health.js: one issue between them
 H = timedelta(hours=1)
 DATA_MAX, RESULT_MAX, FT_GUESS, FT_WAIT = 26 * H, 3 * H, timedelta(minutes=115), timedelta(minutes=10)
-BEAT_MAX_MIN = 5
+BEAT_MAX_MIN = 20   # the alert service writes its heartbeat every 15 minutes (push/health.js BEAT_EVERY)
 REPAIRABLE = {"data", "result", "worker", "worker-token-missing"}
 
 

@@ -1,6 +1,6 @@
 // Self-checks and self-repair for Liverpool FC Tracker, run by the alert service's every-minute timer.
 // Plain code, no AI, nobody in the loop.
-// - Heartbeat: every 3 minutes the service notes that its timer ran (KV "hb"), so GitHub's checks can tell it is alive.
+// - Heartbeat: every 15 minutes (sooner when something changes) the service notes that its timer ran (KV "hb"), so GitHub's checks can tell it is alive.
 //   GET /health shows it, with the last line-up the service found (and, with ?id=<espn id>, whether it found that game's).
 // - Refresh after full time: 10 minutes after the final whistle it asks GitHub to run the full data refresh.
 // - Hourly: at :50 it asks GitHub for the quick "anything new?" check (GitHub's own hourly timer only fires a few
@@ -13,7 +13,7 @@
 const REPO = "Lancerfy/lfc-tracker", GHAPI = "https://api.github.com/repos/" + REPO;
 const ESPN_SCHED = "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/364/schedule";
 const ISSUE_TITLE = "App self-check: something needs a look";
-const MIN = 60e3, HOUR = 36e5;
+const MIN = 60e3, HOUR = 36e5, BEAT_EVERY = 15;   // minutes; selfcheck.py allows 20
 const DATA_MAX = 26 * HOUR, RESULT_MAX = 3 * HOUR, FT_GUESS = 115 * MIN, FT_WAIT = 10 * MIN;
 const REPAIR_GAP = 30 * MIN, REPAIR_GAP_OPEN = 3 * HOUR, REPAIRS_BEFORE_ISSUE = 2;
 
@@ -124,11 +124,14 @@ async function healthTick(env, now, fetcher, data, out) {
   }
   if (m % 10 === 5) { try { r.check = await selfCheck(env, fetcher, now, await data()); } catch (e) { r.check = String(e).slice(0, 80); } }
   const ghs = [r.ft, r.hourly, r.check && r.check.gh].find(s => s != null);
-  if (m % 3 === 0 || ghs != null) {
-    const errs = Object.entries(out || {}).filter(([, v]) => typeof v === "string").map(([k]) => k);
-    const old = await getJ(env, "hb");
-    await env.SUBS.put("hb", JSON.stringify({ at: now, errs, gh: !env.GH_TOKEN ? "none" : ghs != null ? (ghOk(ghs) ? "ok" : "fail " + ghs) : (old && old.gh && old.gh !== "none" ? old.gh : "untested") }));
-  }
+  // heartbeat: written every 15 minutes, or at once when something changes (a job starts failing, GitHub's answer
+  // changes) or the last one is stale (e.g. right after a redeploy). About 100 writes a day, a tenth of the free
+  // plan's 1,000, so Cloudflare's "50% of daily limit" emails stay away. Reading it every minute is free.
+  const errs = Object.entries(out || {}).filter(([, v]) => typeof v === "string").map(([k]) => k);
+  const old = await getJ(env, "hb");
+  const gh = !env.GH_TOKEN ? "none" : ghs != null ? (ghOk(ghs) ? "ok" : "fail " + ghs) : (old && old.gh && old.gh !== "none" ? old.gh : "untested");
+  if (!old || m % BEAT_EVERY === 0 || now - old.at >= BEAT_EVERY * MIN || old.gh !== gh || JSON.stringify(old.errs || []) !== JSON.stringify(errs))
+    await env.SUBS.put("hb", JSON.stringify({ at: now, errs, gh }));
   return r;
 }
 

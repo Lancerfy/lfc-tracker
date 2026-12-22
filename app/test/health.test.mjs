@@ -99,16 +99,21 @@ const dispatches = w => w.gh.filter(x => x[1].includes("dispatches"));
 {
   const w = world(), env = { SUBS: new KV(), GH_TOKEN: "tok" }; w.data = good;
   await healthTick(env, T("2026-12-20T10:03Z"), w.fetch, async () => w.data, { live: { skipped: "no game on" } });
-  const hb = JSON.parse(env.SUBS.m.get("hb")); ok(hb.at === T("2026-12-20T10:03Z") && hb.errs.length === 0, "heartbeat every 3 minutes");
-  const k0 = env.SUBS.writes; await healthTick(env, T("2026-12-20T10:04Z"), w.fetch, async () => w.data, {}); ok(env.SUBS.writes === k0, "no write between heartbeats (KV free plan: 1,000 writes a day)");
-  await healthTick(env, T("2026-12-20T10:06Z"), w.fetch, async () => w.data, { tickets: "TypeError: boom" });
-  ok(JSON.parse(env.SUBS.m.get("hb")).errs[0] === "tickets", "a failing job shows on the heartbeat");
+  const hb = JSON.parse(env.SUBS.m.get("hb")); ok(hb.at === T("2026-12-20T10:03Z") && hb.errs.length === 0, "first heartbeat written at once");
+  const k0 = env.SUBS.writes; for (const t of ["10:04", "10:06", "10:09", "10:14"]) await healthTick(env, T("2026-12-20T" + t + "Z"), w.fetch, async () => w.data, {});
+  ok(env.SUBS.writes === k0, "no write between heartbeats (KV free plan: 1,000 writes a day)");
+  await healthTick(env, T("2026-12-20T10:15Z"), w.fetch, async () => w.data, {}); ok(JSON.parse(env.SUBS.m.get("hb")).at === T("2026-12-20T10:15Z"), "heartbeat every 15 minutes");
+  await healthTick(env, T("2026-12-20T10:16Z"), w.fetch, async () => w.data, { tickets: "TypeError: boom" });
+  ok(JSON.parse(env.SUBS.m.get("hb")).errs[0] === "tickets", "a failing job shows on the heartbeat at once");
+  const k1 = env.SUBS.writes; await healthTick(env, T("2026-12-20T10:17Z"), w.fetch, async () => w.data, { tickets: "TypeError: boom" }); ok(env.SUBS.writes === k1, "the same failure isn't rewritten every minute");
+  { const e2 = { SUBS: new KV() }; await e2.SUBS.put("hb", JSON.stringify({ at: T("2026-12-20T09:00Z"), errs: [], gh: "none" }));
+    await healthTick(e2, T("2026-12-20T10:01Z"), w.fetch, async () => w.data, {}); ok(JSON.parse(e2.SUBS.m.get("hb")).at === T("2026-12-20T10:01Z"), "stale heartbeat (after a redeploy) refreshed within a minute"); }
   await healthTick(env, T("2026-12-20T10:50Z"), w.fetch, async () => w.data, {});
   ok(dispatches(w).length === 1 && dispatches(w)[0][2].inputs.mode === "check" && dispatches(w)[0][2].inputs.why === "hourly", "hourly quick check at :50");
   ok(JSON.parse(env.SUBS.m.get("hb")).gh === "ok", "heartbeat says GitHub is reachable");
   w.data = { ...good, updated: "2026-12-20T23:00:00Z" };
   let day = 0; for (let m = 0; m < 1440; m++) { const k = env.SUBS.writes; await healthTick(env, T("2026-12-21T00:00Z") + m * 60e3, w.fetch, async () => w.data, {}); day += env.SUBS.writes - k; }
-  ok(day < 560, "a normal day costs under 560 KV writes " + day);
+  ok(day <= 130, "a normal day costs under 130 KV writes (was ~520) " + day); console.log("heartbeat-day KV writes:", day);
   ok(dispatches(w).length === 25, "24 hourly checks a day " + dispatches(w).length);
 }
 { // replay of the Spurs game: full time seen by live() -> refresh 10 minutes later, once
