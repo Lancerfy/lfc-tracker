@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:59:23Z",
+ "updated": "2026-12-22T16:01:29Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -725,10 +725,10 @@
    "id": "auto-ngumoha",
    "player": "Ngumoha",
    "direction": "contract",
-   "headline": "Liverpool relaxed about Bayern Munich interest in Rio Ngumoha - James Pearce",
+   "headline": "James Pearce reveals how Liverpool are feeling about Rio Ngumoha transfer saga",
    "status": "interest",
    "original_source": "pearce",
-   "first_reported_by": "Tribuna.com",
+   "first_reported_by": "Yahoo Sports",
    "date": "2026-12-20",
    "score": 90,
    "show_in_app": true,
@@ -738,6 +738,10 @@
     "Ian Doyle"
    ],
    "links": [
+    {
+     "title": "James Pearce via Yahoo Sports: James Pearce reveals how Liverpool are feeling about Rio Ngumoha transfer saga",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNGNxT2VRR2lMZlJRU0ZzZmxyMkJzdmFzRHlxX2ZYVmJsNFB5VzNhN2dqT1lDd2o5TEtWRnA1cTNNS0Nsb3NNQ0NORkQ1ZGxXU1dValJlYWZvcHM4dEFDYmN5eUxJWEp6cGtFSDVxU3Ryak1UdHlfUWUxV0dTMGhLLVJSVmhrZmRXcnk0dmxiR2hLVUNiR1ZlUDd3?oc=5"
+    },
     {
      "title": "James Pearce via Tribuna.com: Liverpool relaxed about Bayern Munich interest in Rio Ngumoha - James Pearce",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeXloYlN0UENScVRJb2hRS2JFNGNocVNOU1gtM1o0eUdYbXlZdHZxN3ZRRVJfZ3NfZkt5aDRlbFBnd3FfcW9VM3ExdkhCX0x0eHpLZjJzU01RYzcwSXJkNDlBMS1pMm92bnRFZ3BmOVNWeDRweGFMNDJ4Y3dqR21mQ3FNOVd0aklGcWdUUjBpV2l6akJXdS15T3NUN2RrcVFTTExmbXM0S2FsZXM5b2xSaUptbGPSAboBQVVfeXFMTjRJSWZWRWVvQjlwMW1TN2h5TFNiTUNyTVMxRkNEbk1WYnQyVDZWYmExd0Y4Y2JJd2RoeXhKV2xrLS01LVZvQS1ldU9Xa01QWWFDTEV4NUtqLVk4NlpxdC1jQ3BCajlXZXdlNS0wWnJFR0QxcUVVUGRySGprSVhkZ051U05rSjd4TWZMNVY1UFU0dEZHRGxyOWNmdVdPcHJhSEstcUg5SzQ1ekpEQnI0MmZYMEVmYzA1alh3?oc=5"
@@ -752,7 +756,7 @@
     }
    ],
    "auto": true,
-   "last_seen": "2026-12-21T18:40:46Z"
+   "last_seen": "2026-12-22T15:50:00Z"
   },
   {
    "id": "auto-chiesa",

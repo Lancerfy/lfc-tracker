@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:50:35Z",
+ "updated": "2026-12-22T15:50:40Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -229,7 +229,7 @@
    "competition": "FA Cup third round",
    "kickoff_confirmed": true,
    "chance_at_0_credits": "none",
-   "sale_status": "On now: Season Ticket Holders and All Red Members, 4+ away FA Cup credits (opened 1pm Tue 22 Dec). Next: Season Ticket Holders and All Red Members, 3+ away FA Cup credits, 8:15am Wed 23 Dec. Nothing for 0 credits so far.",
+   "sale_status": "On now: Season Ticket Holders and All Red Members, 4+ away FA Cup credits (opened 1pm Tue 22 Dec). Nothing for 0 credits so far.",
    "how_tickets_are_sold": "Away cup sales run by FA Cup away credit balance, highest first.",
    "what_to_watch": "Nothing to watch at 0 credits.",
    "buy_url": "https://www.liverpoolfc.com/tickets/match/nottingham-forest-v-liverpool-english-fa-cup-20270109",
@@ -238,7 +238,7 @@
     "https://www.thefa.com/news/2026/dec/11/emiates-fa-cup-third-round-broadcast-selections-20261112",
     "https://www.liverpoolfc.com/tickets/match-credits"
    ],
-   "sale_status_auto": "2026-12-22T13:18:01Z"
+   "sale_status_auto": "2026-12-22T15:50:40Z"
   },
   {
    "date": "2027-01-12",
@@ -753,10 +753,10 @@
    "date": "2027-01-05"
   },
   {
-   "id": "nottingham-forest-20270109-e95b247a",
+   "id": "nottingham-forest-20270109-98af337f",
    "match": "Nottingham Forest (A), FA Cup",
    "opens": "2026-12-22T13:00:00Z",
-   "who": "Season Ticket Holders and All Red Members, 4+ away FA Cup credits",
+   "who": "Season Ticket Holders and All Red Members, 4+ away FA Cup credits, wheelchair bay / ambulant seats only",
    "note": "Buy online from 1pm Tuesday 22 December until 7.30am Wednesday 23 December.",
    "url": "https://www.liverpoolfc.com/tickets/match/nottingham-forest-v-liverpool-english-fa-cup-20270109",
    "zero_credits": false,
@@ -765,10 +765,22 @@
    "date": "2027-01-09"
   },
   {
-   "id": "nottingham-forest-20270109-8ac6d826",
+   "id": "nottingham-forest-20270109-e95b247a",
+   "match": "Nottingham Forest (A), FA Cup",
+   "opens": "2026-12-22T13:00:00Z",
+   "who": "Season Ticket Holders and All Red Members, 4+ away FA Cup credits",
+   "note": "Buy online from 1pm Tuesday 22 December until 7.30am Wednesday 23 December.",
+   "url": "https://www.liverpoolfc.com/tickets/match/nottingham-forest-v-liverpool-english-fa-cup-20270109",
+   "zero_credits": false,
+   "status": "sold-out",
+   "auto": true,
+   "date": "2027-01-09"
+  },
+  {
+   "id": "nottingham-forest-20270109-6ec5e801",
    "match": "Nottingham Forest (A), FA Cup",
    "opens": "2026-12-23T08:15:00Z",
-   "who": "Season Ticket Holders and All Red Members, 3+ away FA Cup credits",
+   "who": "Season Ticket Holders and All Red Members, 3+ away FA Cup credits, wheelchair bay / ambulant seats only",
    "note": "Buy online from 8.15am until 1.30pm Wednesday 23 December.",
    "url": "https://www.liverpoolfc.com/tickets/match/nottingham-forest-v-liverpool-english-fa-cup-20270109",
    "zero_credits": false,
@@ -789,10 +801,10 @@
    "date": "2027-01-02"
   },
   {
-   "id": "nottingham-forest-20270109-52f50ac5",
+   "id": "nottingham-forest-20270109-f4bb74c7",
    "match": "Nottingham Forest (A), FA Cup",
    "opens": "2026-12-23T14:00:00Z",
-   "who": "Season Ticket Holders and All Red Members, 2+ away FA Cup credits",
+   "who": "Season Ticket Holders and All Red Members, 2+ away FA Cup credits, wheelchair bay / ambulant seats only",
    "note": "Buy online from 2pm Wednesday 23 December until 8am Thursday 24 December.",
    "url": "https://www.liverpoolfc.com/tickets/match/nottingham-forest-v-liverpool-english-fa-cup-20270109",
    "zero_credits": false,
