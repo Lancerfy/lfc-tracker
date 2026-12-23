@@ -1,5 +1,5 @@
 // LFC Tracker offline cache. Only same-origin files are cached; live match data from ESPN is never stored.
-const CACHE = "lfc-954288ee93";
+const CACHE = "lfc-31762fa608";
 const SHELL = ["./", "index.html", "data.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

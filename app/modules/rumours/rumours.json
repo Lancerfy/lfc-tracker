@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:55:55Z",
+ "updated": "2026-12-23T11:22:03Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -754,6 +754,34 @@
    "last_seen": "2026-12-23T10:19:40Z"
   },
   {
+   "id": "auto-nyoni",
+   "player": "Nyoni",
+   "direction": "contract",
+   "headline": "Liverpool sent January midfield transfer warning as Trey Nyoni situation changes",
+   "status": "interest",
+   "original_source": "doyle",
+   "first_reported_by": "Liverpool Echo",
+   "date": "2026-12-21",
+   "score": 80,
+   "show_in_app": true,
+   "verdict": "Talks or a bid reported. Real, but deals can still collapse. Found automatically; not yet checked by hand.",
+   "backed_by": [
+    "Fabrizio Romano"
+   ],
+   "links": [
+    {
+     "title": "Ian Doyle via Liverpool Echo: Liverpool sent January midfield transfer warning as Trey Nyoni situation changes",
+     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-january-midfield-transfer-35088770"
+    },
+    {
+     "title": "Fabrizio Romano via Digg: Trey Nyoni signs new Liverpool contract through June 2032, Romano reports",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YOHNYenhlV1pDY254NTBlc0F2T28wVVQ3anRHbkQyMy1kRnRSMWtEWk5zQUt2akZMaUl0Q3dCZW9xenpIbHBB?oc=5"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-23T06:00:00Z"
+  },
+  {
    "id": "auto-chiesa",
    "player": "Federico Chiesa",
    "direction": "out",
@@ -783,28 +811,6 @@
    "replaces": "chiesa_out"
   },
   {
-   "id": "auto-nyoni",
-   "player": "Nyoni",
-   "direction": "out",
-   "headline": "Liverpool sent January midfield transfer warning as Trey Nyoni situation changes",
-   "status": "single_source",
-   "original_source": "doyle",
-   "first_reported_by": "Liverpool Echo",
-   "date": "2026-12-23",
-   "score": 75,
-   "show_in_app": true,
-   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "Ian Doyle via Liverpool Echo: Liverpool sent January midfield transfer warning as Trey Nyoni situation changes",
-     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-january-midfield-transfer-35088770"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-23T06:00:00Z"
-  },
-  {
    "id": "auto-isak",
    "player": "Isak",
    "direction": "out",
@@ -827,6 +833,50 @@
    "last_seen": "2026-12-22T11:43:00Z"
   },
   {
+   "id": "auto-dijk",
+   "player": "Van Dijk",
+   "direction": "out",
+   "headline": "Liverpool: Romano reveals Van Dijk's 'first choice' option as Barcelona decide on January deal",
+   "status": "single_source",
+   "original_source": "romano",
+   "first_reported_by": "Football365",
+   "date": "2026-12-17",
+   "score": 75,
+   "show_in_app": true,
+   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "Fabrizio Romano via Football365: Liverpool: Romano reveals Van Dijk's 'first choice' option as Barcelona decide on January deal",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObGpMZGhVZG9oU2huRWJ2OWp0M1N0LWJ6VWZjLWItWUl5blF5WWlrUmdvVDhRS2FVSnhjWlEzTnhSZV9hRlFjRHB0YnNoSTFlN18yOGdnQUpLX3ItZFRfT21yM3haeUVVVWt0WjdFbVBES0FCX0JCYzdrLVpWNzdPaGNuRG9HcElLRVRINXJkaV9YZw?oc=5"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-17T09:42:54Z"
+  },
+  {
+   "id": "auto-barcola",
+   "player": "Barcola",
+   "direction": "out",
+   "headline": "Bye-bye Barcola: Fabrizio Romano confirms Liverpool talks to sign Real Madrid star",
+   "status": "single_source",
+   "original_source": "romano",
+   "first_reported_by": "Football FanCast",
+   "date": "2026-12-18",
+   "score": 75,
+   "show_in_app": true,
+   "verdict": "Talks or a bid reported. Real, but deals can still collapse. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "Fabrizio Romano via Football FanCast: Bye-bye Barcola: Fabrizio Romano confirms Liverpool talks to sign Real Madrid star",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUo3ZmphYzF6aHRpdzZJSktrN0xkUWt3T2JCOE5yMm5SRE9IdmFJaHNCTXN6a21SbUJQVm80MU56Nlp6WUR1NklPRFRTVDJ3M1RXUE9TbnFGaEk3OVU5VW5TWnVVYjFtcVZIN1BiaE1zVXZzS3V0VlVjV3kwVUthSGlEYUIxMHY2ZlkzMUx2bzhwSm8?oc=5"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-18T20:40:12Z"
+  },
+  {
    "id": "auto-szoboszlai",
    "player": "Szoboszlai",
    "direction": "out",
@@ -843,6 +893,10 @@
     {
      "title": "ESPN: Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
      "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
+    },
+    {
+     "title": "ESPN: Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVZyMXBUWngtYjQ0SHA3LTlwcjF1MTA2OTc2SmY5RjQzMlMyTmZURV9ZdkJta2NtSE1ZcGNqU0l3cHRWZEV3NlU2Q3J6WHVXN0tVYnZ5LVZORVJWTWpoMXoyLThGQXhwUFptVnBVQUk0NHRrdEpqWk5nSVRRUFl6Q3NockZwenZzRklkajZYQ2V3TjRpa3ZEaEVGZ3VubUhXX2pJ?oc=5"
     }
    ],
    "auto": true,
