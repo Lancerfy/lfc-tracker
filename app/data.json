@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T08:54:25Z",
- "updatedLabel": "Wed 23 Dec, 8:54am",
+ "updated": "2026-12-23T10:50:28Z",
+ "updatedLabel": "Wed 23 Dec, 10:50am",
  "fixtures": [
   {
    "id": "hull",
@@ -849,6 +849,36 @@
  "news": [
   {
    "date": "23 Dec",
+   "title": "Rio Ngumoha sets Liverpool target amid contract uncertainty - 'I've always said it'",
+   "body": "Rio Ngumoha has outlined his desire to win the Premier League as a Liverpool player inside the next five years",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-sets-liverpool-target-35094737",
+   "tier": 3,
+   "ts": "2026-12-23T10:19:40Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Gareth Taylor column | Reflections on 2026 and a special Christmas message",
+   "body": "In his final column of 2026, Liverpool FC Women head coach Gareth Taylor reflects on the year that has passed, looks ahead to 2027 and has a Christmas message for supporters.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/gareth-taylor-column-reflections-2026-christmas-message",
+   "tier": 1,
+   "ts": "2026-12-23T09:45:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Clapping opposition goalkeepers: The history of a unique Kop tradition",
+   "body": "It’s a unique tradition that dates back decades.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/clapping-opposition-goalkeepers-history-unique-kop-tradition-liverpool-anfield",
+   "tier": 1,
+   "ts": "2026-12-23T09:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
    "title": "Jamie Carragher and Gary Neville overlooked Liverpool star who is now impossible to ignore",
    "body": "The Sky Sports pundits were assessing the best players from the 2026/27 Premier League season so far",
    "src": "Liverpool Echo",
@@ -875,16 +905,6 @@
    "url": "https://www.nytimes.com/athletic/7883243/2026/12/23/dominik-szoboszlai-liverpool-andoni-iraola-right-back/",
    "tier": 2,
    "ts": "2026-12-23T05:28:52Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Liverpool return debated as Andoni Iraola given new Premier League target",
-   "body": "Liverpool face a busy festive period and three away games mean their Premier League schedule will not be straightforward",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-return-debated-andoni-iraola-35092230",
-   "tier": 3,
-   "ts": "2026-12-23T05:00:00Z",
    "auto": true
   },
   {
@@ -945,26 +965,6 @@
    "url": "https://www.nytimes.com/athletic/7883242/2026/12/22/ornstein-transfers-man-utd-gibbs-white/",
    "tier": 2,
    "ts": "2026-12-22T16:00:31Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Premier League: Four fixture changes for Liverpool in February",
-   "body": "New dates and kick-off times for Liverpool’s four Premier League fixtures in February have been announced.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/premier-league-four-fixture-changes-for-liverpool-in-february",
-   "tier": 1,
-   "ts": "2026-12-22T16:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Monaco 'ready to sell' Lamine Camara to Liverpool now",
-   "body": "Monaco are ‘ready to sell’ Lamine Camara to Liverpool in January, with Fabrizio Romano dropping a mammoth update on what happens now.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/monaco-ready-to-sell-lamine-camara-to-liverpool-now",
-   "tier": 1,
-   "ts": "2026-12-22T14:14:00Z",
    "auto": true
   },
   {
