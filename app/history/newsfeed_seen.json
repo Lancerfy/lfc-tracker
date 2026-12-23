@@ -189,6 +189,11 @@
 "retry": false,
 "ts": "2026-12-20T06:00:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/dominik-szoboszlai-back-right-back-35084528": {
+"body": "Against Tottenham Hotspur, Dominik Szoboszlai lined up on the right of the defence for the first time under Liverpool's new head coach, Andoni Iraola",
+"retry": false,
+"ts": "2026-12-22T16:58:00Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/ex-premier-league-referee-pgmol-35087296": {
 "body": "The controversy surrounding the non-penalty for Tottenham Hotspur in their 2-1 Premier League loss at Liverpool on Saturday continues to be debated",
 "retry": false,
@@ -203,6 +208,11 @@
 "body": "Sky Sports pundits Jamie Carragher and Gary Neville have both included Liverpool players in their Premier League team of the season so far",
 "retry": false,
 "ts": "2026-12-22T10:14:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-games-arsenal-tottenham-hotspur-35092045": {
+"body": "Four Liverpool Premier League games have been altered following the latest raft of television changes",
+"retry": false,
+"ts": "2026-12-22T16:06:16Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hit-suspensions-pair-walk-35070063": {
 "body": "Two Liverpool players will miss the Carabao Cup semi-final first leg while one of them, along with a team-mate, has to be careful in the Premier League",
@@ -344,6 +354,11 @@
 "retry": false,
 "ts": "2026-12-18T10:00:00Z"
 },
+"https://www.liverpoolfc.com/news/free-video-watch-inside-training-as-liverpool-prepare-for-visit-to-hull-city": {
+"body": "View a new episode of ‘Inside Training’ as Liverpool prepared for their Boxing Day fixture at Hull City.",
+"retry": false,
+"ts": "2026-12-22T17:06:00Z"
+},
 "https://www.liverpoolfc.com/news/frustrating-gareth-taylor-verdict-liverpool-crystal-palace-wsl": {
 "body": "Gareth Taylor rued an ‘off-colour’ day for Liverpool FC Women as they drew 1-1 against Crystal Palace to wrap up 2026.",
 "retry": false,
@@ -438,6 +453,16 @@
 "body": "Cody Gakpo scored twice to help Liverpool to a 2-1 victory over Tottenham Hotspur in the Premier League on Saturday evening.",
 "retry": false,
 "ts": "2026-12-19T19:31:00Z"
+},
+"https://www.liverpoolfc.com/news/liverpool-arsenal-and-man-united-eyeing-move-for-facundo-herrera": {
+"body": "Liverpool have reportedly entered the race to sign Boca Juniors defender Facundo Herrera, with Manchester United considering a January approach for the highly-rated Argentine youngster amid growing competition for his signature.",
+"retry": false,
+"ts": "2026-12-22T19:08:00Z"
+},
+"https://www.liverpoolfc.com/news/liverpool-fc-squad-christmas-visit-to-alder-hey": {
+"body": "The Liverpool men’s squad made their annual Christmas visit to Alder Hey Children’s Hospital on Tuesday to spread some festive magic.",
+"retry": false,
+"ts": "2026-12-22T21:30:00Z"
 },
 "https://www.liverpoolfc.com/news/liverpool-in-a-nutshell-robbie-fowler-anfield-spion-kop-anniversary": {
 "body": "Robbie Fowler felt the power of Anfield's Spion Kop in all its glory so often from the perspective of the pitch.",
@@ -769,6 +794,11 @@
 "retry": false,
 "ts": "2026-12-22T12:30:59Z"
 },
+"https://www.nytimes.com/athletic/7883242/2026/12/22/ornstein-transfers-man-utd-gibbs-white/": {
+"body": "Our football correspondent answers readers' questions. This week's are on Old Trafford deals, an Anfield takeover and Forest's January plans",
+"retry": false,
+"ts": "2026-12-22T16:00:31Z"
+},
 "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600": {
 "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
 "retry": false,
@@ -808,5 +838,10 @@
 "body": "",
 "retry": false,
 "ts": "2026-12-19T20:20:00Z"
+},
+"https://www.skysports.com/football/news/11669/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games": {
+"body": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
+"retry": false,
+"ts": "2026-12-22T16:15:00Z"
 }
 }

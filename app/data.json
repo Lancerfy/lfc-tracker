@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T16:54:40Z",
- "updatedLabel": "Tue 22 Dec, 4:54pm",
+ "updated": "2026-12-23T08:54:25Z",
+ "updatedLabel": "Wed 23 Dec, 8:54am",
  "fixtures": [
   {
    "id": "hull",
@@ -848,13 +848,73 @@
  ],
  "news": [
   {
-   "date": "22 Dec",
-   "title": "Dominik Szoboszlai is back at right-back for Liverpool - should Andoni Iraola keep him there?",
-   "body": "Against Tottenham Hotspur, Dominik Szoboszlai lined up on the right of the defence for the first time under Liverpool's new head coach, Andoni Iraola",
+   "date": "23 Dec",
+   "title": "Jamie Carragher and Gary Neville overlooked Liverpool star who is now impossible to ignore",
+   "body": "The Sky Sports pundits were assessing the best players from the 2026/27 Premier League season so far",
    "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/dominik-szoboszlai-back-right-back-35084528",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jamie-carragher-gary-neville-overlooked-35091526",
    "tier": 3,
-   "ts": "2026-12-22T16:58:00Z",
+   "ts": "2026-12-23T07:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Liverpool sent January midfield transfer warning as Trey Nyoni situation changes",
+   "body": "Liverpool continue to be linked with Monaco midfielder Lamine Camara ahead of the forthcoming January transfer window",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-january-midfield-transfer-35088770",
+   "tier": 3,
+   "ts": "2026-12-23T06:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Dominik Szoboszlai could be Liverpool's best right-back, right now",
+   "body": "With Nyoni and Mac Allister in form, Iraola's starting XI needs the vice-captain in the back four more than it does in midfield",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7883243/2026/12/23/dominik-szoboszlai-liverpool-andoni-iraola-right-back/",
+   "tier": 2,
+   "ts": "2026-12-23T05:28:52Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Liverpool return debated as Andoni Iraola given new Premier League target",
+   "body": "Liverpool face a busy festive period and three away games mean their Premier League schedule will not be straightforward",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-return-debated-andoni-iraola-35092230",
+   "tier": 3,
+   "ts": "2026-12-23T05:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Reds spread special Christmas cheer on annual visit to Alder Hey",
+   "body": "The Liverpool men’s squad made their annual Christmas visit to Alder Hey Children’s Hospital on Tuesday to spread some festive magic.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-fc-squad-christmas-visit-to-alder-hey",
+   "tier": 1,
+   "ts": "2026-12-22T21:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Liverpool, Arsenal and Man United eyeing move for Facundo Herrera",
+   "body": "Liverpool have reportedly entered the race to sign Boca Juniors defender Facundo Herrera, with Manchester United considering a January approach for the highly-rated Argentine youngster amid growing competition for his signature.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-arsenal-and-man-united-eyeing-move-for-facundo-herrera",
+   "tier": 1,
+   "ts": "2026-12-22T19:08:00Z",
+   "auto": true
+  },
+  {
+   "date": "22 Dec",
+   "title": "Free video | Watch 'Inside Training' as Liverpool prepare for visit to Hull City",
+   "body": "View a new episode of ‘Inside Training’ as Liverpool prepared for their Boxing Day fixture at Hull City.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/free-video-watch-inside-training-as-liverpool-prepare-for-visit-to-hull-city",
+   "tier": 1,
+   "ts": "2026-12-22T17:06:00Z",
    "auto": true
   },
   {
@@ -875,16 +935,6 @@
    "url": "https://www.skysports.com/football/news/11669/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
    "tier": 2,
    "ts": "2026-12-22T16:15:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Liverpool games at Arsenal and Tottenham Hotspur moved after Premier League decision",
-   "body": "Four Liverpool Premier League games have been altered following the latest raft of television changes",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-games-arsenal-tottenham-hotspur-35092045",
-   "tier": 3,
-   "ts": "2026-12-22T16:06:16Z",
    "auto": true
   },
   {
@@ -915,46 +965,6 @@
    "url": "https://www.liverpoolfc.com/news/monaco-ready-to-sell-lamine-camara-to-liverpool-now",
    "tier": 1,
    "ts": "2026-12-22T14:14:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "On sale now | Tickets for LFC Women's Subway Players Cup quarter-final",
-   "body": "Liverpool FC Women will take on Aston Villa in the quarter-finals of the Subway Players Cup at St Helens Stadium - book your tickets now.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/lfc-women-v-aston-villa-subway-players-cup-quarter-final-tickets",
-   "tier": 1,
-   "ts": "2026-12-22T14:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Hull City v Liverpool: Referee and match officials announced",
-   "body": "The match officials for Liverpool’s Premier League fixture at Hull City have been announced.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-referee-and-match-officials-announced",
-   "tier": 1,
-   "ts": "2026-12-22T13:18:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Trent Alexander-Arnold transfer plea made as Liverpool urged to 'explore' £30m return deal",
-   "body": "Former Liverpool winger Jermaine Pennant has urged his old club to make a move to re-sign Trent Alexander-Arnold from Real Madrid as well as look for another left-back",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/trent-alexander-arnold-transfer-plea-35090219",
-   "tier": 3,
-   "ts": "2026-12-22T13:00:16Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Cody Gakpo nominated for Premier League Player of the Matchweek",
-   "body": "Cody Gakpo has been nominated for the latest Premier League Player of the Matchweek award.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/cody-gakpo-nominated-for-premier-league-player-of-the-matchweek",
-   "tier": 1,
-   "ts": "2026-12-22T13:00:00Z",
    "auto": true
   },
   {
@@ -995,16 +1005,6 @@
    "url": "https://www.nytimes.com/athletic/7879027/2026/12/21/premier-league-maguire-referee-var-barcola/",
    "tier": 2,
    "ts": "2026-12-21T12:00:38Z",
-   "auto": true
-  },
-  {
-   "date": "21 Dec",
-   "title": "Liverpool's Milos Kerkez blocking out social media criticism: 'I just don’t need that'",
-   "body": "The Hungary international’s form has been heavily scrutinised since his £40million move to Anfield from Bournemouth 18 months ago.",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7880450/2026/12/21/liverpool-milos-kerkez-social-media/",
-   "tier": 2,
-   "ts": "2026-12-21T12:00:22Z",
    "auto": true
   },
   {
@@ -1123,16 +1123,6 @@
    "body": "Liverpool won 4-2 but Bournemouth created more: 22 shots to 17 and 58% of the ball. Liverpool were clinical, with four goals from five shots on target. Muñoz played centrally and scored twice, which gives Iraola another option up front over a busy festive run.",
    "src": "Yahoo Sports (EPL Index)",
    "url": "https://sports.yahoo.com/soccer/articles/liverpool-4-2-bournemouth-iraola-221800376.html"
-  },
-  {
-   "date": "17 Dec",
-   "title": "Carabao Cup semis confirmed as four HUGE fixture pile-ups revealed",
-   "body": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/11669/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-   "tier": 2,
-   "ts": "2026-12-17T22:21:00Z",
-   "auto": true
   },
   {
    "date": "16 Dec",
