@@ -209,6 +209,11 @@
 "retry": false,
 "ts": "2026-12-22T10:14:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/hull-city-boss-admits-needs-35095646": {
+"body": "Liverpool head to the MKM Stadium to take on Hull City on Boxing Day",
+"retry": false,
+"ts": "2026-12-23T11:48:22Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/jamie-carragher-gary-neville-overlooked-35091526": {
 "body": "The Sky Sports pundits were assessing the best players from the 2026/27 Premier League season so far",
 "retry": false,
@@ -344,10 +349,20 @@
 "retry": false,
 "ts": "2026-12-19T09:30:00Z"
 },
+"https://www.liverpoolfc.com/news/beata-olsson-liverpool-on-wsl-player-of-the-month-shortlist": {
+"body": "Beata Olsson has been nominated for the Barclays Women's Super League Player of the Month award.",
+"retry": false,
+"ts": "2026-12-23T11:00:00Z"
+},
 "https://www.liverpoolfc.com/news/beata-olsson-wins-liverpool-fc-women-player-of-the-month-award": {
 "body": "Beata Olsson has won Liverpool FC Women's Standard Chartered Player of the Month award for November.",
 "retry": false,
 "ts": "2026-12-18T17:00:00Z"
+},
+"https://www.liverpoolfc.com/news/bristol-city-v-liverpool-women-fa-cup-fixture-details": {
+"body": "Fixture details for Liverpool’s trip to face Bristol City in the fourth round of the Women's FA Cup have been confirmed.",
+"retry": false,
+"ts": "2026-12-23T10:33:00Z"
 },
 "https://www.liverpoolfc.com/news/clapping-opposition-goalkeepers-history-unique-kop-tradition-liverpool-anfield": {
 "body": "It’s a unique tradition that dates back decades.",
@@ -368,6 +383,11 @@
 "body": "Cody Gakpo was pleased to help guide Liverpool to a 'very important' 2-1 win over Tottenham Hotspur in the Premier League.",
 "retry": false,
 "ts": "2026-12-19T20:14:00Z"
+},
+"https://www.liverpoolfc.com/news/cody-gakpo-wins-premier-league-player-of-the-matchweek-prize": {
+"body": "Cody Gakpo is the winner of the latest Premier League Player of the Matchweek prize.",
+"retry": false,
+"ts": "2026-12-23T13:00:00Z"
 },
 "https://www.liverpoolfc.com/news/coming-soon-the-kop-a-new-lfc-original-celebrates-120-years-of-anfield-famous-stand": {
 "body": "A brand-new LFC Original film telling the most comprehensive history of Anfield’s famous Kop will be released on All Red Video on Wednesday.",
@@ -419,6 +439,11 @@
 "retry": false,
 "ts": "2026-12-22T13:18:00Z"
 },
+"https://www.liverpoolfc.com/news/in-numbers-120-years-of-the-kop-records-goals-late-winners": {
+"body": "To mark the 120th anniversary of the Kop, here is the history of Anfield’s world-renowned stand in numbers.",
+"retry": false,
+"ts": "2026-12-23T11:00:00Z"
+},
 "https://www.liverpoolfc.com/news/inside-anfield-liverpool-4-2-bournemouth-unseen-footage-carabao-cup": {
 "body": "Take in a new view of Liverpool's victory over AFC Bournemouth in the Carabao Cup with the latest 'Inside Anfield'.",
 "retry": false,
@@ -453,6 +478,11 @@
 "body": "Sign up to a new Fantasy Premier League spanning across the festive period.",
 "retry": false,
 "ts": "2026-12-17T15:00:00Z"
+},
+"https://www.liverpoolfc.com/news/khiara-keating-liverpool-nominated-wsl-save-of-the-month-award": {
+"body": "Khiara Keating has been shortlisted for the Barclays Women's Super League Save of the Month award for December.",
+"retry": false,
+"ts": "2026-12-23T14:00:00Z"
 },
 "https://www.liverpoolfc.com/news/lfc-and-kodansha-to-project-iconic-anime-film-onto-anfield-on-saturday": {
 "body": "Liverpool FC and Kodansha will collaborate on a unique projection onto Anfield ahead of Saturday’s match against Tottenham Hotspur.",
@@ -548,6 +578,11 @@
 "body": "Here is how to follow Liverpool’s Premier League fixture against Tottenham Hotspur at Anfield on Saturday.",
 "retry": false,
 "ts": "2026-12-17T14:00:00Z"
+},
+"https://www.liverpoolfc.com/news/liverpool-working-on-first-major-january-signing-as-new-update-revealed": {
+"body": "Liverpool are reportedly working on a deal to sign Lamine Camara ahead of the January transfer window.",
+"retry": false,
+"ts": "2026-12-23T14:04:00Z"
 },
 "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability": {
 "body": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad. ​​​​​​Last updated on December 11.",

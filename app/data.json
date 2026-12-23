@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T12:34:27Z",
- "updatedLabel": "Wed 23 Dec, 12:34pm",
+ "updated": "2026-12-23T14:09:12Z",
+ "updatedLabel": "Wed 23 Dec, 2:09pm",
  "fixtures": [
   {
    "id": "hull",
@@ -849,12 +849,82 @@
  "news": [
   {
    "date": "23 Dec",
+   "title": "Liverpool working on first major January signing as new update revealed",
+   "body": "Liverpool are reportedly working on a deal to sign Lamine Camara ahead of the January transfer window.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-working-on-first-major-january-signing-as-new-update-revealed",
+   "tier": 1,
+   "ts": "2026-12-23T14:04:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Khiara Keating nominated for WSL Save of the Month award",
+   "body": "Khiara Keating has been shortlisted for the Barclays Women's Super League Save of the Month award for December.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/khiara-keating-liverpool-nominated-wsl-save-of-the-month-award",
+   "tier": 1,
+   "ts": "2026-12-23T14:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Andoni Iraola press conference LIVE - Virgil van Dijk injury latest, Liverpool team news",
+   "body": "Andoni Iraola is facing the press at the AXA Training Centre ahead of Liverpool's Boxing Day trip to Hull City",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-press-conference-live-35096110",
+   "tier": 3,
+   "ts": "2026-12-23T13:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Cody Gakpo wins Premier League Player of the Matchweek prize",
+   "body": "Cody Gakpo is the winner of the latest Premier League Player of the Matchweek prize.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/cody-gakpo-wins-premier-league-player-of-the-matchweek-prize",
+   "tier": 1,
+   "ts": "2026-12-23T13:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
    "title": "Hull City boss admits he needs 'Plan B' against Liverpool as full-backs and Oli McBurnie out",
    "body": "Liverpool head to the MKM Stadium to take on Hull City on Boxing Day",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/hull-city-boss-admits-needs-35095646",
    "tier": 3,
    "ts": "2026-12-23T11:48:22Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "In numbers | 120 years of the Kop - records, goals, late winners and more",
+   "body": "To mark the 120th anniversary of the Kop, here is the history of Anfield’s world-renowned stand in numbers.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/in-numbers-120-years-of-the-kop-records-goals-late-winners",
+   "tier": 1,
+   "ts": "2026-12-23T11:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Beata Olsson on WSL Player of the Month shortlist",
+   "body": "Beata Olsson has been nominated for the Barclays Women's Super League Player of the Month award.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/beata-olsson-liverpool-on-wsl-player-of-the-month-shortlist",
+   "tier": 1,
+   "ts": "2026-12-23T11:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Bristol City v Liverpool: Women's FA Cup fourth round fixture details",
+   "body": "Fixture details for Liverpool’s trip to face Bristol City in the fourth round of the Women's FA Cup have been confirmed.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/bristol-city-v-liverpool-women-fa-cup-fixture-details",
+   "tier": 1,
+   "ts": "2026-12-23T10:33:00Z",
    "auto": true
   },
   {
@@ -869,82 +939,12 @@
   },
   {
    "date": "23 Dec",
-   "title": "Gareth Taylor column | Reflections on 2026 and a special Christmas message",
-   "body": "In his final column of 2026, Liverpool FC Women head coach Gareth Taylor reflects on the year that has passed, looks ahead to 2027 and has a Christmas message for supporters.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/gareth-taylor-column-reflections-2026-christmas-message",
-   "tier": 1,
-   "ts": "2026-12-23T09:45:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Clapping opposition goalkeepers: The history of a unique Kop tradition",
-   "body": "It’s a unique tradition that dates back decades.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/clapping-opposition-goalkeepers-history-unique-kop-tradition-liverpool-anfield",
-   "tier": 1,
-   "ts": "2026-12-23T09:30:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Jamie Carragher and Gary Neville overlooked Liverpool star who is now impossible to ignore",
-   "body": "The Sky Sports pundits were assessing the best players from the 2026/27 Premier League season so far",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jamie-carragher-gary-neville-overlooked-35091526",
-   "tier": 3,
-   "ts": "2026-12-23T07:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
    "title": "Dominik Szoboszlai could be Liverpool's best right-back, right now",
    "body": "With Nyoni and Mac Allister in form, Iraola's starting XI needs the vice-captain in the back four more than it does in midfield",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7883243/2026/12/23/dominik-szoboszlai-liverpool-andoni-iraola-right-back/",
    "tier": 2,
    "ts": "2026-12-23T05:28:52Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Reds spread special Christmas cheer on annual visit to Alder Hey",
-   "body": "The Liverpool men’s squad made their annual Christmas visit to Alder Hey Children’s Hospital on Tuesday to spread some festive magic.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-fc-squad-christmas-visit-to-alder-hey",
-   "tier": 1,
-   "ts": "2026-12-22T21:30:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Liverpool, Arsenal and Man United eyeing move for Facundo Herrera",
-   "body": "Liverpool have reportedly entered the race to sign Boca Juniors defender Facundo Herrera, with Manchester United considering a January approach for the highly-rated Argentine youngster amid growing competition for his signature.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-arsenal-and-man-united-eyeing-move-for-facundo-herrera",
-   "tier": 1,
-   "ts": "2026-12-22T19:08:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Free video | Watch 'Inside Training' as Liverpool prepare for visit to Hull City",
-   "body": "View a new episode of ‘Inside Training’ as Liverpool prepared for their Boxing Day fixture at Hull City.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/free-video-watch-inside-training-as-liverpool-prepare-for-visit-to-hull-city",
-   "tier": 1,
-   "ts": "2026-12-22T17:06:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "'Nice one' - Liverpool FC reduces ticket prices for Carabao Cup semi-final",
-   "body": "Liverpool FC continues its ‘Nice One’ Christmas campaign – football’s biggest ever thank you to fans – with specially reduced ticket pricing for the Carabao Cup semi-final against Crystal Palace on Wednesday January 13.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/nice-one-liverpool-fc-reduces-ticket-prices-for-carabao-cup-semi-final",
-   "tier": 1,
-   "ts": "2026-12-22T16:45:00Z",
    "auto": true
   },
   {

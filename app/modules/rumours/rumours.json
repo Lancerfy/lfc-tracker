@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:22:03Z",
+ "updated": "2026-12-23T14:18:15Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -773,7 +773,7 @@
     }
    ],
    "auto": true,
-   "last_seen": "2026-12-21T13:58:14Z",
+   "last_seen": "2026-12-20T23:51:00Z",
    "replaces": "chiesa_out"
   },
   {
@@ -793,10 +793,6 @@
     {
      "title": "ESPN: Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
      "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai"
-    },
-    {
-     "title": "ESPN: Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVZyMXBUWngtYjQ0SHA3LTlwcjF1MTA2OTc2SmY5RjQzMlMyTmZURV9ZdkJta2NtSE1ZcGNqU0l3cHRWZEV3NlU2Q3J6WHVXN0tVYnZ5LVZORVJWTWpoMXoyLThGQXhwUFptVnBVQUk0NHRrdEpqWk5nSVRRUFl6Q3NockZwenZzRklkajZYQ2V3TjRpa3ZEaEVGZ3VubUhXX2pJ?oc=5"
     }
    ],
    "auto": true,
