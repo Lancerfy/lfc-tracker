@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T11:14:47Z",
- "updatedLabel": "Wed 23 Dec, 11:14am",
+ "updated": "2026-12-23T12:34:27Z",
+ "updatedLabel": "Wed 23 Dec, 12:34pm",
  "fixtures": [
   {
    "id": "hull",
@@ -849,6 +849,16 @@
  "news": [
   {
    "date": "23 Dec",
+   "title": "Hull City boss admits he needs 'Plan B' against Liverpool as full-backs and Oli McBurnie out",
+   "body": "Liverpool head to the MKM Stadium to take on Hull City on Boxing Day",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/hull-city-boss-admits-needs-35095646",
+   "tier": 3,
+   "ts": "2026-12-23T11:48:22Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
    "title": "Rio Ngumoha sets Liverpool target amid contract uncertainty - 'I've always said it'",
    "body": "Rio Ngumoha has outlined his desire to win the Premier League as a Liverpool player inside the next five years",
    "src": "Liverpool Echo",
@@ -885,16 +895,6 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jamie-carragher-gary-neville-overlooked-35091526",
    "tier": 3,
    "ts": "2026-12-23T07:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Liverpool sent January midfield transfer warning as Trey Nyoni situation changes",
-   "body": "Liverpool continue to be linked with Monaco midfielder Lamine Camara ahead of the forthcoming January transfer window",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-january-midfield-transfer-35088770",
-   "tier": 3,
-   "ts": "2026-12-23T06:00:00Z",
    "auto": true
   },
   {
@@ -1105,16 +1105,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cmj4r4x5x8yyo",
    "tier": 2,
    "ts": "2026-12-18T16:47:00Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
-   "body": "Liverpool face Spurs, live on Sky Sports at Anfield on Saturday, in a meeting between two sides in transition.",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/11669/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
-   "tier": 2,
-   "ts": "2026-12-18T11:47:00Z",
    "auto": true
   },
   {
