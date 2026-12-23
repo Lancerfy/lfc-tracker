@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T16:53:58Z",
- "updatedLabel": "Wed 23 Dec, 4:53pm",
+ "updated": "2026-12-23T17:53:53Z",
+ "updatedLabel": "Wed 23 Dec, 5:53pm",
  "fixtures": [
   {
    "id": "hull",
@@ -1095,16 +1095,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo",
    "tier": 2,
    "ts": "2026-12-19T19:24:58Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-   "body": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
-   "tier": 2,
-   "ts": "2026-12-18T17:19:03Z",
    "auto": true
   },
   {

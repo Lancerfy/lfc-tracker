@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:50:41Z",
+ "updated": "2026-12-23T17:50:23Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -193,7 +193,7 @@
    "competition": "Premier League",
    "kickoff_confirmed": true,
    "chance_at_0_credits": "very_low",
-   "sale_status": "On now: Additional Members Sale, registered members only (opened 11am Wed 23 Dec). Open to you at 0 credits: Additional Members Sale, registered members only.",
+   "sale_status": "On now: Additional Members Sale, registered members only (opened 11am Wed 23 Dec). Nothing for 0 credits so far.",
    "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
    "what_to_watch": "Watch the Additional Members Sale announcement. 0 credits allowed) opens about two weeks before each home league match.",
    "buy_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-coventry-english-premier-league-20270201",
@@ -202,7 +202,7 @@
     "https://www.liverpoolfc.com/info/all-members-tickets"
    ],
    "in_under4_ballot_list": true,
-   "sale_status_auto": "2026-12-23T11:10:24Z"
+   "sale_status_auto": "2026-12-23T17:50:23Z"
   },
   {
    "date": "2027-01-05",

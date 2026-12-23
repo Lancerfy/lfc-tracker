@@ -39,6 +39,11 @@
 "retry": false,
 "ts": "2026-12-16T11:34:08Z"
 },
+"https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o": {
+"body": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
+"retry": false,
+"ts": "2026-12-23T15:34:40Z"
+},
 "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o": {
 "body": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
 "retry": false,
@@ -99,6 +104,11 @@
 "retry": false,
 "ts": "2026-12-20T10:06:35Z"
 },
+"https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool": {
+"body": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
+"retry": false,
+"ts": "2026-12-23T16:35:09Z"
+},
 "https://www.liverpoolecho.co.uk/news/liverpool-news/alisson-becker-wife-welcome-new-35076164": {
 "body": "Fans are hopeful the update is a sign the Brazilian will soon put pen to paper on a new deal",
 "retry": false,
@@ -138,6 +148,11 @@
 "body": "Andoni Iraola was speaking to the media after Liverpool's 2-1 home win over Tottenham Hotspur in the Premier League",
 "retry": false,
 "ts": "2026-12-20T01:00:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-hugo-ekitike-35097593": {
+"body": "Andoni Iraola on Hugo Ekitike, Giovanni Leoni and Conor Bradley's respective returns from long-term injury",
+"retry": false,
+"ts": "2026-12-23T15:22:16Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-new-liverpool-luxury-35068149": {
 "body": "A look at how Liverpool could line-up when they host Tottenham Hotspur in the Premier League this weekend",
@@ -883,6 +898,11 @@
 "body": "With Nyoni and Mac Allister in form, Iraola's starting XI needs the vice-captain in the back four more than it does in midfield",
 "retry": false,
 "ts": "2026-12-23T05:28:52Z"
+},
+"https://www.nytimes.com/athletic/7885834/2026/12/23/liverpool-team-news-leoni-ekitike/": {
+"body": "Leoni has not featured since tearing his anterior cruciate ligament on his debut for the club in September 2025.",
+"retry": false,
+"ts": "2026-12-23T15:12:43Z"
 },
 "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600": {
 "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
