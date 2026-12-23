@@ -68,8 +68,7 @@ check(not any(x["player"].startswith("Trent") for x in ar), "a hand-checked deni
 check(all(isinstance(x["score"], int) and 0 <= x["score"] <= 100 and x["show_in_app"] == (x["score"] >= 60 and x["status"] != "denied") for x in ar), "scores 0-100 and shown only at 60+")
 check(all(l["url"].startswith("https://") for x in ar for l in x["links"]), "rumour links are https")
 check(all(x["status"] in ("interest", "single_source", "denied") and "not yet checked by hand" in x["verdict"] or x["status"] == "denied" for x in ar), "automatic rumours say they're unchecked")
-vd = next((x for x in ar if x["player"] == "Van Dijk"), None)
-check(vd is not None and vd["status"] == "denied" and vd["original_source"] == "romano" and vd["score"] == 75, "Romano via a fan site: credited to Romano, -10, 'impossible' marked as played down")
+check(not any(x["player"] == "Van Dijk" and x["show_in_app"] for x in ar), "Van Dijk's 'impossible' exit, seen only on fan sites, is never shown as a rumour")
 check(not any(x["player"] in ("Irishman", "Fifa", "Steven Gerrard", "Slot", "Pedro Marques") for x in ar), "no pundits, staff or non-names as players")
 check(all(x["original_source"] != "fan_sites" for x in ar), "fan sites never the credited source")
 
@@ -180,8 +179,8 @@ cases = [
     ("Andoni Iraola on what made Liverpool change Trey Nyoni plan before £30m interest", "Liverpool Echo", False, None),
     ("Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai", "ESPN", False, "Szoboszlai"),
     ("James McConnell admits he may leave Liverpool in search of more playing time", "ESPN", False, "McConnell"),
-    ("Fabrizio Romano reveals the truth behind Rio Ngumoha's potential Liverpool exit", "Anfield Index", True, "Ngumoha"),
-    ("Alisson has 'good chance' to stay at Liverpool beyond this season despite Inter links — Romano", "Tribuna.com", True, "Alisson"),
+    ("Fabrizio Romano reveals the truth behind Rio Ngumoha's potential Liverpool exit", "Anfield Index", True, None),    # fan site
+    ("Alisson has 'good chance' to stay at Liverpool beyond this season despite Inter links — Romano", "Tribuna.com", True, None),  # aggregator
     ("Andy Robertson open to a sensational return to Liverpool in January", "The Athletic", False, "Robertson"),
 ]
 items8 = [{"title": t, "body": "", "url": f"https://www.espn.com/x{i}", "src": src, "t": now8, "by": "", "via_google": g, "liverpool_feed": not g}
@@ -192,6 +191,33 @@ for t, _, _, want in cases:
     who = got.get(t)
     check((who is None) if want is None else (who is not None and who.endswith(want)),
           f"rumours: {'dropped' if want is None else 'kept as ' + want}: {t[:60]}")
+# 9. 23 Dec: false rumours found in the live tab, and genuine ones that must still come through
+cases = [
+    ("Alexander Isak needs 'killer move' as Liverpool striker urged to follow Florian Wirtz - 'seems to stop'", "Liverpool Echo", False, None),
+    ("Bye-bye Barcola: Fabrizio Romano confirms Liverpool talks to sign Real Madrid star", "Football FanCast", True, None),
+    ("Liverpool in talks to sign Real Madrid star as Barcola faces battle for his place", "Mirror", True, None),
+    ("Liverpool: Romano reveals Van Dijk's 'first choice' option as Barcelona decide on January deal", "Football365", True, None),
+    ("Trey Nyoni signs new Liverpool contract through June 2032, Romano reports", "Digg", True, None),
+    ("Liverpool sent January midfield transfer warning as Trey Nyoni situation changes", "Liverpool Echo", False, None),
+    ("Federico Chiesa has decided to leave Liverpool in the January transfer window", "Daily Mirror", True, None),   # no rated reporter named
+    ("Federico Chiesa ready to leave Liverpool in January as Fabrizio Romano confirms Serie A priority", "Mirror", True, "Chiesa"),
+    ("Liverpool latest: Bayern target Ngumoha provides update on his future", "Sky Sports", False, "Ngumoha"),
+    ("Rio Ngumoha facing decision over Liverpool ambition as contract clock ticks", "Liverpool Echo", False, "Ngumoha"),
+    ("Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai", "ESPN", False, "Szoboszlai"),
+    ("Liverpool make contact over Bournemouth midfielder Alex Scott", "The Athletic", False, "Scott"),
+]
+items9 = [{"title": t, "body": "", "url": f"https://www.espn.com/y{i}", "src": src, "t": now8, "by": "", "via_google": g, "liverpool_feed": not g}
+          for i, (t, src, g, _) in enumerate(cases)]
+rm9 = dict(orig_r, rumours=[r for r in orig_r["rumours"] if not r.get("auto") and r.get("player") not in ("Alex Scott", "Federico Chiesa")])
+got = {}
+for r in nf.build_rumours(items9, rm9, orig_d, now8):
+    for l in r["links"]: got[l["title"].split(": ", 1)[-1]] = r["player"]
+    got[r["headline"]] = r["player"]
+for t, _, _, want in cases:
+    who = got.get(t)
+    check((who is None) if want is None else (who is not None and who.endswith(want)),
+          f"rumours 23 Dec: {'dropped' if want is None else 'kept as ' + want}: {t[:60]}")
+
 check(all(str(r.get("player") or "").strip() for r in orig_r["rumours"]), "every rumour in the file names a player (the club is never a rumour)")
 w = setup(); rf = w / "modules/rumours/rumours.json"; rmj = json.loads(rf.read_text())
 rmj["rumours"].append({"id": "club_quote", "player": None, "status": "on_record", "score": 100, "show_in_app": True, "headline": "Iraola: the club is working on the January market"})

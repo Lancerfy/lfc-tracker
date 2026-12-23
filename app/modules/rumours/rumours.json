@@ -754,53 +754,19 @@
    "last_seen": "2026-12-23T10:19:40Z"
   },
   {
-   "id": "auto-nyoni",
-   "player": "Nyoni",
-   "direction": "contract",
-   "headline": "Liverpool sent January midfield transfer warning as Trey Nyoni situation changes",
-   "status": "interest",
-   "original_source": "doyle",
-   "first_reported_by": "Liverpool Echo",
-   "date": "2026-12-21",
-   "score": 80,
-   "show_in_app": true,
-   "verdict": "Talks or a bid reported. Real, but deals can still collapse. Found automatically; not yet checked by hand.",
-   "backed_by": [
-    "Fabrizio Romano"
-   ],
-   "links": [
-    {
-     "title": "Ian Doyle via Liverpool Echo: Liverpool sent January midfield transfer warning as Trey Nyoni situation changes",
-     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-january-midfield-transfer-35088770"
-    },
-    {
-     "title": "Fabrizio Romano via Digg: Trey Nyoni signs new Liverpool contract through June 2032, Romano reports",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1YOHNYenhlV1pDY254NTBlc0F2T28wVVQ3anRHbkQyMy1kRnRSMWtEWk5zQUt2akZMaUl0Q3dCZW9xenpIbHBB?oc=5"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-23T06:00:00Z"
-  },
-  {
    "id": "auto-chiesa",
    "player": "Federico Chiesa",
    "direction": "out",
-   "headline": "Federico Chiesa ready to leave Liverpool in January as Fabrizio Romano confirms Serie A priority",
-   "status": "interest",
-   "original_source": "romano",
-   "first_reported_by": "Dave.Sport",
+   "headline": "Federico Chiesa has decided to leave Liverpool in the January transfer window - Daily Mirror",
+   "status": "single_source",
+   "original_source": "Sky Sports",
+   "first_reported_by": "Sky Sports",
    "date": "2026-12-20",
-   "score": 80,
+   "score": 75,
    "show_in_app": true,
    "verdict": "Exit talk: reported to want out or to be available. No deal agreed yet. Found automatically; not yet checked by hand.",
-   "backed_by": [
-    "Sky Sports"
-   ],
+   "backed_by": [],
    "links": [
-    {
-     "title": "Fabrizio Romano via Dave.Sport: Federico Chiesa ready to leave Liverpool in January as Fabrizio Romano confirms Serie A priority",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kVmtNNWt1VnlYVVBLN1EwbXpYNXMwcXhtTHpGdmdodW9FNWdLT3lpR2tDNVZQclY4dzFiR3pIWkgyaG1aSWZobmVyNUMybXh4NThnRnprQ1lGaWc0Q2JwYV8yZXhRVjMxREswQmFVbFo?oc=5"
-    },
     {
      "title": "Sky Sports: Federico Chiesa has decided to leave Liverpool in the January transfer window - Daily Mirror",
      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaVpTblpLWnlfekNJUmlTT1FCTmIyelhZWExhRlhULXhJd0tSdG54dlF0VFU3MDFUTEU3NlZGQUQ5cmpwSWtMNEZ4dVhmeGZ5UDhzX3JCZmhISDBuOFk0SDNjMFZweUZ5QkJTZmRiUzZjVk1TbkwxanN6WlprLTQwcDExMVZhYXlmUEZXODVNZWxjNHA4OE9LRDRIb0t2UkdfUGg2YVNHUm55aFpYYUNIcXU3cTRjWlNNQ25CaGg3MGVIa2dpOW1DTW5Mbll4XzdoeVZwcnIyYmM0bjBYTFY0VkFGY0hILW9xMjYwcjZBNzRKSUdCVTV4V281SkFLdUdtRGlPYjIyOVhZZ3VqV0hYbVpB?oc=5"
@@ -809,72 +775,6 @@
    "auto": true,
    "last_seen": "2026-12-21T13:58:14Z",
    "replaces": "chiesa_out"
-  },
-  {
-   "id": "auto-isak",
-   "player": "Isak",
-   "direction": "out",
-   "headline": "Alexander Isak needs 'killer move' as Liverpool striker urged to follow Florian Wirtz - 'seems to stop'",
-   "status": "single_source",
-   "original_source": "doyle",
-   "first_reported_by": "Liverpool Echo",
-   "date": "2026-12-22",
-   "score": 75,
-   "show_in_app": true,
-   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "Ian Doyle via Liverpool Echo: Alexander Isak needs 'killer move' as Liverpool striker urged to follow Florian Wirtz - 'seems to stop'",
-     "url": "https://www.liverpoolecho.co.uk/sport/football/alexander-isak-needs-killer-move-35088696"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-22T11:43:00Z"
-  },
-  {
-   "id": "auto-dijk",
-   "player": "Van Dijk",
-   "direction": "out",
-   "headline": "Liverpool: Romano reveals Van Dijk's 'first choice' option as Barcelona decide on January deal",
-   "status": "single_source",
-   "original_source": "romano",
-   "first_reported_by": "Football365",
-   "date": "2026-12-17",
-   "score": 75,
-   "show_in_app": true,
-   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "Fabrizio Romano via Football365: Liverpool: Romano reveals Van Dijk's 'first choice' option as Barcelona decide on January deal",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObGpMZGhVZG9oU2huRWJ2OWp0M1N0LWJ6VWZjLWItWUl5blF5WWlrUmdvVDhRS2FVSnhjWlEzTnhSZV9hRlFjRHB0YnNoSTFlN18yOGdnQUpLX3ItZFRfT21yM3haeUVVVWt0WjdFbVBES0FCX0JCYzdrLVpWNzdPaGNuRG9HcElLRVRINXJkaV9YZw?oc=5"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-17T09:42:54Z"
-  },
-  {
-   "id": "auto-barcola",
-   "player": "Barcola",
-   "direction": "out",
-   "headline": "Bye-bye Barcola: Fabrizio Romano confirms Liverpool talks to sign Real Madrid star",
-   "status": "single_source",
-   "original_source": "romano",
-   "first_reported_by": "Football FanCast",
-   "date": "2026-12-18",
-   "score": 75,
-   "show_in_app": true,
-   "verdict": "Talks or a bid reported. Real, but deals can still collapse. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "Fabrizio Romano via Football FanCast: Bye-bye Barcola: Fabrizio Romano confirms Liverpool talks to sign Real Madrid star",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTUo3ZmphYzF6aHRpdzZJSktrN0xkUWt3T2JCOE5yMm5SRE9IdmFJaHNCTXN6a21SbUJQVm80MU56Nlp6WUR1NklPRFRTVDJ3M1RXUE9TbnFGaEk3OVU5VW5TWnVVYjFtcVZIN1BiaE1zVXZzS3V0VlVjV3kwVUthSGlEYUIxMHY2ZlkzMUx2bzhwSm8?oc=5"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-18T20:40:12Z"
   },
   {
    "id": "auto-szoboszlai",

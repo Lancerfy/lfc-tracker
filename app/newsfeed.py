@@ -260,15 +260,37 @@ def merge_news(old, auto, now):
 
 # ---------- rumours ----------
 # Decided on the headline alone: bodies mention transfers in passing far too often.
-TRANSFER = re.compile(r"\b(transfers?|deal|links?|linked|join(s|ing|ed)?|leave|stay(s|ing)?|move|sign(s|ing|ed)?|bids?|targets?|targeted|interest(ed)?|eye(s|ing)?|monitor(s|ing)?|loan|swoop|"
-                      r"offers? (?:for|of|from|to)|(?:made|make|submit\w*|reject\w*|accept\w*|turn\w* down) (?:an? )?offer|fee|talks|here we go|contract|renew(al|s)?|extension|new deal|exit|approach(es)?|enquir\w*|"
-                      r"set to join|rejoin\w*|return to (liverpool|anfield)|(liverpool|anfield) return|move to|move for|pursuit|chase|keen on|release clause|£\d+m|€\d+m|\d+m (fee|bid|offer|deal))\b", re.I)
+# Decided on the headline, so only words that mean a player is moving (or his contract) count. Loose words
+# such as "move", "deal", "links", "update", "future", "situation" or a bare "transfer" are not enough: they
+# let in features like "Isak needs his 'killer move'" (23 Dec).
+TRANSFER = re.compile(r"\b(join(s|ing)?|set to join|leave|leaving|exit|departure|sale|sell|sold|wants? out|loan (move|deal|exit|spell|switch)|"
+                      r"sign(s|ing)?|bids?|bid for|targets?|targeted|interest (in|from)|interested in|eye(s|ing)?|monitor(s|ing)?|scout(s|ing|ed)?|swoop|"
+                      r"offers? (?:for|of|from|to)|(?:made|make|submit\w*|reject\w*|accept\w*|turn\w* down) (?:an? )?offer|fee|talks|here we go|"
+                      r"contract|renew(al|s)?|extension|new deal|approach(es|ed)?|(made|make|making) contact|contacted|enquir\w*|stay (at|beyond)|to stay|linked with|"
+                      r"rejoin\w*|return to (liverpool|anfield)|(liverpool|anfield) return|move to|move for|move away|transfer (to|from|bid|fee|talks|target|interest|request)|"
+                      r"pursuit|chase|keen on|release clause|£\d+m|€\d+m|\d+m (fee|bid|offer|deal))\b", re.I)
 NOT_TRANSFER = re.compile(r"\b(injur\w*|press conference|team news|line-?ups?|ratings|report:|\d-\d|draw|tickets?|kit|director|"
                           r"coach(ing)?|staff|role|payment|prize|revenue|data breach|women|academy|u21|u18)\b", re.I)
 # News about transfers rather than rumours: interviews and press-conference answers, looking back, punditry.
 NEWS_NOT_RUMOUR = re.compile(r"\b(opens? up|explains?|explained|reflects?|recalls?|looks? back|reveals? why|on why|behind (his|the|their) (exit|departure|move)|"
                              r"why (he|i) (left|joined)|admission|sidesteps?|point made|odd reality|national media|pundits?|verdict|column|"
-                             r"analysis|opinion|ratings?|interview|breaks? silence|i'?m not|regrets?)\b", re.I)
+                             r"analysis|opinion|ratings?|interview|breaks? silence|i'?m not|regrets?|urged|needs|must|should|told to|lesson|reminder|"
+                             r"killer|dry spell|drought|in form|form|confidence|celebrat\w*|tactic\w*|sums up|what (it|this) means|ranked|ranking|xi|"
+                             r"if (he|they|liverpool) (were|was)|would have to|could be forced)\b", re.I)
+# Fan-site openers ("Bye-bye Barcola: ...") and headlines whose real subject is an unnamed player ("talks to sign
+# Real Madrid star"): the player the headline names is not the one moving (23 Dec, Barcola).
+CLICKBAIT = re.compile(r"^\s*(bye[- ]bye|goodbye|farewell|so long|adios|ciao)\b|\b(could spell the end|bad news for|blow for|"
+                       r"replace(ment)? for|rival for|competition for|threat to|pushed out|ousted)\b", re.I)
+UNNAMED_TARGET = re.compile(r"\b(sign(ing)?|bid for|move for|swoop for|targets?|pursuit of|talks (for|over|to sign)|chase for|interest in|want)\s+"
+                            r"(?:an?\s+|the\s+)?(?:[A-Z][\w'’.-]*\s+){0,3}(star|ace|wonderkid|starlet|forward|midfielder|defender|winger|striker|"
+                            r"goalkeeper|keeper|talent|teenager|youngster|full-back|centre-back|man|player|prodigy|sensation)\b")
+# Google News reaches every site. Only outlets that report rather than recycle are used from it; fan sites and
+# aggregators (Football FanCast, Anfield Index, Tribuna, Digg, Football365, Dave.Sport...) rewrite reporters' words
+# into headlines the article doesn't support.
+GN_OUTLETS = ("bbc", "sky sports", "the athletic", "the new york times", "espn", "liverpool echo", "the times", "the telegraph",
+              "the guardian", "the independent", "daily mail", "mail online", "mirror", "evening standard", "inews", "the i paper",
+              "reuters", "associated press", "football italia", "gazzetta", "corriere dello sport", "tuttosport", "sky sport", "marca",
+              "as.com", "mundo deportivo", "l'equipe", "kicker", "bild", "the sun")
 # "<Name> says/drops/admits..." at the start of a headline: someone talking (a coach, pundit or ex-player)
 SPEAKS = re.compile(r"^\s*(?:'s\s+)?(says|said|admits?|drops?|hints?|reveals?|explains?|insists?|responds?|claims?|opens? up|on (what|why|how|the|his|her|their|liverpool|[A-Z]\w+)|"
                     r"makes?|offers?|sends?|speaks?|discusses|addresses|gives|issues|delivers|names|praises|hails|backs|reflects|recalls|sidesteps|"
@@ -422,6 +444,8 @@ def build_rumours(items, rm, data, now):
         if x["src"] != "Fabrizio Romano (YouTube)" and "liverpool" not in norm(txt) and not x.get("liverpool_feed"): continue
         if x["src"] == "Fabrizio Romano (YouTube)" and not re.search(r"\b(liverpool|lfc)\b", norm(x["title"])): continue
         if NEWS_NOT_RUMOUR.search(x["title"]) or speaker_led(x["title"], squad_keys, staff): continue
+        if CLICKBAIT.search(x["title"]) or UNNAMED_TARGET.search(x["title"]): continue
+        if x.get("via_google") and not any(o in norm(x["src"]) for o in GN_OUTLETS): continue
         c = credit(x, sources)
         if not c: continue
         names = [n for n in candidate_names(x["title"], known) if norm(n) not in staff]
@@ -449,8 +473,8 @@ def build_rumours(items, rm, data, now):
         first = min(g, key=lambda x: x["t"])
         links, seen = [], set()
         for x in sorted(g, key=lambda x: -x["score"]):
-            if x["url"] in seen: continue
-            seen.add(x["url"])
+            if x["url"] in seen or norm(x["title"]) in seen: continue      # same story via Google News: list it once
+            seen.update((x["url"], norm(x["title"])))
             links.append({"title": clean(f"{x['credit_name'] if x['credit_name'] != x['src'] else x['src']}"
                                           f"{' via ' + x['src'] if x['credit_name'] != x['src'] else ''}: {x['title']}", 160), "url": x["url"]})
         out.append({
