@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:04:00Z",
+ "updated": "2026-12-23T16:50:41Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -248,13 +248,13 @@
    "competition": "Carabao Cup semi-final, 1st leg",
    "kickoff_confirmed": true,
    "chance_at_0_credits": "low",
-   "sale_status": "On now: All Season Ticket Holders and All Red Members: Registration Required (opened 10am Wed 23 Dec). Next: Local General Sale, 10am Wed 30 Dec. Open to you at 0 credits: All Season Ticket Holders and All Red Members: Registration Required.",
+   "sale_status": "On now: All Season Ticket Holders and All Red Members: Registration Required (opened 10am Wed 23 Dec). Next: Local General Sale, 10am Wed 30 Dec. Nothing for 0 credits so far.",
    "what_to_watch": "A register-interest sale for all members, your only realistic route at 0 credits. Your ticket alert fires if one is announced.",
    "buy_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
    "sources": [
     "https://www.liverpoolfc.com/news/liverpool-to-play-crystal-palace-in-carabao-cup-semi-finals"
    ],
-   "sale_status_auto": "2026-12-23T10:46:41Z"
+   "sale_status_auto": "2026-12-23T16:50:41Z"
   },
   {
    "date": "2027-01-16",

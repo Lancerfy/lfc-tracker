@@ -159,6 +159,11 @@
 "retry": false,
 "ts": "2026-12-18T12:47:10Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-press-conference-live-35096110": {
+"body": "Andoni Iraola is facing the press at the AXA Training Centre ahead of Liverpool's Boxing Day trip to Hull City",
+"retry": false,
+"ts": "2026-12-23T13:30:00Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-refuses-rule-out-35075453": {
 "body": "Liverpool head coach Andoni Iraola was speaking in his pre-match press conference ahead of Saturday's game against Tottenham Hotspur",
 "retry": false,
@@ -334,6 +339,11 @@
 "retry": false,
 "ts": "2026-12-18T12:05:23Z"
 },
+"https://www.liverpoolfc.com/news/andoni-iraola-press-conference-hull-city-premier-league": {
+"body": "Read a round-up from Andoni Iraola’s press conference ahead of Liverpool’s visit to face Hull City.",
+"retry": false,
+"ts": "2026-12-23T15:25:00Z"
+},
 "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-2-1-tottenham-hotspur": {
 "body": "Andoni Iraola believed Liverpool were fully deserving of their hard-fought victory over Tottenham Hotspur on Saturday evening.",
 "retry": false,
@@ -493,6 +503,11 @@
 "body": "Liverpool FC and LFC Foundation have delivered a record number of 4,000 Christmas food hampers to local families, helping more people in need than ever before at this time of year.",
 "retry": false,
 "ts": "2026-12-22T13:00:00Z"
+},
+"https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike": {
+"body": "Andoni Iraola has offered a comprehensive update on the status of Liverpool's players currently sidelined with injury.",
+"retry": false,
+"ts": "2026-12-23T14:42:00Z"
 },
 "https://www.liverpoolfc.com/news/lfc-women-injury-update-ceri-holland-and-anna-josendal": {
 "body": "Ceri Holland is likely to miss Liverpool FC Women's meeting with Crystal Palace at St Helens Stadium.",

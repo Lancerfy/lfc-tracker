@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T14:09:12Z",
- "updatedLabel": "Wed 23 Dec, 2:09pm",
+ "updated": "2026-12-23T16:53:58Z",
+ "updatedLabel": "Wed 23 Dec, 4:53pm",
  "fixtures": [
   {
    "id": "hull",
@@ -14,7 +14,7 @@
    ],
    "xi": [],
    "bench": [],
-   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Banned: Araujo. Out: Jaros, Bradley, Leoni, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Banned: Araujo. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Leoni. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Hull City (6th in the league)",
    "opp": [
     "Beat Tottenham 2-0 in their most recent league game",
@@ -50,7 +50,7 @@
    ],
    "xi": [],
    "bench": [],
-   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Leoni. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Aston Villa (9th in the league)",
    "opp": [
     "Kick-off and venue from the published festive schedule; times can still change",
@@ -81,7 +81,7 @@
    ],
    "xi": [],
    "bench": [],
-   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Leoni. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Coventry (14th in the league)",
    "opp": [
     "Kick-off and venue from ESPN's fixture list; times can still change for TV"
@@ -580,8 +580,8 @@
   ],
   [
    "Giovanni Leoni",
-   "out",
-   "ACL. Two U21 games played; needs at least one more before the first team. Latest from the Premier League (2026-07-23): Knee injury - Expected back 30 Dec."
+   "doubt",
+   "Knee injury - 50% chance of playing (Premier League, 2026-07-23)"
   ],
   [
    "Ryan Gravenberch",
@@ -849,6 +849,76 @@
  "news": [
   {
    "date": "23 Dec",
+   "title": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
+   "body": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
+   "tier": 2,
+   "ts": "2026-12-23T16:35:09Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+   "body": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
+   "tier": 2,
+   "ts": "2026-12-23T15:34:40Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Andoni Iraola press conference | Hull challenge, Christmas wish, striving for consistency and more",
+   "body": "Read a round-up from Andoni Iraola’s press conference ahead of Liverpool’s visit to face Hull City.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-hull-city-premier-league",
+   "tier": 1,
+   "ts": "2026-12-23T15:25:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Andoni Iraola makes Hugo Ekitike injury admission as Liverpool comeback target set to be missed",
+   "body": "Andoni Iraola on Hugo Ekitike, Giovanni Leoni and Conor Bradley's respective returns from long-term injury",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-hugo-ekitike-35097593",
+   "tier": 3,
+   "ts": "2026-12-23T15:22:16Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Liverpool defender Giovanni Leoni close to first-team comeback after 15 months out",
+   "body": "Leoni has not featured since tearing his anterior cruciate ligament on his debut for the club in September 2025.",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7885834/2026/12/23/liverpool-team-news-leoni-ekitike/",
+   "tier": 2,
+   "ts": "2026-12-23T15:12:43Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Andoni Iraola press conference RECAP - Virgil van Dijk injury latest, Liverpool team news",
+   "body": "Andoni Iraola has provided an update ahead of Liverpool's Boxing Day trip to Hull City",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-press-conference-live-35096110",
+   "tier": 3,
+   "ts": "2026-12-23T14:52:01Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike",
+   "body": "Andoni Iraola has offered a comprehensive update on the status of Liverpool's players currently sidelined with injury.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
+   "tier": 1,
+   "ts": "2026-12-23T14:42:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
    "title": "Liverpool working on first major January signing as new update revealed",
    "body": "Liverpool are reportedly working on a deal to sign Lamine Camara ahead of the January transfer window.",
    "src": "Liverpool FC",
@@ -865,16 +935,6 @@
    "url": "https://www.liverpoolfc.com/news/khiara-keating-liverpool-nominated-wsl-save-of-the-month-award",
    "tier": 1,
    "ts": "2026-12-23T14:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Andoni Iraola press conference LIVE - Virgil van Dijk injury latest, Liverpool team news",
-   "body": "Andoni Iraola is facing the press at the AXA Training Centre ahead of Liverpool's Boxing Day trip to Hull City",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-press-conference-live-35096110",
-   "tier": 3,
-   "ts": "2026-12-23T13:30:00Z",
    "auto": true
   },
   {
@@ -905,36 +965,6 @@
    "url": "https://www.liverpoolfc.com/news/in-numbers-120-years-of-the-kop-records-goals-late-winners",
    "tier": 1,
    "ts": "2026-12-23T11:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Beata Olsson on WSL Player of the Month shortlist",
-   "body": "Beata Olsson has been nominated for the Barclays Women's Super League Player of the Month award.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/beata-olsson-liverpool-on-wsl-player-of-the-month-shortlist",
-   "tier": 1,
-   "ts": "2026-12-23T11:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Bristol City v Liverpool: Women's FA Cup fourth round fixture details",
-   "body": "Fixture details for Liverpool’s trip to face Bristol City in the fourth round of the Women's FA Cup have been confirmed.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/bristol-city-v-liverpool-women-fa-cup-fixture-details",
-   "tier": 1,
-   "ts": "2026-12-23T10:33:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Rio Ngumoha sets Liverpool target amid contract uncertainty - 'I've always said it'",
-   "body": "Rio Ngumoha has outlined his desire to win the Premier League as a Liverpool player inside the next five years",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-sets-liverpool-target-35094737",
-   "tier": 3,
-   "ts": "2026-12-23T10:19:40Z",
    "auto": true
   },
   {
@@ -998,16 +1028,6 @@
    "auto": true
   },
   {
-   "date": "21 Dec",
-   "title": "Graham Scott Q&A: Ask ex-referee about Maguire penalty, Barcola on Udogie and other decisions",
-   "body": "Send your questions to The Athletic's refereeing expert about the big weekend talking points and anything else that's on your mind",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7879027/2026/12/21/premier-league-maguire-referee-var-barcola/",
-   "tier": 2,
-   "ts": "2026-12-21T12:00:38Z",
-   "auto": true
-  },
-  {
    "date": "20 Dec",
    "title": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
    "body": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
@@ -1059,16 +1079,6 @@
   },
   {
    "date": "19 Dec",
-   "title": "Liverpool 2-1 Tottenham: Gakpo brace extends Spurs' winless Anfield run - as it happened",
-   "body": "A brace from Cody Gakpo took all three points for Liverpool to continue Spurs' winless run at Anfield.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50827613/liverpool-tottenham-live-premier-league-updates",
-   "tier": 2,
-   "ts": "2026-12-19T20:00:49Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
    "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
    "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
    "src": "Sky Sports",
@@ -1095,16 +1105,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
    "tier": 2,
    "ts": "2026-12-18T17:19:03Z",
-   "auto": true
-  },
-  {
-   "date": "18 Dec",
-   "title": "Liverpool star pays community centre surprise Christmas visit",
-   "body": "Szoboszlai visited Southdene Community Centre, Kirkby, bringing toys, pyjamas and selection boxes.",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/news/articles/cmj4r4x5x8yyo",
-   "tier": 2,
-   "ts": "2026-12-18T16:47:00Z",
    "auto": true
   },
   {
@@ -2126,6 +2126,6 @@
   ]
  },
  "researchUpdated": "2026-12-18T14:40:00Z",
- "outUpdated": "2026-12-19T21:45:13Z",
+ "outUpdated": "2026-12-23T16:50:41Z",
  "xiRule": 1
 }
