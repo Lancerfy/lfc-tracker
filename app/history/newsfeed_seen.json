@@ -134,6 +134,16 @@
 "retry": false,
 "ts": "2026-12-22T11:43:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/alan-shearer-sends-hugo-ekitike-35099477": {
+"body": "The Premier League's all-time leading goalscorer, Alan Shearer, has been talking Liverpool trio Hugo Ekitike, Alexander Isak and Trey Nyoni",
+"retry": false,
+"ts": "2026-12-24T06:15:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/alexander-isak-found-just-what-35098415": {
+"body": "Our Reds Jury have assembled to discuss matters over the Christmas period",
+"retry": false,
+"ts": "2026-12-24T05:00:00Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-cannot-involved-rio-35098258": {
 "body": "Andoni Iraola wants Rio Ngumoha to stay at Liverpool, where the young winger has 18 months left on his contract",
 "retry": false,
@@ -469,10 +479,25 @@
 "retry": false,
 "ts": "2026-12-20T18:02:00Z"
 },
+"https://www.liverpoolfc.com/news/hull-city-v-liverpool-how-to-watch-follow-live-highlights-boxing-day": {
+"body": "Here is how to follow Liverpool’s Premier League game away at Hull City on Boxing Day.",
+"retry": false,
+"ts": "2026-12-24T08:55:00Z"
+},
 "https://www.liverpoolfc.com/news/hull-city-v-liverpool-referee-and-match-officials-announced": {
 "body": "The match officials for Liverpool’s Premier League fixture at Hull City have been announced.",
 "retry": false,
 "ts": "2026-12-22T13:18:00Z"
+},
+"https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day": {
+"body": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out.",
+"retry": false,
+"ts": "2026-12-24T09:12:00Z"
+},
+"https://www.liverpoolfc.com/news/hull-v-liverpool-stats-florian-wirtz-boxing-day-record-premier-league": {
+"body": "Check out 14 facts and figures to know about Liverpool’s Premier League trip to Hull City on Saturday.",
+"retry": false,
+"ts": "2026-12-24T09:02:00Z"
 },
 "https://www.liverpoolfc.com/news/in-numbers-120-years-of-the-kop-records-goals-late-winners": {
 "body": "To mark the 120th anniversary of the Kop, here is the history of Anfield’s world-renowned stand in numbers.",
@@ -683,6 +708,11 @@
 "body": "New dates and kick-off times for Liverpool’s four Premier League fixtures in February have been announced.",
 "retry": false,
 "ts": "2026-12-22T16:00:00Z"
+},
+"https://www.liverpoolfc.com/news/revealed-liverpool-kit-for-premier-league-trip-to-hull-city": {
+"body": "Liverpool will be wearing their white away kit for Saturday’s Premier League clash with Hull City.",
+"retry": false,
+"ts": "2026-12-24T08:46:00Z"
 },
 "https://www.liverpoolfc.com/news/revealed-liverpools-carlsberg-player-of-the-match-against-tottenham-hotspur": {
 "body": "Cody Gakpo earned his second Carlsberg Player of the Match award in the 2026-27 season on Saturday.",
@@ -918,6 +948,16 @@
 "body": "With Nyoni and Mac Allister in form, Iraola's starting XI needs the vice-captain in the back four more than it does in midfield",
 "retry": false,
 "ts": "2026-12-23T05:28:52Z"
+},
+"https://www.nytimes.com/athletic/7885456/2026/12/24/liverpool-harvey-elliott-valencia-loan-transfer-latest/": {
+"body": "The Liverpool attacking midfielder has seen little game time since going to Spain on loan for the rest of the season in September",
+"retry": false,
+"ts": "2026-12-24T05:00:05Z"
+},
+"https://www.nytimes.com/athletic/7885813/2026/12/24/liverpool-technical-director-manu-fajardo-betis/": {
+"body": "The club are hoping to finalise the appointment ahead of the 2027 summer transfer window.",
+"retry": false,
+"ts": "2026-12-24T09:05:03Z"
 },
 "https://www.nytimes.com/athletic/7885834/2026/12/23/liverpool-team-news-leoni-ekitike/": {
 "body": "Leoni has not featured since tearing his anterior cruciate ligament on his debut for the club in September 2025.",

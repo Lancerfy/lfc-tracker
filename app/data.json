@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T09:54:22Z",
- "updatedLabel": "Thu 24 Dec, 9:54am",
+ "updated": "2026-12-24T12:42:26Z",
+ "updatedLabel": "Thu 24 Dec, 12:42pm",
  "fixtures": [
   {
    "id": "hull",
@@ -849,12 +849,82 @@
  "news": [
   {
    "date": "24 Dec",
+   "title": "Liverpool favour Fajardo as new technical director",
+   "body": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
+   "tier": 2,
+   "ts": "2026-12-24T12:01:03Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Former Liverpool favourite makes exciting Florian Wirtz prediction - 'We know his level'",
+   "body": "Ex-Liverpool midfielder Lucas Leiva highlights the importance of the in-form Florian Wirtz at Anfield",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/former-liverpool-favourite-makes-exciting-35100624",
+   "tier": 3,
+   "ts": "2026-12-24T11:06:58Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
+   "body": "",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+   "tier": 2,
+   "ts": "2026-12-24T10:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Hull City v Liverpool: Team news",
+   "body": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
+   "tier": 1,
+   "ts": "2026-12-24T09:12:00Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
    "title": "Liverpool working to appoint Manu Fajardo as technical director",
    "body": "The club are hoping to finalise the appointment ahead of the 2027 summer transfer window.",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7885813/2026/12/24/liverpool-technical-director-manu-fajardo-betis/",
    "tier": 2,
    "ts": "2026-12-24T09:05:03Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Hull v Liverpool stats: Florian Wirtz milestone, Boxing Day record and more",
+   "body": "Check out 14 facts and figures to know about Liverpool’s Premier League trip to Hull City on Saturday.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/hull-v-liverpool-stats-florian-wirtz-boxing-day-record-premier-league",
+   "tier": 1,
+   "ts": "2026-12-24T09:02:00Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Hull City v Liverpool | How to watch, follow live and see highlights on Boxing Day",
+   "body": "Here is how to follow Liverpool’s Premier League game away at Hull City on Boxing Day.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-how-to-watch-follow-live-highlights-boxing-day",
+   "tier": 1,
+   "ts": "2026-12-24T08:55:00Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Revealed: Liverpool's kit for Premier League trip to Hull City",
+   "body": "Liverpool will be wearing their white away kit for Saturday’s Premier League clash with Hull City.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/revealed-liverpool-kit-for-premier-league-trip-to-hull-city",
+   "tier": 1,
+   "ts": "2026-12-24T08:46:00Z",
    "auto": true
   },
   {
@@ -885,16 +955,6 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexander-isak-found-just-what-35098415",
    "tier": 3,
    "ts": "2026-12-24T05:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Andoni Iraola 'cannot get involved' in Rio Ngumoha talks as Liverpool boss makes view clear",
-   "body": "Andoni Iraola wants Rio Ngumoha to stay at Liverpool, where the young winger has 18 months left on his contract",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-cannot-involved-rio-35098258",
-   "tier": 3,
-   "ts": "2026-12-23T22:30:00Z",
    "auto": true
   },
   {
@@ -949,52 +1009,12 @@
   },
   {
    "date": "23 Dec",
-   "title": "Andoni Iraola press conference | Hull challenge, Christmas wish, striving for consistency and more",
-   "body": "Read a round-up from Andoni Iraola’s press conference ahead of Liverpool’s visit to face Hull City.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-hull-city-premier-league",
-   "tier": 1,
-   "ts": "2026-12-23T15:25:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
    "title": "Liverpool defender Giovanni Leoni close to first-team comeback after 15 months out",
    "body": "Leoni has not featured since tearing his anterior cruciate ligament on his debut for the club in September 2025.",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7885834/2026/12/23/liverpool-team-news-leoni-ekitike/",
    "tier": 2,
    "ts": "2026-12-23T15:12:43Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "LFC injury update: Van Dijk, Gravenberch, Leoni, Bradley and Ekitike",
-   "body": "Andoni Iraola has offered a comprehensive update on the status of Liverpool's players currently sidelined with injury.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/lfc-injury-update-van-dijk-gravenberch-leoni-bradley-and-ekitike",
-   "tier": 1,
-   "ts": "2026-12-23T14:42:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Liverpool working on first major January signing as new update revealed",
-   "body": "Liverpool are reportedly working on a deal to sign Lamine Camara ahead of the January transfer window.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-working-on-first-major-january-signing-as-new-update-revealed",
-   "tier": 1,
-   "ts": "2026-12-23T14:04:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Khiara Keating nominated for WSL Save of the Month award",
-   "body": "Khiara Keating has been shortlisted for the Barclays Women's Super League Save of the Month award for December.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/khiara-keating-liverpool-nominated-wsl-save-of-the-month-award",
-   "tier": 1,
-   "ts": "2026-12-23T14:00:00Z",
    "auto": true
   },
   {
