@@ -104,6 +104,11 @@
 "retry": false,
 "ts": "2026-12-20T10:06:35Z"
 },
+"https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun": {
+"body": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
+"retry": false,
+"ts": "2026-12-23T21:46:14Z"
+},
 "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool": {
 "body": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
 "retry": false,
@@ -128,6 +133,11 @@
 "body": "Liverpool striker Alexander Isak has been sent some advice after going six Premier League games without scoring",
 "retry": false,
 "ts": "2026-12-22T11:43:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-cannot-involved-rio-35098258": {
+"body": "Andoni Iraola wants Rio Ngumoha to stay at Liverpool, where the young winger has 18 months left on his contract",
+"retry": false,
+"ts": "2026-12-23T22:30:00Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-challenge-clear-bold-35073705": {
 "body": "Our Liverpool fans' jury deliver their verdicts on the Carabao Cup win over Bournemouth and look ahead to the Premier League clash against Tottenham Hotspur",

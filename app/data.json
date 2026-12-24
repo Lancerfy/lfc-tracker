@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T00:55:18Z",
- "updatedLabel": "Thu 24 Dec, 12:55am",
+ "updated": "2026-12-24T09:54:22Z",
+ "updatedLabel": "Thu 24 Dec, 9:54am",
  "fixtures": [
   {
    "id": "hull",
@@ -848,6 +848,46 @@
  ],
  "news": [
   {
+   "date": "24 Dec",
+   "title": "Liverpool working to appoint Manu Fajardo as technical director",
+   "body": "The club are hoping to finalise the appointment ahead of the 2027 summer transfer window.",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7885813/2026/12/24/liverpool-technical-director-manu-fajardo-betis/",
+   "tier": 2,
+   "ts": "2026-12-24T09:05:03Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Alan Shearer sends Hugo Ekitike Liverpool injury warning and explains Alexander Isak struggles",
+   "body": "The Premier League's all-time leading goalscorer, Alan Shearer, has been talking Liverpool trio Hugo Ekitike, Alexander Isak and Trey Nyoni",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alan-shearer-sends-hugo-ekitike-35099477",
+   "tier": 3,
+   "ts": "2026-12-24T06:15:00Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Harvey Elliott has struggled at Valencia. What has gone wrong and what comes next?",
+   "body": "The Liverpool attacking midfielder has seen little game time since going to Spain on loan for the rest of the season in September",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7885456/2026/12/24/liverpool-harvey-elliott-valencia-loan-transfer-latest/",
+   "tier": 2,
+   "ts": "2026-12-24T05:00:05Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Alexander Isak may have found just what he needs as Liverpool seek perfect Christmas present",
+   "body": "Our Reds Jury have assembled to discuss matters over the Christmas period",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexander-isak-found-just-what-35098415",
+   "tier": 3,
+   "ts": "2026-12-24T05:00:00Z",
+   "auto": true
+  },
+  {
    "date": "23 Dec",
    "title": "Andoni Iraola 'cannot get involved' in Rio Ngumoha talks as Liverpool boss makes view clear",
    "body": "Andoni Iraola wants Rio Ngumoha to stay at Liverpool, where the young winger has 18 months left on his contract",
@@ -919,32 +959,12 @@
   },
   {
    "date": "23 Dec",
-   "title": "Andoni Iraola makes Hugo Ekitike injury admission as Liverpool comeback target set to be missed",
-   "body": "Andoni Iraola on Hugo Ekitike, Giovanni Leoni and Conor Bradley's respective returns from long-term injury",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-hugo-ekitike-35097593",
-   "tier": 3,
-   "ts": "2026-12-23T15:22:16Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
    "title": "Liverpool defender Giovanni Leoni close to first-team comeback after 15 months out",
    "body": "Leoni has not featured since tearing his anterior cruciate ligament on his debut for the club in September 2025.",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7885834/2026/12/23/liverpool-team-news-leoni-ekitike/",
    "tier": 2,
    "ts": "2026-12-23T15:12:43Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Andoni Iraola press conference RECAP - Virgil van Dijk injury latest, Liverpool team news",
-   "body": "Andoni Iraola has provided an update ahead of Liverpool's Boxing Day trip to Hull City",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-press-conference-live-35096110",
-   "tier": 3,
-   "ts": "2026-12-23T14:52:01Z",
    "auto": true
   },
   {
@@ -1005,26 +1025,6 @@
    "url": "https://www.nytimes.com/athletic/7883242/2026/12/22/ornstein-transfers-man-utd-gibbs-white/",
    "tier": 2,
    "ts": "2026-12-22T16:00:31Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Ask the Ref: Was Maguire fouled by Gabriel? How did VAR decide on Barcola vs Udogie?",
-   "body": "Our refereeing expert breaks down the biggest talking points from the weekend's Premier League football",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7883020/2026/12/22/gabriel-maguire-penalty-barcola-udogie/",
-   "tier": 2,
-   "ts": "2026-12-22T12:30:59Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Rio Ngumoha could be worth £100m. Liverpool hope they won't need to find out his true market value",
-   "body": "With a contract running to 2028 and reported interest from Bayern Munich, teenage England winger's future continues to be a talking point",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7880789/2026/12/22/rio-ngumoha-liverpool-bayern-munich/",
-   "tier": 2,
-   "ts": "2026-12-22T05:11:36Z",
    "auto": true
   },
   {
