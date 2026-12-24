@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T17:53:53Z",
- "updatedLabel": "Wed 23 Dec, 5:53pm",
+ "updated": "2026-12-24T00:55:18Z",
+ "updatedLabel": "Thu 24 Dec, 12:55am",
  "fixtures": [
   {
    "id": "hull",
@@ -849,6 +849,46 @@
  "news": [
   {
    "date": "23 Dec",
+   "title": "Andoni Iraola 'cannot get involved' in Rio Ngumoha talks as Liverpool boss makes view clear",
+   "body": "Andoni Iraola wants Rio Ngumoha to stay at Liverpool, where the young winger has 18 months left on his contract",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-cannot-involved-rio-35098258",
+   "tier": 3,
+   "ts": "2026-12-23T22:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
+   "body": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
+   "tier": 2,
+   "ts": "2026-12-23T21:46:14Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Liverpool strongly consider €10m move for double Argentine record-breaker",
+   "body": "Liverpool hold a strong interest in rivalling Brighton for the signing of Newell’s Old Boys midfielder Jeronimo Gomez Mattar, with Arsenal also having monitored the highly rated 18-year-old earlier in the year, TEAMtalk sources have confirmed.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-strongly-consider-move-for-double-argentine-record-breaker",
+   "tier": 1,
+   "ts": "2026-12-23T19:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
+   "title": "Liverpool in pole position to beat Man Utd to Barcelona star in January transfer window",
+   "body": "Barcelona defender Alejandro Balde reportedly prefers a move to Liverpool over Manchester United as he assesses his options for the January transfer window.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-in-pole-position-to-beat-man-utd-to-barcelona-star-in-january-transfer-window",
+   "tier": 1,
+   "ts": "2026-12-23T18:25:00Z",
+   "auto": true
+  },
+  {
+   "date": "23 Dec",
    "title": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
    "body": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
    "src": "ESPN",
@@ -939,36 +979,6 @@
   },
   {
    "date": "23 Dec",
-   "title": "Cody Gakpo wins Premier League Player of the Matchweek prize",
-   "body": "Cody Gakpo is the winner of the latest Premier League Player of the Matchweek prize.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/cody-gakpo-wins-premier-league-player-of-the-matchweek-prize",
-   "tier": 1,
-   "ts": "2026-12-23T13:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Hull City boss admits he needs 'Plan B' against Liverpool as full-backs and Oli McBurnie out",
-   "body": "Liverpool head to the MKM Stadium to take on Hull City on Boxing Day",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/hull-city-boss-admits-needs-35095646",
-   "tier": 3,
-   "ts": "2026-12-23T11:48:22Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "In numbers | 120 years of the Kop - records, goals, late winners and more",
-   "body": "To mark the 120th anniversary of the Kop, here is the history of Anfield’s world-renowned stand in numbers.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/in-numbers-120-years-of-the-kop-records-goals-late-winners",
-   "tier": 1,
-   "ts": "2026-12-23T11:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
    "title": "Dominik Szoboszlai could be Liverpool's best right-back, right now",
    "body": "With Nyoni and Mac Allister in form, Iraola's starting XI needs the vice-captain in the back four more than it does in midfield",
    "src": "The Athletic",
@@ -1025,16 +1035,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o",
    "tier": 2,
    "ts": "2026-12-21T12:01:07Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
-   "body": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
-   "tier": 2,
-   "ts": "2026-12-20T14:28:20Z",
    "auto": true
   },
   {
@@ -1597,14 +1597,6 @@
   }
  ],
  "watch": {
-  "2026-12-16": {
-   "tv": [
-    "ITV",
-    "Sky Sports"
-   ],
-   "ok": true,
-   "src": "https://www.liverpoolfc.com/news/liverpool-bournemouth-carabao-cup-quarter-final-fixture-details"
-  },
   "2026-12-19": {
    "tv": [
     "Sky Sports"
