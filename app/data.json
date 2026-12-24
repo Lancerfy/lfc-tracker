@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T12:42:26Z",
- "updatedLabel": "Thu 24 Dec, 12:42pm",
+ "updated": "2026-12-24T13:53:46Z",
+ "updatedLabel": "Thu 24 Dec, 1:53pm",
  "fixtures": [
   {
    "id": "hull",
@@ -849,6 +849,26 @@
  "news": [
   {
    "date": "24 Dec",
+   "title": "Jurgen Klopp shares Christmas message as 2027 vow revealed",
+   "body": "The former Liverpool boss was told \"You'll Never Walk Alone\" as he reflected on a 12 months to remember",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/jurgen-klopp-shares-christmas-message-35102310",
+   "tier": 3,
+   "ts": "2026-12-24T13:50:54Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Liverpool close in on new technical director as Julian Ward reshapes recruitment team",
+   "body": "Liverpool are closing in on appointing Manu Fajardo from Real Betis as the club's new technical director",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-close-new-technical-director-35102084",
+   "tier": 3,
+   "ts": "2026-12-24T12:52:35Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
    "title": "Liverpool favour Fajardo as new technical director",
    "body": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
    "src": "BBC Sport",
@@ -929,32 +949,12 @@
   },
   {
    "date": "24 Dec",
-   "title": "Alan Shearer sends Hugo Ekitike Liverpool injury warning and explains Alexander Isak struggles",
-   "body": "The Premier League's all-time leading goalscorer, Alan Shearer, has been talking Liverpool trio Hugo Ekitike, Alexander Isak and Trey Nyoni",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alan-shearer-sends-hugo-ekitike-35099477",
-   "tier": 3,
-   "ts": "2026-12-24T06:15:00Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
    "title": "Harvey Elliott has struggled at Valencia. What has gone wrong and what comes next?",
    "body": "The Liverpool attacking midfielder has seen little game time since going to Spain on loan for the rest of the season in September",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7885456/2026/12/24/liverpool-harvey-elliott-valencia-loan-transfer-latest/",
    "tier": 2,
    "ts": "2026-12-24T05:00:05Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Alexander Isak may have found just what he needs as Liverpool seek perfect Christmas present",
-   "body": "Our Reds Jury have assembled to discuss matters over the Christmas period",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexander-isak-found-just-what-35098415",
-   "tier": 3,
-   "ts": "2026-12-24T05:00:00Z",
    "auto": true
   },
   {

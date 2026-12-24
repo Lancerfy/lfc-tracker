@@ -39,6 +39,11 @@
 "retry": false,
 "ts": "2026-12-16T11:34:08Z"
 },
+"https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo": {
+"body": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+"retry": false,
+"ts": "2026-12-24T12:01:03Z"
+},
 "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o": {
 "body": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
 "retry": false,
@@ -238,6 +243,11 @@
 "body": "The controversy surrounding the non-penalty for Tottenham Hotspur in their 2-1 Premier League loss at Liverpool on Saturday continues to be debated",
 "retry": false,
 "ts": "2026-12-22T07:00:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/former-liverpool-favourite-makes-exciting-35100624": {
+"body": "Ex-Liverpool midfielder Lucas Leiva highlights the importance of the in-form Florian Wirtz at Anfield",
+"retry": false,
+"ts": "2026-12-24T11:06:58Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/fourteen-players-could-miss-hull-35085108": {
 "body": "Andoni Iraola will be without a number of his Liverpool players for the Premier League clash against Hull City on Boxing Day",
@@ -1008,5 +1018,10 @@
 "body": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
 "retry": false,
 "ts": "2026-12-22T16:15:00Z"
+},
+"https://www.skysports.com/football/news/11669/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points": {
+"body": "",
+"retry": false,
+"ts": "2026-12-24T10:30:00Z"
 }
 }
