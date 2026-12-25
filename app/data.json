@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T14:55:30Z",
- "updatedLabel": "Fri 25 Dec, 2:55pm",
+ "updated": "2026-12-25T15:24:57Z",
+ "updatedLabel": "Fri 25 Dec, 3:24pm",
  "fixtures": [
   {
    "id": "hull",
@@ -869,6 +869,16 @@
   },
   {
    "date": "25 Dec",
+   "title": "'I was on the nice list!' - Liverpool players' best Christmas presents",
+   "body": "Watch Liverpool players reveal their favourite Christmas presents.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/watch-liverpool-players-reveal-favourite-christmas-present",
+   "tier": 1,
+   "ts": "2026-12-25T11:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "25 Dec",
    "title": "'The most influential stand in world football' | LFC legends describe the power of the Kop",
    "body": "Legendary figures from Liverpool's past and present describe the power and meaning of the Kop in a new LFC Original film that celebrates Anfield's iconic stand.",
    "src": "Liverpool FC",
@@ -945,16 +955,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-squad-pose-in-santa-hats-for-annual-christmas-photo",
    "tier": 1,
    "ts": "2026-12-24T15:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Florian Wirtz interview | 'I'm really happy I can bring my football on the pitch'",
-   "body": "Florian Wirtz has been pleased by his form and impact so far this season – but knows Liverpool must remain focused if they are to get a positive result at Hull City.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/florian-wirtz-interview-hull-city-premier-league-form",
-   "tier": 1,
-   "ts": "2026-12-24T14:00:00Z",
    "auto": true
   },
   {
