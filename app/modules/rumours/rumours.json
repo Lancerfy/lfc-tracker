@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:59:21Z",
+ "updated": "2026-12-25T09:05:21Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -720,6 +720,28 @@
      "url": "https://livescore.com/en/news/football/premier-league/england-star-joining-liverpool-fabrizio-romano-confirms-surprise-news-anfieldwatch"
     }
    ]
+  },
+  {
+   "id": "auto-elliott",
+   "player": "Harvey Elliott",
+   "direction": "in",
+   "headline": "Harvey Elliott asks to leave Valencia and cut loan from Liverpool short",
+   "status": "single_source",
+   "original_source": "The Athletic",
+   "first_reported_by": "The Athletic",
+   "date": "2026-12-24",
+   "score": 85,
+   "show_in_app": true,
+   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "The Athletic: Harvey Elliott asks to leave Valencia and cut loan from Liverpool short",
+     "url": "https://www.nytimes.com/athletic/7887541/2026/12/24/harvey-elliott-liverpool-valencia-loan/"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-24T16:24:44Z"
   },
   {
    "id": "auto-chiesa",

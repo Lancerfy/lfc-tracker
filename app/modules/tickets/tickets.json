@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:50:35Z",
+ "updated": "2026-12-25T08:50:21Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -703,18 +703,6 @@
   "https://www.thefa.com/news/2026/dec/11/emiates-fa-cup-third-round-broadcast-selections-20261112"
  ],
  "sales": [
-  {
-   "id": "nottingham-forest-20270109-6ec5e801",
-   "match": "Nottingham Forest (A), FA Cup",
-   "opens": "2026-12-23T08:15:00Z",
-   "who": "Season Ticket Holders and All Red Members, 3+ away FA Cup credits, wheelchair bay / ambulant seats only",
-   "note": "Buy online from 8.15am until 1.30pm Wednesday 23 December.",
-   "url": "https://www.liverpoolfc.com/tickets/match/nottingham-forest-v-liverpool-english-fa-cup-20270109",
-   "zero_credits": false,
-   "status": "sale-ended",
-   "auto": true,
-   "date": "2027-01-09"
-  },
   {
    "id": "crystal-palace-20270113-026b4b05",
    "match": "Crystal Palace (H), Carabao Cup",

@@ -129,6 +129,11 @@
 "retry": false,
 "ts": "2026-12-22T07:00:00Z"
 },
+"https://www.liverpoolecho.co.uk/news/liverpool-news/jurgen-klopp-shares-christmas-message-35102310": {
+"body": "The former Liverpool boss was told \"You'll Never Walk Alone\" as he reflected on a 12 months to remember",
+"retry": false,
+"ts": "2026-12-24T13:50:54Z"
+},
 "https://www.liverpoolecho.co.uk/news/liverpool-news/liverpool-treble-winner-says-it-35074668": {
 "body": "Former Liverpool player Gregory Vignal spoke to the ECHO in an exclusive interview about his connection to the city, Gerard Houllier's influence and the part he played in Gary McAllister's famous derby goal",
 "retry": false,
@@ -269,6 +274,11 @@
 "retry": false,
 "ts": "2026-12-23T07:00:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-close-new-technical-director-35102084": {
+"body": "Liverpool are closing in on appointing Manu Fajardo from Real Betis as the club's new technical director",
+"retry": false,
+"ts": "2026-12-24T12:52:35Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-games-arsenal-tottenham-hotspur-35092045": {
 "body": "Four Liverpool Premier League games have been altered following the latest raft of television changes",
 "retry": false,
@@ -384,6 +394,11 @@
 "retry": false,
 "ts": "2026-12-18T12:05:23Z"
 },
+"https://www.liverpoolfc.com/news/alexis-mac-allister-delivers-christmas-hampers-to-local-residents": {
+"body": "Alexis Mac Allister joined LFC Foundation to hand-deliver Christmas food hampers to local residents in the Anfield area, as a record-breaking festive campaign came to a close.",
+"retry": false,
+"ts": "2026-12-24T12:00:00Z"
+},
 "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-hull-city-premier-league": {
 "body": "Read a round-up from Andoni Iraola’s press conference ahead of Liverpool’s visit to face Hull City.",
 "retry": false,
@@ -403,6 +418,11 @@
 "body": "Read the column Liverpool head coach Andoni Iraola has penned in today's official matchday programme.",
 "retry": false,
 "ts": "2026-12-19T09:30:00Z"
+},
+"https://www.liverpoolfc.com/news/anfield-is-different-thierry-henry-admiration-liverpool-the-kop": {
+"body": "Anfield admired the greatness of Thierry Henry – and those feelings of appreciation and respect were, and are, very much mutual.",
+"retry": false,
+"ts": "2026-12-24T10:00:00Z"
 },
 "https://www.liverpoolfc.com/news/beata-olsson-liverpool-on-wsl-player-of-the-month-shortlist": {
 "body": "Beata Olsson has been nominated for the Barclays Women's Super League Player of the Month award.",
@@ -449,10 +469,20 @@
 "retry": false,
 "ts": "2026-12-21T11:17:00Z"
 },
+"https://www.liverpoolfc.com/news/florian-wirtz-interview-hull-city-premier-league-form": {
+"body": "Florian Wirtz has been pleased by his form and impact so far this season – but knows Liverpool must remain focused if they are to get a positive result at Hull City.",
+"retry": false,
+"ts": "2026-12-24T14:00:00Z"
+},
 "https://www.liverpoolfc.com/news/four-players-confirmed-liverpool-fc-legends-v-inter-legends": {
 "body": "Four familiar faces are set to return for Liverpool FC Legends' meeting with Inter Legends at Anfield on March 27, 2027.",
 "retry": false,
 "ts": "2026-12-18T10:00:00Z"
+},
+"https://www.liverpoolfc.com/news/fpl-why-you-should-add-cody-gakpo-to-your-line-up": {
+"body": "Liverpoolfc.com has teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026-27 Fantasy Premier League (FPL) season.",
+"retry": false,
+"ts": "2026-12-24T10:47:00Z"
 },
 "https://www.liverpoolfc.com/news/free-video-watch-inside-training-as-liverpool-prepare-for-visit-to-hull-city": {
 "body": "View a new episode of ‘Inside Training’ as Liverpool prepared for their Boxing Day fixture at Hull City.",
@@ -614,6 +644,11 @@
 "retry": false,
 "ts": "2026-12-20T17:57:00Z"
 },
+"https://www.liverpoolfc.com/news/liverpool-squad-pose-in-santa-hats-for-annual-christmas-photo": {
+"body": "Take a look at Liverpool's men's squad posing for their annual Christmas photo.",
+"retry": false,
+"ts": "2026-12-24T15:00:00Z"
+},
 "https://www.liverpoolfc.com/news/liverpool-strongly-consider-move-for-double-argentine-record-breaker": {
 "body": "Liverpool hold a strong interest in rivalling Brighton for the signing of Newell’s Old Boys midfielder Jeronimo Gomez Mattar, with Arsenal also having monitored the highly rated 18-year-old earlier in the year, TEAMtalk sources have confirmed.",
 "retry": false,
@@ -704,6 +739,11 @@
 "retry": false,
 "ts": "2026-12-18T16:00:00Z"
 },
+"https://www.liverpoolfc.com/news/our-little-warrior-brotherly-bravery-and-bond-celebrated-at-lfc-this-christmas": {
+"body": "Two Liverpool-supporting brothers received a very special experience this Christmas in recognition of their bravery and bond.",
+"retry": false,
+"ts": "2026-12-25T09:00:00Z"
+},
 "https://www.liverpoolfc.com/news/photos-anime-meets-anfield-with-special-lfc-and-kodansha-collaboration": {
 "body": "Anfield was lit up in unique fashion as part of a special collaboration with Kodansha on Saturday evening.",
 "retry": false,
@@ -758,6 +798,11 @@
 "body": "Liverpool make seven changes for tonight’s visit of Tottenham Hotspur to Anfield.",
 "retry": false,
 "ts": "2026-12-19T16:14:00Z"
+},
+"https://www.liverpoolfc.com/news/the-opposition-lowdown-hull-city": {
+"body": "Here is all you need to know about Hull City before Liverpool's Boxing Day visit to MKM Stadium.",
+"retry": false,
+"ts": "2026-12-25T08:51:00Z"
 },
 "https://www.liverpoolfc.com/news/training-photos-lfc-women-prepare-for-final-game-of-2026-against-palace": {
 "body": "View photos of Liverpool FC Women working towards their final outing in 2026.",
@@ -838,6 +883,11 @@
 "body": "Watch Gareth Taylor's press conference before Liverpool's Barclays Women's Super League home clash with Crystal Palace on Sunday.",
 "retry": false,
 "ts": "2026-12-18T15:18:00Z"
+},
+"https://www.liverpoolfc.com/news/watch-liverpool-squad-send-christmas-messages-to-supporters": {
+"body": "",
+"retry": false,
+"ts": "2026-12-24T21:15:00Z"
 },
 "https://www.liverpoolfc.com/news/watch-u18s-highlights-liverpool-4-0-newcastle-united": {
 "body": "Watch extended highlights of Liverpool U18s' 4-0 win over Newcastle United.",

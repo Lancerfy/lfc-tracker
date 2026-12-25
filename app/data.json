@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T13:53:46Z",
- "updatedLabel": "Thu 24 Dec, 1:53pm",
+ "updated": "2026-12-25T08:55:39Z",
+ "updatedLabel": "Fri 25 Dec, 8:55am",
  "fixtures": [
   {
    "id": "hull",
@@ -848,23 +848,103 @@
  ],
  "news": [
   {
-   "date": "24 Dec",
-   "title": "Jurgen Klopp shares Christmas message as 2027 vow revealed",
-   "body": "The former Liverpool boss was told \"You'll Never Walk Alone\" as he reflected on a 12 months to remember",
+   "date": "25 Dec",
+   "title": "'Our little warrior' – brotherly bravery and bond celebrated at LFC this Christmas",
+   "body": "Two Liverpool-supporting brothers received a very special experience this Christmas in recognition of their bravery and bond.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/our-little-warrior-brotherly-bravery-and-bond-celebrated-at-lfc-this-christmas",
+   "tier": 1,
+   "ts": "2026-12-25T09:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "25 Dec",
+   "title": "Lamine Camara, Alex Scott, Alejandro Balde and Man City star - Liverpool's four January transfer picks",
+   "body": "Our Liverpool writers select the one signing they would make in the January transfer window",
    "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/jurgen-klopp-shares-christmas-message-35102310",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/lamine-camara-alex-scott-alejandro-35088331",
    "tier": 3,
-   "ts": "2026-12-24T13:50:54Z",
+   "ts": "2026-12-25T09:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "25 Dec",
+   "title": "The opposition lowdown: Hull City",
+   "body": "Here is all you need to know about Hull City before Liverpool's Boxing Day visit to MKM Stadium.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/the-opposition-lowdown-hull-city",
+   "tier": 1,
+   "ts": "2026-12-25T08:51:00Z",
+   "auto": true
+  },
+  {
+   "date": "25 Dec",
+   "title": "I joined Liverpool for £7m - now I have so many regrets after becoming a flop",
+   "body": "A former Liverpool star harbours some serious regrets over his short stint at Anfield, but blames nobody but himself",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-premier-league-35056967",
+   "tier": 3,
+   "ts": "2026-12-25T07:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "25 Dec",
+   "title": "Liverpool's dream transfer window as £80million duo signed to solve problem positions",
+   "body": "Liverpool are set for what could be an intriguing transfer window featuring arrivals and departures",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-camara-balde-35095440",
+   "tier": 3,
+   "ts": "2026-12-25T06:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "25 Dec",
+   "title": "The Prospects: Will Wright, Liverpool",
+   "body": "The striker has had an unconventional path at the start of his career - but he looks ready for big things",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7852385/2026/12/25/will-wright-liverpool-the-prospects/",
+   "tier": 2,
+   "ts": "2026-12-25T05:24:12Z",
    "auto": true
   },
   {
    "date": "24 Dec",
-   "title": "Liverpool close in on new technical director as Julian Ward reshapes recruitment team",
-   "body": "Liverpool are closing in on appointing Manu Fajardo from Real Betis as the club's new technical director",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-close-new-technical-director-35102084",
-   "tier": 3,
-   "ts": "2026-12-24T12:52:35Z",
+   "title": "Watch: Liverpool squad send Christmas messages to supporters",
+   "body": "",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/watch-liverpool-squad-send-christmas-messages-to-supporters",
+   "tier": 1,
+   "ts": "2026-12-24T21:15:00Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Harvey Elliott asks to leave Valencia and cut loan from Liverpool short",
+   "body": "Elliott is yet to start in La Liga and has been restricted to just seven substitute appearances in the league.",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7887541/2026/12/24/harvey-elliott-liverpool-valencia-loan/",
+   "tier": 2,
+   "ts": "2026-12-24T16:24:44Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Liverpool squad pose in Santa hats for annual Christmas photo",
+   "body": "Take a look at Liverpool's men's squad posing for their annual Christmas photo.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-squad-pose-in-santa-hats-for-annual-christmas-photo",
+   "tier": 1,
+   "ts": "2026-12-24T15:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "24 Dec",
+   "title": "Florian Wirtz interview | 'I'm really happy I can bring my football on the pitch'",
+   "body": "Florian Wirtz has been pleased by his form and impact so far this season – but knows Liverpool must remain focused if they are to get a positive result at Hull City.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/florian-wirtz-interview-hull-city-premier-league-form",
+   "tier": 1,
+   "ts": "2026-12-24T14:00:00Z",
    "auto": true
   },
   {
@@ -879,12 +959,12 @@
   },
   {
    "date": "24 Dec",
-   "title": "Former Liverpool favourite makes exciting Florian Wirtz prediction - 'We know his level'",
-   "body": "Ex-Liverpool midfielder Lucas Leiva highlights the importance of the in-form Florian Wirtz at Anfield",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/former-liverpool-favourite-makes-exciting-35100624",
-   "tier": 3,
-   "ts": "2026-12-24T11:06:58Z",
+   "title": "Alexis Mac Allister delivers Christmas hampers to local residents",
+   "body": "Alexis Mac Allister joined LFC Foundation to hand-deliver Christmas food hampers to local residents in the Anfield area, as a record-breaking festive campaign came to a close.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/alexis-mac-allister-delivers-christmas-hampers-to-local-residents",
+   "tier": 1,
+   "ts": "2026-12-24T12:00:00Z",
    "auto": true
   },
   {
@@ -899,52 +979,12 @@
   },
   {
    "date": "24 Dec",
-   "title": "Hull City v Liverpool: Team news",
-   "body": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
-   "tier": 1,
-   "ts": "2026-12-24T09:12:00Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
    "title": "Liverpool working to appoint Manu Fajardo as technical director",
    "body": "The club are hoping to finalise the appointment ahead of the 2027 summer transfer window.",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7885813/2026/12/24/liverpool-technical-director-manu-fajardo-betis/",
    "tier": 2,
    "ts": "2026-12-24T09:05:03Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Hull v Liverpool stats: Florian Wirtz milestone, Boxing Day record and more",
-   "body": "Check out 14 facts and figures to know about Liverpool’s Premier League trip to Hull City on Saturday.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/hull-v-liverpool-stats-florian-wirtz-boxing-day-record-premier-league",
-   "tier": 1,
-   "ts": "2026-12-24T09:02:00Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Hull City v Liverpool | How to watch, follow live and see highlights on Boxing Day",
-   "body": "Here is how to follow Liverpool’s Premier League game away at Hull City on Boxing Day.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-how-to-watch-follow-live-highlights-boxing-day",
-   "tier": 1,
-   "ts": "2026-12-24T08:55:00Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Revealed: Liverpool's kit for Premier League trip to Hull City",
-   "body": "Liverpool will be wearing their white away kit for Saturday’s Premier League clash with Hull City.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/revealed-liverpool-kit-for-premier-league-trip-to-hull-city",
-   "tier": 1,
-   "ts": "2026-12-24T08:46:00Z",
    "auto": true
   },
   {
@@ -965,26 +1005,6 @@
    "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
    "tier": 2,
    "ts": "2026-12-23T21:46:14Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Liverpool strongly consider €10m move for double Argentine record-breaker",
-   "body": "Liverpool hold a strong interest in rivalling Brighton for the signing of Newell’s Old Boys midfielder Jeronimo Gomez Mattar, with Arsenal also having monitored the highly rated 18-year-old earlier in the year, TEAMtalk sources have confirmed.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-strongly-consider-move-for-double-argentine-record-breaker",
-   "tier": 1,
-   "ts": "2026-12-23T19:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Liverpool in pole position to beat Man Utd to Barcelona star in January transfer window",
-   "body": "Barcelona defender Alejandro Balde reportedly prefers a move to Liverpool over Manchester United as he assesses his options for the January transfer window.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-in-pole-position-to-beat-man-utd-to-barcelona-star-in-january-transfer-window",
-   "tier": 1,
-   "ts": "2026-12-23T18:25:00Z",
    "auto": true
   },
   {
@@ -1018,16 +1038,6 @@
    "auto": true
   },
   {
-   "date": "23 Dec",
-   "title": "Dominik Szoboszlai could be Liverpool's best right-back, right now",
-   "body": "With Nyoni and Mac Allister in form, Iraola's starting XI needs the vice-captain in the back four more than it does in midfield",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7883243/2026/12/23/dominik-szoboszlai-liverpool-andoni-iraola-right-back/",
-   "tier": 2,
-   "ts": "2026-12-23T05:28:52Z",
-   "auto": true
-  },
-  {
    "date": "22 Dec",
    "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
    "body": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
@@ -1035,16 +1045,6 @@
    "url": "https://www.skysports.com/football/news/11669/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
    "tier": 2,
    "ts": "2026-12-22T16:15:00Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "David Ornstein’s The Athletic FC Q&A: Man Utd relegation clauses? Gibbs-White's future? Liverpool ownership?",
-   "body": "Our football correspondent answers readers' questions. This week's are on Old Trafford deals, an Anfield takeover and Forest's January plans",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7883242/2026/12/22/ornstein-transfers-man-utd-gibbs-white/",
-   "tier": 2,
-   "ts": "2026-12-22T16:00:31Z",
    "auto": true
   },
   {
@@ -1065,56 +1065,6 @@
    "url": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
    "tier": 2,
    "ts": "2026-12-20T11:42:52Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Cody Gakpo shows he is vital for Liverpool as they beat Spurs",
-   "body": "Plenty of teams wanted Cody Gakpo last summer but he remained in Liverpool and showed Saturday just why he's so vital for Andoni Iraola as they defeated a resurgent Spurs.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
-   "tier": 2,
-   "ts": "2026-12-19T22:07:20Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-   "body": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
-   "tier": 2,
-   "ts": "2026-12-19T21:58:13Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
-   "body": "",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/11669/13625687/xxxx-premier-league-hits-and-misses",
-   "tier": 2,
-   "ts": "2026-12-19T20:20:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
-   "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
-   "tier": 2,
-   "ts": "2026-12-19T19:25:00Z",
-   "auto": true
-  },
-  {
-   "date": "19 Dec",
-   "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
-   "body": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo",
-   "tier": 2,
-   "ts": "2026-12-19T19:24:58Z",
    "auto": true
   },
   {
