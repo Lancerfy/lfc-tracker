@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T11:54:08Z",
- "updatedLabel": "Fri 25 Dec, 11:54am",
+ "updated": "2026-12-25T12:28:33Z",
+ "updatedLabel": "Fri 25 Dec, 12:28pm",
  "fixtures": [
   {
    "id": "hull",
@@ -849,6 +849,26 @@
  "news": [
   {
    "date": "25 Dec",
+   "title": "Andoni Iraola makes Dominik Szoboszlai admission and reveals what Liverpool star has never told him",
+   "body": "Andoni Iraola on Dominik Szoboszlai as a solution at right-back as Liverpool prepare to be hosted by Hull City on Boxing Day",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-dominik-szoboszlai-35099977",
+   "tier": 3,
+   "ts": "2026-12-25T12:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "25 Dec",
+   "title": "'I was on the nice list!' - Liverpool players' best Christmas presents",
+   "body": "Watch Liverpool players reveal their favourite Christmas presents.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/watch-liverpool-players-reveal-favourite-christmas-present",
+   "tier": 1,
+   "ts": "2026-12-25T11:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "25 Dec",
    "title": "'The most influential stand in world football' | LFC legends describe the power of the Kop",
    "body": "Legendary figures from Liverpool's past and present describe the power and meaning of the Kop in a new LFC Original film that celebrates Anfield's iconic stand.",
    "src": "Liverpool FC",
@@ -899,16 +919,6 @@
   },
   {
    "date": "25 Dec",
-   "title": "Liverpool's dream transfer window as £80million duo signed to solve problem positions",
-   "body": "Liverpool are set for what could be an intriguing transfer window featuring arrivals and departures",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-camara-balde-35095440",
-   "tier": 3,
-   "ts": "2026-12-25T06:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "25 Dec",
    "title": "The Prospects: Will Wright, Liverpool",
    "body": "The striker has had an unconventional path at the start of his career - but he looks ready for big things",
    "src": "The Athletic",
@@ -945,16 +955,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-squad-pose-in-santa-hats-for-annual-christmas-photo",
    "tier": 1,
    "ts": "2026-12-24T15:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Florian Wirtz interview | 'I'm really happy I can bring my football on the pitch'",
-   "body": "Florian Wirtz has been pleased by his form and impact so far this season – but knows Liverpool must remain focused if they are to get a positive result at Hull City.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/florian-wirtz-interview-hull-city-premier-league-form",
-   "tier": 1,
-   "ts": "2026-12-24T14:00:00Z",
    "auto": true
   },
   {
