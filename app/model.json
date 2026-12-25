@@ -1,67 +1,67 @@
 {
- "updated": "2026-12-25T11:04+00:00",
+ "updated": "2026-12-25T12:00+00:00",
  "games": 25,
- "accuracy": 77,
- "baseline": 71,
+ "accuracy": 78,
+ "baseline": 70,
  "backtestGames": 19,
  "calibration": [
   [
    0.0,
    0.02,
-   0.01,
-   143
+   0.02,
+   150
   ],
   [
    0.1,
-   0.14,
-   0.24,
-   34
+   0.15,
+   0.23,
+   35
   ],
   [
    0.2,
-   0.25,
-   0.42,
-   36
+   0.26,
+   0.39,
+   28
   ],
   [
    0.3,
    0.34,
-   0.45,
-   29
+   0.47,
+   32
   ],
   [
    0.4,
    0.45,
-   0.27,
-   30
+   0.29,
+   24
   ],
   [
    0.5,
-   0.54,
-   0.68,
-   25
+   0.55,
+   0.58,
+   33
   ],
   [
    0.6,
-   0.64,
-   0.62,
-   37
+   0.66,
+   0.74,
+   35
   ],
   [
    0.7,
-   0.75,
-   0.69,
-   59
+   0.74,
+   0.66,
+   47
   ],
   [
    0.8,
-   0.86,
+   0.85,
    0.84,
-   64
+   73
   ],
   [
    0.9,
-   0.92,
+   0.93,
    0.93,
    30
   ]
@@ -146,19 +146,19 @@
      "Alisson",
      50,
      92,
-     93
+     92
     ],
     [
      "Kerkez",
      14,
      72,
-     82
+     84
     ],
     [
      "Gomez",
      38,
      77,
-     78
+     79
     ],
     [
      "Jacquet",
@@ -170,25 +170,25 @@
      "Szoboszlai",
      86,
      72,
-     83
+     84
     ],
     [
      "Nyoni",
      35,
      58,
-     58
+     57
     ],
     [
      "Mac Allister",
      65,
      58,
-     75
+     77
     ],
     [
      "Wirtz",
      50,
      38,
-     91
+     89
     ],
     [
      "Barcola",
@@ -200,13 +200,13 @@
      "Muñoz",
      86,
      36,
-     57
+     55
     ],
     [
      "Isak",
      50,
      15,
-     80
+     84
     ]
    ],
    "bench": [
@@ -222,13 +222,13 @@
    ],
    "benchPct": {
     "Mamardashvili": 6,
-    "Gakpo": 49,
-    "Frimpong": 45,
-    "Ngumoha": 32,
-    "Van Dijk": 28,
-    "McConnell": 24,
-    "Tsimikas": 17,
-    "Koumas": 9,
+    "Gakpo": 55,
+    "Frimpong": 48,
+    "Ngumoha": 27,
+    "Van Dijk": 25,
+    "McConnell": 23,
+    "Tsimikas": 14,
+    "Koumas": 6,
     "Chambers": 6
    },
    "roles": {
@@ -313,37 +313,37 @@
      "Kerkez",
      14,
      72,
-     82
+     81
     ],
     [
      "Gomez",
      38,
      77,
-     41
+     47
     ],
     [
      "Jacquet",
      62,
      77,
-     89
+     88
     ],
     [
      "Araujo",
      86,
      72,
-     82
+     83
     ],
     [
      "Mac Allister",
      35,
      58,
-     75
+     70
     ],
     [
      "Szoboszlai",
      65,
      58,
-     81
+     80
     ],
     [
      "Wirtz",
@@ -355,19 +355,19 @@
      "Barcola",
      14,
      36,
-     69
+     74
     ],
     [
      "Gakpo",
      86,
      36,
-     53
+     51
     ],
     [
      "Isak",
      50,
      15,
-     85
+     84
     ]
    ],
    "bench": [
@@ -382,12 +382,12 @@
     "McConnell"
    ],
    "benchPct": {
-    "Mamardashvili": 0,
-    "Nyoni": 60,
-    "Muñoz": 53,
-    "Van Dijk": 33,
-    "Ngumoha": 30,
-    "Frimpong": 22,
+    "Mamardashvili": 6,
+    "Nyoni": 59,
+    "Muñoz": 50,
+    "Van Dijk": 35,
+    "Ngumoha": 31,
+    "Frimpong": 23,
     "Tsimikas": 17,
     "Koumas": 7,
     "McConnell": 6
@@ -470,19 +470,19 @@
      "Alisson",
      50,
      92,
-     93
+     92
     ],
     [
      "Kerkez",
      14,
      72,
-     80
+     81
     ],
     [
      "Jacquet",
      38,
      77,
-     83
+     85
     ],
     [
      "Araujo",
@@ -500,13 +500,13 @@
      "Nyoni",
      35,
      58,
-     63
+     61
     ],
     [
      "Mac Allister",
      65,
      58,
-     74
+     70
     ],
     [
      "Wirtz",
@@ -518,19 +518,19 @@
      "Barcola",
      14,
      36,
-     67
+     72
     ],
     [
      "Gakpo",
      86,
      36,
-     54
+     53
     ],
     [
      "Isak",
      50,
      15,
-     83
+     81
     ]
    ],
    "bench": [
@@ -545,14 +545,14 @@
     "McConnell"
    ],
    "benchPct": {
-    "Mamardashvili": 0,
-    "Muñoz": 53,
-    "Gomez": 44,
-    "Van Dijk": 38,
-    "Ngumoha": 31,
-    "Frimpong": 20,
-    "Tsimikas": 19,
-    "Koumas": 8,
+    "Mamardashvili": 6,
+    "Muñoz": 52,
+    "Gomez": 46,
+    "Van Dijk": 39,
+    "Ngumoha": 32,
+    "Frimpong": 21,
+    "Tsimikas": 18,
+    "Koumas": 7,
     "McConnell": 6
    },
    "roles": {
@@ -637,7 +637,7 @@
   },
   {
    "match": "Tottenham",
-   "news": 10,
+   "news": 9,
    "stats": 10,
    "blend": 10
   }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T10:55:25Z",
- "updatedLabel": "Fri 25 Dec, 10:55am",
+ "updated": "2026-12-25T11:54:08Z",
+ "updatedLabel": "Fri 25 Dec, 11:54am",
  "fixtures": [
   {
    "id": "hull",
@@ -1055,16 +1055,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o",
    "tier": 2,
    "ts": "2026-12-21T12:01:07Z",
-   "auto": true
-  },
-  {
-   "date": "20 Dec",
-   "title": "Tottenham's De Zerbi slams officials in defeat: 'We're waiting for another excuse'",
-   "body": "Tottenham Hotspur head coach Roberto De Zerbi has lamented the decision not to award his side a \"clear penalty\" in his team's 2-1 defeat to Liverpool.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
-   "tier": 2,
-   "ts": "2026-12-20T11:42:52Z",
    "auto": true
   },
   {

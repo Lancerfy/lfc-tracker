@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:05:21Z",
+ "updated": "2026-12-25T12:00:49Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -662,7 +662,7 @@
    "original_source": "gazzetta",
    "date": "2026-12-18",
    "score": 70,
-   "show_in_app": false,
+   "show_in_app": true,
    "verdict": "Gazzetta (18 Dec) says he has decided to leave in January. Schira adds Lazio are weighing a loan, but his wages are a problem. No club has opened talks with Liverpool yet. Real, but a deal isn't close.",
    "links": [
     {
@@ -677,8 +677,7 @@
      "title": "FootballTransfers, 15 Dec",
      "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/andoni-iraola-liverpool-january-transfer-window"
     }
-   ],
-   "superseded": true
+   ]
   },
   {
    "id": "kone",
@@ -742,29 +741,6 @@
    ],
    "auto": true,
    "last_seen": "2026-12-24T16:24:44Z"
-  },
-  {
-   "id": "auto-chiesa",
-   "player": "Federico Chiesa",
-   "direction": "out",
-   "headline": "Federico Chiesa has decided to leave Liverpool in the January transfer window - Daily Mirror",
-   "status": "single_source",
-   "original_source": "Sky Sports",
-   "first_reported_by": "Sky Sports",
-   "date": "2026-12-20",
-   "score": 75,
-   "show_in_app": true,
-   "verdict": "Exit talk: reported to want out or to be available. No deal agreed yet. Found automatically; not yet checked by hand.",
-   "backed_by": [],
-   "links": [
-    {
-     "title": "Sky Sports: Federico Chiesa has decided to leave Liverpool in the January transfer window - Daily Mirror",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaVpTblpLWnlfekNJUmlTT1FCTmIyelhZWExhRlhULXhJd0tSdG54dlF0VFU3MDFUTEU3NlZGQUQ5cmpwSWtMNEZ4dVhmeGZ5UDhzX3JCZmhISDBuOFk0SDNjMFZweUZ5QkJTZmRiUzZjVk1TbkwxanN6WlprLTQwcDExMVZhYXlmUEZXODVNZWxjNHA4OE9LRDRIb0t2UkdfUGg2YVNHUm55aFpYYUNIcXU3cTRjWlNNQ25CaGg3MGVIa2dpOW1DTW5Mbll4XzdoeVZwcnIyYmM0bjBYTFY0VkFGY0hILW9xMjYwcjZBNzRKSUdCVTV4V281SkFLdUdtRGlPYjIyOVhZZ3VqV0hYbVpB?oc=5"
-    }
-   ],
-   "auto": true,
-   "last_seen": "2026-12-20T23:51:00Z",
-   "replaces": "chiesa_out"
   },
   {
    "id": "auto-szoboszlai",
