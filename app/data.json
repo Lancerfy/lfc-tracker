@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T08:55:39Z",
- "updatedLabel": "Fri 25 Dec, 8:55am",
+ "updated": "2026-12-25T10:55:25Z",
+ "updatedLabel": "Fri 25 Dec, 10:55am",
  "fixtures": [
   {
    "id": "hull",
@@ -849,6 +849,16 @@
  "news": [
   {
    "date": "25 Dec",
+   "title": "'The most influential stand in world football' | LFC legends describe the power of the Kop",
+   "body": "Legendary figures from Liverpool's past and present describe the power and meaning of the Kop in a new LFC Original film that celebrates Anfield's iconic stand.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/most-influential-stand-in-world-football-liverpool-legends-describe-power-of-the-kop",
+   "tier": 1,
+   "ts": "2026-12-25T09:48:00Z",
+   "auto": true
+  },
+  {
+   "date": "25 Dec",
    "title": "'Our little warrior' – brotherly bravery and bond celebrated at LFC this Christmas",
    "body": "Two Liverpool-supporting brothers received a very special experience this Christmas in recognition of their bravery and bond.",
    "src": "Liverpool FC",
@@ -955,16 +965,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
    "tier": 2,
    "ts": "2026-12-24T12:01:03Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Alexis Mac Allister delivers Christmas hampers to local residents",
-   "body": "Alexis Mac Allister joined LFC Foundation to hand-deliver Christmas food hampers to local residents in the Anfield area, as a record-breaking festive campaign came to a close.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/alexis-mac-allister-delivers-christmas-hampers-to-local-residents",
-   "tier": 1,
-   "ts": "2026-12-24T12:00:00Z",
    "auto": true
   },
   {

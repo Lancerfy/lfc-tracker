@@ -274,6 +274,11 @@
 "retry": false,
 "ts": "2026-12-23T07:00:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/lamine-camara-alex-scott-alejandro-35088331": {
+"body": "Our Liverpool writers select the one signing they would make in the January transfer window",
+"retry": false,
+"ts": "2026-12-25T09:00:00Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-close-new-technical-director-35102084": {
 "body": "Liverpool are closing in on appointing Manu Fajardo from Real Betis as the club's new technical director",
 "retry": false,
@@ -318,6 +323,16 @@
 "body": "Liverpool would have incredible competition for places if they can land four top targets",
 "retry": false,
 "ts": "2026-12-21T06:30:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-camara-balde-35095440": {
+"body": "Liverpool are set for what could be an intriguing transfer window featuring arrivals and departures",
+"retry": false,
+"ts": "2026-12-25T06:00:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-transfer-news-premier-league-35056967": {
+"body": "A former Liverpool star harbours some serious regrets over his short stint at Anfield, but blames nobody but himself",
+"retry": false,
+"ts": "2026-12-25T07:30:00Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/lucas-leiva-makes-liverpool-title-35076685": {
 "body": "The former Liverpool favourite hails Trey Nyoni, praises Florian Wirtz's character and backs the club's under-fire full-backs to succeed",
@@ -719,6 +734,11 @@
 "retry": false,
 "ts": "2026-12-22T14:14:00Z"
 },
+"https://www.liverpoolfc.com/news/most-influential-stand-in-world-football-liverpool-legends-describe-power-of-the-kop": {
+"body": "Legendary figures from Liverpool's past and present describe the power and meaning of the Kop in a new LFC Original film that celebrates Anfield's iconic stand.",
+"retry": false,
+"ts": "2026-12-25T09:48:00Z"
+},
 "https://www.liverpoolfc.com/news/nice-one-liverpool-fc-reduces-ticket-prices-for-carabao-cup-semi-final": {
 "body": "Liverpool FC continues its ‘Nice One’ Christmas campaign – football’s biggest ever thank you to fans – with specially reduced ticket pricing for the Carabao Cup semi-final against Crystal Palace on Wednesday January 13.",
 "retry": false,
@@ -919,6 +939,11 @@
 "retry": false,
 "ts": "2026-12-20T13:00:00Z"
 },
+"https://www.nytimes.com/athletic/7852385/2026/12/25/will-wright-liverpool-the-prospects/": {
+"body": "The striker has had an unconventional path at the start of his career - but he looks ready for big things",
+"retry": false,
+"ts": "2026-12-25T05:24:12Z"
+},
 "https://www.nytimes.com/athletic/7863106/2026/12/16/liverpool-munoz-mcconnell-nyoni/": {
 "body": "Andoni Iraola's side reached the Carabao Cup semi-finals with victory over his old club at Anfield",
 "retry": false,
@@ -1023,6 +1048,11 @@
 "body": "Leoni has not featured since tearing his anterior cruciate ligament on his debut for the club in September 2025.",
 "retry": false,
 "ts": "2026-12-23T15:12:43Z"
+},
+"https://www.nytimes.com/athletic/7887541/2026/12/24/harvey-elliott-liverpool-valencia-loan/": {
+"body": "Elliott is yet to start in La Liga and has been restricted to just seven substitute appearances in the league.",
+"retry": false,
+"ts": "2026-12-24T16:24:44Z"
 },
 "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600": {
 "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",

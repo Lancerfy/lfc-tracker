@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:50:21Z",
+ "updated": "2026-12-25T10:50:21Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -703,18 +703,6 @@
   "https://www.thefa.com/news/2026/dec/11/emiates-fa-cup-third-round-broadcast-selections-20261112"
  ],
  "sales": [
-  {
-   "id": "crystal-palace-20270113-026b4b05",
-   "match": "Crystal Palace (H), Carabao Cup",
-   "opens": "2026-12-23T10:00:00Z",
-   "who": "All Season Ticket Holders and All Red Members: Registration Required",
-   "note": "Registration will be open online from 10am Wednesday 23 December until 9am Thursday 24 December ONLY.",
-   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-english-league-cup-20270113",
-   "zero_credits": true,
-   "status": "registration-ended",
-   "auto": true,
-   "date": "2027-01-13"
-  },
   {
    "id": "coventry-20270102-4f804b5c",
    "match": "Coventry (H), Premier League",
