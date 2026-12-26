@@ -8,7 +8,7 @@ Run order (see .github/workflows/daily.yml): results -> model.py -> projections.
 what's missing and what ESPN knows for certain.
 Works across seasons: fixtures and the table come from whatever ESPN lists now.
 """
-import json, pathlib, re, sys, unicodedata, urllib.request, datetime as dt
+import json, pathlib, re, sys, time, unicodedata, urllib.request, datetime as dt
 from zoneinfo import ZoneInfo
 
 D = pathlib.Path(__file__).parent
@@ -25,10 +25,17 @@ POS = {"G": "Goalkeeper", "GK": "Goalkeeper", "CD": "Centre-back", "CB": "Centre
        "F": "Striker", "CF": "Striker", "CF-L": "Striker", "CF-R": "Striker", "ST": "Striker"}
 
 
-def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "lfc-tracker"})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return json.load(r)
+def get(url, tries=4, wait=lambda i: time.sleep(10 * i)):
+    """ESPN's feed now and then answers with an empty page or an error (26 Dec 01:35): try again before giving up."""
+    for i in range(1, tries + 1):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "lfc-tracker"})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return json.loads(r.read())
+        except (OSError, ValueError) as ex:
+            if i == tries: raise
+            print(f"ESPN didn't answer properly ({str(ex)[:60]}), trying again")
+            wait(i)
 
 
 def norm(s):
@@ -188,7 +195,10 @@ def roll(data):
         if (st == "post" and (f["id"] not in preds or "actual" in preds[f["id"]])) or stale:
             print("drop", f["id"]); continue
         keep.append(f)
-    sched = team_schedule()
+    try: sched = team_schedule()
+    except Exception as ex:   # ESPN down even after retries: keep the app as it is; the next run (and the self-check) catch up
+        print("::warning::ESPN fixture list unavailable, fixtures left as they are:", str(ex)[:120])
+        return False
     have = {str((f.get("espn") or {}).get("id")) for f in keep}
     for e in sched:
         if len(keep) >= KEEP: break
@@ -231,6 +241,7 @@ if __name__ == "__main__":
         if results(data): save(data); print("results updated")
         else: print("no finished games")
     elif mode == "roll":
-        roll(data); save(data); print("fixtures", [f["id"] for f in data["fixtures"]])
+        if roll(data): save(data); print("fixtures", [f["id"] for f in data["fixtures"]])
+        else: print("fixtures unchanged")
     else:
         sys.exit("usage: auto.py results|roll")

@@ -22,6 +22,7 @@ if grep -rIliE "le11|loughborough|robrowley|@gmail|aged 27|\bRob('s)?\b" --exclu
 python3 -I test/ics_test.py "$D/site"
 python3 -I test/injuries_test.py
 python3 -I test/automation_test.py
+python3 -I test/auto_test.py
 python3 -I test/selfcheck_test.py
 python3 -I test/bookings_test.py
 python3 -I test/lineup_rules_test.py
