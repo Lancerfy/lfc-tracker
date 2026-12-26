@@ -542,7 +542,7 @@ def main():
     model = {
         "updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
         "games": len(games),
-        "accuracy": round(bt["hit"] * 100), "baseline": round(bt["naive"] * 100), "backtestGames": bt["games"], "calibration": bt["calibration"],
+        "accuracy": round(bt["hit"] * 100), "baseline": round(bt["naive"] * 100), "backtestGames": bt["games"], "roleStarts": {k: v.get("all", {}) for k, v in eng.role_starts(hist).items()}, "calibration": bt["calibration"],
         "params": {"half_life_games": best[0], "rest_penalty": best[1], "big_game_next_penalty": best[2], "other_comp_weight": best[3], "form_weight": eng.P["form"], "fatigue": eng.P["fatigue"], "congestion": eng.P["congest"], "spread": eng.P["sigma"], "role_half_life": eng.P["half_life"]},
         "cupChanges": round(sum(changes) / len(changes), 1) if changes else None,
         "leagueStarts": sorted(starts.items(), key=lambda kv: -kv[1])[:14],

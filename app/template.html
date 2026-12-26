@@ -775,6 +775,20 @@ function genericPos(p,form){const u=String(p.pos).toUpperCase();if(!/^[GDMF]$/.t
 function sheetRows(f,xi){const CR=Array.isArray(f.confirmedRows)&&f.confirmedRows.every(r=>Array.isArray(r)&&r.every(n=>typeof n==="string"))&&f.confirmedRows.flat().length===11?f.confirmedRows:null;if(!CR)return;
  const at={},k=CR.length;CR.forEach((r,i)=>r.forEach((n,j)=>{at[norm(n)]={x:r.length===1?50:10+80*(j+.5)/r.length,y:k<2?50:89-i*(76/(k-1))}}));
  if(!xi.every(p=>at[norm(p.n)]))return;xi.forEach(p=>Object.assign(p,at[norm(p.n)]))}
+// The feeds call Liverpool's shape a 4-3-3, but this season it's a 4-2-3-1 (two holders, a 10, two wide men and a
+// 9: what TV graphics show). When the listed shape is 4-3-3 and the usual one is 4-2-3-1, the midfielder with the most
+// starts as the 10 this season moves up behind the striker, with the two wide forwards either side of him. Any other
+// listed shape (a back three, a 4-4-2) is shown as announced.
+function usualShape(f,xi,listed){
+ const M=modelFx(f),usual=M&&M.formation||(D.model&&D.model.formation)||"";if(listed!=="4-3-3"||usual!=="4-2-3-1"||xi.length!==11)return "";
+ const ys=[...new Set(xi.map(p=>p.y))].sort((a,b)=>b-a);if(ys.length!==4)return "";
+ const row=y=>xi.filter(p=>p.y===y).sort((a,b)=>a.x-b.x),[g,d,m,a]=ys.map(row);
+ if(g.length!==1||d.length!==4||m.length!==3||a.length!==3)return "";
+ const RS=(D.model&&D.model.roleStarts)||{},am=p=>{const r=RS[p.n]||{};return [(+r.AM||0),-(+r.DM||0)]};
+ const ten=m.slice().sort((p,q)=>{const x=am(p),y=am(q);return y[0]-x[0]||y[1]-x[1]})[0];
+ const rows=[g,d,m.filter(p=>p!==ten),[a[0],ten,a[2]],[a[1]]],k=rows.length;
+ rows.forEach((r,i)=>r.forEach((p,j)=>{p.x=r.length===1?50:10+80*(j+.5)/r.length;p.y=89-i*(76/(k-1))}));
+ return "4-2-3-1"}
 function placeXI(list){const g={};
  list.forEach(p=>{const s=slotOf(p.pos);(g[s.row]=g[s.row]||[]).push(Object.assign(p,{_s:s.side}))});
  // rows spread evenly from the keeper (bottom) to the most advanced row, so chips never stack on each other
@@ -808,9 +822,11 @@ function liveLineup(f){
     goals:goals.filter(g=>g.by&&g.by===norm(full)),assists:goals.filter(g=>g.as&&g.as===norm(full)&&!g.og),card:rcs&&ycs?"yr":rcs?"r":ycs?"y":"",
     off:subs.find(x=>norm(x.off)===norm(full)),on:subs.find(x=>norm(x.on)===norm(full))}};
   const xi=placeXI(R.filter(p=>p&&p.starter).slice(0,11).map(mk).map(p=>genericPos(p,String(T.formation||""))));
-  sheetRows(f,xi);
+  const generic=R.filter(p=>p&&p.starter).slice(0,11).every(p=>/^[GDMF]$/.test(String(p.position?.abbreviation||"").toUpperCase()));
+  if(generic)sheetRows(f,xi);
+  const shaped=usualShape(f,xi,String(T.formation||""));
   const all=R.filter(p=>p&&!p.starter).map(mk),bench=all.filter(p=>p.on),unused=all.filter(p=>!p.on).map(p=>p.n);
-  return{xi,bench,unused,state,src:"ESPN",formation:T.formation||""}}
+  return{xi,bench,unused,state,src:"ESPN",formation:shaped||T.formation||"",listed:shaped?T.formation||"":""}}
  const C=Array.isArray(f.confirmed)&&f.confirmed.length===11?f.confirmed:null;if(!C)return null;
  const pr=Object.fromEntries((modelXI(f)||f.xi).map(r=>[r[0],r]));
  const CP=f.confirmedPos&&typeof f.confirmedPos==="object"?f.confirmedPos:{};
@@ -821,7 +837,8 @@ function liveLineup(f){
  else xi=placeXI(C.map(n=>({full:n,n,no:(D.players[n]||{}).n||"",pos:grp(n),gk:grp(n)==="G",rating:null,card:"",off:null,on:null})));
  const pb=(modelFx(f)&&Array.isArray(modelFx(f).bench)?modelFx(f).bench:f.bench||[]).concat((modelXI(f)||f.xi).map(r=>r[0])).filter(n=>!C.includes(n));
  const CB=Array.isArray(f.confirmedBench)?f.confirmedBench.filter(n=>typeof n==="string").slice(0,15):null;
- return{xi,bench:[],unused:CB||[...new Set(pb)],state:"post",src:"team sheet",formation:CR&&typeof f.confirmedFormation==="string"&&/^[0-9-]{3,12}$/.test(f.confirmedFormation)?f.confirmedFormation:"",guess:!CB}}
+ const CF=CR&&typeof f.confirmedFormation==="string"&&/^[0-9-]{3,12}$/.test(f.confirmedFormation)?f.confirmedFormation:"",shaped=CR?usualShape(f,xi,CF):"";
+ return{xi,bench:[],unused:CB||[...new Set(pb)],state:"post",src:"team sheet",formation:shaped||CF,listed:shaped?CF:"",guess:!CB}}
 // one row under the name: booking, rating, goals, assists, substitution; nothing sits on the shirt
 // Suspension watch: from each finished game's events (data.json "bookings"), plus cards shown in a league game
 // that is on now or just finished (ESPN's live feed), so a booking counts the moment it happens.
@@ -869,7 +886,7 @@ function drawPitch(f){
   sb.innerHTML=LL.bench.length?`<p class="lab" style="width:100%;margin:0">Came on</p>`+LL.bench.map(p=>`<button type="button" data-n="${esc(p.n)}"><span class="up">↑ ${esc(p.on.min)}</span> ${esc(p.n)} <span class="note">for ${esc(shortName(p.on.off))}${p.on.inj?" (injury)":""}</span>${p.card?" 🟨":""}${rt(p.rating)}${evl(p,1)}</button>`).join(""):"";
   $("benchH").textContent="Bench";
   $("bench").innerHTML=(LL.unused.length?`<p class="lab" style="width:100%">${LL.guess?"Likely on the bench (the full bench list comes from the live feed on the website)":LL.bench.length?"Unused":"Substitutes"}</p>`:"")+LL.unused.map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join("");
-  $("pnote").textContent=LL.src==="ESPN"?`The confirmed line-up${LL.formation?" ("+LL.formation+")":""} from ESPN's match feed. Ratings are the app's own, worked out live from match stats (goals, assists, shots, saves, fouls, cards and the score), not official ratings. ⚽ is a goal and A an assist, with the minute. ↓ shows a substitution, ✚ an injury substitution, and the coloured tab a booking.`:`The confirmed line-up from the official team sheet${LL.formation?" ("+LL.formation+", positions from the Premier League's match centre)":""}. Live ratings, subs and cards appear here during the game on the website version.`;
+  $("pnote").textContent=LL.src==="ESPN"?`The confirmed line-up${LL.formation?" ("+LL.formation+")":""} from ESPN's match feed.${LL.listed?` The feeds list it as a ${LL.listed}; it's drawn in Liverpool's usual 4-2-3-1, with the 10 the midfielder who has played there most.`:""} Ratings are the app's own, worked out live from match stats (goals, assists, shots, saves, fouls, cards and the score), not official ratings. ⚽ is a goal and A an assist, with the minute. ↓ shows a substitution, ✚ an injury substitution, and the coloured tab a booking.`:`The confirmed line-up from the official team sheet${LL.formation?" ("+LL.formation+", positions from the Premier League's match centre)":""}.${LL.listed?` The team sheet lists it as a ${LL.listed}; it's drawn in Liverpool's usual 4-2-3-1, with the 10 the midfielder who has played there most.`:""} Live ratings, subs and cards appear here during the game on the website version.`;
  }else{
   sb.hidden=true;sb.innerHTML="";
   {const MM=modelFx(f),B=MM&&Array.isArray(MM.bench)?MM.bench:f.bench||[];$("benchH").textContent="Bench and alternatives";$("bench").innerHTML=B.map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join("")}
