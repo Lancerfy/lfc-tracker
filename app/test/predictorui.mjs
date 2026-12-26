@@ -24,7 +24,8 @@ srv.listen(0, "127.0.0.1", async () => {
     await ctx.route(W + "/**", async r => { const q = r.request(), H = { "access-control-allow-origin": origin, "access-control-allow-headers": "Content-Type", "access-control-allow-methods": "GET, POST" };
       if (q.method() === "OPTIONS") return r.fulfill({ status: 204, headers: H });
       const req = new Request(q.url(), { method: q.method(), headers: { Origin: "https://lancerfy.github.io", "Content-Type": q.headers()["content-type"] || "" }, body: q.method() === "POST" ? q.postData() : undefined });
-      const res = await predictor(req, env, new URL(req.url), cors(req), fetcher, NOW); return r.fulfill({ status: res.status, body: await res.text(), contentType: "application/json", headers: H }); });
+      const res = await predictor(req, env, new URL(req.url), cors(req), fetcher, NOW); if (!res) return r.fulfill({ status: 404, body: "{}", headers: H });   // other Worker calls (e.g. /lineup on a match day)
+      return r.fulfill({ status: res.status, body: await res.text(), contentType: "application/json", headers: H }); });
     const p = await ctx.newPage(); p.on("pageerror", e => errs.push(e.message)); p.on("dialog", d => { p.lastDialog = d.message(); d.dismiss(); });
     await p.addInitScript(() => { window.__csp = []; document.addEventListener("securitypolicyviolation", e => window.__csp.push(e.violatedDirective)); }); return p; };
   const dad = await phone(), mum = await phone();

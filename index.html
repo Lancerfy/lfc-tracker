@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#c8102e">
-<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lBXilgYII1mhYOy6Jg4zBjXVnx76+UrVtD9uXAndm54=' 'sha256-G0yuqo00F3auxLYtx4bgWHr1vzicgZ8wAQucZ5apY/A='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com https://lfc-alerts.lancerfy.workers.dev; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
+<title>Liverpool FC Tracker</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lBXilgYII1mhYOy6Jg4zBjXVnx76+UrVtD9uXAndm54=' 'sha256-W/bHGyW1K5G4wN36Wf7u7f10QmtDA/YEn5vBIz3JD04='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://site.api.espn.com https://lfc-alerts.lancerfy.workers.dev; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LFC Tracker">
 <script>try{const t=localStorage.getItem("lfc-theme");if(t==="dark"||t==="light")document.documentElement.style.colorScheme=t}catch(e){}</script>
 <meta name="claude:search" content="A phone-first fan app for following Liverpool: predicted starting XIs for the next three matches on a tappable pitch, injuries, deep stats like expected goals, pressing and ball carrying, team news, transfer rumours rated by how reliable the source is, a fixture list with kick-off times and ticket status, league tables, and a ticket guide explaining member credits. Red header, green pitch, bottom tab bar like a sports app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -683,7 +683,7 @@ footer li{margin:4px 0;font-size:15px}
    <li>News and rumours: the outlets listed in "Who to trust", each scored for how reliable it is.</li>
   </ul>
   <p class="note" style="color:#f0dadd">Liverpool FC Tracker is an unofficial fan app. It isn't made by or connected to Liverpool Football Club.</p>
-  <p class="note">App version 26 Dec 15:12</p>
+  <p class="note">App version 26 Dec 16:52</p>
  </div>
 </footer>
 
@@ -761,8 +761,20 @@ function mpred(f){
 // ---- Confirmed line-up, live ratings and match events (from ESPN on the site; from the saved team sheet otherwise)
 let pview=null,pviewFx=null;
 function slotOf(ab){ab=String(ab||"").toUpperCase();
- const row=ab==="G"||ab==="GK"?"GK":/^(LB|RB|LWB|RWB|CB|CD|SW)/.test(ab)?"DEF":/^(DM|CDM)/.test(ab)?"DM":/^(AM|CAM)/.test(ab)?"AM":/^(F|CF|LF|RF|ST|SS|LW|RW)/.test(ab)?"FWD":"MID";
+ const row=ab==="G"||ab==="GK"?"GK":ab==="D"||/^(LB|RB|LWB|RWB|CB|CD|SW)/.test(ab)?"DEF":/^(DM|CDM)/.test(ab)?"DM":/^(AM|CAM)/.test(ab)?"AM":/^(F|CF|LF|RF|ST|SS|LW|RW)/.test(ab)?"FWD":"MID";
  const side=/-L$/.test(ab)?1:/-R$/.test(ab)?3:/^L/.test(ab)?0:/^R/.test(ab)?4:2;return{row,side}}
+// ESPN sometimes only says G/D/M/F. Its formation places (Opta numbering) then give the row and side: 3 left-back,
+// 6 left centre-back, 5 right centre-back, 2 right-back; in a 4-3-3 8/4/7 across midfield and 11/9/10 up front;
+// in a 4-2-3-1 4 and 8 hold, 11/10/7 behind the 9.
+function genericPos(p,form){const u=String(p.pos).toUpperCase();if(!/^[GDMF]$/.test(u))return p;const fp=+p.fp||0;
+ const D={3:"LB",6:"CD-L",5:"CD-R",2:"RB"}[fp];if(u==="D"&&D)return Object.assign(p,{pos:D});
+ if(/^4-2-3-1$/.test(form)){const m={4:"DM-L",8:"DM-R",11:"AM-L",10:"AM",7:"AM-R",9:"F"}[fp];if(m)return Object.assign(p,{pos:m})}
+ if(/^4-3-3$/.test(form)){const m={8:"CM-L",4:"CM",7:"CM-R",11:"LF",9:"F",10:"RF"}[fp];if(m)return Object.assign(p,{pos:m})}
+ return p}
+// the Premier League's own team sheet (formation rows, left to right) wins over ESPN's guesswork when we have it
+function sheetRows(f,xi){const CR=Array.isArray(f.confirmedRows)&&f.confirmedRows.every(r=>Array.isArray(r)&&r.every(n=>typeof n==="string"))&&f.confirmedRows.flat().length===11?f.confirmedRows:null;if(!CR)return;
+ const at={},k=CR.length;CR.forEach((r,i)=>r.forEach((n,j)=>{at[norm(n)]={x:r.length===1?50:10+80*(j+.5)/r.length,y:k<2?50:89-i*(76/(k-1))}}));
+ if(!xi.every(p=>at[norm(p.n)]))return;xi.forEach(p=>Object.assign(p,at[norm(p.n)]))}
 function placeXI(list){const g={};
  list.forEach(p=>{const s=slotOf(p.pos);(g[s.row]=g[s.row]||[]).push(Object.assign(p,{_s:s.side}))});
  // rows spread evenly from the keeper (bottom) to the most advanced row, so chips never stack on each other
@@ -795,7 +807,8 @@ function liveLineup(f){
     rating:played&&state!=="pre"?rating(st,s.row,lead):null,
     goals:goals.filter(g=>g.by&&g.by===norm(full)),assists:goals.filter(g=>g.as&&g.as===norm(full)&&!g.og),card:rcs&&ycs?"yr":rcs?"r":ycs?"y":"",
     off:subs.find(x=>norm(x.off)===norm(full)),on:subs.find(x=>norm(x.on)===norm(full))}};
-  const xi=placeXI(R.filter(p=>p&&p.starter).slice(0,11).map(mk));
+  const xi=placeXI(R.filter(p=>p&&p.starter).slice(0,11).map(mk).map(p=>genericPos(p,String(T.formation||""))));
+  sheetRows(f,xi);
   const all=R.filter(p=>p&&!p.starter).map(mk),bench=all.filter(p=>p.on),unused=all.filter(p=>!p.on).map(p=>p.n);
   return{xi,bench,unused,state,src:"ESPN",formation:T.formation||""}}
  const C=Array.isArray(f.confirmed)&&f.confirmed.length===11?f.confirmed:null;if(!C)return null;
@@ -1330,13 +1343,16 @@ async function espnFetch(f){
 const mapName=full=>{const nf=norm(full);return Object.keys(D.players).find(n=>nf.includes(norm(n))||norm(n).includes(nf))||String(full).split(" ").slice(-1)[0]};
 async function clubSheet(f){
  let P=null;try{P=SITE&&typeof D.pushService==="string"&&/^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)*\.workers\.dev$/.test(D.pushService)?D.pushService:null}catch(e){return}
- if(!P||!f.espn||Array.isArray(f.confirmed)&&f.confirmed.length===11)return;
+ if(!P||!f.espn||Array.isArray(f.confirmedRows))return;
  const d=eData[f.id],T=d&&(d.rosters||[]).find(t=>/Liverpool/.test(t.team?.displayName||""));
- if(T&&(T.roster||[]).filter(p=>p&&p.starter).length>=11)return;
+ // ESPN's line-up is enough only when it gives real positions (LB, CD-L, AM-R...), not just G/D/M/F
+ const S=T?(T.roster||[]).filter(p=>p&&p.starter):[];
+ if(S.length>=11&&!S.every(p=>/^[GDMF]$/.test(String(p.position?.abbreviation||"").toUpperCase())))return;
+ if(f._sheetAt&&Date.now()-f._sheetAt<55e3)return;f._sheetAt=Date.now();
  try{const r=await fetch(`${P}/lineup?id=${encodeURIComponent(String(f.espn.id).replace(/\D/g,""))}`,{cache:"no-store",signal:TO(8000)});if(!r.ok)return;
   const j=await r.json(),ok=a=>Array.isArray(a)&&a.every(x=>typeof x==="string"&&x.length<=40);
   if(!ok(j.xi)||j.xi.length!==11)return;
-  f.confirmed=j.xi.map(mapName);if(ok(j.subs))f.confirmedBench=j.subs.slice(0,15).map(mapName);
+  if(!Array.isArray(f.confirmed)||f.confirmed.length!==11)f.confirmed=j.xi.map(mapName);if(ok(j.subs))f.confirmedBench=j.subs.slice(0,15).map(mapName);
   if(Array.isArray(j.rows)&&j.rows.length<=6&&j.rows.every(ok)&&j.rows.flat().length===11){f.confirmedRows=j.rows.map(r=>r.map(mapName));if(typeof j.formation==="string")f.confirmedFormation=j.formation.slice(0,12)}
   if(eF===f&&cur===f.id)drawPitch(f)}catch(e){}
 }
