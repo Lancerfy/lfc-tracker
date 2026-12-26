@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T17:10:50Z",
- "updatedLabel": "Sat 26 Dec, 5:10pm",
+ "updated": "2026-12-26T17:54:19Z",
+ "updatedLabel": "Sat 26 Dec, 5:54pm",
  "fixtures": [
   {
    "id": "hull",
@@ -14,7 +14,7 @@
    ],
    "xi": [],
    "bench": [],
-   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Banned: Araujo. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike, Araujo. Doubtful (their chance of starting is cut to match): Van Dijk, Gakpo, Barcola. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Hull City (6th in the league)",
    "opp": [
     "Beat Tottenham 2-0 in their most recent league game",
@@ -30,12 +30,7 @@
     "league": "eng.1",
     "id": "401878733"
    },
-   "unavailable": [
-    "Araujo"
-   ],
-   "suspended": [
-    "Araujo"
-   ],
+   "unavailable": [],
    "whyAuto": true
   },
   {
@@ -50,7 +45,7 @@
    ],
    "xi": [],
    "bench": [],
-   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Banned: Araujo. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Gakpo, Barcola. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Aston Villa (9th in the league)",
    "opp": [
     "Kick-off and venue from the published festive schedule; times can still change",
@@ -67,8 +62,13 @@
     "id": "401879194"
    },
    "tv": "Sky Sports",
-   "unavailable": [],
-   "whyAuto": true
+   "unavailable": [
+    "Araujo"
+   ],
+   "whyAuto": true,
+   "suspended": [
+    "Araujo"
+   ]
   },
   {
    "id": "coventry",
@@ -81,7 +81,7 @@
    ],
    "xi": [],
    "bench": [],
-   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Gakpo, Barcola. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Coventry (14th in the league)",
    "opp": [
     "Kick-off and venue from ESPN's fixture list; times can still change for TV"
@@ -119,7 +119,7 @@
    "a": 1,
    "sh": 0,
    "xa": 0.01,
-   "min": 1440
+   "min": 1464
   },
   "Mamardashvili": {
    "n": 25,
@@ -148,7 +148,7 @@
    "g": 0,
    "pg": 0,
    "pa": 0,
-   "xg": 0.1,
+   "xg": 0.15,
    "st": [
     0.5,
     1,
@@ -158,8 +158,8 @@
    "starts": 6,
    "a": 0,
    "sh": 4,
-   "xa": 0.01,
-   "min": 107
+   "xa": 0.02,
+   "min": 131
   },
   "Araujo": {
    "n": 33,
@@ -198,8 +198,8 @@
    "starts": 22,
    "a": 0,
    "sh": 13,
-   "xa": 0.37,
-   "min": 1402
+   "xa": 0.38,
+   "min": 1426
   },
   "Kerkez": {
    "n": 6,
@@ -218,8 +218,8 @@
    "starts": 17,
    "a": 0,
    "sh": 7,
-   "xa": 0.6,
-   "min": 1299
+   "xa": 0.67,
+   "min": 1323
   },
   "Tsimikas": {
    "n": 21,
@@ -259,7 +259,7 @@
    "a": 2,
    "sh": 5,
    "xa": 0.87,
-   "min": 311
+   "min": 335
   },
   "Chambers": {
    "n": 44,
@@ -288,7 +288,7 @@
    "g": 5,
    "pg": 3,
    "pa": 1,
-   "xg": 2.98,
+   "xg": 3.2,
    "st": [
     1,
     0.5,
@@ -298,8 +298,8 @@
    "starts": 16,
    "a": 2,
    "sh": 41,
-   "xa": 2.53,
-   "min": 1098
+   "xa": 2.62,
+   "min": 1122
   },
   "Mac Allister": {
    "n": 10,
@@ -318,8 +318,8 @@
    "starts": 18,
    "a": 2,
    "sh": 45,
-   "xa": 1.75,
-   "min": 1097
+   "xa": 1.76,
+   "min": 1121
   },
   "Nyoni": {
    "n": 42,
@@ -338,8 +338,8 @@
    "starts": 12,
    "a": 0,
    "sh": 16,
-   "xa": 0.46,
-   "min": 540
+   "xa": 0.47,
+   "min": 564
   },
   "McConnell": {
    "n": 53,
@@ -438,8 +438,8 @@
    "starts": 11,
    "a": 2,
    "sh": 30,
-   "xa": 0.68,
-   "min": 731
+   "xa": 0.69,
+   "min": 755
   },
   "Isak": {
    "n": 9,
@@ -448,7 +448,7 @@
    "g": 10,
    "pg": 7,
    "pa": 0,
-   "xg": 8.16,
+   "xg": 8.81,
    "st": [
     1,
     0.5,
@@ -458,8 +458,8 @@
    "starts": 17,
    "a": 1,
    "sh": 57,
-   "xa": 0.65,
-   "min": 1229
+   "xa": 0.66,
+   "min": 1253
   },
   "Koumas": {
    "n": 67,
@@ -488,7 +488,7 @@
    "g": 1,
    "pg": 1,
    "pa": 1,
-   "xg": 1.07,
+   "xg": 1.15,
    "st": [
     0.5,
     1,
@@ -498,8 +498,8 @@
    "starts": 12,
    "a": 4,
    "sh": 24,
-   "xa": 1.92,
-   "min": 435
+   "xa": 2.34,
+   "min": 459
   },
   "Chiesa": {
    "n": 14,
@@ -579,6 +579,11 @@
    "Recovering from knee surgery. Second in the return queue; late December or early January. Latest from the Premier League (2026-07-23): Knee injury - Unknown return date."
   ],
   [
+   "Cody Gakpo",
+   "doubt",
+   "Unspecified injury - 75% chance of playing (Premier League, 2026-12-26)"
+  ],
+  [
    "Ryan Gravenberch",
    "out",
    "Heel. Not played since late October. No date. Latest from the Premier League (2026-11-03): Foot injury - Unknown return date."
@@ -600,8 +605,8 @@
   ],
   [
    "Bradley Barcola",
-   "back",
-   "Red-card ban served against Leeds. Available again."
+   "doubt",
+   "Unspecified injury - 75% chance of playing (Premier League, 2026-12-26)"
   ],
   [
    "Alexis Mac Allister",
@@ -849,7 +854,7 @@
    "src": "ESPN",
    "url": "https://www.espn.com/soccer/story/_/id/50884644/hull-liverpool-live-premier-league-updates",
    "tier": 2,
-   "ts": "2026-12-26T16:45:58Z",
+   "ts": "2026-12-26T17:28:59Z",
    "auto": true
   },
   {
@@ -860,16 +865,6 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/florian-wirtz-liverpool-hull-iraola-35107290",
    "tier": 3,
    "ts": "2026-12-26T16:44:21Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Hull vs Liverpool LIVE - team news as Florian Wirtz on bench, Cody Gakpo and Bradley Barcola out",
-   "body": "Liverpool head to the MKM Stadium to take on Hull City this Boxing Day, and you can follow all the action with us",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/hull-liverpool-live-score-stream-35084057",
-   "tier": 3,
-   "ts": "2026-12-26T16:39:23Z",
    "auto": true
   },
   {
@@ -930,6 +925,16 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/mo-salah-christmas-dejan-lovren-35105947",
    "tier": 3,
    "ts": "2026-12-26T10:57:38Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Endrick transfer request gives Liverpool opportunity they cannot afford to ignore",
+   "body": "Endrick has told Real Madrid he wants to leave - Liverpool would be wise to take advantage",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/endrick-transfer-request-gives-liverpool-35086889",
+   "tier": 3,
+   "ts": "2026-12-26T08:30:00Z",
    "auto": true
   },
   {
@@ -1226,16 +1231,6 @@
  ],
  "fixtureList": [
   {
-   "date": "Sat 26 Dec",
-   "time": "5:30pm",
-   "opp": "Hull City",
-   "ha": "A",
-   "comp": "Premier League",
-   "tv": "Sky Sports",
-   "tix": "no",
-   "tixText": "Away credits needed"
-  },
-  {
    "date": "Wed 30 Dec",
    "time": "8:15pm",
    "opp": "Aston Villa",
@@ -1321,6 +1316,16 @@
    "opp": "Lens",
    "ha": "H",
    "comp": "Champions League",
+   "tv": "",
+   "tix": "watch",
+   "tixText": "Check the club's ticket pages for sale dates"
+  },
+  {
+   "date": "Sat 30 Jan",
+   "time": "12:30pm",
+   "opp": "Everton",
+   "ha": "H",
+   "comp": "Premier League",
    "tv": "",
    "tix": "watch",
    "tixText": "Check the club's ticket pages for sale dates"
@@ -1704,15 +1709,6 @@
  },
  "calendar": [
   {
-   "id": "401878733",
-   "ko": "2026-12-26T17:30:00Z",
-   "opp": "Hull City",
-   "ha": "A",
-   "comp": "Premier League",
-   "venue": "The MKM Stadium",
-   "tbc": false
-  },
-  {
    "id": "401879194",
    "ko": "2026-12-30T20:15:00Z",
    "opp": "Aston Villa",
@@ -1980,7 +1976,7 @@
     "yc": 5,
     "rc": 0,
     "risk": "",
-    "ban": "Suspended (5th league booking): misses Hull City (26/12)"
+    "ban": "Suspended (5th league booking): misses Aston Villa (30/12)"
    },
    {
     "name": "Barcola",
@@ -2083,6 +2079,6 @@
   ]
  },
  "researchUpdated": "2026-12-18T14:40:00Z",
- "outUpdated": "2026-12-26T17:07:29Z",
+ "outUpdated": "2026-12-26T17:50:21Z",
  "xiRule": 1
 }
