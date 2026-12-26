@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T15:24:57Z",
- "updatedLabel": "Fri 25 Dec, 3:24pm",
+ "updated": "2026-12-26T11:50:53Z",
+ "updatedLabel": "Sat 26 Dec, 11:50am",
  "fixtures": [
   {
    "id": "hull",
@@ -848,23 +848,93 @@
  ],
  "news": [
   {
-   "date": "25 Dec",
-   "title": "Liverpool's best player, goal and game of 2026 picked out as 2027 predictions made",
-   "body": "Our Liverpool writers hand out some end-of-year awards and share their hopes for 2027",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpools-best-player-goal-game-35088326",
-   "tier": 3,
-   "ts": "2026-12-25T14:00:00Z",
+   "date": "26 Dec",
+   "title": "Liverpool boosted as 23-year-old favours Anfield",
+   "body": "Barcelona left-back Alejandro Balde is prioritising Andoni Iraola’s project at Liverpool despite a number of clubs being keen on securing his services.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-boosted-as-23-year-old-favours-anfield",
+   "tier": 1,
+   "ts": "2026-12-26T11:55:00Z",
    "auto": true
   },
   {
-   "date": "25 Dec",
-   "title": "Andoni Iraola makes Dominik Szoboszlai admission and reveals what Liverpool star has never told him",
-   "body": "Andoni Iraola on Dominik Szoboszlai as a solution at right-back as Liverpool prepare to be hosted by Hull City on Boxing Day",
+   "date": "26 Dec",
+   "title": "Dejan Lovren defends Mohamed Salah as Liverpool legend suffers backlash for Christmas photo",
+   "body": "Mohamed Salah has posted a Christmas photo with his family every year since 2019, but the annual snap has sparked online criticism this year, prompting his former Liverpool teammate Dejan Lovren to speak out in his defence",
    "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-dominik-szoboszlai-35099977",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/mo-salah-christmas-dejan-lovren-35105947",
    "tier": 3,
-   "ts": "2026-12-25T12:00:00Z",
+   "ts": "2026-12-26T10:57:38Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+   "body": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+   "tier": 2,
+   "ts": "2026-12-26T10:23:00Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
+   "body": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
+   "tier": 2,
+   "ts": "2026-12-26T09:11:52Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Endrick transfer request gives Liverpool opportunity they cannot afford to ignore",
+   "body": "Endrick has told Real Madrid he wants to leave - Liverpool would be wise to take advantage",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/endrick-transfer-request-gives-liverpool-35086889",
+   "tier": 3,
+   "ts": "2026-12-26T08:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
+   "body": "This is The Athletic's latest understanding of the market ahead of the January transfer window",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7875033/2026/12/26/transfer-latest-man-utd-premier-league-arsenal-liverpool-updates-january-window-2027/",
+   "tier": 2,
+   "ts": "2026-12-26T07:45:11Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Liverpool line-ups for Hull City as Dominik Szoboszlai and Alexander Isak decisions made",
+   "body": "Our Liverpool writers select their starting line-ups for the Boxing Day clash against Hull City at the MKM Stadium",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-line-ups-hull-city-35088336",
+   "tier": 3,
+   "ts": "2026-12-26T07:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "How to watch Hull vs Liverpool",
+   "body": "Hull host Liverpool at the MKM Stadium in a Boxing Day Premier League clash on Saturday Night Football, live on Sky Sports .",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13627039/hull-vs-liverpool-how-to-watch-tv-channel-live-stream-now-tv-and-score-prediction",
+   "tier": 2,
+   "ts": "2026-12-26T07:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "The reasons behind Liverpool's curious running stats",
+   "body": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
+   "tier": 2,
+   "ts": "2026-12-26T06:25:23Z",
    "auto": true
   },
   {
@@ -894,16 +964,6 @@
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/our-little-warrior-brotherly-bravery-and-bond-celebrated-at-lfc-this-christmas",
    "tier": 1,
-   "ts": "2026-12-25T09:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "25 Dec",
-   "title": "Lamine Camara, Alex Scott, Alejandro Balde and Man City star - Liverpool's four January transfer picks",
-   "body": "Our Liverpool writers select the one signing they would make in the January transfer window",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/lamine-camara-alex-scott-alejandro-35088331",
-   "tier": 3,
    "ts": "2026-12-25T09:00:00Z",
    "auto": true
   },
@@ -949,16 +1009,6 @@
   },
   {
    "date": "24 Dec",
-   "title": "Liverpool squad pose in Santa hats for annual Christmas photo",
-   "body": "Take a look at Liverpool's men's squad posing for their annual Christmas photo.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-squad-pose-in-santa-hats-for-annual-christmas-photo",
-   "tier": 1,
-   "ts": "2026-12-24T15:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
    "title": "Liverpool favour Fajardo as new technical director",
    "body": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
    "src": "BBC Sport",
@@ -999,16 +1049,6 @@
   },
   {
    "date": "23 Dec",
-   "title": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
-   "body": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-   "tier": 2,
-   "ts": "2026-12-23T21:46:14Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
    "title": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
    "body": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
    "src": "ESPN",
@@ -1025,16 +1065,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
    "tier": 2,
    "ts": "2026-12-23T15:34:40Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Liverpool defender Giovanni Leoni close to first-team comeback after 15 months out",
-   "body": "Leoni has not featured since tearing his anterior cruciate ligament on his debut for the club in September 2025.",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7885834/2026/12/23/liverpool-team-news-leoni-ekitike/",
-   "tier": 2,
-   "ts": "2026-12-23T15:12:43Z",
    "auto": true
   },
   {

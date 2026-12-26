@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:35:44Z",
+ "updated": "2026-12-26T11:56:47Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -765,6 +765,28 @@
    "auto": true,
    "last_seen": "2026-12-20T23:51:00Z",
    "replaces": "chiesa_out"
+  },
+  {
+   "id": "auto-balde",
+   "player": "Alejandro Balde",
+   "direction": "in",
+   "headline": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+   "status": "single_source",
+   "original_source": "ESPN",
+   "first_reported_by": "ESPN",
+   "date": "2026-12-26",
+   "score": 65,
+   "show_in_app": true,
+   "verdict": "Transfer talk; the stage isn't clear from the headline. Found automatically; not yet checked by hand.",
+   "backed_by": [],
+   "links": [
+    {
+     "title": "ESPN: Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+     "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde"
+    }
+   ],
+   "auto": true,
+   "last_seen": "2026-12-26T10:23:00Z"
   },
   {
    "id": "auto-szoboszlai",
