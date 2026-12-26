@@ -29,6 +29,11 @@
 "retry": false,
 "ts": "2026-12-18T17:19:03Z"
 },
+"https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo": {
+"body": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+"retry": false,
+"ts": "2026-12-26T19:34:43Z"
+},
 "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko": {
 "body": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
 "retry": false,
@@ -334,6 +339,11 @@
 "retry": false,
 "ts": "2026-12-17T14:58:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hull-joe-gomez-carragher-35107584": {
+"body": "Hull City equalised against Liverpool while Andoni Iraola's side were temporarily down to 10 men",
+"retry": false,
+"ts": "2026-12-26T18:57:40Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-injury-news-tottenham-35069283": {
 "body": "Liverpool host Tottenham Hotspur at Anfield in the Premier League on Saturday night",
 "retry": false,
@@ -469,6 +479,16 @@
 "retry": false,
 "ts": "2026-12-24T12:00:00Z"
 },
+"https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city": {
+"body": "Andoni Iraola has provided details behind player absences and his team selection for Liverpool’s Premier League clash with Hull City.",
+"retry": false,
+"ts": "2026-12-26T16:58:00Z"
+},
+"https://www.liverpoolfc.com/news/andoni-iraola-press-conference-every-word-hull-city-1-1-liverpool": {
+"body": "Read every word from Andoni Iraola’s press conference after Liverpool’s 1-1 draw with Hull City on Boxing Day.",
+"retry": false,
+"ts": "2026-12-26T20:38:00Z"
+},
 "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-hull-city-premier-league": {
 "body": "Read a round-up from Andoni Iraola’s press conference ahead of Liverpool’s visit to face Hull City.",
 "retry": false,
@@ -564,6 +584,11 @@
 "retry": false,
 "ts": "2026-12-20T17:35:00Z"
 },
+"https://www.liverpoolfc.com/news/frustrating-joe-gomez-verdict-on-liverpool-draw-at-hull-city": {
+"body": "Joe Gomez gave his view of a ‘frustrating’ outcome as Liverpool drew 1-1 at Hull City.",
+"retry": false,
+"ts": "2026-12-26T20:02:00Z"
+},
 "https://www.liverpoolfc.com/news/gallery-lfc-women-tommy-hilfiger-matchday-fits": {
 "body": "View our photo gallery of Liverpool FC Women’s TOMMY HILFIGER matchday styles today.",
 "retry": false,
@@ -603,6 +628,11 @@
 "body": "Virgil van Dijk is being monitored ahead of Liverpool's Boxing Day visit to Hull City but Ryan Gravenberch is set to remain out.",
 "retry": false,
 "ts": "2026-12-24T09:12:00Z"
+},
+"https://www.liverpoolfc.com/news/hull-liverpool-watch-andoni-iraola-post-match-press-conference": {
+"body": "View Andoni Iraola’s press conference after Liverpool drew 1-1 against Hull City in the Premier League.",
+"retry": false,
+"ts": "2026-12-26T21:04:00Z"
 },
 "https://www.liverpoolfc.com/news/hull-v-liverpool-stats-florian-wirtz-boxing-day-record-premier-league": {
 "body": "Check out 14 facts and figures to know about Liverpool’s Premier League trip to Hull City on Saturday.",
@@ -789,10 +819,20 @@
 "retry": false,
 "ts": "2026-12-18T14:02:00Z"
 },
+"https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day": {
+"body": "Liverpool were held to a 1-1 draw by Hull City on Boxing Day.",
+"retry": false,
+"ts": "2026-12-26T19:29:00Z"
+},
 "https://www.liverpoolfc.com/news/meant-the-world-to-me-andy-robertson-sends-thanks-for-anfield-reception": {
 "body": "Andy Robertson said the reception he was given at Anfield on Saturday ‘meant the world’.",
 "retry": false,
 "ts": "2026-12-20T14:51:00Z"
+},
+"https://www.liverpoolfc.com/news/milos-kerkez-suspended-for-aston-villa-v-liverpool": {
+"body": "Milos Kerkez will be suspended for Liverpool’s Premier League fixture at Aston Villa on Wednesday.",
+"retry": false,
+"ts": "2026-12-26T19:35:00Z"
 },
 "https://www.liverpoolfc.com/news/monaco-ready-to-sell-lamine-camara-to-liverpool-now": {
 "body": "Monaco are ‘ready to sell’ Lamine Camara to Liverpool in January, with Fabrizio Romano dropping a mammoth update on what happens now.",
@@ -1113,6 +1153,11 @@
 "body": "With Nyoni and Mac Allister in form, Iraola's starting XI needs the vice-captain in the back four more than it does in midfield",
 "retry": false,
 "ts": "2026-12-23T05:28:52Z"
+},
+"https://www.nytimes.com/athletic/7884599/2026/12/26/hull-1-liverpool-1-gomez-mac-allister-isak/": {
+"body": "Andoni Iraola and his staff were incensed Gomez was not allowed back on for Hull's goal to make it 1-1",
+"retry": false,
+"ts": "2026-12-26T19:34:12Z"
 },
 "https://www.nytimes.com/athletic/7885456/2026/12/24/liverpool-harvey-elliott-valencia-loan-transfer-latest/": {
 "body": "The Liverpool attacking midfielder has seen little game time since going to Spain on loan for the rest of the season in September",

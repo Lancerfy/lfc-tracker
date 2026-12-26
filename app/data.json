@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T19:39:00Z",
- "updatedLabel": "Sat 26 Dec, 7:39pm",
+ "updated": "2026-12-26T22:54:47Z",
+ "updatedLabel": "Sat 26 Dec, 10:54pm",
  "fixtures": [
   {
    "id": "villa",
@@ -236,7 +236,7 @@
    "starts": 8,
    "a": 3,
    "sh": 3,
-   "xa": 0.16,
+   "xa": 0.2,
    "min": 144
   },
   "Frimpong": {
@@ -256,7 +256,7 @@
    "starts": 8,
    "a": 2,
    "sh": 5,
-   "xa": 0.95,
+   "xa": 0.99,
    "min": 381
   },
   "Chambers": {
@@ -316,7 +316,7 @@
    "starts": 19,
    "a": 2,
    "sh": 49,
-   "xa": 1.83,
+   "xa": 1.81,
    "min": 1187
   },
   "Nyoni": {
@@ -436,7 +436,7 @@
    "starts": 12,
    "a": 2,
    "sh": 31,
-   "xa": 0.74,
+   "xa": 0.73,
    "min": 819
   },
   "Isak": {
@@ -856,6 +856,126 @@
  "news": [
   {
    "date": "26 Dec",
+   "title": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
+   "body": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
+   "tier": 2,
+   "ts": "2026-12-26T21:38:29Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+   "body": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
+   "tier": 2,
+   "ts": "2026-12-26T21:16:32Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Liverpool’s Andoni Iraola says referee ‘mistakes’ before Hull’s equaliser 'changed' the game",
+   "body": "Hull City's goal prompted controversy as Joe Gomez was forced to watch from the sidelines after a decision from Darren England.",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7889789/2026/12/26/liverpool-hull-city-goal-decision-iraola/",
+   "tier": 2,
+   "ts": "2026-12-26T21:06:33Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Hull 1-1 Liverpool: Watch Andoni Iraola's post-match press conference",
+   "body": "View Andoni Iraola’s press conference after Liverpool drew 1-1 against Hull City in the Premier League.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/hull-liverpool-watch-andoni-iraola-post-match-press-conference",
+   "tier": 1,
+   "ts": "2026-12-26T21:04:00Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Curious calls piling up against Liverpool as mild-mannered Andoni Iraola's reaction speaks volumes",
+   "body": "Verdict from Hull City's MKM Stadium as Liverpool are held to a 1-1 draw",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/curious-calls-piling-up-against-35106926",
+   "tier": 3,
+   "ts": "2026-12-26T21:03:28Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Hull maintain unbeaten home record, hold Liverpool to 1-1 draw",
+   "body": "Hull's unbeaten home record still stands after they held Liverpool to a hard-fought 1-1 Boxing Day draw at the MKM Stadium.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401878733",
+   "tier": 2,
+   "ts": "2026-12-26T20:42:03Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+   "body": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+   "tier": 2,
+   "ts": "2026-12-26T20:35:00Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
+   "body": "The biggest clubs in England, Spain and Germany are monitoring Arsenal defender Ben White. Transfer Talk has the latest.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+   "tier": 2,
+   "ts": "2026-12-26T20:28:52Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Andoni Iraola left with familiar Liverpool frustration to match anger with officials",
+   "body": "Ian Doyle with the main talking point from Liverpool's Premier League clash at Hull City on Saturday evening",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-left-familiar-liverpool-35106922",
+   "tier": 3,
+   "ts": "2026-12-26T20:07:19Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "'Frustrating' - Joe Gomez's verdict on Liverpool's draw at Hull City",
+   "body": "Joe Gomez gave his view of a ‘frustrating’ outcome as Liverpool drew 1-1 at Hull City.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/frustrating-joe-gomez-verdict-on-liverpool-draw-at-hull-city",
+   "tier": 1,
+   "ts": "2026-12-26T20:02:00Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Hull 1 Liverpool 1 REACTION - Reds drop points in controversial fashion after Alexis Mac Allister goal",
+   "body": "Liverpool head to the MKM Stadium to take on Hull City this Boxing Day, and you can follow all the action with us",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/hull-liverpool-live-score-stream-35084057",
+   "tier": 3,
+   "ts": "2026-12-26T20:00:06Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Milos Kerkez suspended for Aston Villa v Liverpool",
+   "body": "Milos Kerkez will be suspended for Liverpool’s Premier League fixture at Aston Villa on Wednesday.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/milos-kerkez-suspended-for-aston-villa-v-liverpool",
+   "tier": 1,
+   "ts": "2026-12-26T19:35:00Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
    "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
    "body": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
    "src": "BBC Sport",
@@ -876,42 +996,22 @@
   },
   {
    "date": "26 Dec",
-   "title": "Hull 1 Liverpool 1 REACTION - Reds drop points in controversial fashion after Alexis Mac Allister goal",
-   "body": "Liverpool head to the MKM Stadium to take on Hull City this Boxing Day, and you can follow all the action with us",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/hull-liverpool-live-score-stream-35084057",
-   "tier": 3,
-   "ts": "2026-12-26T19:28:10Z",
+   "title": "Match report: Liverpool held to draw at Hull City on Boxing Day",
+   "body": "Liverpool were held to a 1-1 draw by Hull City on Boxing Day.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day",
+   "tier": 1,
+   "ts": "2026-12-26T19:29:00Z",
    "auto": true
   },
   {
    "date": "26 Dec",
-   "title": "Jamie Carragher blasts 'nonsense' rule as 10-man Liverpool fume over Joe Gomez decision",
-   "body": "Hull City equalised against Liverpool while Andoni Iraola's side were temporarily down to 10 men",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hull-joe-gomez-carragher-35107584",
-   "tier": 3,
-   "ts": "2026-12-26T18:57:40Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Hull City vs. Liverpool LIVE: Premier League score, updates and commentary",
-   "body": "Liverpool are looking to win where no visiting team has won in the league this season. Follow live with ESPN.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50884644/hull-liverpool-live-premier-league-updates",
-   "tier": 2,
-   "ts": "2026-12-26T18:23:46Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Why Florian Wirtz is benched for Liverpool vs Hull as Andoni Iraola decision explained",
-   "body": "Liverpool face Hull City at the MKM Stadium on Boxing Day, where Florian Wirtz starts on the bench",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/florian-wirtz-liverpool-hull-iraola-35107290",
-   "tier": 3,
-   "ts": "2026-12-26T16:44:21Z",
+   "title": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
+   "body": "Andoni Iraola has provided details behind player absences and his team selection for Liverpool’s Premier League clash with Hull City.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
+   "tier": 1,
+   "ts": "2026-12-26T16:58:00Z",
    "auto": true
   },
   {
@@ -926,42 +1026,12 @@
   },
   {
    "date": "26 Dec",
-   "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
-   "body": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-   "tier": 2,
-   "ts": "2026-12-26T14:16:42Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "'I feel very confident here' - Ifeanyi Ndukwe reviews Levante loan spell so far",
-   "body": "Ifeanyi Ndukwe’s self-confidence is growing as he collects new and valuable experiences on loan with Levante.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/i-feel-very-confident-here-ifeanyi-ndukwe-reviews-levante-loan-spell-so-far",
-   "tier": 1,
-   "ts": "2026-12-26T13:06:00Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
    "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
    "body": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
    "src": "ESPN",
    "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
    "tier": 2,
    "ts": "2026-12-26T11:57:27Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Liverpool boosted as 23-year-old favours Anfield",
-   "body": "Barcelona left-back Alejandro Balde is prioritising Andoni Iraola’s project at Liverpool despite a number of clubs being keen on securing his services.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-boosted-as-23-year-old-favours-anfield",
-   "tier": 1,
-   "ts": "2026-12-26T11:55:00Z",
    "auto": true
   },
   {
@@ -996,36 +1066,6 @@
   },
   {
    "date": "25 Dec",
-   "title": "'I was on the nice list!' - Liverpool players' best Christmas presents",
-   "body": "Watch Liverpool players reveal their favourite Christmas presents.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/watch-liverpool-players-reveal-favourite-christmas-present",
-   "tier": 1,
-   "ts": "2026-12-25T11:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "25 Dec",
-   "title": "'The most influential stand in world football' | LFC legends describe the power of the Kop",
-   "body": "Legendary figures from Liverpool's past and present describe the power and meaning of the Kop in a new LFC Original film that celebrates Anfield's iconic stand.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/most-influential-stand-in-world-football-liverpool-legends-describe-power-of-the-kop",
-   "tier": 1,
-   "ts": "2026-12-25T09:48:00Z",
-   "auto": true
-  },
-  {
-   "date": "25 Dec",
-   "title": "'Our little warrior' – brotherly bravery and bond celebrated at LFC this Christmas",
-   "body": "Two Liverpool-supporting brothers received a very special experience this Christmas in recognition of their bravery and bond.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/our-little-warrior-brotherly-bravery-and-bond-celebrated-at-lfc-this-christmas",
-   "tier": 1,
-   "ts": "2026-12-25T09:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "25 Dec",
    "title": "The Prospects: Will Wright, Liverpool",
    "body": "The striker has had an unconventional path at the start of his career - but he looks ready for big things",
    "src": "The Athletic",
@@ -1052,26 +1092,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
    "tier": 2,
    "ts": "2026-12-24T12:01:03Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Liverpool working to appoint Manu Fajardo as technical director",
-   "body": "The club are hoping to finalise the appointment ahead of the 2027 summer transfer window.",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7885813/2026/12/24/liverpool-technical-director-manu-fajardo-betis/",
-   "tier": 2,
-   "ts": "2026-12-24T09:05:03Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
-   "body": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
-   "tier": 2,
-   "ts": "2026-12-23T16:35:09Z",
    "auto": true
   },
   {
@@ -1359,6 +1379,15 @@
    37
   ],
   [
+   "Man City",
+   17,
+   10,
+   4,
+   3,
+   12,
+   34
+  ],
+  [
    "Brighton",
    17,
    10,
@@ -1366,15 +1395,6 @@
    4,
    25,
    33
-  ],
-  [
-   "Man City",
-   16,
-   9,
-   4,
-   3,
-   11,
-   31
   ],
   [
    "Liverpool",
@@ -1423,11 +1443,11 @@
   ],
   [
    "Newcastle",
-   16,
+   17,
    7,
    4,
-   5,
-   4,
+   6,
+   3,
    25
   ],
   [

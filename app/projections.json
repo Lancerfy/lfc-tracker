@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:44+00:00",
+ "updated": "2026-12-26T23:02+00:00",
  "matches": [
   {
    "id": "villa",
@@ -40,8 +40,8 @@
    "team": "Arsenal",
    "pts": 37,
    "proj": 78,
-   "title": 47.7,
-   "top4": 97.6,
+   "title": 45.4,
+   "top4": 97.7,
    "top5": 99.0,
    "releg": 0.0,
    "lfc": false
@@ -49,20 +49,20 @@
   {
    "team": "Brighton",
    "pts": 33,
-   "proj": 77,
+   "proj": 78,
    "title": 46.1,
-   "top4": 98.6,
-   "top5": 99.5,
+   "top4": 98.2,
+   "top5": 99.3,
    "releg": 0.0,
    "lfc": false
   },
   {
    "team": "Man City",
-   "pts": 31,
-   "proj": 68,
-   "title": 4.3,
-   "top4": 67.0,
-   "top5": 79.5,
+   "pts": 34,
+   "proj": 70,
+   "title": 6.7,
+   "top4": 76.7,
+   "top5": 87.4,
    "releg": 0.0,
    "lfc": false
   },
@@ -70,9 +70,9 @@
    "team": "Liverpool",
    "pts": 30,
    "proj": 64,
-   "title": 0.9,
-   "top4": 36.9,
-   "top5": 54.2,
+   "title": 0.8,
+   "top4": 37.4,
+   "top5": 55.5,
    "releg": 0.0,
    "lfc": true
   },
@@ -80,9 +80,9 @@
    "team": "Brentford",
    "pts": 26,
    "proj": 63,
-   "title": 0.4,
-   "top4": 34.2,
-   "top5": 50.9,
+   "title": 0.5,
+   "top4": 31.6,
+   "top5": 50.2,
    "releg": 0.0,
    "lfc": false
   },
@@ -91,7 +91,7 @@
    "pts": 28,
    "proj": 61,
    "title": 0.3,
-   "top4": 22.0,
+   "top4": 21.6,
    "top5": 36.3,
    "releg": 0.0,
    "lfc": false
@@ -100,19 +100,9 @@
    "team": "Leeds",
    "pts": 27,
    "proj": 61,
-   "title": 0.3,
-   "top4": 22.0,
-   "top5": 36.6,
-   "releg": 0.0,
-   "lfc": false
-  },
-  {
-   "team": "Newcastle",
-   "pts": 25,
-   "proj": 58,
-   "title": 0.1,
-   "top4": 8.7,
-   "top5": 17.0,
+   "title": 0.2,
+   "top4": 20.7,
+   "top5": 35.8,
    "releg": 0.0,
    "lfc": false
   },
@@ -121,8 +111,18 @@
    "pts": 25,
    "proj": 57,
    "title": 0.0,
-   "top4": 8.0,
-   "top5": 15.6,
+   "top4": 7.5,
+   "top5": 15.5,
+   "releg": 0.0,
+   "lfc": false
+  },
+  {
+   "team": "Newcastle",
+   "pts": 25,
+   "proj": 56,
+   "title": 0.0,
+   "top4": 3.9,
+   "top5": 9.4,
    "releg": 0.0,
    "lfc": false
   },
@@ -131,9 +131,9 @@
    "pts": 23,
    "proj": 55,
    "title": 0.0,
-   "top4": 3.4,
-   "top5": 7.2,
-   "releg": 0.1,
+   "top4": 3.2,
+   "top5": 6.9,
+   "releg": 0.0,
    "lfc": false
   },
   {
@@ -141,9 +141,9 @@
    "pts": 23,
    "proj": 51,
    "title": 0.0,
-   "top4": 0.8,
-   "top5": 2.0,
-   "releg": 0.2,
+   "top4": 0.7,
+   "top5": 2.1,
+   "releg": 0.1,
    "lfc": false
   },
   {
@@ -152,8 +152,8 @@
    "proj": 51,
    "title": 0.0,
    "top4": 0.8,
-   "top5": 1.9,
-   "releg": 0.1,
+   "top5": 2.3,
+   "releg": 0.2,
    "lfc": false
   },
   {
@@ -161,7 +161,7 @@
    "pts": 18,
    "proj": 46,
    "title": 0.0,
-   "top4": 0.1,
+   "top4": 0.0,
    "top5": 0.2,
    "releg": 2.1,
    "lfc": false
@@ -173,7 +173,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 8.3,
+   "releg": 8.2,
    "lfc": false
   },
   {
@@ -193,7 +193,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 45.3,
+   "releg": 44.0,
    "lfc": false
   },
   {
@@ -203,7 +203,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 48.4,
+   "releg": 48.9,
    "lfc": false
   },
   {
@@ -213,7 +213,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 61.1,
+   "releg": 60.8,
    "lfc": false
   },
   {
@@ -223,7 +223,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 55.2,
+   "releg": 56.8,
    "lfc": false
   },
   {
@@ -233,23 +233,23 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 66.9,
+   "releg": 66.6,
    "lfc": false
   }
  ],
  "lfcFinish": [
-  0.9,
-  4.2,
-  14.1,
-  17.7,
-  17.3,
-  14.3,
-  12.2,
-  7.9,
-  5.3,
-  3.3,
-  1.8,
-  0.7,
+  0.8,
+  3.6,
+  12.8,
+  20.2,
+  18.1,
+  14.5,
+  11.4,
+  8.0,
+  5.1,
+  3.0,
+  1.5,
+  0.6,
   0.2,
   0.1,
   0.0,
@@ -260,7 +260,7 @@
   0.0
  ],
  "sims": 10000,
- "remaining": 214,
+ "remaining": 213,
  "leagueAvgGoals": 1.41,
  "record": [
   {
