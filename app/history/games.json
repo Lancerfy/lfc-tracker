@@ -3251,5 +3251,132 @@
 "sub": false
 }
 ]
+},
+"401878733": {
+"lg": "eng.1",
+"date": "2026-12-26T17:30Z",
+"name": "Liverpool at Hull City",
+"players": [
+{
+"name": "Alisson Becker",
+"start": true,
+"pos": "G",
+"sub": false
+},
+{
+"name": "Jérémy Jacquet",
+"start": true,
+"pos": "CD-L",
+"sub": false
+},
+{
+"name": "Joe Gomez",
+"start": true,
+"pos": "CD-R",
+"sub": false
+},
+{
+"name": "Milos Kerkez",
+"start": true,
+"pos": "LB",
+"sub": false
+},
+{
+"name": "Jeremie Frimpong",
+"start": true,
+"pos": "RB",
+"sub": false
+},
+{
+"name": "Trey Nyoni",
+"start": true,
+"pos": "CM",
+"sub": false
+},
+{
+"name": "Alexis Mac Allister",
+"start": true,
+"pos": "LM",
+"sub": false
+},
+{
+"name": "Dominik Szoboszlai",
+"start": true,
+"pos": "RM",
+"sub": false
+},
+{
+"name": "Alexander Isak",
+"start": true,
+"pos": "F",
+"sub": false
+},
+{
+"name": "Víctor Muñoz",
+"start": true,
+"pos": "LF",
+"sub": false
+},
+{
+"name": "Rio Ngumoha",
+"start": true,
+"pos": "RF",
+"sub": false
+},
+{
+"name": "Kostas Tsimikas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Lewis Koumas",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Luke Chambers",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Florian Wirtz",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Federico Chiesa",
+"start": false,
+"pos": "SUB",
+"sub": true
+},
+{
+"name": "Giovanni Leoni",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Giorgi Mamardashvili",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "Will Wright",
+"start": false,
+"pos": "SUB",
+"sub": false
+},
+{
+"name": "James McConnell",
+"start": false,
+"pos": "SUB",
+"sub": false
+}
+]
 }
 }

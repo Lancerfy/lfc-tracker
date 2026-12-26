@@ -1,38 +1,7 @@
 {
- "updated": "2026-12-26T17:54:19Z",
- "updatedLabel": "Sat 26 Dec, 5:54pm",
+ "updated": "2026-12-26T19:39:00Z",
+ "updatedLabel": "Sat 26 Dec, 7:39pm",
  "fixtures": [
-  {
-   "id": "hull",
-   "tab": "Hull",
-   "sub": "Sat 26 Dec, 5:30pm · PL",
-   "meta": [
-    "Away, Hull City",
-    "Premier League, Boxing Day",
-    "Saturday 26 December, 5:30pm UK",
-    "4-2-3-1"
-   ],
-   "xi": [],
-   "bench": [],
-   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike, Araujo. Doubtful (their chance of starting is cut to match): Van Dijk, Gakpo, Barcola. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
-   "oppH": "Hull City (6th in the league)",
-   "opp": [
-    "Beat Tottenham 2-0 in their most recent league game",
-    "Kick-off and venue from the published festive schedule; times can still change"
-   ],
-   "oppTable": "Hull City",
-   "ko": "2026-12-26T17:30:00Z",
-   "comp": "Premier League",
-   "opponent": "Hull City",
-   "home": false,
-   "date": "2026-12-26",
-   "espn": {
-    "league": "eng.1",
-    "id": "401878733"
-   },
-   "unavailable": [],
-   "whyAuto": true
-  },
   {
    "id": "villa",
    "tab": "Aston Villa",
@@ -45,7 +14,7 @@
    ],
    "xi": [],
    "bench": [],
-   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Banned: Araujo. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Gakpo, Barcola. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Banned: Kerkez. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Gakpo, Barcola. In recent league games he has changed about 2.2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Aston Villa (9th in the league)",
    "opp": [
     "Kick-off and venue from the published festive schedule; times can still change",
@@ -63,11 +32,11 @@
    },
    "tv": "Sky Sports",
    "unavailable": [
-    "Araujo"
+    "Kerkez"
    ],
    "whyAuto": true,
    "suspended": [
-    "Araujo"
+    "Kerkez"
    ]
   },
   {
@@ -81,7 +50,7 @@
    ],
    "xi": [],
    "bench": [],
-   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Gakpo, Barcola. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Gakpo, Barcola. In recent league games he has changed about 2.2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Coventry (14th in the league)",
    "opp": [
     "Kick-off and venue from ESPN's fixture list; times can still change for TV"
@@ -98,13 +67,42 @@
    },
    "unavailable": [],
    "whyAuto": true
+  },
+  {
+   "id": "sunderland",
+   "tab": "Sunderland",
+   "sub": "Tue 5 Jan, 8:15pm · PL",
+   "meta": [
+    "Away, Stadium of Light",
+    "Premier League",
+    "Tuesday 5 January, 8:15pm UK"
+   ],
+   "xi": [],
+   "bench": [],
+   "whyAuto": true,
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Gakpo, Barcola. In recent league games he has changed about 2.2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
+   "oppH": "Sunderland (15th in the league)",
+   "opp": [
+    "Kick-off and venue from ESPN's fixture list; times can still change for TV"
+   ],
+   "oppTable": "Sunderland",
+   "ko": "2027-01-05T20:15:00Z",
+   "comp": "Premier League",
+   "opponent": "Sunderland",
+   "home": false,
+   "date": "2027-01-05",
+   "espn": {
+    "league": "eng.1",
+    "id": "401878727"
+   },
+   "unavailable": []
   }
  ],
  "players": {
   "Alisson": {
    "n": 1,
    "pos": "Goalkeeper",
-   "apps": 22,
+   "apps": 23,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -115,11 +113,11 @@
     1
    ],
    "note": "6 clean sheets (5 league, 1 Europe). Started every league game. Contract ends June 2027.",
-   "starts": 22,
+   "starts": 23,
    "a": 1,
    "sh": 0,
    "xa": 0.01,
-   "min": 1464
+   "min": 1530
   },
   "Mamardashvili": {
    "n": 25,
@@ -144,7 +142,7 @@
   "Gomez": {
    "n": 2,
    "pos": "Right-back / centre-back",
-   "apps": 14,
+   "apps": 15,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -155,11 +153,11 @@
     1
    ],
    "note": "Captained the side against Porto. First choice at right-back while Bradley recovers.",
-   "starts": 6,
+   "starts": 7,
    "a": 0,
-   "sh": 4,
-   "xa": 0.02,
-   "min": 131
+   "sh": 5,
+   "xa": 0.09,
+   "min": 197
   },
   "Araujo": {
    "n": 33,
@@ -184,7 +182,7 @@
   "Jacquet": {
    "n": 5,
    "pos": "Centre-back",
-   "apps": 24,
+   "apps": 25,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -195,16 +193,16 @@
     1
    ],
    "note": "£55m from Rennes. Started all 15 league games; 270 of the last 270 minutes. Carries the ball forward further than any teammate.",
-   "starts": 22,
+   "starts": 23,
    "a": 0,
    "sh": 13,
    "xa": 0.38,
-   "min": 1426
+   "min": 1492
   },
   "Kerkez": {
    "n": 6,
    "pos": "Left-back",
-   "apps": 21,
+   "apps": 22,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -215,16 +213,16 @@
     1
    ],
    "note": "Started every league game. One yellow from a cup semi-final ban.",
-   "starts": 17,
+   "starts": 18,
    "a": 0,
    "sh": 7,
-   "xa": 0.67,
-   "min": 1323
+   "xa": 0.69,
+   "min": 1381
   },
   "Tsimikas": {
    "n": 21,
    "pos": "Left-back",
-   "apps": 12,
+   "apps": 13,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -238,13 +236,13 @@
    "starts": 8,
    "a": 3,
    "sh": 3,
-   "xa": 0.14,
-   "min": 137
+   "xa": 0.16,
+   "min": 144
   },
   "Frimpong": {
    "n": 30,
    "pos": "Right-back / wing-back",
-   "apps": 15,
+   "apps": 16,
    "g": 1,
    "pg": 0,
    "pa": 0,
@@ -255,11 +253,11 @@
     0.5
    ],
    "note": "Late sub against Leeds. One yellow from a cup semi-final ban.",
-   "starts": 7,
+   "starts": 8,
    "a": 2,
    "sh": 5,
-   "xa": 0.87,
-   "min": 335
+   "xa": 0.95,
+   "min": 381
   },
   "Chambers": {
    "n": 44,
@@ -284,62 +282,62 @@
   "Szoboszlai": {
    "n": 8,
    "pos": "Midfield",
-   "apps": 20,
+   "apps": 21,
    "g": 5,
    "pg": 3,
-   "pa": 1,
-   "xg": 3.2,
+   "pa": 2,
+   "xg": 3.34,
    "st": [
     1,
     0.5,
     1
    ],
    "note": "Scored in the 4-0 over Man Utd. Played 90 at Chelsea and against Leeds.",
-   "starts": 16,
-   "a": 2,
-   "sh": 41,
-   "xa": 2.62,
-   "min": 1122
+   "starts": 17,
+   "a": 3,
+   "sh": 44,
+   "xa": 3.08,
+   "min": 1188
   },
   "Mac Allister": {
    "n": 10,
    "pos": "Midfield",
-   "apps": 24,
-   "g": 5,
-   "pg": 1,
+   "apps": 25,
+   "g": 6,
+   "pg": 2,
    "pa": 0,
-   "xg": 1.63,
+   "xg": 2.2,
    "st": [
     1,
     1,
     0
    ],
    "note": "Back from a one-match league ban, so fresh legs. Two goals against Villarreal.",
-   "starts": 18,
+   "starts": 19,
    "a": 2,
-   "sh": 45,
-   "xa": 1.76,
-   "min": 1121
+   "sh": 49,
+   "xa": 1.83,
+   "min": 1187
   },
   "Nyoni": {
    "n": 42,
    "pos": "Midfield",
-   "apps": 22,
+   "apps": 23,
    "g": 2,
    "pg": 0,
    "pa": 0,
-   "xg": 0.31,
+   "xg": 0.36,
    "st": [
     0.5,
     1,
     1
    ],
    "note": "Scored against Bournemouth; three straight starts while Gravenberch is out.",
-   "starts": 12,
+   "starts": 13,
    "a": 0,
-   "sh": 16,
-   "xa": 0.47,
-   "min": 564
+   "sh": 17,
+   "xa": 0.5,
+   "min": 630
   },
   "McConnell": {
    "n": 53,
@@ -364,11 +362,11 @@
   "Wirtz": {
    "n": 7,
    "pos": "Number 10",
-   "apps": 24,
+   "apps": 25,
    "g": 6,
    "pg": 3,
    "pa": 6,
-   "xg": 3.52,
+   "xg": 3.58,
    "st": [
     1,
     1,
@@ -377,9 +375,9 @@
    "note": "8 goal involvements in his last 7 games, the most of any league player since 8 Nov (Opta). 47 chances created in the league.",
    "starts": 20,
    "a": 7,
-   "sh": 57,
-   "xa": 3.87,
-   "min": 1321
+   "sh": 58,
+   "xa": 3.98,
+   "min": 1340
   },
   "Barcola": {
    "n": 29,
@@ -424,47 +422,47 @@
   "Muñoz": {
    "n": 23,
    "pos": "Right wing",
-   "apps": 21,
+   "apps": 22,
    "g": 5,
    "pg": 3,
    "pa": 1,
-   "xg": 2.0,
+   "xg": 2.07,
    "st": [
     1,
     0.5,
     1
    ],
    "note": "Two goals and an assist against Bournemouth (4-2). Joint second top league scorer with 3.",
-   "starts": 11,
+   "starts": 12,
    "a": 2,
-   "sh": 30,
-   "xa": 0.69,
-   "min": 755
+   "sh": 31,
+   "xa": 0.74,
+   "min": 819
   },
   "Isak": {
    "n": 9,
    "pos": "Striker",
-   "apps": 22,
+   "apps": 23,
    "g": 10,
    "pg": 7,
    "pa": 0,
-   "xg": 8.81,
+   "xg": 9.47,
    "st": [
     1,
     0.5,
     1
    ],
    "note": "0.52 xG per game. 38 league shots, 15 on target. 10 goals from 11.0 xG: a slight underperformance.",
-   "starts": 17,
+   "starts": 18,
    "a": 1,
-   "sh": 57,
-   "xa": 0.66,
-   "min": 1253
+   "sh": 64,
+   "xa": 0.81,
+   "min": 1319
   },
   "Koumas": {
    "n": 67,
    "pos": "Forward",
-   "apps": 22,
+   "apps": 23,
    "g": 1,
    "pg": 0,
    "pa": 0,
@@ -479,32 +477,32 @@
    "a": 1,
    "sh": 14,
    "xa": 0.04,
-   "min": 184
+   "min": 185
   },
   "Ngumoha": {
    "n": 73,
    "pos": "Left wing",
-   "apps": 23,
+   "apps": 24,
    "g": 1,
    "pg": 1,
    "pa": 1,
-   "xg": 1.15,
+   "xg": 1.23,
    "st": [
     0.5,
     1,
     0.5
    ],
    "note": "Youngest player in club history to 50 appearances. Scored against Man Utd. Romano says he is staying, with a new contract being pushed.",
-   "starts": 12,
+   "starts": 13,
    "a": 4,
-   "sh": 24,
-   "xa": 2.34,
-   "min": 459
+   "sh": 27,
+   "xa": 2.87,
+   "min": 517
   },
   "Chiesa": {
    "n": 14,
    "pos": "Forward",
-   "apps": 1,
+   "apps": 2,
    "g": 0,
    "pg": 0,
    "pa": 0,
@@ -518,8 +516,8 @@
    "starts": 0,
    "a": 0,
    "sh": 0,
-   "xa": 0.0,
-   "min": 2
+   "xa": 0.03,
+   "min": 10
   },
   "Danns": {
    "n": 76,
@@ -574,6 +572,11 @@
    "Knee. Missed the last three games. Latest from the Premier League (2026-12-10): Knee injury - 25% chance of playing."
   ],
   [
+   "Milos Kerkez",
+   "out",
+   "Suspended until 2 Jan (Premier League, 2026-12-26)"
+  ],
+  [
    "Conor Bradley",
    "out",
    "Recovering from knee surgery. Second in the return queue; late December or early January. Latest from the Premier League (2026-07-23): Knee injury - Unknown return date."
@@ -597,11 +600,6 @@
    "Hugo Ekitike",
    "out",
    "Ruptured Achilles in April. Last in the return queue. Latest from the Premier League (2026-07-23): Achilles injury - Unknown return date."
-  ],
-  [
-   "Ronald Araujo",
-   "out",
-   "Suspended until 30 Dec (Premier League, 2026-12-19)"
   ],
   [
    "Bradley Barcola",
@@ -844,9 +842,58 @@
    1.47,
    "PL",
    "2-1"
+  ],
+  [
+   "26 Dec",
+   "Hull",
+   "A",
+   2.63,
+   1.32,
+   "PL",
+   "1-1"
   ]
  ],
  "news": [
+  {
+   "date": "26 Dec",
+   "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+   "body": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
+   "tier": 2,
+   "ts": "2026-12-26T19:34:43Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Hull 1 Liverpool 1: Explaining Joe Gomez controversy for Hull equaliser",
+   "body": "Andoni Iraola and his staff were incensed Gomez was not allowed back on for Hull's goal to make it 1-1",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7884599/2026/12/26/hull-1-liverpool-1-gomez-mac-allister-isak/",
+   "tier": 2,
+   "ts": "2026-12-26T19:34:12Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Hull 1 Liverpool 1 REACTION - Reds drop points in controversial fashion after Alexis Mac Allister goal",
+   "body": "Liverpool head to the MKM Stadium to take on Hull City this Boxing Day, and you can follow all the action with us",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/hull-liverpool-live-score-stream-35084057",
+   "tier": 3,
+   "ts": "2026-12-26T19:28:10Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Jamie Carragher blasts 'nonsense' rule as 10-man Liverpool fume over Joe Gomez decision",
+   "body": "Hull City equalised against Liverpool while Andoni Iraola's side were temporarily down to 10 men",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-hull-joe-gomez-carragher-35107584",
+   "tier": 3,
+   "ts": "2026-12-26T18:57:40Z",
+   "auto": true
+  },
   {
    "date": "26 Dec",
    "title": "Hull City vs. Liverpool LIVE: Premier League score, updates and commentary",
@@ -854,7 +901,7 @@
    "src": "ESPN",
    "url": "https://www.espn.com/soccer/story/_/id/50884644/hull-liverpool-live-premier-league-updates",
    "tier": 2,
-   "ts": "2026-12-26T17:28:59Z",
+   "ts": "2026-12-26T18:23:46Z",
    "auto": true
   },
   {
@@ -915,26 +962,6 @@
    "url": "https://www.liverpoolfc.com/news/liverpool-boosted-as-23-year-old-favours-anfield",
    "tier": 1,
    "ts": "2026-12-26T11:55:00Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Dejan Lovren defends Mohamed Salah as Liverpool legend suffers backlash for Christmas photo",
-   "body": "Mohamed Salah has posted a Christmas photo with his family every year since 2019, but the annual snap has sparked online criticism this year, prompting his former Liverpool teammate Dejan Lovren to speak out in his defence",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/mo-salah-christmas-dejan-lovren-35105947",
-   "tier": 3,
-   "ts": "2026-12-26T10:57:38Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Endrick transfer request gives Liverpool opportunity they cannot afford to ignore",
-   "body": "Endrick has told Real Madrid he wants to leave - Liverpool would be wise to take advantage",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/endrick-transfer-request-gives-liverpool-35086889",
-   "tier": 3,
-   "ts": "2026-12-26T08:30:00Z",
    "auto": true
   },
   {
@@ -1035,16 +1062,6 @@
    "url": "https://www.nytimes.com/athletic/7885813/2026/12/24/liverpool-technical-director-manu-fajardo-betis/",
    "tier": 2,
    "ts": "2026-12-24T09:05:03Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Harvey Elliott has struggled at Valencia. What has gone wrong and what comes next?",
-   "body": "The Liverpool attacking midfielder has seen little game time since going to Spain on loan for the rest of the season in September",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7885456/2026/12/24/liverpool-harvey-elliott-valencia-loan-transfer-latest/",
-   "tier": 2,
-   "ts": "2026-12-24T05:00:05Z",
    "auto": true
   },
   {
@@ -1361,12 +1378,12 @@
   ],
   [
    "Liverpool",
-   16,
+   17,
    8,
-   5,
+   6,
    3,
    7,
-   29
+   30
   ],
   [
    "Aston Villa",
@@ -1396,6 +1413,15 @@
    26
   ],
   [
+   "Hull City",
+   17,
+   6,
+   7,
+   4,
+   6,
+   25
+  ],
+  [
    "Newcastle",
    16,
    7,
@@ -1403,15 +1429,6 @@
    5,
    4,
    25
-  ],
-  [
-   "Hull City",
-   16,
-   6,
-   6,
-   4,
-   6,
-   24
   ],
   [
    "Chelsea",
@@ -1572,6 +1589,13 @@
    "id": "tottenham",
    "date": "2026-12-19",
    "match": "Tottenham",
+   "right": 9,
+   "of": 11
+  },
+  {
+   "id": "hull",
+   "date": "2026-12-26",
+   "match": "Hull",
    "right": 9,
    "of": 11
   }
@@ -1951,7 +1975,7 @@
   }
  ],
  "bookings": {
-  "played": 16,
+  "played": 17,
   "games": [
    "401879319",
    "401879314",
@@ -1968,11 +1992,12 @@
    "401879219",
    "401879213",
    "401878743",
-   "401879200"
+   "401879200",
+   "401878733"
   ],
   "players": [
    {
-    "name": "Araujo",
+    "name": "Kerkez",
     "yc": 5,
     "rc": 0,
     "risk": "",
@@ -1986,10 +2011,10 @@
     "ban": ""
    },
    {
-    "name": "Kerkez",
-    "yc": 4,
+    "name": "Araujo",
+    "yc": 5,
     "rc": 0,
-    "risk": "One more league booking before game 19 means a 1-match ban",
+    "risk": "",
     "ban": ""
    },
    {
@@ -2079,6 +2104,6 @@
   ]
  },
  "researchUpdated": "2026-12-18T14:40:00Z",
- "outUpdated": "2026-12-26T17:50:21Z",
+ "outUpdated": "2026-12-26T19:35:29Z",
  "xiRule": 1
 }

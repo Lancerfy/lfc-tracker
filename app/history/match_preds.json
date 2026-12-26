@@ -46,7 +46,12 @@
 "win": 31,
 "draw": 27,
 "loss": 42,
-"score": "1-1"
+"score": "1-1",
+"actual": "1-1",
+"result": "draw",
+"right": false,
+"exact": true,
+"brier": 0.805
 },
 {
 "id": "villa",
@@ -56,9 +61,9 @@
 },
 "match": "Aston Villa",
 "ko": "2026-12-30T20:15:00Z",
-"win": 31,
+"win": 32,
 "draw": 24,
-"loss": 45,
+"loss": 44,
 "score": "1-1"
 },
 {
@@ -69,9 +74,22 @@
 },
 "match": "Coventry",
 "ko": "2027-01-02T15:00:00Z",
-"win": 70,
+"win": 71,
 "draw": 17,
 "loss": 12,
 "score": "2-0"
+},
+{
+"id": "sunderland",
+"espn": {
+"league": "eng.1",
+"id": "401878727"
+},
+"match": "Sunderland",
+"ko": "2027-01-05T20:15:00Z",
+"win": 47,
+"draw": 27,
+"loss": 27,
+"score": "1-1"
 }
 ]

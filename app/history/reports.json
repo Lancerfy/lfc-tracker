@@ -3561,5 +3561,132 @@
 8.0
 ]
 }
+},
+"401878733": {
+"id": "401878733",
+"date": "2026-12-26",
+"ko": "2026-12-26T17:30Z",
+"opp": "Hull City",
+"ha": "A",
+"gf": 1,
+"ga": 1,
+"pens": null,
+"comp": "Premier League",
+"venue": "The MKM Stadium",
+"head": "Hull maintain unbeaten home record, hold Liverpool to 1-1 draw",
+"ev": [
+[
+"38'",
+"yc",
+"O",
+"Brooke Norton-Cuffy",
+""
+],
+[
+"45'+1'",
+"goal",
+"L",
+"Alexis Mac Allister",
+"Dominik Szoboszlai"
+],
+[
+"60'",
+"goal",
+"O",
+"John Egan",
+"Sorba Thomas"
+],
+[
+"71'",
+"sub",
+"L",
+"Florian Wirtz",
+"Jeremie Frimpong"
+],
+[
+"77'",
+"yc",
+"O",
+"Regan Slater",
+""
+],
+[
+"82'",
+"yc",
+"L",
+"Milos Kerkez",
+""
+],
+[
+"82'",
+"sub",
+"L",
+"Federico Chiesa",
+"Rio Ngumoha"
+],
+[
+"83'",
+"sub",
+"L",
+"Kostas Tsimikas",
+"Milos Kerkez"
+],
+[
+"89'",
+"sub",
+"L",
+"Lewis Koumas",
+"Víctor Muñoz"
+],
+[
+"90'+2'",
+"yc",
+"O",
+"Lucas Gourna-Douath",
+""
+]
+],
+"st": {
+"foulsCommitted": [
+10.0,
+8.0
+],
+"offsides": [
+0.0,
+5.0
+],
+"wonCorners": [
+8.0,
+2.0
+],
+"saves": [
+2.0,
+6.0
+],
+"possessionPct": [
+68.5,
+31.5
+],
+"totalShots": [
+21.0,
+11.0
+],
+"shotsOnTarget": [
+7.0,
+3.0
+],
+"accuratePasses": [
+452.0,
+163.0
+],
+"totalTackles": [
+11.0,
+20.0
+],
+"interceptions": [
+5.0,
+9.0
+]
+}
 }
 }

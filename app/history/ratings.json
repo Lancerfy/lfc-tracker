@@ -2606,5 +2606,105 @@
 "a": 0
 }
 }
+},
+"401878733": {
+"date": "2026-12-26",
+"opp": "Hull City",
+"ha": "A",
+"gf": 1,
+"ga": 1,
+"comp": "Premier League",
+"players": {
+"Alisson Becker": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jérémy Jacquet": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Joe Gomez": {
+"r": 5.9,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Milos Kerkez": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Jeremie Frimpong": {
+"r": 5.6,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Trey Nyoni": {
+"r": 6.1,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Alexis Mac Allister": {
+"r": 7.5,
+"s": 1,
+"g": 1,
+"a": 0
+},
+"Dominik Szoboszlai": {
+"r": 6.7,
+"s": 1,
+"g": 0,
+"a": 1
+},
+"Alexander Isak": {
+"r": 6.7,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Víctor Muñoz": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Rio Ngumoha": {
+"r": 6.2,
+"s": 1,
+"g": 0,
+"a": 0
+},
+"Kostas Tsimikas": {
+"r": 6.0,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Lewis Koumas": {
+"r": 6.0,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Florian Wirtz": {
+"r": 6.1,
+"s": 0,
+"g": 0,
+"a": 0
+},
+"Federico Chiesa": {
+"r": 6.1,
+"s": 0,
+"g": 0,
+"a": 0
+}
+}
 }
 }
