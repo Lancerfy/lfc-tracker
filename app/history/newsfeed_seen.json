@@ -59,6 +59,11 @@
 "retry": false,
 "ts": "2026-12-19T19:24:58Z"
 },
+"https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no": {
+"body": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+"retry": false,
+"ts": "2026-12-26T06:25:23Z"
+},
 "https://www.espn.com/soccer/report/_/gameId/401879200": {
 "body": "Cody Gakpo continued his fine scoring form against Tottenham as the Liverpool forward's brace saw off Roberto De Zerbi's spirited side.",
 "retry": false,
@@ -109,6 +114,11 @@
 "retry": false,
 "ts": "2026-12-20T10:06:35Z"
 },
+"https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah": {
+"body": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
+"retry": false,
+"ts": "2026-12-26T09:11:52Z"
+},
 "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun": {
 "body": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
 "retry": false,
@@ -118,6 +128,11 @@
 "body": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
 "retry": false,
 "ts": "2026-12-23T16:35:09Z"
+},
+"https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde": {
+"body": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
+"retry": false,
+"ts": "2026-12-26T10:23:00Z"
 },
 "https://www.liverpoolecho.co.uk/news/liverpool-news/alisson-becker-wife-welcome-new-35076164": {
 "body": "Fans are hopeful the update is a sign the Brazilian will soon put pen to paper on a new deal",
@@ -143,6 +158,11 @@
 "body": "Liverpool striker Alexander Isak has been sent some advice after going six Premier League games without scoring",
 "retry": false,
 "ts": "2026-12-22T11:43:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/endrick-transfer-request-gives-liverpool-35086889": {
+"body": "Endrick has told Real Madrid he wants to leave - Liverpool would be wise to take advantage",
+"retry": false,
+"ts": "2026-12-26T08:30:00Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/alan-shearer-sends-hugo-ekitike-35099477": {
 "body": "The Premier League's all-time leading goalscorer, Alan Shearer, has been talking Liverpool trio Hugo Ekitike, Alexander Isak and Trey Nyoni",
@@ -304,6 +324,11 @@
 "retry": false,
 "ts": "2026-12-18T07:00:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-line-ups-hull-city-35088336": {
+"body": "Our Liverpool writers select their starting line-ups for the Boxing Day clash against Hull City at the MKM Stadium",
+"retry": false,
+"ts": "2026-12-26T07:30:00Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-line-ups-tottenham-tough-35077559": {
 "body": "Our Liverpool writers select their starting line-ups for Saturday night's Premier League clash against Tottenham Hotspur at Anfield",
 "retry": false,
@@ -348,6 +373,11 @@
 "body": "The former Liverpool favourite hails Trey Nyoni, praises Florian Wirtz's character and backs the club's under-fire full-backs to succeed",
 "retry": false,
 "ts": "2026-12-19T12:58:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/mo-salah-christmas-dejan-lovren-35105947": {
+"body": "Mohamed Salah has posted a Christmas photo with his family every year since 2019, but the annual snap has sparked online criticism this year, prompting his former Liverpool teammate Dejan Lovren to speak out in his defence",
+"retry": false,
+"ts": "2026-12-26T10:57:38Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/newcastle-star-named-ideal-liverpool-35074542": {
 "body": "Stephen Warnock has offered advice for Milos Kerkez to improve his game but feels his old club could upgrade in the transfer market",
@@ -1004,6 +1034,11 @@
 "retry": false,
 "ts": "2026-12-18T14:45:56Z"
 },
+"https://www.nytimes.com/athletic/7875033/2026/12/26/transfer-latest-man-utd-premier-league-arsenal-liverpool-updates-january-window-2027/": {
+"body": "This is The Athletic's latest understanding of the market ahead of the January transfer window",
+"retry": false,
+"ts": "2026-12-26T07:45:11Z"
+},
 "https://www.nytimes.com/athletic/7875387/2026/12/19/roberto-de-zerbi-spurs-liverpool-penalty/": {
 "body": "Spurs appeals were waved away after Bradley Barcola appeared to trip Destiny Udogie.",
 "retry": false,
@@ -1123,5 +1158,10 @@
 "body": "",
 "retry": false,
 "ts": "2026-12-24T10:30:00Z"
+},
+"https://www.skysports.com/football/news/11669/13627039/hull-vs-liverpool-how-to-watch-tv-channel-live-stream-now-tv-and-score-prediction": {
+"body": "Hull host Liverpool at the MKM Stadium in a Boxing Day Premier League clash on Saturday Night Football, live on Sky Sports .",
+"retry": false,
+"ts": "2026-12-26T07:00:00Z"
 }
 }

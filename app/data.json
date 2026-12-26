@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T11:50:53Z",
- "updatedLabel": "Sat 26 Dec, 11:50am",
+ "updated": "2026-12-26T15:04:51Z",
+ "updatedLabel": "Sat 26 Dec, 3:04pm",
  "fixtures": [
   {
    "id": "hull",
@@ -849,6 +849,26 @@
  "news": [
   {
    "date": "26 Dec",
+   "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+   "body": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+   "tier": 2,
+   "ts": "2026-12-26T14:16:42Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
+   "body": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
+   "tier": 2,
+   "ts": "2026-12-26T11:57:27Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
    "title": "Liverpool boosted as 23-year-old favours Anfield",
    "body": "Barcelona left-back Alejandro Balde is prioritising Andoni Iraola’s project at Liverpool despite a number of clubs being keen on securing his services.",
    "src": "Liverpool FC",
@@ -865,26 +885,6 @@
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/mo-salah-christmas-dejan-lovren-35105947",
    "tier": 3,
    "ts": "2026-12-26T10:57:38Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
-   "body": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-   "tier": 2,
-   "ts": "2026-12-26T10:23:00Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
-   "body": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
-   "tier": 2,
-   "ts": "2026-12-26T09:11:52Z",
    "auto": true
   },
   {
@@ -1075,16 +1075,6 @@
    "url": "https://www.skysports.com/football/news/11669/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
    "tier": 2,
    "ts": "2026-12-22T16:15:00Z",
-   "auto": true
-  },
-  {
-   "date": "21 Dec",
-   "title": "I block critics on social media - Kerkez",
-   "body": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o",
-   "tier": 2,
-   "ts": "2026-12-21T12:01:07Z",
    "auto": true
   },
   {
@@ -1379,12 +1369,21 @@
    29
   ],
   [
+   "Aston Villa",
+   17,
+   7,
+   7,
+   3,
+   8,
+   28
+  ],
+  [
    "Leeds",
-   16,
+   17,
    7,
    6,
-   3,
-   10,
+   4,
+   8,
    27
   ],
   [
@@ -1394,15 +1393,6 @@
    7,
    3,
    12,
-   25
-  ],
-  [
-   "Aston Villa",
-   16,
-   6,
-   7,
-   3,
-   6,
    25
   ],
   [
