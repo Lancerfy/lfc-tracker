@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T15:04:51Z",
- "updatedLabel": "Sat 26 Dec, 3:04pm",
+ "updated": "2026-12-26T17:10:50Z",
+ "updatedLabel": "Sat 26 Dec, 5:10pm",
  "fixtures": [
   {
    "id": "hull",
@@ -14,7 +14,7 @@
    ],
    "xi": [],
    "bench": [],
-   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Banned: Araujo. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Leoni. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Banned: Araujo. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Hull City (6th in the league)",
    "opp": [
     "Beat Tottenham 2-0 in their most recent league game",
@@ -50,7 +50,7 @@
    ],
    "xi": [],
    "bench": [],
-   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Leoni. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Aston Villa (9th in the league)",
    "opp": [
     "Kick-off and venue from the published festive schedule; times can still change",
@@ -81,7 +81,7 @@
    ],
    "xi": [],
    "bench": [],
-   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk, Leoni. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
+   "why": "No fresh team news yet, so this is the model's pick from Iraola's team selections this season, in his usual 4-2-3-1. Out: Jaros, Bradley, Gravenberch, Endo, Ekitike. Doubtful (their chance of starting is cut to match): Van Dijk. In recent league games he has changed about 2 of the starting XI each time, so the league picks stay close to his strongest available side. It updates on its own when team news comes in.",
    "oppH": "Coventry (14th in the league)",
    "opp": [
     "Kick-off and venue from ESPN's fixture list; times can still change for TV"
@@ -579,11 +579,6 @@
    "Recovering from knee surgery. Second in the return queue; late December or early January. Latest from the Premier League (2026-07-23): Knee injury - Unknown return date."
   ],
   [
-   "Giovanni Leoni",
-   "doubt",
-   "Knee injury - 50% chance of playing (Premier League, 2026-07-23)"
-  ],
-  [
    "Ryan Gravenberch",
    "out",
    "Heel. Not played since late October. No date. Latest from the Premier League (2026-11-03): Foot injury - Unknown return date."
@@ -849,12 +844,62 @@
  "news": [
   {
    "date": "26 Dec",
+   "title": "Hull City vs. Liverpool LIVE: Premier League score, updates and commentary",
+   "body": "Liverpool are looking to win where no visiting team has won in the league this season. Follow live with ESPN.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50884644/hull-liverpool-live-premier-league-updates",
+   "tier": 2,
+   "ts": "2026-12-26T16:45:58Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Why Florian Wirtz is benched for Liverpool vs Hull as Andoni Iraola decision explained",
+   "body": "Liverpool face Hull City at the MKM Stadium on Boxing Day, where Florian Wirtz starts on the bench",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/florian-wirtz-liverpool-hull-iraola-35107290",
+   "tier": 3,
+   "ts": "2026-12-26T16:44:21Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Hull vs Liverpool LIVE - team news as Florian Wirtz on bench, Cody Gakpo and Bradley Barcola out",
+   "body": "Liverpool head to the MKM Stadium to take on Hull City this Boxing Day, and you can follow all the action with us",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/hull-liverpool-live-score-stream-35084057",
+   "tier": 3,
+   "ts": "2026-12-26T16:39:23Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "Team news: Confirmed Liverpool line-up v Hull City",
+   "body": "Liverpool make four changes for the Boxing Day encounter at Hull City.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
+   "tier": 1,
+   "ts": "2026-12-26T16:15:00Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
    "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
    "body": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
    "src": "ESPN",
    "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
    "tier": 2,
    "ts": "2026-12-26T14:16:42Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
+   "title": "'I feel very confident here' - Ifeanyi Ndukwe reviews Levante loan spell so far",
+   "body": "Ifeanyi Ndukwe’s self-confidence is growing as he collects new and valuable experiences on loan with Levante.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/i-feel-very-confident-here-ifeanyi-ndukwe-reviews-levante-loan-spell-so-far",
+   "tier": 1,
+   "ts": "2026-12-26T13:06:00Z",
    "auto": true
   },
   {
@@ -889,32 +934,12 @@
   },
   {
    "date": "26 Dec",
-   "title": "Endrick transfer request gives Liverpool opportunity they cannot afford to ignore",
-   "body": "Endrick has told Real Madrid he wants to leave - Liverpool would be wise to take advantage",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/endrick-transfer-request-gives-liverpool-35086889",
-   "tier": 3,
-   "ts": "2026-12-26T08:30:00Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
    "title": "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
    "body": "This is The Athletic's latest understanding of the market ahead of the January transfer window",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7875033/2026/12/26/transfer-latest-man-utd-premier-league-arsenal-liverpool-updates-january-window-2027/",
    "tier": 2,
    "ts": "2026-12-26T07:45:11Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Liverpool line-ups for Hull City as Dominik Szoboszlai and Alexander Isak decisions made",
-   "body": "Our Liverpool writers select their starting line-ups for the Boxing Day clash against Hull City at the MKM Stadium",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-line-ups-hull-city-35088336",
-   "tier": 3,
-   "ts": "2026-12-26T07:30:00Z",
    "auto": true
   },
   {
@@ -969,32 +994,12 @@
   },
   {
    "date": "25 Dec",
-   "title": "The opposition lowdown: Hull City",
-   "body": "Here is all you need to know about Hull City before Liverpool's Boxing Day visit to MKM Stadium.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/the-opposition-lowdown-hull-city",
-   "tier": 1,
-   "ts": "2026-12-25T08:51:00Z",
-   "auto": true
-  },
-  {
-   "date": "25 Dec",
    "title": "The Prospects: Will Wright, Liverpool",
    "body": "The striker has had an unconventional path at the start of his career - but he looks ready for big things",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7852385/2026/12/25/will-wright-liverpool-the-prospects/",
    "tier": 2,
    "ts": "2026-12-25T05:24:12Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Watch: Liverpool squad send Christmas messages to supporters",
-   "body": "",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/watch-liverpool-squad-send-christmas-messages-to-supporters",
-   "tier": 1,
-   "ts": "2026-12-24T21:15:00Z",
    "auto": true
   },
   {
@@ -1015,16 +1020,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
    "tier": 2,
    "ts": "2026-12-24T12:01:03Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
-   "body": "",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/11669/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-   "tier": 2,
-   "ts": "2026-12-24T10:30:00Z",
    "auto": true
   },
   {
@@ -1342,6 +1337,15 @@
    37
   ],
   [
+   "Brighton",
+   17,
+   10,
+   3,
+   4,
+   25,
+   33
+  ],
+  [
    "Man City",
    16,
    9,
@@ -1349,15 +1353,6 @@
    3,
    11,
    31
-  ],
-  [
-   "Brighton",
-   16,
-   9,
-   3,
-   4,
-   21,
-   30
   ],
   [
    "Liverpool",
@@ -1388,12 +1383,12 @@
   ],
   [
    "Brentford",
-   16,
+   17,
    6,
-   7,
+   8,
    3,
    12,
-   25
+   26
   ],
   [
    "Newcastle",
@@ -1423,22 +1418,22 @@
    23
   ],
   [
-   "Bournemouth",
-   16,
+   "Tottenham",
+   17,
    6,
    5,
-   5,
-   0,
+   6,
+   1,
    23
   ],
   [
-   "Tottenham",
-   16,
-   5,
+   "Bournemouth",
+   17,
+   6,
    5,
    6,
-   0,
-   20
+   -1,
+   23
   ],
   [
    "Nottm Forest",
@@ -1451,12 +1446,21 @@
   ],
   [
    "Everton",
-   16,
+   17,
    4,
    6,
-   6,
-   -5,
+   7,
+   -7,
    18
+  ],
+  [
+   "Sunderland",
+   17,
+   4,
+   5,
+   8,
+   -9,
+   17
   ],
   [
    "Coventry",
@@ -1468,21 +1472,21 @@
    16
   ],
   [
-   "Sunderland",
-   16,
-   3,
-   5,
-   8,
-   -11,
-   14
-  ],
-  [
    "Fulham",
-   16,
+   17,
    2,
    7,
-   7,
-   -8,
+   8,
+   -12,
+   13
+  ],
+  [
+   "Ipswich",
+   17,
+   3,
+   4,
+   10,
+   -17,
    13
   ],
   [
@@ -1492,15 +1496,6 @@
    3,
    10,
    -16,
-   12
-  ],
-  [
-   "Ipswich",
-   16,
-   3,
-   3,
-   10,
-   -17,
    12
   ],
   [
@@ -2088,6 +2083,6 @@
   ]
  },
  "researchUpdated": "2026-12-18T14:40:00Z",
- "outUpdated": "2026-12-23T16:50:41Z",
+ "outUpdated": "2026-12-26T17:07:29Z",
  "xiRule": 1
 }

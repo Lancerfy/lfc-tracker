@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:11:52Z",
+ "updated": "2026-12-26T17:16:21Z",
  "module": "rumours",
  "method": {
   "summary": "Each source gets a credibility score from 0 to 100, from its known track record on transfers (scoops that came true, documented misses, whether it reports first-hand or recycles others). No public dataset measures hit rates per journalist, so scores are Claude's judgement from the evidence listed, cross-checked against fan-run reliability guides. Each rumour is scored by its ORIGINAL source, not the outlet that repeated it.",
@@ -813,7 +813,7 @@
   {
    "id": "auto-ngumoha",
    "player": "Ngumoha",
-   "direction": "contract",
+   "direction": "out",
    "headline": "Andoni Iraola 'cannot get involved' in Rio Ngumoha talks as Liverpool boss makes view clear",
    "status": "single_source",
    "original_source": "Liverpool Echo",
@@ -827,10 +827,6 @@
     {
      "title": "Liverpool Echo: Andoni Iraola 'cannot get involved' in Rio Ngumoha talks as Liverpool boss makes view clear",
      "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-cannot-involved-rio-35098258"
-    },
-    {
-     "title": "Liverpool Echo: Rio Ngumoha sets Liverpool target amid contract uncertainty - 'I've always said it'",
-     "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-sets-liverpool-target-35094737"
     }
    ],
    "auto": true,

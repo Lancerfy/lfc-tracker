@@ -594,6 +594,11 @@
 "retry": false,
 "ts": "2026-12-24T09:02:00Z"
 },
+"https://www.liverpoolfc.com/news/i-feel-very-confident-here-ifeanyi-ndukwe-reviews-levante-loan-spell-so-far": {
+"body": "Ifeanyi Ndukwe’s self-confidence is growing as he collects new and valuable experiences on loan with Levante.",
+"retry": false,
+"ts": "2026-12-26T13:06:00Z"
+},
 "https://www.liverpoolfc.com/news/in-numbers-120-years-of-the-kop-records-goals-late-winners": {
 "body": "To mark the 120th anniversary of the Kop, here is the history of Anfield’s world-renowned stand in numbers.",
 "retry": false,
@@ -858,6 +863,11 @@
 "body": "Thousands of tales have unfolded in front of Anfield's world-famous Spion Kop across its 120 years of existence.",
 "retry": false,
 "ts": "2026-12-21T11:00:00Z"
+},
+"https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city": {
+"body": "Liverpool make four changes for the Boxing Day encounter at Hull City.",
+"retry": false,
+"ts": "2026-12-26T16:15:00Z"
 },
 "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur": {
 "body": "Liverpool make seven changes for tonight’s visit of Tottenham Hotspur to Anfield.",
