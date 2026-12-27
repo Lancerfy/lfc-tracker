@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:06+00:00",
+ "updated": "2026-12-27T19:06+00:00",
  "matches": [
   {
    "id": "villa",
@@ -40,9 +40,9 @@
    "team": "Arsenal",
    "pts": 37,
    "proj": 78,
-   "title": 46.2,
-   "top4": 97.6,
-   "top5": 99.1,
+   "title": 45.3,
+   "top4": 97.4,
+   "top5": 99.0,
    "releg": 0.0,
    "lfc": false
   },
@@ -50,9 +50,9 @@
    "team": "Brighton",
    "pts": 33,
    "proj": 77,
-   "title": 45.2,
-   "top4": 98.1,
-   "top5": 99.3,
+   "title": 45.9,
+   "top4": 98.2,
+   "top5": 99.4,
    "releg": 0.0,
    "lfc": false
   },
@@ -60,9 +60,9 @@
    "team": "Man City",
    "pts": 34,
    "proj": 70,
-   "title": 6.5,
-   "top4": 75.3,
-   "top5": 85.5,
+   "title": 6.8,
+   "top4": 77.2,
+   "top5": 87.7,
    "releg": 0.0,
    "lfc": false
   },
@@ -70,9 +70,9 @@
    "team": "Liverpool",
    "pts": 30,
    "proj": 64,
-   "title": 0.9,
-   "top4": 37.1,
-   "top5": 54.7,
+   "title": 0.8,
+   "top4": 36.7,
+   "top5": 54.0,
    "releg": 0.0,
    "lfc": true
   },
@@ -80,9 +80,9 @@
    "team": "Brentford",
    "pts": 26,
    "proj": 63,
-   "title": 0.5,
-   "top4": 32.2,
-   "top5": 50.5,
+   "title": 0.6,
+   "top4": 31.4,
+   "top5": 49.1,
    "releg": 0.0,
    "lfc": false
   },
@@ -91,8 +91,8 @@
    "pts": 28,
    "proj": 61,
    "title": 0.3,
-   "top4": 20.8,
-   "top5": 35.2,
+   "top4": 20.7,
+   "top5": 35.6,
    "releg": 0.0,
    "lfc": false
   },
@@ -100,9 +100,9 @@
    "team": "Leeds",
    "pts": 27,
    "proj": 61,
-   "title": 0.3,
-   "top4": 19.9,
-   "top5": 35.0,
+   "title": 0.1,
+   "top4": 20.0,
+   "top5": 34.6,
    "releg": 0.0,
    "lfc": false
   },
@@ -111,8 +111,8 @@
    "pts": 26,
    "proj": 57,
    "title": 0.1,
-   "top4": 6.8,
-   "top5": 13.2,
+   "top4": 6.2,
+   "top5": 13.0,
    "releg": 0.0,
    "lfc": false
   },
@@ -121,8 +121,8 @@
    "pts": 25,
    "proj": 57,
    "title": 0.1,
-   "top4": 7.2,
-   "top5": 15.1,
+   "top4": 7.1,
+   "top5": 15.5,
    "releg": 0.0,
    "lfc": false
   },
@@ -131,23 +131,13 @@
    "pts": 25,
    "proj": 55,
    "title": 0.0,
-   "top4": 3.7,
-   "top5": 8.6,
+   "top4": 3.5,
+   "top5": 8.2,
    "releg": 0.0,
    "lfc": false
   },
   {
    "team": "Spurs",
-   "pts": 23,
-   "proj": 51,
-   "title": 0.0,
-   "top4": 0.6,
-   "top5": 1.7,
-   "releg": 0.1,
-   "lfc": false
-  },
-  {
-   "team": "Bournemouth",
    "pts": 23,
    "proj": 51,
    "title": 0.0,
@@ -157,13 +147,23 @@
    "lfc": false
   },
   {
+   "team": "Bournemouth",
+   "pts": 23,
+   "proj": 51,
+   "title": 0.0,
+   "top4": 0.8,
+   "top5": 2.1,
+   "releg": 0.2,
+   "lfc": false
+  },
+  {
    "team": "Nottm Forest",
    "pts": 18,
-   "proj": 46,
+   "proj": 43,
    "title": 0.0,
    "top4": 0.0,
-   "top5": 0.2,
-   "releg": 1.9,
+   "top5": 0.0,
+   "releg": 4.6,
    "lfc": false
   },
   {
@@ -173,7 +173,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 7.7,
+   "releg": 8.7,
    "lfc": false
   },
   {
@@ -183,7 +183,17 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 11.0,
+   "releg": 13.2,
+   "lfc": false
+  },
+  {
+   "team": "Man Utd",
+   "pts": 14,
+   "proj": 36,
+   "title": 0.0,
+   "top4": 0.0,
+   "top5": 0.0,
+   "releg": 35.6,
    "lfc": false
   },
   {
@@ -193,7 +203,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 54.8,
+   "releg": 58.6,
    "lfc": false
   },
   {
@@ -203,7 +213,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 46.1,
+   "releg": 48.9,
    "lfc": false
   },
   {
@@ -213,17 +223,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 58.5,
-   "lfc": false
-  },
-  {
-   "team": "Man Utd",
-   "pts": 11,
-   "proj": 33,
-   "title": 0.0,
-   "top4": 0.0,
-   "top5": 0.0,
-   "releg": 54.6,
+   "releg": 62.8,
    "lfc": false
   },
   {
@@ -233,25 +233,25 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 65.2,
+   "releg": 67.3,
    "lfc": false
   }
  ],
  "lfcFinish": [
-  0.9,
-  3.9,
-  12.8,
-  19.5,
-  17.6,
-  14.6,
-  11.4,
-  8.1,
-  5.3,
-  3.3,
-  1.8,
   0.8,
+  4.1,
+  11.9,
+  19.8,
+  17.3,
+  14.9,
+  11.4,
+  8.4,
+  5.7,
+  3.1,
+  1.7,
+  0.7,
   0.1,
-  0.0,
+  0.1,
   0.0,
   0.0,
   0.0,
@@ -260,7 +260,7 @@
   0.0
  ],
  "sims": 10000,
- "remaining": 212,
+ "remaining": 211,
  "leagueAvgGoals": 1.41,
  "record": [
   {

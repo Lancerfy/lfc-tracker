@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T16:56:20Z",
- "updatedLabel": "Sun 27 Dec, 4:56pm",
+ "updated": "2026-12-27T18:56:05Z",
+ "updatedLabel": "Sun 27 Dec, 6:56pm",
  "fixtures": [
   {
    "id": "villa",
@@ -856,6 +856,16 @@
  "news": [
   {
    "date": "27 Dec",
+   "title": "Liverpool January transfer decision now inevitable as two players made to wait",
+   "body": "Giovanni Leoni was back in the Liverpool matchday squad at the weekend but both Conor Bradley and Hugo Ekitike remain sidelined",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-january-transfer-decision-now-35109607",
+   "tier": 3,
+   "ts": "2026-12-27T17:18:07Z",
+   "auto": true
+  },
+  {
+   "date": "27 Dec",
    "title": "Liverpool make decision on signing £25m former Arsenal star in January",
    "body": "Liverpool have been linked with signing a former Arsenal midfielder in the January transfer window.",
    "src": "Liverpool FC",
@@ -912,16 +922,6 @@
    "url": "https://www.liverpoolfc.com/news/dominik-szoboszlai-assesses-hull-draw-and-targets-response-at-aston-villa",
    "tier": 1,
    "ts": "2026-12-27T11:56:00Z",
-   "auto": true
-  },
-  {
-   "date": "27 Dec",
-   "title": "Dominik Szoboszlai makes 'scared' claim about referee Darren England and points to Liverpool problem",
-   "body": "Dominik Szoboszlai has reacted after Liverpool were held to a Premier League draw at Hull City on Boxing Day",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/dominik-szoboszlai-makes-scared-claim-35108307",
-   "tier": 3,
-   "ts": "2026-12-27T10:28:40Z",
    "auto": true
   },
   {
@@ -1469,11 +1469,11 @@
   ],
   [
    "Nottm Forest",
-   16,
+   17,
    4,
    6,
-   6,
-   -4,
+   7,
+   -6,
    18
   ],
   [
@@ -1504,6 +1504,15 @@
    16
   ],
   [
+   "Man Utd",
+   17,
+   3,
+   5,
+   9,
+   -12,
+   14
+  ],
+  [
    "Fulham",
    17,
    2,
@@ -1529,15 +1538,6 @@
    10,
    -16,
    12
-  ],
-  [
-   "Man Utd",
-   16,
-   2,
-   5,
-   9,
-   -14,
-   11
   ]
  ],
  "tableNote": "After 15 games, 16 Dec.",
