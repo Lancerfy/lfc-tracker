@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T00:55:48Z",
- "updatedLabel": "Sun 27 Dec, 12:55am",
+ "updated": "2026-12-27T12:01:15Z",
+ "updatedLabel": "Sun 27 Dec, 12:01pm",
  "fixtures": [
   {
    "id": "villa",
@@ -855,6 +855,66 @@
  ],
  "news": [
   {
+   "date": "27 Dec",
+   "title": "Liverpool players need to 'help' Alexander Isak through goal drought, says Alisson",
+   "body": "The Sweden striker has gone seven games without scoring and missed from three yards in Liverpool's 1-1 draw with Hull City.",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7890751/2026/12/27/liverpool-alexander-isak-goals-alisson/",
+   "tier": 2,
+   "ts": "2026-12-27T12:00:04Z",
+   "auto": true
+  },
+  {
+   "date": "27 Dec",
+   "title": "Alisson admits Alexander Isak needs 'help' and issues 'common sense' plea over referees",
+   "body": "Alisson Becker wants Liverpool to make life easier for Alexander Isak and has sent a clear message to Premier League officials after Hull City controversy",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-admits-alexander-isak-needs-35108009",
+   "tier": 3,
+   "ts": "2026-12-27T12:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "27 Dec",
+   "title": "Dominik Szoboszlai makes 'scared' claim about referee Darren England and points to Liverpool problem",
+   "body": "Dominik Szoboszlai has reacted after Liverpool were held to a Premier League draw at Hull City on Boxing Day",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/dominik-szoboszlai-makes-scared-claim-35108307",
+   "tier": 3,
+   "ts": "2026-12-27T10:28:40Z",
+   "auto": true
+  },
+  {
+   "date": "27 Dec",
+   "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+   "body": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
+   "src": "Sky Sports",
+   "url": "https://www.skysports.com/football/news/11669/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+   "tier": 2,
+   "ts": "2026-12-27T07:05:00Z",
+   "auto": true
+  },
+  {
+   "date": "27 Dec",
+   "title": "Liverpool's anger is understandable, but Hull slip-up was on them, not Darren England",
+   "body": "Liverpool and Alexander Isak are struggling in front of goal. The profligacy is causing them to drop too many points",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7890013/2026/12/27/liverpool-hull-andoni-iraola-angry-alexander-isak/",
+   "tier": 2,
+   "ts": "2026-12-27T06:31:25Z",
+   "auto": true
+  },
+  {
+   "date": "27 Dec",
+   "title": "Rio Ngumoha underlines true value to Liverpool as Arne Slot comparison can't be avoided",
+   "body": "Ian Doyle with the talking points from Liverpool's Premier League clash at Hull City on Saturday evening",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-underlines-true-value-35106984",
+   "tier": 3,
+   "ts": "2026-12-27T06:00:00Z",
+   "auto": true
+  },
+  {
    "date": "26 Dec",
    "title": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
    "body": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
@@ -906,32 +966,12 @@
   },
   {
    "date": "26 Dec",
-   "title": "Curious calls piling up against Liverpool as mild-mannered Andoni Iraola's reaction speaks volumes",
-   "body": "Verdict from Hull City's MKM Stadium as Liverpool are held to a 1-1 draw",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/curious-calls-piling-up-against-35106926",
-   "tier": 3,
-   "ts": "2026-12-26T21:03:28Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
    "title": "Hull maintain unbeaten home record, hold Liverpool to 1-1 draw",
    "body": "Hull's unbeaten home record still stands after they held Liverpool to a hard-fought 1-1 Boxing Day draw at the MKM Stadium.",
    "src": "ESPN",
    "url": "https://www.espn.com/soccer/report/_/gameId/401878733",
    "tier": 2,
    "ts": "2026-12-26T20:42:03Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-   "body": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/11669/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-   "tier": 2,
-   "ts": "2026-12-26T20:35:00Z",
    "auto": true
   },
   {
@@ -946,32 +986,12 @@
   },
   {
    "date": "26 Dec",
-   "title": "Andoni Iraola left with familiar Liverpool frustration to match anger with officials",
-   "body": "Ian Doyle with the main talking point from Liverpool's Premier League clash at Hull City on Saturday evening",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-left-familiar-liverpool-35106922",
-   "tier": 3,
-   "ts": "2026-12-26T20:07:19Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
    "title": "'Frustrating' - Joe Gomez's verdict on Liverpool's draw at Hull City",
    "body": "Joe Gomez gave his view of a ‘frustrating’ outcome as Liverpool drew 1-1 at Hull City.",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/frustrating-joe-gomez-verdict-on-liverpool-draw-at-hull-city",
    "tier": 1,
    "ts": "2026-12-26T20:02:00Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Hull 1 Liverpool 1 REACTION - Reds drop points in controversial fashion after Alexis Mac Allister goal",
-   "body": "Liverpool head to the MKM Stadium to take on Hull City this Boxing Day, and you can follow all the action with us",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/hull-liverpool-live-score-stream-35084057",
-   "tier": 3,
-   "ts": "2026-12-26T20:00:06Z",
    "auto": true
   },
   {
@@ -1062,26 +1082,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
    "tier": 2,
    "ts": "2026-12-26T06:25:23Z",
-   "auto": true
-  },
-  {
-   "date": "25 Dec",
-   "title": "The Prospects: Will Wright, Liverpool",
-   "body": "The striker has had an unconventional path at the start of his career - but he looks ready for big things",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7852385/2026/12/25/will-wright-liverpool-the-prospects/",
-   "tier": 2,
-   "ts": "2026-12-25T05:24:12Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Harvey Elliott asks to leave Valencia and cut loan from Liverpool short",
-   "body": "Elliott is yet to start in La Liga and has been restricted to just seven substitute appearances in the league.",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7887541/2026/12/24/harvey-elliott-liverpool-valencia-loan/",
-   "tier": 2,
-   "ts": "2026-12-24T16:24:44Z",
    "auto": true
   },
   {

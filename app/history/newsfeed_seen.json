@@ -159,6 +159,11 @@
 "retry": false,
 "ts": "2026-12-26T21:38:29Z"
 },
+"https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool": {
+"body": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
+"retry": false,
+"ts": "2026-12-26T22:58:22Z"
+},
 "https://www.liverpoolecho.co.uk/news/liverpool-news/alisson-becker-wife-welcome-new-35076164": {
 "body": "Fans are hopeful the update is a sign the Brazilian will soon put pen to paper on a new deal",
 "retry": false,
@@ -468,6 +473,11 @@
 "body": "The Paul Gorst verdict from Anfield as Liverpool go third in the Premier League table with a 2-1 win over Tottenham Hotspur",
 "retry": false,
 "ts": "2026-12-19T20:54:16Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/match-reports/curious-calls-piling-up-against-35106926": {
+"body": "Verdict from Hull City's MKM Stadium as Liverpool are held to a 1-1 draw",
+"retry": false,
+"ts": "2026-12-26T21:03:28Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/romeo-lavia-makes-liverpool-transfer-35084966": {
 "body": "Former Liverpool target Romeo Lavia has responded to comments from Reds supporters over his move to Chelsea in 2023",
