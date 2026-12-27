@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T19:24:13Z",
- "updatedLabel": "Sun 27 Dec, 7:24pm",
+ "updated": "2026-12-27T21:55:10Z",
+ "updatedLabel": "Sun 27 Dec, 9:55pm",
  "fixtures": [
   {
    "id": "villa",
@@ -1361,12 +1361,12 @@
  "table": [
   [
    "Arsenal",
-   16,
+   17,
    11,
-   4,
+   5,
    1,
    14,
-   37
+   38
   ],
   [
    "Man City",
@@ -1522,6 +1522,15 @@
    13
   ],
   [
+   "Crystal Palace",
+   17,
+   3,
+   4,
+   10,
+   -16,
+   13
+  ],
+  [
    "Ipswich",
    17,
    3,
@@ -1529,15 +1538,6 @@
    10,
    -17,
    13
-  ],
-  [
-   "Crystal Palace",
-   16,
-   3,
-   3,
-   10,
-   -16,
-   12
   ]
  ],
  "tableNote": "After 15 games, 16 Dec.",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:31+00:00",
+ "updated": "2026-12-27T22:00+00:00",
  "matches": [
   {
    "id": "villa",
@@ -38,11 +38,11 @@
  "season": [
   {
    "team": "Arsenal",
-   "pts": 37,
-   "proj": 78,
-   "title": 45.3,
-   "top4": 97.4,
-   "top5": 99.0,
+   "pts": 38,
+   "proj": 77,
+   "title": 38.2,
+   "top4": 96.5,
+   "top5": 98.7,
    "releg": 0.0,
    "lfc": false
   },
@@ -50,8 +50,8 @@
    "team": "Brighton",
    "pts": 33,
    "proj": 77,
-   "title": 45.9,
-   "top4": 98.2,
+   "title": 51.3,
+   "top4": 98.3,
    "top5": 99.4,
    "releg": 0.0,
    "lfc": false
@@ -60,9 +60,9 @@
    "team": "Man City",
    "pts": 34,
    "proj": 70,
-   "title": 6.8,
-   "top4": 77.2,
-   "top5": 87.7,
+   "title": 8.1,
+   "top4": 75.9,
+   "top5": 86.4,
    "releg": 0.0,
    "lfc": false
   },
@@ -71,8 +71,8 @@
    "pts": 30,
    "proj": 64,
    "title": 0.8,
-   "top4": 36.7,
-   "top5": 54.0,
+   "top4": 36.8,
+   "top5": 54.4,
    "releg": 0.0,
    "lfc": true
   },
@@ -80,9 +80,9 @@
    "team": "Brentford",
    "pts": 26,
    "proj": 63,
-   "title": 0.6,
-   "top4": 31.4,
-   "top5": 49.1,
+   "title": 0.7,
+   "top4": 31.9,
+   "top5": 49.8,
    "releg": 0.0,
    "lfc": false
   },
@@ -90,9 +90,9 @@
    "team": "Aston Villa",
    "pts": 28,
    "proj": 61,
-   "title": 0.3,
-   "top4": 20.7,
-   "top5": 35.6,
+   "title": 0.4,
+   "top4": 20.8,
+   "top5": 35.9,
    "releg": 0.0,
    "lfc": false
   },
@@ -100,9 +100,9 @@
    "team": "Leeds",
    "pts": 27,
    "proj": 61,
-   "title": 0.1,
-   "top4": 20.0,
-   "top5": 34.6,
+   "title": 0.3,
+   "top4": 20.6,
+   "top5": 35.3,
    "releg": 0.0,
    "lfc": false
   },
@@ -112,7 +112,7 @@
    "proj": 57,
    "title": 0.1,
    "top4": 6.2,
-   "top5": 13.0,
+   "top5": 12.6,
    "releg": 0.0,
    "lfc": false
   },
@@ -121,18 +121,18 @@
    "pts": 25,
    "proj": 57,
    "title": 0.1,
-   "top4": 7.1,
-   "top5": 15.5,
+   "top4": 7.7,
+   "top5": 15.4,
    "releg": 0.0,
    "lfc": false
   },
   {
    "team": "Newcastle",
    "pts": 25,
-   "proj": 55,
+   "proj": 56,
    "title": 0.0,
-   "top4": 3.5,
-   "top5": 8.2,
+   "top4": 3.8,
+   "top5": 8.4,
    "releg": 0.0,
    "lfc": false
   },
@@ -141,8 +141,8 @@
    "pts": 23,
    "proj": 51,
    "title": 0.0,
-   "top4": 0.7,
-   "top5": 1.9,
+   "top4": 0.5,
+   "top5": 1.6,
    "releg": 0.1,
    "lfc": false
   },
@@ -151,7 +151,7 @@
    "pts": 23,
    "proj": 51,
    "title": 0.0,
-   "top4": 0.8,
+   "top4": 0.9,
    "top5": 2.1,
    "releg": 0.2,
    "lfc": false
@@ -163,7 +163,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 4.6,
+   "releg": 5.2,
    "lfc": false
   },
   {
@@ -173,7 +173,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 8.7,
+   "releg": 8.8,
    "lfc": false
   },
   {
@@ -193,17 +193,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 35.6,
-   "lfc": false
-  },
-  {
-   "team": "Coventry",
-   "pts": 16,
-   "proj": 34,
-   "title": 0.0,
-   "top4": 0.0,
-   "top5": 0.0,
-   "releg": 58.6,
+   "releg": 36.2,
    "lfc": false
   },
   {
@@ -213,17 +203,27 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 48.9,
+   "releg": 49.7,
    "lfc": false
   },
   {
-   "team": "C Palace",
-   "pts": 12,
+   "team": "Coventry",
+   "pts": 16,
    "proj": 33,
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 62.8,
+   "releg": 60.5,
+   "lfc": false
+  },
+  {
+   "team": "C Palace",
+   "pts": 13,
+   "proj": 33,
+   "title": 0.0,
+   "top4": 0.0,
+   "top5": 0.0,
+   "releg": 57.6,
    "lfc": false
   },
   {
@@ -233,25 +233,25 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 67.3,
+   "releg": 68.5,
    "lfc": false
   }
  ],
  "lfcFinish": [
   0.8,
-  4.1,
-  11.9,
-  19.8,
-  17.3,
-  14.9,
-  11.4,
-  8.4,
-  5.7,
-  3.1,
+  4.2,
+  12.9,
+  18.8,
+  17.6,
+  15.1,
+  11.0,
+  8.1,
+  5.3,
+  3.6,
   1.7,
   0.7,
   0.1,
-  0.1,
+  0.0,
   0.0,
   0.0,
   0.0,
@@ -260,7 +260,7 @@
   0.0
  ],
  "sims": 10000,
- "remaining": 211,
+ "remaining": 210,
  "leagueAvgGoals": 1.41,
  "record": [
   {
