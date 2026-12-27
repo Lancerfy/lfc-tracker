@@ -69,6 +69,16 @@
 "retry": false,
 "ts": "2026-12-26T06:25:23Z"
 },
+"https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo": {
+"body": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+"retry": false,
+"ts": "2026-12-26T21:16:32Z"
+},
+"https://www.espn.com/soccer/report/_/gameId/401878733": {
+"body": "Hull's unbeaten home record still stands after they held Liverpool to a hard-fought 1-1 Boxing Day draw at the MKM Stadium.",
+"retry": false,
+"ts": "2026-12-26T20:42:03Z"
+},
 "https://www.espn.com/soccer/report/_/gameId/401879200": {
 "body": "Cody Gakpo continued his fine scoring form against Tottenham as the Liverpool forward's brace saw off Roberto De Zerbi's spirited side.",
 "retry": false,
@@ -144,6 +154,11 @@
 "retry": false,
 "ts": "2026-12-26T16:45:58Z"
 },
+"https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull": {
+"body": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised.",
+"retry": false,
+"ts": "2026-12-26T21:38:29Z"
+},
 "https://www.liverpoolecho.co.uk/news/liverpool-news/alisson-becker-wife-welcome-new-35076164": {
 "body": "Fans are hopeful the update is a sign the Brazilian will soon put pen to paper on a new deal",
 "retry": false,
@@ -203,6 +218,11 @@
 "body": "Andoni Iraola on Liverpool's January plans and his two-year Anfield contract",
 "retry": false,
 "ts": "2026-12-19T06:00:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-left-familiar-liverpool-35106922": {
+"body": "Ian Doyle with the main talking point from Liverpool's Premier League clash at Hull City on Saturday evening",
+"retry": false,
+"ts": "2026-12-26T20:07:19Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-makes-cody-gakpo-35079820": {
 "body": "Andoni Iraola was speaking to the media after Liverpool's 2-1 home win over Tottenham Hotspur in the Premier League",
@@ -273,6 +293,11 @@
 "body": "Morgan King with the talking points from Liverpool's Premier League home win over Tottenham Hotspur on Saturday evening",
 "retry": false,
 "ts": "2026-12-20T06:00:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/curious-calls-piling-up-against-35106926": {
+"body": "Verdict from Hull City's MKM Stadium as Liverpool are held to a 1-1 draw",
+"retry": false,
+"ts": "2026-12-26T21:03:28Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/dominik-szoboszlai-back-right-back-35084528": {
 "body": "Against Tottenham Hotspur, Dominik Szoboszlai lined up on the right of the defence for the first time under Liverpool's new head coach, Andoni Iraola",
@@ -1179,6 +1204,11 @@
 "retry": false,
 "ts": "2026-12-24T16:24:44Z"
 },
+"https://www.nytimes.com/athletic/7889789/2026/12/26/liverpool-hull-city-goal-decision-iraola/": {
+"body": "Hull City's goal prompted controversy as Joe Gomez was forced to watch from the sidelines after a decision from Darren England.",
+"retry": false,
+"ts": "2026-12-26T21:06:33Z"
+},
 "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600": {
 "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
 "retry": false,
@@ -1233,5 +1263,10 @@
 "body": "Hull host Liverpool at the MKM Stadium in a Boxing Day Premier League clash on Saturday Night Football, live on Sky Sports .",
 "retry": false,
 "ts": "2026-12-26T07:00:00Z"
+},
+"https://www.skysports.com/football/news/11669/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win": {
+"body": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
+"retry": false,
+"ts": "2026-12-26T20:35:00Z"
 }
 }

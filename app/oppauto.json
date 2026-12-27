@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:58:35Z",
+ "updated": "2026-12-27T01:00:44Z",
  "fixtures": {
   "villa": {
    "team": "Aston Villa",
@@ -53,15 +53,6 @@
    "form": {
     "liverpool": [
      {
-      "date": "2026-12-05",
-      "opp": "Chelsea",
-      "ha": "A",
-      "gf": 0,
-      "ga": 3,
-      "res": "L",
-      "comp": "Premier League"
-     },
-     {
       "date": "2026-12-09",
       "opp": "FC Porto",
       "ha": "H",
@@ -96,18 +87,18 @@
       "ga": 1,
       "res": "W",
       "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "Hull City",
+      "ha": "A",
+      "gf": 1,
+      "ga": 1,
+      "res": "D",
+      "comp": "Premier League"
      }
     ],
     "opp": [
-     {
-      "date": "2026-12-02",
-      "opp": "Everton",
-      "ha": "H",
-      "gf": 2,
-      "ga": 1,
-      "res": "W",
-      "comp": "Premier League"
-     },
      {
       "date": "2026-12-05",
       "opp": "Crystal Palace",
@@ -143,13 +134,22 @@
       "ga": 0,
       "res": "W",
       "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "Leeds United",
+      "ha": "H",
+      "gf": 2,
+      "ga": 0,
+      "res": "W",
+      "comp": "Premier League"
      }
     ]
    },
    "xi": {
     "formation": "4-2-3-1",
-    "from": "Chelsea (A), 2-0",
-    "date": "2026-12-21",
+    "from": "Leeds United (H), 2-0",
+    "date": "2026-12-26",
     "xi": [
      {
       "name": "Zion Suzuki",
@@ -159,18 +159,18 @@
       "conf": 100
      },
      {
-      "name": "Pau Torres",
+      "name": "Tyrone Mings",
       "pos": "CD-L",
       "fp": 6,
-      "starts": 4,
-      "conf": 75
+      "starts": 2,
+      "conf": 50
      },
      {
       "name": "Taylor Harwood-Bellis",
       "pos": "CD-R",
       "fp": 5,
-      "starts": 4,
-      "conf": 89
+      "starts": 5,
+      "conf": 100
      },
      {
       "name": "Ian Maatsen",
@@ -184,28 +184,28 @@
       "pos": "RB",
       "fp": 2,
       "starts": 3,
-      "conf": 56
+      "conf": 67
      },
      {
-      "name": "John McGinn",
+      "name": "Emiliano Buendía",
       "pos": "AM",
       "fp": 10,
-      "starts": 5,
-      "conf": 100
+      "starts": 2,
+      "conf": 42
      },
      {
-      "name": "João Gomes",
+      "name": "Ross Barkley",
       "pos": "LM",
       "fp": 4,
-      "starts": 3,
-      "conf": 56
+      "starts": 1,
+      "conf": 31
      },
      {
       "name": "Boubacar Kamara",
       "pos": "RM",
       "fp": 8,
       "starts": 4,
-      "conf": 86
+      "conf": 89
      },
      {
       "name": "Nicolas Jackson",
@@ -222,11 +222,11 @@
       "conf": 100
      },
      {
-      "name": "Alysson",
+      "name": "John McGinn",
       "pos": "AM-R",
       "fp": 7,
-      "starts": 2,
-      "conf": 42
+      "starts": 5,
+      "conf": 100
      }
     ],
     "swaps": []
@@ -234,50 +234,40 @@
    "patterns": {
     "games": 5,
     "goalsFor": 14,
-    "goalsAgainst": 5,
-    "spFor": 3,
-    "spAgainst": 2,
+    "goalsAgainst": 4,
+    "spFor": 2,
+    "spAgainst": 1,
     "spForKinds": [
      [
       "Corner",
-      3
+      2
      ]
     ],
     "spAgainstKinds": [
-     [
-      "Corner",
-      1
-     ],
      [
       "Free kick",
       1
      ]
     ],
-    "firstSub": 48,
+    "firstSub": 52,
     "subsPerGame": 4.8,
     "mostOff": [
      [
       "Johan Manzambi",
-      5
+      4
      ],
      [
-      "Nicolas Jackson",
-      3
+      "John McGinn",
+      4
      ]
     ],
     "topSwap": [
-     "João Gomes",
-     "Leon Goretzka",
+     "Nicolas Jackson",
+     "Brian Madjo",
      2
     ]
    },
    "recent": [
-    [
-     "2026-12-02",
-     "Everton",
-     "home",
-     "2-1"
-    ],
     [
      "2026-12-05",
      "Crystal Palace",
@@ -301,6 +291,12 @@
      "Chelsea",
      "away",
      "2-0"
+    ],
+    [
+     "2026-12-26",
+     "Leeds United",
+     "home",
+     "2-0"
     ]
    ]
   },
@@ -309,15 +305,6 @@
    "h2h": [],
    "form": {
     "liverpool": [
-     {
-      "date": "2026-12-05",
-      "opp": "Chelsea",
-      "ha": "A",
-      "gf": 0,
-      "ga": 3,
-      "res": "L",
-      "comp": "Premier League"
-     },
      {
       "date": "2026-12-09",
       "opp": "FC Porto",
@@ -352,6 +339,15 @@
       "gf": 2,
       "ga": 1,
       "res": "W",
+      "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "Hull City",
+      "ha": "A",
+      "gf": 1,
+      "ga": 1,
+      "res": "D",
       "comp": "Premier League"
      }
     ],
@@ -617,15 +613,6 @@
    "form": {
     "liverpool": [
      {
-      "date": "2026-12-05",
-      "opp": "Chelsea",
-      "ha": "A",
-      "gf": 0,
-      "ga": 3,
-      "res": "L",
-      "comp": "Premier League"
-     },
-     {
       "date": "2026-12-09",
       "opp": "FC Porto",
       "ha": "H",
@@ -660,18 +647,18 @@
       "ga": 1,
       "res": "W",
       "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "Hull City",
+      "ha": "A",
+      "gf": 1,
+      "ga": 1,
+      "res": "D",
+      "comp": "Premier League"
      }
     ],
     "opp": [
-     {
-      "date": "2026-12-06",
-      "opp": "Newcastle United",
-      "ha": "A",
-      "gf": 1,
-      "ga": 0,
-      "res": "W",
-      "comp": "Premier League"
-     },
      {
       "date": "2026-12-10",
       "opp": "AC Milan",
@@ -707,105 +694,110 @@
       "ga": 2,
       "res": "D",
       "comp": "Premier League"
+     },
+     {
+      "date": "2026-12-26",
+      "opp": "Everton",
+      "ha": "A",
+      "gf": 2,
+      "ga": 0,
+      "res": "W",
+      "comp": "Premier League"
      }
     ]
    },
    "xi": {
-    "formation": "3-1-4-2",
-    "from": "Crystal Palace (H), 2-2",
-    "date": "2026-12-20",
+    "formation": "5-3-2",
+    "from": "Everton (A), 2-0",
+    "date": "2026-12-26",
     "xi": [
      {
       "name": "Robin Roefs",
       "pos": "G",
       "fp": 1,
       "starts": 4,
-      "conf": 75
+      "conf": 81
+     },
+     {
+      "name": "Kevin Danso",
+      "pos": "CD",
+      "fp": 5,
+      "starts": 5,
+      "conf": 100
      },
      {
       "name": "Luke O'Nien",
-      "pos": "CD",
+      "pos": "CD-L",
       "fp": 4,
       "starts": 5,
       "conf": 100
      },
      {
       "name": "Nordi Mukiele",
-      "pos": "CD-L",
+      "pos": "CD-R",
       "fp": 6,
       "starts": 4,
-      "conf": 86
-     },
-     {
-      "name": "Kevin Danso",
-      "pos": "CD-R",
-      "fp": 5,
-      "starts": 5,
-      "conf": 100
-     },
-     {
-      "name": "Jules Ahoka",
-      "pos": "SW",
-      "fp": 8,
-      "starts": 5,
-      "conf": 100
-     },
-     {
-      "name": "Habib Diarra",
-      "pos": "CM-L",
-      "fp": 11,
-      "starts": 1,
-      "conf": 31
-     },
-     {
-      "name": "Trai Hume",
-      "pos": "CM-R",
-      "fp": 7,
-      "starts": 3,
-      "conf": 61
+      "conf": 89
      },
      {
       "name": "Reinildo Mandava",
-      "pos": "LM",
+      "pos": "LB",
       "fp": 3,
       "starts": 3,
-      "conf": 61
+      "conf": 70
      },
      {
-      "name": "Thomas Meunier",
-      "pos": "RM",
+      "name": "Trai Hume",
+      "pos": "RB",
       "fp": 2,
       "starts": 3,
       "conf": 70
      },
      {
+      "name": "Jules Ahoka",
+      "pos": "CM",
+      "fp": 8,
+      "starts": 5,
+      "conf": 100
+     },
+     {
+      "name": "Noah Sadiki",
+      "pos": "CM-L",
+      "fp": 11,
+      "starts": 2,
+      "conf": 42
+     },
+     {
+      "name": "Habib Diarra",
+      "pos": "CM-R",
+      "fp": 7,
+      "starts": 2,
+      "conf": 56
+     },
+     {
       "name": "Nilson Angulo",
       "pos": "CF-L",
-      "fp": 10,
-      "starts": 3,
-      "conf": 64
+      "fp": 9,
+      "starts": 4,
+      "conf": 81
      },
      {
       "name": "Tymur Tutierov",
       "pos": "CF-R",
-      "fp": 9,
-      "starts": 2,
-      "conf": 56
+      "fp": 10,
+      "starts": 3,
+      "conf": 75
      }
     ],
     "swaps": []
    },
    "patterns": {
     "games": 5,
-    "goalsFor": 5,
+    "goalsFor": 6,
     "goalsAgainst": 8,
-    "spFor": 3,
+    "spFor": 2,
     "spAgainst": 0,
     "spForKinds": [
-     [
-      "Penalty",
-      1
-     ],
      [
       "Corner",
       1
@@ -816,31 +808,21 @@
      ]
     ],
     "spAgainstKinds": [],
-    "firstSub": 43,
+    "firstSub": 45,
     "subsPerGame": 3.6,
     "mostOff": [
      [
-      "Chemsdine Talbi",
+      "Tymur Tutierov",
       3
      ],
      [
       "Wilson Isidor",
-      3
+      2
      ]
     ],
-    "topSwap": [
-     "Wilson Isidor",
-     "Tymur Tutierov",
-     2
-    ]
+    "topSwap": null
    },
    "recent": [
-    [
-     "2026-12-06",
-     "Newcastle United",
-     "away",
-     "1-0"
-    ],
     [
      "2026-12-10",
      "AC Milan",
@@ -864,28 +846,39 @@
      "Crystal Palace",
      "home",
      "2-2"
+    ],
+    [
+     "2026-12-26",
+     "Everton",
+     "away",
+     "2-0"
     ]
    ]
   }
  },
  "liverpool": {
   "games": 5,
-  "goalsFor": 7,
-  "goalsAgainst": 8,
-  "spFor": 0,
-  "spAgainst": 2,
-  "spForKinds": [],
+  "goalsFor": 8,
+  "goalsAgainst": 6,
+  "spFor": 1,
+  "spAgainst": 1,
+  "spForKinds": [
+   [
+    "Corner",
+    1
+   ]
+  ],
   "spAgainstKinds": [
    [
     "Corner",
-    2
+    1
    ]
   ],
-  "firstSub": 66,
-  "subsPerGame": 4.6,
+  "firstSub": 67,
+  "subsPerGame": 4.4,
   "mostOff": [
    [
-    "Alexander Isak",
+    "Rio Ngumoha",
     3
    ],
    [
@@ -893,10 +886,6 @@
     3
    ]
   ],
-  "topSwap": [
-   "Alexander Isak",
-   "Lewis Koumas",
-   2
-  ]
+  "topSwap": null
  }
 }

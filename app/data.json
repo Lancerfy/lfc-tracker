@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T22:54:47Z",
- "updatedLabel": "Sat 26 Dec, 10:54pm",
+ "updated": "2026-12-27T00:55:48Z",
+ "updatedLabel": "Sun 27 Dec, 12:55am",
  "fixtures": [
   {
    "id": "villa",
@@ -366,7 +366,7 @@
    "g": 6,
    "pg": 3,
    "pa": 6,
-   "xg": 3.58,
+   "xg": 3.57,
    "st": [
     1,
     1,
@@ -437,7 +437,7 @@
    "a": 2,
    "sh": 31,
    "xa": 0.73,
-   "min": 819
+   "min": 818
   },
   "Isak": {
    "n": 9,
@@ -446,7 +446,7 @@
    "g": 10,
    "pg": 7,
    "pa": 0,
-   "xg": 9.47,
+   "xg": 9.79,
    "st": [
     1,
     0.5,
@@ -456,7 +456,7 @@
    "starts": 18,
    "a": 1,
    "sh": 64,
-   "xa": 0.81,
+   "xa": 0.79,
    "min": 1319
   },
   "Koumas": {
@@ -477,7 +477,7 @@
    "a": 1,
    "sh": 14,
    "xa": 0.04,
-   "min": 185
+   "min": 186
   },
   "Ngumoha": {
    "n": 73,
@@ -486,7 +486,7 @@
    "g": 1,
    "pg": 1,
    "pa": 1,
-   "xg": 1.23,
+   "xg": 1.2,
    "st": [
     0.5,
     1,
@@ -497,7 +497,7 @@
    "a": 4,
    "sh": 27,
    "xa": 2.87,
-   "min": 517
+   "min": 516
   },
   "Chiesa": {
    "n": 14,
@@ -856,6 +856,16 @@
  "news": [
   {
    "date": "26 Dec",
+   "title": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
+   "body": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
+   "tier": 2,
+   "ts": "2026-12-26T22:58:22Z",
+   "auto": true
+  },
+  {
+   "date": "26 Dec",
    "title": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
    "body": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised.",
    "src": "ESPN",
@@ -899,7 +909,7 @@
    "title": "Curious calls piling up against Liverpool as mild-mannered Andoni Iraola's reaction speaks volumes",
    "body": "Verdict from Hull City's MKM Stadium as Liverpool are held to a 1-1 draw",
    "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/curious-calls-piling-up-against-35106926",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/match-reports/curious-calls-piling-up-against-35106926",
    "tier": 3,
    "ts": "2026-12-26T21:03:28Z",
    "auto": true
@@ -1022,16 +1032,6 @@
    "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
    "tier": 1,
    "ts": "2026-12-26T16:15:00Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
-   "body": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
-   "tier": 2,
-   "ts": "2026-12-26T11:57:27Z",
    "auto": true
   },
   {
@@ -1621,13 +1621,6 @@
   }
  ],
  "watch": {
-  "2026-12-19": {
-   "tv": [
-    "Sky Sports"
-   ],
-   "ok": true,
-   "src": "https://www.liverpoolfc.com/fixtures"
-  },
   "2026-12-26": {
    "tv": [
     "Sky Sports"
