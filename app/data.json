@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T12:01:15Z",
- "updatedLabel": "Sun 27 Dec, 12:01pm",
+ "updated": "2026-12-27T16:56:20Z",
+ "updatedLabel": "Sun 27 Dec, 4:56pm",
  "fixtures": [
   {
    "id": "villa",
@@ -856,6 +856,36 @@
  "news": [
   {
    "date": "27 Dec",
+   "title": "Liverpool make decision on signing £25m former Arsenal star in January",
+   "body": "Liverpool have been linked with signing a former Arsenal midfielder in the January transfer window.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-make-decision-on-signing-gbp25m-former-arsenal-star-in-january",
+   "tier": 1,
+   "ts": "2026-12-27T15:54:00Z",
+   "auto": true
+  },
+  {
+   "date": "27 Dec",
+   "title": "Liverpool: Barcelona make new decision on selling Alejandro Balde in January",
+   "body": "The chances of Liverpool signing Alejandro Balde in January have dropped after Barcelona decided they no longer want to sell the left-back, as per a report.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-barcelona-make-new-decision-on-selling-alejandro-balde-in-january",
+   "tier": 1,
+   "ts": "2026-12-27T15:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "27 Dec",
+   "title": "Liverpool given another suspension as more players face disciplinary concern",
+   "body": "Milos Kerkez will miss the Premier League visit to Aston Villa after controversial decision against Liverpool defender",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-given-another-suspension-more-35108549",
+   "tier": 3,
+   "ts": "2026-12-27T13:58:00Z",
+   "auto": true
+  },
+  {
+   "date": "27 Dec",
    "title": "Liverpool players need to 'help' Alexander Isak through goal drought, says Alisson",
    "body": "The Sweden striker has gone seven games without scoring and missed from three yards in Liverpool's 1-1 draw with Hull City.",
    "src": "The Athletic",
@@ -876,12 +906,42 @@
   },
   {
    "date": "27 Dec",
+   "title": "Dominik Szoboszlai assesses Hull draw and targets response at Aston Villa",
+   "body": "Dominik Szoboszlai was left frustrated that Liverpool's dominance at Hull City did not result in victory.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/dominik-szoboszlai-assesses-hull-draw-and-targets-response-at-aston-villa",
+   "tier": 1,
+   "ts": "2026-12-27T11:56:00Z",
+   "auto": true
+  },
+  {
+   "date": "27 Dec",
    "title": "Dominik Szoboszlai makes 'scared' claim about referee Darren England and points to Liverpool problem",
    "body": "Dominik Szoboszlai has reacted after Liverpool were held to a Premier League draw at Hull City on Boxing Day",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/dominik-szoboszlai-makes-scared-claim-35108307",
    "tier": 3,
    "ts": "2026-12-27T10:28:40Z",
+   "auto": true
+  },
+  {
+   "date": "27 Dec",
+   "title": "Trey Nyoni on Hull frustration, what to learn from and his run of Liverpool starts",
+   "body": "Liverpool must quickly move on from their feelings of frustration at Hull City on Boxing Day, said Trey Nyoni.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/trey-nyoni-on-hull-frustration-what-to-learn-from-and-his-run-of-liverpool-starts",
+   "tier": 1,
+   "ts": "2026-12-27T09:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "27 Dec",
+   "title": "Hull City 1-1 Liverpool: Watch extended highlights and full match",
+   "body": "Watch extended highlights and the whole 90 minutes of Liverpool’s 1-1 Premier League draw against Hull City on Boxing Day.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/hull-city-liverpool-watch-extended-highlights-and-full-match",
+   "tier": 1,
+   "ts": "2026-12-27T08:37:00Z",
    "auto": true
   },
   {
@@ -902,16 +962,6 @@
    "url": "https://www.nytimes.com/athletic/7890013/2026/12/27/liverpool-hull-andoni-iraola-angry-alexander-isak/",
    "tier": 2,
    "ts": "2026-12-27T06:31:25Z",
-   "auto": true
-  },
-  {
-   "date": "27 Dec",
-   "title": "Rio Ngumoha underlines true value to Liverpool as Arne Slot comparison can't be avoided",
-   "body": "Ian Doyle with the talking points from Liverpool's Premier League clash at Hull City on Saturday evening",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/rio-ngumoha-underlines-true-value-35106984",
-   "tier": 3,
-   "ts": "2026-12-27T06:00:00Z",
    "auto": true
   },
   {
@@ -986,26 +1036,6 @@
   },
   {
    "date": "26 Dec",
-   "title": "'Frustrating' - Joe Gomez's verdict on Liverpool's draw at Hull City",
-   "body": "Joe Gomez gave his view of a ‘frustrating’ outcome as Liverpool drew 1-1 at Hull City.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/frustrating-joe-gomez-verdict-on-liverpool-draw-at-hull-city",
-   "tier": 1,
-   "ts": "2026-12-26T20:02:00Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Milos Kerkez suspended for Aston Villa v Liverpool",
-   "body": "Milos Kerkez will be suspended for Liverpool’s Premier League fixture at Aston Villa on Wednesday.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/milos-kerkez-suspended-for-aston-villa-v-liverpool",
-   "tier": 1,
-   "ts": "2026-12-26T19:35:00Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
    "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
    "body": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
    "src": "BBC Sport",
@@ -1022,36 +1052,6 @@
    "url": "https://www.nytimes.com/athletic/7884599/2026/12/26/hull-1-liverpool-1-gomez-mac-allister-isak/",
    "tier": 2,
    "ts": "2026-12-26T19:34:12Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Match report: Liverpool held to draw at Hull City on Boxing Day",
-   "body": "Liverpool were held to a 1-1 draw by Hull City on Boxing Day.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day",
-   "tier": 1,
-   "ts": "2026-12-26T19:29:00Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
-   "body": "Andoni Iraola has provided details behind player absences and his team selection for Liverpool’s Premier League clash with Hull City.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
-   "tier": 1,
-   "ts": "2026-12-26T16:58:00Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Team news: Confirmed Liverpool line-up v Hull City",
-   "body": "Liverpool make four changes for the Boxing Day encounter at Hull City.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
-   "tier": 1,
-   "ts": "2026-12-26T16:15:00Z",
    "auto": true
   },
   {
@@ -1102,16 +1102,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
    "tier": 2,
    "ts": "2026-12-23T15:34:40Z",
-   "auto": true
-  },
-  {
-   "date": "22 Dec",
-   "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
-   "body": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
-   "src": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/11669/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
-   "tier": 2,
-   "ts": "2026-12-22T16:15:00Z",
    "auto": true
   },
   {
@@ -1433,6 +1423,15 @@
    26
   ],
   [
+   "Chelsea",
+   17,
+   8,
+   2,
+   7,
+   3,
+   26
+  ],
+  [
    "Hull City",
    17,
    6,
@@ -1449,15 +1448,6 @@
    6,
    3,
    25
-  ],
-  [
-   "Chelsea",
-   16,
-   7,
-   2,
-   7,
-   1,
-   23
   ],
   [
    "Tottenham",
@@ -1506,11 +1496,11 @@
   ],
   [
    "Coventry",
-   16,
+   17,
    5,
    1,
-   10,
-   -17,
+   11,
+   -19,
    16
   ],
   [
