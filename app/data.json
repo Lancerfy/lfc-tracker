@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T14:45:15Z",
- "updatedLabel": "Mon 28 Dec, 2:45pm",
+ "updated": "2026-12-28T16:57:58Z",
+ "updatedLabel": "Mon 28 Dec, 4:57pm",
  "fixtures": [
   {
    "id": "villa",
@@ -856,12 +856,42 @@
  "news": [
   {
    "date": "28 Dec",
+   "title": "Alexander Isak is in Liverpool rut and only one player can help striker out of it",
+   "body": "In his latest column, former Liverpool striker John Aldridge looks at the travails of Alexander Isak and issues with Premier League officials",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexander-isak-liverpool-rut-only-35111290",
+   "tier": 3,
+   "ts": "2026-12-28T16:10:00Z",
+   "auto": true
+  },
+  {
+   "date": "28 Dec",
+   "title": "Liverpool receive major boost as Alejandro Balde prefers Anfield over Manchester United",
+   "body": "Liverpool are reportedly in a strong position to sign Barcelona defender Alejandro Balde, with the Spanish international favouring Anfield over Manchester United.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-receive-major-boost-as-alejandro-balde-prefers-anfield-over-manchester-united",
+   "tier": 1,
+   "ts": "2026-12-28T14:58:00Z",
+   "auto": true
+  },
+  {
+   "date": "28 Dec",
    "title": "Liverpool sent Alejandro Balde transfer warning as three Premier League alternatives identified",
    "body": "Liverpool have been linked with Barcelona's out-of-favour Spain international left-back Alejandro Balde",
    "src": "Liverpool Echo",
    "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-alejandro-balde-transfer-35111465",
    "tier": 3,
    "ts": "2026-12-28T14:37:28Z",
+   "auto": true
+  },
+  {
+   "date": "28 Dec",
+   "title": "Alisson Becker: Aston Villa away is tough - but we don't go to any place afraid to play",
+   "body": "Liverpool will head to in-form Aston Villa on Wednesday without fear or compromise on their fundamentals, according to Alisson Becker.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/alisson-becker-aston-villa-liverpool-preview",
+   "tier": 1,
+   "ts": "2026-12-28T13:38:00Z",
    "auto": true
   },
   {
@@ -896,16 +926,6 @@
   },
   {
    "date": "28 Dec",
-   "title": "Wataru Endo makes New Year vow after Liverpool midfielder hits 'rock bottom'",
-   "body": "Wataru Endo has endured a miserable time with Liverpool and Japan this year due to injury problems",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/wataru-endo-makes-new-year-35110432",
-   "tier": 3,
-   "ts": "2026-12-28T10:43:00Z",
-   "auto": true
-  },
-  {
-   "date": "28 Dec",
    "title": "How Isaac Mabaya is shaping his life beyond football",
    "body": "For Liverpool's Isaac Mabaya, education has been – and continues to be – every bit as important as football.",
    "src": "Liverpool FC",
@@ -936,16 +956,6 @@
   },
   {
    "date": "28 Dec",
-   "title": "Referee and match officials for Aston Villa v Liverpool",
-   "body": "Andy Madley has been appointed the referee of Liverpool's trip to Aston Villa in the Premier League.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/referee-and-match-officials-for-aston-villa-v-liverpool",
-   "tier": 1,
-   "ts": "2026-12-28T09:23:00Z",
-   "auto": true
-  },
-  {
-   "date": "28 Dec",
    "title": "Liverpool review of 2026: From Van Dijk's glorious winner at Everton to Araujo's surprise arrival",
    "body": "Andy Jones recalls the highs and lows of a turbulent 12 months at Anfield...",
    "src": "The Athletic",
@@ -962,16 +972,6 @@
    "url": "https://www.nytimes.com/athletic/7891780/2026/12/28/liverpool-joe-gomez-darren-england-column/",
    "tier": 2,
    "ts": "2026-12-28T05:08:42Z",
-   "auto": true
-  },
-  {
-   "date": "27 Dec",
-   "title": "Liverpool make decision on signing £25m former Arsenal star in January",
-   "body": "Liverpool have been linked with signing a former Arsenal midfielder in the January transfer window.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-make-decision-on-signing-gbp25m-former-arsenal-star-in-january",
-   "tier": 1,
-   "ts": "2026-12-27T15:54:00Z",
    "auto": true
   },
   {
@@ -1092,16 +1092,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
    "tier": 2,
    "ts": "2026-12-24T12:01:03Z",
-   "auto": true
-  },
-  {
-   "date": "23 Dec",
-   "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
-   "body": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
-   "tier": 2,
-   "ts": "2026-12-23T15:34:40Z",
    "auto": true
   },
   {

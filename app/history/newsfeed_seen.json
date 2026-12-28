@@ -154,6 +154,11 @@
 "retry": false,
 "ts": "2026-12-26T16:45:58Z"
 },
+"https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city": {
+"body": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
+"retry": false,
+"ts": "2026-12-26T21:47:25Z"
+},
 "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull": {
 "body": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised.",
 "retry": false,
@@ -208,6 +213,11 @@
 "body": "Alisson Becker wants Liverpool to make life easier for Alexander Isak and has sent a clear message to Premier League officials after Hull City controversy",
 "retry": false,
 "ts": "2026-12-27T12:00:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-becker-lifts-lid-liverpool-35110460": {
+"body": "Alisson Becker has addressed Liverpool giving away leads in recent weeks ahead of difficult Premier League trip to Aston Villa",
+"retry": false,
+"ts": "2026-12-28T12:00:00Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-cannot-involved-rio-35098258": {
 "body": "Andoni Iraola wants Rio Ngumoha to stay at Liverpool, where the young winger has 18 months left on his contract",
@@ -419,6 +429,11 @@
 "retry": false,
 "ts": "2026-12-23T05:00:00Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-alejandro-balde-transfer-35111465": {
+"body": "Liverpool have been linked with Barcelona's out-of-favour Spain international left-back Alejandro Balde",
+"retry": false,
+"ts": "2026-12-28T14:37:28Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-january-midfield-transfer-35088770": {
 "body": "Liverpool continue to be linked with Monaco midfielder Lamine Camara ahead of the forthcoming January transfer window",
 "retry": false,
@@ -494,6 +509,11 @@
 "retry": false,
 "ts": "2026-12-21T16:10:44Z"
 },
+"https://www.liverpoolecho.co.uk/sport/football/football-news/wataru-endo-makes-new-year-35110432": {
+"body": "Wataru Endo has endured a miserable time with Liverpool and Japan this year due to injury problems",
+"retry": false,
+"ts": "2026-12-28T10:43:00Z"
+},
 "https://www.liverpoolecho.co.uk/sport/football/match-reports/andoni-iraola-must-make-big-35079811": {
 "body": "The Paul Gorst verdict from Anfield as Liverpool go third in the Premier League table with a 2-1 win over Tottenham Hotspur",
 "retry": false,
@@ -538,6 +558,11 @@
 "body": "Alexis Mac Allister joined LFC Foundation to hand-deliver Christmas food hampers to local residents in the Anfield area, as a record-breaking festive campaign came to a close.",
 "retry": false,
 "ts": "2026-12-24T12:00:00Z"
+},
+"https://www.liverpoolfc.com/news/alisson-becker-aston-villa-liverpool-preview": {
+"body": "Liverpool will head to in-form Aston Villa on Wednesday without fear or compromise on their fundamentals, according to Alisson Becker.",
+"retry": false,
+"ts": "2026-12-28T13:38:00Z"
 },
 "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city": {
 "body": "Andoni Iraola has provided details behind player absences and his team selection for Liverpool’s Premier League clash with Hull City.",
@@ -853,6 +878,11 @@
 "body": "Liverpool were seriously interested in signing Brighton & Hove Albion winger Yankuba Minteh over the summer, and now they could have a golden opportunity to finally bring him to Anfield.",
 "retry": false,
 "ts": "2026-12-28T10:46:00Z"
+},
+"https://www.liverpoolfc.com/news/liverpool-receive-major-boost-as-alejandro-balde-prefers-anfield-over-manchester-united": {
+"body": "Liverpool are reportedly in a strong position to sign Barcelona defender Alejandro Balde, with the Spanish international favouring Anfield over Manchester United.",
+"retry": false,
+"ts": "2026-12-28T14:58:00Z"
 },
 "https://www.liverpoolfc.com/news/liverpool-squad-pose-in-santa-hats-for-annual-christmas-photo": {
 "body": "Take a look at Liverpool's men's squad posing for their annual Christmas photo.",
@@ -1214,6 +1244,11 @@
 "retry": false,
 "ts": "2026-12-18T05:30:35Z"
 },
+"https://www.nytimes.com/athletic/7872627/2026/12/28/liverpool-review-of-2026/": {
+"body": "Andy Jones recalls the highs and lows of a turbulent 12 months at Anfield...",
+"retry": false,
+"ts": "2026-12-28T05:17:57Z"
+},
 "https://www.nytimes.com/athletic/7872892/2026/12/18/van-dijk-injury-liverpool-tottenham-gravenberch/": {
 "body": "Ryan Gravenberch is also yet to resume training while he deals with a heel injury.",
 "retry": false,
@@ -1313,6 +1348,16 @@
 "body": "The Sweden striker has gone seven games without scoring and missed from three yards in Liverpool's 1-1 draw with Hull City.",
 "retry": false,
 "ts": "2026-12-27T12:00:04Z"
+},
+"https://www.nytimes.com/athletic/7891780/2026/12/28/liverpool-joe-gomez-darren-england-column/": {
+"body": "Our former referee explains why Liverpool's anger at Hull's equaliser was misguided. They should know better",
+"retry": false,
+"ts": "2026-12-28T05:08:42Z"
+},
+"https://www.nytimes.com/athletic/7893955/2026/12/28/graham-scott-gomez-havertz-premier-league/": {
+"body": "Send your questions to The Athletic's refereeing expert about the big weekend talking points and anything else that's on your mind",
+"retry": false,
+"ts": "2026-12-28T09:54:51Z"
 },
 "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600": {
 "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
