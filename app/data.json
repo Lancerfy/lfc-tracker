@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T16:57:58Z",
- "updatedLabel": "Mon 28 Dec, 4:57pm",
+ "updated": "2026-12-29T08:58:50Z",
+ "updatedLabel": "Tue 29 Dec, 8:58am",
  "fixtures": [
   {
    "id": "villa",
@@ -855,13 +855,73 @@
  ],
  "news": [
   {
-   "date": "28 Dec",
-   "title": "Alexander Isak is in Liverpool rut and only one player can help striker out of it",
-   "body": "In his latest column, former Liverpool striker John Aldridge looks at the travails of Alexander Isak and issues with Premier League officials",
+   "date": "29 Dec",
+   "title": "Liverpool players permitted to speak to rival clubs this week amid January transfer window",
+   "body": "The January transfer window opens in a few days and several Liverpool players will be thinking about their futures",
    "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexander-isak-liverpool-rut-only-35111290",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/liverpool-players-permitted-speak-rival-35111804",
    "tier": 3,
-   "ts": "2026-12-28T16:10:00Z",
+   "ts": "2026-12-29T07:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Harvey Elliott's struggles, Ifeanyi Ndukwe sidelined – how Liverpool's 12 loan players are faring",
+   "body": "12 Liverpool players have spent time at other clubs - here's how they've been getting on",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/harvey-elliotts-struggles-ifeanyi-ndukwe-35110656",
+   "tier": 3,
+   "ts": "2026-12-29T06:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Liverpool's Lucca Brughmans has lost his Genk place, a first bump in the road for talented teen",
+   "body": "Goalkeeper the club have spent a huge amount on has been dropped by his Belgian team but there is zero panic at Anfield",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7883174/2026/12/29/lucca-brughmans-liverpool-genk-dropped/",
+   "tier": 2,
+   "ts": "2026-12-29T05:28:44Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Liverpool loan watch: Djylian N’Guessan expected to join in January, what next for Harvey Elliott?",
+   "body": "The Athletic rounds up likely ins and outs at Anfield as the loan market opens up once again",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7872539/2026/12/29/liverpool-loan-watch-djylian-nguessan-expected-to-join-in-january-what-next-for-harvey-elliott/",
+   "tier": 2,
+   "ts": "2026-12-29T05:21:14Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Premier League predictions: Man Utd vs Sunderland, Villa vs Liverpool and rest of GW18",
+   "body": "Who do our writers back this week? Are they, the algorithm, a child or the subscribers top of the leaderboard? Here is The Athletic's guide",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7894181/2026/12/29/premier-league-predictions-gw18/",
+   "tier": 2,
+   "ts": "2026-12-29T05:05:01Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Hugo Ekitike setback means Liverpool January transfer priority must change",
+   "body": "In his latest column, former Liverpool striker John Aldridge looks ahead to the January transfer window and a tricky trip to Aston Villa on Wednesday",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/hugo-ekitike-setback-means-liverpool-35111511",
+   "tier": 3,
+   "ts": "2026-12-29T05:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "28 Dec",
+   "title": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
+   "body": "Tottenham Hotspur are reportedly looking to sign Cody Gakpo from Liverpool. Transfer Talk has the latest.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+   "tier": 2,
+   "ts": "2026-12-28T20:53:57Z",
    "auto": true
   },
   {
@@ -876,32 +936,12 @@
   },
   {
    "date": "28 Dec",
-   "title": "Liverpool sent Alejandro Balde transfer warning as three Premier League alternatives identified",
-   "body": "Liverpool have been linked with Barcelona's out-of-favour Spain international left-back Alejandro Balde",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-sent-alejandro-balde-transfer-35111465",
-   "tier": 3,
-   "ts": "2026-12-28T14:37:28Z",
-   "auto": true
-  },
-  {
-   "date": "28 Dec",
    "title": "Alisson Becker: Aston Villa away is tough - but we don't go to any place afraid to play",
    "body": "Liverpool will head to in-form Aston Villa on Wednesday without fear or compromise on their fundamentals, according to Alisson Becker.",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/alisson-becker-aston-villa-liverpool-preview",
    "tier": 1,
    "ts": "2026-12-28T13:38:00Z",
-   "auto": true
-  },
-  {
-   "date": "28 Dec",
-   "title": "Alisson Becker lifts lid on Liverpool discussions and makes 'afraid' claim",
-   "body": "Alisson Becker has addressed Liverpool giving away leads in recent weeks ahead of difficult Premier League trip to Aston Villa",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-becker-lifts-lid-liverpool-35110460",
-   "tier": 3,
-   "ts": "2026-12-28T12:00:00Z",
    "auto": true
   },
   {
@@ -965,26 +1005,6 @@
    "auto": true
   },
   {
-   "date": "28 Dec",
-   "title": "The Joe Gomez row exposed a shocking truth: Some players don't know the laws of football",
-   "body": "Our former referee explains why Liverpool's anger at Hull's equaliser was misguided. They should know better",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7891780/2026/12/28/liverpool-joe-gomez-darren-england-column/",
-   "tier": 2,
-   "ts": "2026-12-28T05:08:42Z",
-   "auto": true
-  },
-  {
-   "date": "27 Dec",
-   "title": "Liverpool players need to 'help' Alexander Isak through goal drought, says Alisson",
-   "body": "The Sweden striker has gone seven games without scoring and missed from three yards in Liverpool's 1-1 draw with Hull City.",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7890751/2026/12/27/liverpool-alexander-isak-goals-alisson/",
-   "tier": 2,
-   "ts": "2026-12-27T12:00:04Z",
-   "auto": true
-  },
-  {
    "date": "27 Dec",
    "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
    "body": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
@@ -992,16 +1012,6 @@
    "url": "https://www.skysports.com/football/news/11669/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
    "tier": 2,
    "ts": "2026-12-27T07:05:00Z",
-   "auto": true
-  },
-  {
-   "date": "27 Dec",
-   "title": "Liverpool's anger is understandable, but Hull slip-up was on them, not Darren England",
-   "body": "Liverpool and Alexander Isak are struggling in front of goal. The profligacy is causing them to drop too many points",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7890013/2026/12/27/liverpool-hull-andoni-iraola-angry-alexander-isak/",
-   "tier": 2,
-   "ts": "2026-12-27T06:31:25Z",
    "auto": true
   },
   {
@@ -1042,16 +1052,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
    "tier": 2,
    "ts": "2026-12-26T21:16:32Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Hull maintain unbeaten home record, hold Liverpool to 1-1 draw",
-   "body": "Hull's unbeaten home record still stands after they held Liverpool to a hard-fought 1-1 Boxing Day draw at the MKM Stadium.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/report/_/gameId/401878733",
-   "tier": 2,
-   "ts": "2026-12-26T20:42:03Z",
    "auto": true
   },
   {
