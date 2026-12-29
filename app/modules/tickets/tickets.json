@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:50:22Z",
+ "updated": "2026-12-29T15:50:24Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -264,7 +264,7 @@
    "competition": "Premier League",
    "kickoff_confirmed": true,
    "chance_at_0_credits": "very_low",
-   "sale_status": "Latest sale: All Red Members, 13+ home league credits (8:15am Tue 10 Nov), now ended. Nothing for 0 credits so far.",
+   "sale_status": "Next: Young Adult Area Ballot, 10am Mon 4 Jan. Open to you at 0 credits: Additional Members Sale Registration.",
    "how_tickets_are_sold": "Jan–May home league tickets were sold in Nov 2026: 13+ credits guaranteed, then ballots (registration closed 2 Nov). Leftover and Ticket Exchange seats go to Additional Members Sales a week or two before the match, for registered All Red members by credit level (for Spurs on 19 Dec the lowest level reached was 3+).",
    "what_to_watch": "Watch the Additional Members Sale announcement. 0 credits allowed) opens about two weeks before each home league match.",
    "buy_url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-2026-27",
@@ -273,7 +273,7 @@
     "https://www.liverpoolfc.com/info/all-members-tickets"
    ],
    "in_under4_ballot_list": true,
-   "sale_status_auto": "2026-12-18T03:46:27Z"
+   "sale_status_auto": "2026-12-29T15:50:24Z"
   },
   {
    "date": "2027-01-19",
@@ -765,6 +765,54 @@
    "date": "2027-01-19"
   },
   {
+   "id": "crystal-palace-20270116-119cf915",
+   "match": "Crystal Palace (H), Premier League",
+   "opens": "2027-01-04T10:00:00Z",
+   "who": "Young Adult Area Ballot",
+   "note": "All Red Members Aged Between 17-24yrs",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-2026-27",
+   "zero_credits": false,
+   "status": "register-soon",
+   "auto": true,
+   "date": "2027-01-16"
+  },
+  {
+   "id": "crystal-palace-20270116-2ab3acbc",
+   "match": "Crystal Palace (H), Premier League",
+   "opens": "2027-01-04T10:00:00Z",
+   "who": "Local General Ballot",
+   "note": "Registration: Opens 10am Monday 4 January until 9am Tuesday 5 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-2026-27",
+   "zero_credits": false,
+   "status": "register-soon",
+   "auto": true,
+   "date": "2027-01-16"
+  },
+  {
+   "id": "crystal-palace-20270116-45728adc",
+   "match": "Crystal Palace (H), Premier League",
+   "opens": "2027-01-04T10:00:00Z",
+   "who": "Local Members Ballot",
+   "note": "Registration: Opens 10am Monday 4 January until 9am Tuesday 5 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-2026-27",
+   "zero_credits": false,
+   "status": "register-soon",
+   "auto": true,
+   "date": "2027-01-16"
+  },
+  {
+   "id": "crystal-palace-20270116-43d4ecc8",
+   "match": "Crystal Palace (H), Premier League",
+   "opens": "2027-01-04T11:00:00Z",
+   "who": "Additional Members Sale Registration",
+   "note": "Registration will open online from 11am Monday 4 January until 10am Tuesday 5 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-2026-27",
+   "zero_credits": true,
+   "status": "register-soon",
+   "auto": true,
+   "date": "2027-01-16"
+  },
+  {
    "id": "man-united-20270124-2e56bd23",
    "match": "Man United (A), Premier League",
    "opens": "2027-01-05T08:15:00Z",
@@ -931,6 +979,18 @@
    "status": "on-sale-soon",
    "auto": true,
    "date": "2027-01-13"
+  },
+  {
+   "id": "crystal-palace-20270116-6b7e3e80",
+   "match": "Crystal Palace (H), Premier League",
+   "opens": "2027-01-11T11:00:00Z",
+   "who": "Additional Members Sale, registered members only",
+   "note": "From 11am Monday 11 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/liverpool-v-crystal-palace-2026-27",
+   "zero_credits": true,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-16"
   }
  ],
  "sales_help": "Sales a member with 0 credits can enter (register-interest, general sale, Auto Cup Scheme ballot, All Red registration). One entry each: id (lower-case-with-dashes), match, opens (ISO UTC, exact time from liverpoolfc.com), who, note, url (liverpoolfc.com), zero_credits true. Alerts go out 24h before and when it opens."

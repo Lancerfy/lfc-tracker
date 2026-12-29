@@ -79,11 +79,6 @@
 "retry": false,
 "ts": "2026-12-19T19:54:39Z"
 },
-"https://www.espn.com/soccer/report/_/gameId/401932187": {
-"body": "Andoni Iraola's faith in his supporting cast paid off as Liverpool cruised into the Carabao Cup semifinals with an emphatic 4-2 win over Bournemouth on Wednesday.",
-"retry": false,
-"ts": "2026-12-16T22:02:10Z"
-},
 "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city": {
 "body": "",
 "retry": false,
@@ -198,6 +193,11 @@
 "body": "Endrick has told Real Madrid he wants to leave - Liverpool would be wise to take advantage",
 "retry": false,
 "ts": "2026-12-26T08:30:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/14-players-set-miss-liverpools-35115085": {
+"body": "Andoni Iraola admitted it's \"impossible to say\" exactly who he'll have to choose from after a sickness bug ravaged the club",
+"retry": false,
+"ts": "2026-12-29T14:33:36Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/alan-shearer-sends-hugo-ekitike-35099477": {
 "body": "The Premier League's all-time leading goalscorer, Alan Shearer, has been talking Liverpool trio Hugo Ekitike, Alexander Isak and Trey Nyoni",
