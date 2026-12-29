@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T14:18:54Z",
- "updatedLabel": "Tue 29 Dec, 2:18pm",
+ "updated": "2026-12-29T14:54:44Z",
+ "updatedLabel": "Tue 29 Dec, 2:54pm",
  "fixtures": [
   {
    "id": "villa",
@@ -856,6 +856,36 @@
  "news": [
   {
    "date": "29 Dec",
+   "title": "Manchester United v Liverpool: Away ticket details",
+   "body": "Ticket details have been released for Liverpool's Premier League clash away at Manchester United.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/manchester-united-v-liverpool-away-ticket-details-january-2027",
+   "tier": 1,
+   "ts": "2026-12-29T14:44:00Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "The opposition lowdown: Aston Villa",
+   "body": "Get the lowdown on Unai Emery's Aston Villa before they host Liverpool in the Premier League on Wednesday night.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/the-opposition-lowdown-aston-villa",
+   "tier": 1,
+   "ts": "2026-12-29T14:40:00Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "The 14 players set to miss Liverpool's clash with Aston Villa as sickness bug ravages Anfield",
+   "body": "Andoni Iraola admitted it's \"impossible to say\" exactly who he'll have to choose from after a sickness bug ravaged the club",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/14-players-set-miss-liverpools-35115085",
+   "tier": 3,
+   "ts": "2026-12-29T14:33:36Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
    "title": "Aston Villa v Liverpool: Team news",
    "body": "Liverpool can welcome Ronald Araujo back to the fold at Aston Villa on Wednesday night but will definitely be without Milos Kerkez.",
    "src": "Liverpool FC",
@@ -916,16 +946,6 @@
   },
   {
    "date": "29 Dec",
-   "title": "Ibrahima Konate makes Liverpool exit claim as he sends message to supporters - 'What I can say'",
-   "body": "Ibrahima Konate claims he still loves Liverpool and the club's fans - despite leaving as a free agent to join Real Madrid",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ibrahima-konate-makes-liverpool-exit-35113424",
-   "tier": 3,
-   "ts": "2026-12-29T11:15:33Z",
-   "auto": true
-  },
-  {
-   "date": "29 Dec",
    "title": "PSG ramp up talks with record-breaking star amid Liverpool, Arsenal and Chelsea interest",
    "body": "Paris Saint-Germain insist they are not concerned by growing Premier League interest in Warren Zaire-Emery with Arsenal, Chelsea and Liverpool all big admirers of his.",
    "src": "Liverpool FC",
@@ -936,32 +956,12 @@
   },
   {
    "date": "29 Dec",
-   "title": "Alexander Isak interview | Year in review and Liverpool's targets for 2027",
-   "body": "Alexander Isak’s sights are set on improvement that can ensure 2027 is an ‘exciting’ year for Liverpool.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/alexander-isak-interview-year-in-review-liverpool-targets-for-2027",
-   "tier": 1,
-   "ts": "2026-12-29T10:30:00Z",
-   "auto": true
-  },
-  {
-   "date": "29 Dec",
    "title": "Konate on Liverpool exit and wanting to become best in the world",
    "body": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
    "src": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o",
    "tier": 2,
    "ts": "2026-12-29T10:11:39Z",
-   "auto": true
-  },
-  {
-   "date": "29 Dec",
-   "title": "Confirmed: Liverpool's kit for Premier League clash at Aston Villa",
-   "body": "Liverpool will again wear their white away kit for Wednesday’s Premier League clash with Aston Villa.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/confirmed-liverpool-kit-for-premier-league-clash-at-aston-villa",
-   "tier": 1,
-   "ts": "2026-12-29T09:00:00Z",
    "auto": true
   },
   {

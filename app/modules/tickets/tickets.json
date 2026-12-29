@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:50:22Z",
+ "updated": "2026-12-29T14:50:22Z",
  "bottom_line": "At 0 credits there's realistically no way to a men's first-team ticket through the club for the rest of this season. The way in is the Auto Cup Scheme ballot, which usually opens to All Red members around June: win it and you get home cup and European tickets all season. Every ticket you buy and use earns a credit, and credits now count over three seasons.",
  "how_it_works": {
   "credits": {
@@ -300,13 +300,14 @@
    "competition": "Premier League",
    "kickoff_confirmed": true,
    "chance_at_0_credits": "none",
-   "sale_status": "Away credits only. Moved to Sunday for Sky Sports.",
+   "sale_status": "Next: Season Ticket Holders and All Red Members, 14+ away league credits, 8:15am Tue 5 Jan. Nothing for 0 credits so far.",
    "how_tickets_are_sold": "Away league tickets are sold by Premier League away credit balance only. For Hull away the sale never went below 15 away credits.",
    "what_to_watch": "Nothing to watch at 0 credits.",
-   "buy_url": "https://www.liverpoolfc.com/tickets/members-ticket-sale",
+   "buy_url": "https://www.liverpoolfc.com/tickets/match/manchester-united-v-liverpool-english-premier-league-20270124",
    "sources": [
     "https://www.liverpoolfc.com/news/liverpool-premier-league-fixture-updates-january-manchester-united-everton"
-   ]
+   ],
+   "sale_status_auto": "2026-12-29T14:50:22Z"
   },
   {
    "date": "2027-01-27",
@@ -764,6 +765,30 @@
    "date": "2027-01-19"
   },
   {
+   "id": "man-united-20270124-2e56bd23",
+   "match": "Man United (A), Premier League",
+   "opens": "2027-01-05T08:15:00Z",
+   "who": "Season Ticket Holders and All Red Members, 14+ away league credits",
+   "note": "Buy online from 8.15am Tuesday 5 January until 10.45am Wednesday 6 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/manchester-united-v-liverpool-english-premier-league-20270124",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-24"
+  },
+  {
+   "id": "man-united-20270124-4e208583",
+   "match": "Man United (A), Premier League",
+   "opens": "2027-01-05T08:15:00Z",
+   "who": "Season Ticket Holders and All Red Members, 5+ away league credits, wheelchair bay / ambulant seats only",
+   "note": "Buy online from 8.15am Tuesday 5 January until 10.45am Wednesday 6 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/manchester-united-v-liverpool-english-premier-league-20270124",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-24"
+  },
+  {
    "id": "crystal-palace-20270113-60567755",
    "match": "Crystal Palace (H), Carabao Cup",
    "opens": "2027-01-05T13:00:00Z",
@@ -822,6 +847,78 @@
    "status": "on-sale-soon",
    "auto": true,
    "date": "2027-01-13"
+  },
+  {
+   "id": "man-united-20270124-220465fd",
+   "match": "Man United (A), Premier League",
+   "opens": "2027-01-06T11:00:00Z",
+   "who": "Season Ticket Holders and All Red Members, 13+ away league credits",
+   "note": "Buy online from 11am until 12.45pm Wednesday 6 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/manchester-united-v-liverpool-english-premier-league-20270124",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-24"
+  },
+  {
+   "id": "man-united-20270124-8e24b9ee",
+   "match": "Man United (A), Premier League",
+   "opens": "2027-01-06T11:00:00Z",
+   "who": "Season Ticket Holders and All Red Members, 4+ away league credits, wheelchair bay / ambulant seats only",
+   "note": "Buy online from 11am until 12.45pm Wednesday 6 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/manchester-united-v-liverpool-english-premier-league-20270124",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-24"
+  },
+  {
+   "id": "man-united-20270124-513c141c",
+   "match": "Man United (A), Premier League",
+   "opens": "2027-01-06T13:00:00Z",
+   "who": "Season Ticket Holders and All Red Members, 3+ away league credits, wheelchair bay / ambulant seats only",
+   "note": "Buy online from 1pm until 2.45pm Wednesday 6 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/manchester-united-v-liverpool-english-premier-league-20270124",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-24"
+  },
+  {
+   "id": "man-united-20270124-8e6d81a4",
+   "match": "Man United (A), Premier League",
+   "opens": "2027-01-06T13:00:00Z",
+   "who": "Season Ticket Holders and All Red Members, 12+ away league credits",
+   "note": "Buy online from 1pm until 2.45pm Wednesday 6 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/manchester-united-v-liverpool-english-premier-league-20270124",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-24"
+  },
+  {
+   "id": "man-united-20270124-c0cade48",
+   "match": "Man United (A), Premier League",
+   "opens": "2027-01-06T15:00:00Z",
+   "who": "Season Ticket Holders and All Red Members, 11+ away league credits",
+   "note": "Buy online from 3pm Wednesday 6 January until 8am Thursday 7 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/manchester-united-v-liverpool-english-premier-league-20270124",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-24"
+  },
+  {
+   "id": "man-united-20270124-d11e594e",
+   "match": "Man United (A), Premier League",
+   "opens": "2027-01-06T15:00:00Z",
+   "who": "Season Ticket Holders and All Red Members, 2+ away league credits, wheelchair bay / ambulant seats only",
+   "note": "Buy online from 3pm Wednesday 6 January until 8am Thursday 7 January.",
+   "url": "https://www.liverpoolfc.com/tickets/match/manchester-united-v-liverpool-english-premier-league-20270124",
+   "zero_credits": false,
+   "status": "on-sale-soon",
+   "auto": true,
+   "date": "2027-01-24"
   },
   {
    "id": "crystal-palace-20270113-8b87994b",
