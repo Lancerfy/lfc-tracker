@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:42+00:00",
+ "updated": "2026-12-29T23:06+00:00",
  "matches": [
   {
    "id": "villa",
@@ -14,7 +14,7 @@
   },
   {
    "id": "coventry",
-   "xgFor": 2.44,
+   "xgFor": 2.45,
    "xgAgainst": 0.88,
    "win": 72,
    "draw": 17,
@@ -25,7 +25,7 @@
   },
   {
    "id": "sunderland",
-   "xgFor": 1.43,
+   "xgFor": 1.44,
    "xgAgainst": 1.02,
    "win": 47,
    "draw": 27,
@@ -40,9 +40,9 @@
    "team": "Arsenal",
    "pts": 38,
    "proj": 77,
-   "title": 43.0,
-   "top4": 95.4,
-   "top5": 98.3,
+   "title": 43.3,
+   "top4": 95.2,
+   "top5": 98.2,
    "releg": 0.0,
    "lfc": false
   },
@@ -50,19 +50,19 @@
    "team": "Brighton",
    "pts": 34,
    "proj": 76,
-   "title": 42.8,
-   "top4": 96.6,
-   "top5": 98.7,
+   "title": 44.2,
+   "top4": 96.7,
+   "top5": 98.8,
    "releg": 0.0,
    "lfc": false
   },
   {
    "team": "Man City",
-   "pts": 34,
-   "proj": 70,
-   "title": 9.3,
-   "top4": 72.7,
-   "top5": 85.4,
+   "pts": 35,
+   "proj": 69,
+   "title": 7.0,
+   "top4": 68.7,
+   "top5": 82.7,
    "releg": 0.0,
    "lfc": false
   },
@@ -70,9 +70,9 @@
    "team": "Leeds",
    "pts": 30,
    "proj": 66,
-   "title": 2.1,
-   "top4": 46.3,
-   "top5": 64.6,
+   "title": 2.3,
+   "top4": 47.7,
+   "top5": 65.6,
    "releg": 0.0,
    "lfc": false
   },
@@ -80,9 +80,9 @@
    "team": "Liverpool",
    "pts": 30,
    "proj": 64,
-   "title": 1.4,
-   "top4": 33.4,
-   "top5": 51.3,
+   "title": 1.5,
+   "top4": 33.3,
+   "top5": 51.1,
    "releg": 0.0,
    "lfc": true
   },
@@ -90,9 +90,9 @@
    "team": "Brentford",
    "pts": 26,
    "proj": 63,
-   "title": 0.9,
-   "top4": 28.3,
-   "top5": 45.4,
+   "title": 1.1,
+   "top4": 28.6,
+   "top5": 46.0,
    "releg": 0.0,
    "lfc": false
   },
@@ -101,8 +101,8 @@
    "pts": 28,
    "proj": 61,
    "title": 0.4,
-   "top4": 17.8,
-   "top5": 32.6,
+   "top4": 18.6,
+   "top5": 32.1,
    "releg": 0.0,
    "lfc": false
   },
@@ -110,9 +110,9 @@
    "team": "Chelsea",
    "pts": 26,
    "proj": 57,
-   "title": 0.0,
-   "top4": 4.7,
-   "top5": 10.8,
+   "title": 0.1,
+   "top4": 5.5,
+   "top5": 11.6,
    "releg": 0.0,
    "lfc": false
   },
@@ -121,9 +121,9 @@
    "pts": 25,
    "proj": 56,
    "title": 0.0,
-   "top4": 2.7,
-   "top5": 6.9,
-   "releg": 0.1,
+   "top4": 3.4,
+   "top5": 7.7,
+   "releg": 0.0,
    "lfc": false
   },
   {
@@ -131,8 +131,8 @@
    "pts": 25,
    "proj": 53,
    "title": 0.0,
-   "top4": 1.0,
-   "top5": 2.7,
+   "top4": 1.2,
+   "top5": 3.0,
    "releg": 0.1,
    "lfc": false
   },
@@ -141,8 +141,8 @@
    "pts": 24,
    "proj": 51,
    "title": 0.0,
-   "top4": 0.5,
-   "top5": 1.4,
+   "top4": 0.4,
+   "top5": 1.2,
    "releg": 0.1,
    "lfc": false
   },
@@ -152,8 +152,8 @@
    "proj": 51,
    "title": 0.0,
    "top4": 0.7,
-   "top5": 1.9,
-   "releg": 0.2,
+   "top5": 1.8,
+   "releg": 0.1,
    "lfc": false
   },
   {
@@ -162,18 +162,18 @@
    "proj": 43,
    "title": 0.0,
    "top4": 0.0,
-   "top5": 0.1,
+   "top5": 0.0,
    "releg": 5.2,
    "lfc": false
   },
   {
    "team": "Everton",
-   "pts": 18,
+   "pts": 19,
    "proj": 42,
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 9.2,
+   "releg": 8.3,
    "lfc": false
   },
   {
@@ -183,7 +183,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 13.2,
+   "releg": 12.8,
    "lfc": false
   },
   {
@@ -193,7 +193,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 36.0,
+   "releg": 36.4,
    "lfc": false
   },
   {
@@ -203,7 +203,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 59.3,
+   "releg": 60.0,
    "lfc": false
   },
   {
@@ -213,7 +213,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 50.4,
+   "releg": 49.7,
    "lfc": false
   },
   {
@@ -223,7 +223,7 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 58.7,
+   "releg": 58.5,
    "lfc": false
   },
   {
@@ -233,24 +233,24 @@
    "title": 0.0,
    "top4": 0.0,
    "top5": 0.0,
-   "releg": 67.7,
+   "releg": 68.8,
    "lfc": false
   }
  ],
  "lfcFinish": [
-  1.4,
-  4.7,
-  10.5,
-  16.8,
-  17.9,
-  16.7,
-  13.7,
-  7.9,
-  5.4,
-  3.1,
+  1.5,
+  4.6,
+  11.1,
+  16.2,
+  17.8,
+  16.4,
+  13.4,
+  9.3,
+  5.3,
+  2.6,
   1.2,
   0.5,
-  0.2,
+  0.1,
   0.0,
   0.0,
   0.0,
@@ -260,8 +260,8 @@
   0.0
  ],
  "sims": 10000,
- "remaining": 208,
- "leagueAvgGoals": 1.41,
+ "remaining": 207,
+ "leagueAvgGoals": 1.4,
  "record": [
   {
    "match": "Bournemouth",

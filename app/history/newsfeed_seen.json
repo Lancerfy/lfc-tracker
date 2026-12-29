@@ -19,11 +19,6 @@
 "retry": false,
 "ts": "2026-12-17T22:30:26Z"
 },
-"https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo": {
-"body": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-"retry": false,
-"ts": "2026-12-16T23:56:54Z"
-},
 "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo": {
 "body": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
 "retry": false,
@@ -83,16 +78,6 @@
 "body": "",
 "retry": false,
 "ts": "2026-12-19T18:06:58Z"
-},
-"https://www.espn.com/soccer/story/_/id/50802895/liverpool-depth-carabao-cup-bournemouth": {
-"body": "Liverpool will need their fringe players to step up over the festive period, and Wednesday's Carabao Cup quarterfinal win showed what they're capable of.",
-"retry": false,
-"ts": "2026-12-17T00:09:29Z"
-},
-"https://www.espn.com/soccer/story/_/id/50803339/iraola-liverpool-carabao-cup-semifinals": {
-"body": "Andoni Iraola heaped praise on youngsters Víctor Muñoz, James McConnell and Trey Nyoni after the trio provided the goals in Liverpool's 4-2 victory over Bournemouth at Anfield on Wednesday.",
-"retry": false,
-"ts": "2026-12-17T00:15:03Z"
 },
 "https://www.espn.com/soccer/story/_/id/50817840/trey-nyoni-liverpool-breakout-season": {
 "body": "Liverpool midfielder Trey Nyoni has said he is \"ahead of schedule\" in his development after enjoying a breakout season at Anfield.",
@@ -164,6 +149,16 @@
 "retry": false,
 "ts": "2026-12-28T20:53:57Z"
 },
+"https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries": {
+"body": "Liverpool boss Andoni Iraola could continue to be without a number of first-team regulars as the busy festive period continues with a tricky trip to Aston Villa on Wednesday.",
+"retry": false,
+"ts": "2026-12-29T17:34:12Z"
+},
+"https://www.espn.com/soccer/story/_/id/50911559/ibrahima-konate-liverpool-exit-real-madrid": {
+"body": "Ibrahima Konaté has opened up about his exit from Liverpool in the summer and subsequent move to Real Madrid as a free agent.",
+"retry": false,
+"ts": "2026-12-29T19:41:59Z"
+},
 "https://www.liverpoolecho.co.uk/news/liverpool-news/alisson-becker-wife-welcome-new-35076164": {
 "body": "Fans are hopeful the update is a sign the Brazilian will soon put pen to paper on a new deal",
 "retry": false,
@@ -228,6 +223,11 @@
 "body": "Alisson Becker has addressed Liverpool giving away leads in recent weeks ahead of difficult Premier League trip to Aston Villa",
 "retry": false,
 "ts": "2026-12-28T12:00:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-becker-right-alexander-isak-35115692": {
+"body": "Liverpool have scored just 24 goals in the Premier League this season - it's time for an expensively assembled forward line to improve that number quickly",
+"retry": false,
+"ts": "2026-12-29T17:10:00Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-cannot-involved-rio-35098258": {
 "body": "Andoni Iraola wants Rio Ngumoha to stay at Liverpool, where the young winger has 18 months left on his contract",
@@ -493,6 +493,11 @@
 "body": "The former Liverpool favourite hails Trey Nyoni, praises Florian Wirtz's character and backs the club's under-fire full-backs to succeed",
 "retry": false,
 "ts": "2026-12-19T12:58:00Z"
+},
+"https://www.liverpoolecho.co.uk/sport/football/football-news/making-liverpools-new-cult-hero-35115639": {
+"body": "The inside story of Ronald Araujo's career that has currently taken him to Merseyside and Liverpool FC, where he has already become a firm fan favourite",
+"retry": false,
+"ts": "2026-12-29T16:04:36Z"
 },
 "https://www.liverpoolecho.co.uk/sport/football/football-news/mo-salah-christmas-dejan-lovren-35105947": {
 "body": "Mohamed Salah has posted a Christmas photo with his family every year since 2019, but the annual snap has sparked online criticism this year, prompting his former Liverpool teammate Dejan Lovren to speak out in his defence",
@@ -1118,11 +1123,6 @@
 "body": "Ronald Araujo will be suspended for Liverpool's visit to Hull City.",
 "retry": false,
 "ts": "2026-12-19T19:31:00Z"
-},
-"https://www.liverpoolfc.com/news/shaun-cooper-and-tommy-elphick-on-life-with-andoni-iraola-at-lfc": {
-"body": "First-team coaches Shaun Cooper and Tommy Elphick have seen 'really positive' signs of Liverpool's adaptation under Andoni Iraola but believe there is plenty more to come.",
-"retry": false,
-"ts": "2026-12-17T00:00:00Z"
 },
 "https://www.liverpoolfc.com/news/subway-players-cup-highlights-burnley-0-2-liverpool": {
 "body": "Watch highlights of Liverpool’s 2-0 victory at Burnley in the Subway Players Cup.",
