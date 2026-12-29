@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T08:58:50Z",
- "updatedLabel": "Tue 29 Dec, 8:58am",
+ "updated": "2026-12-29T14:18:54Z",
+ "updatedLabel": "Tue 29 Dec, 2:18pm",
  "fixtures": [
   {
    "id": "villa",
@@ -569,7 +569,7 @@
   [
    "Virgil van Dijk",
    "doubt",
-   "Knee. Missed the last three games. Latest from the Premier League (2026-12-10): Knee injury - 25% chance of playing."
+   "Knee. Missed the last three games. Latest from the Premier League (2026-12-10): Knee injury - 50% chance of playing."
   ],
   [
    "Milos Kerkez",
@@ -856,22 +856,112 @@
  "news": [
   {
    "date": "29 Dec",
-   "title": "Liverpool players permitted to speak to rival clubs this week amid January transfer window",
-   "body": "The January transfer window opens in a few days and several Liverpool players will be thinking about their futures",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/liverpool-players-permitted-speak-rival-35111804",
-   "tier": 3,
-   "ts": "2026-12-29T07:00:00Z",
+   "title": "Aston Villa v Liverpool: Team news",
+   "body": "Liverpool can welcome Ronald Araujo back to the fold at Aston Villa on Wednesday night but will definitely be without Milos Kerkez.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-team-news-december-2026",
+   "tier": 1,
+   "ts": "2026-12-29T14:23:00Z",
    "auto": true
   },
   {
    "date": "29 Dec",
-   "title": "Harvey Elliott's struggles, Ifeanyi Ndukwe sidelined – how Liverpool's 12 loan players are faring",
-   "body": "12 Liverpool players have spent time at other clubs - here's how they've been getting on",
+   "title": "Andoni Iraola gives Liverpool injury update ahead of Aston Villa as he sweats on four stars",
+   "body": "Liverpool head to Aston Villa on Wednesday night with head coach Andoni Iraola sweating on the fitness of a number of players",
    "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/harvey-elliotts-struggles-ifeanyi-ndukwe-35110656",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-gives-liverpool-injury-35114623",
    "tier": 3,
-   "ts": "2026-12-29T06:00:00Z",
+   "ts": "2026-12-29T13:36:02Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Andoni Iraola says Liverpool squad struggling with illness: 'Every day someone comes in with a temperature'",
+   "body": "Iraola's Liverpool side will slip below in-form Aston Villa if they lose at Villa Park on Wednesday.",
+   "src": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7895878/2026/12/29/liverpool-team-news-villa-iraola/",
+   "tier": 2,
+   "ts": "2026-12-29T13:30:42Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Watch Andoni Iraola's pre-Aston Villa press conference",
+   "body": "Watch Andoni Iraola's press conference ahead of Liverpool's visit to Aston Villa in the Premier League.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-aston-villa-press-conference",
+   "tier": 1,
+   "ts": "2026-12-29T13:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Alejandro Balde could give Liverpool something Milos Kerkez cannot under Andoni Iraola",
+   "body": "Out-of-favour Barcelona left-back Alejandro Balde has reportedly been offered to Liverpool by his agent",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alejandro-balde-could-give-liverpool-35111898",
+   "tier": 3,
+   "ts": "2026-12-29T12:12:17Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Aston Villa v Liverpool: TV channels, how to follow and highlights guide",
+   "body": "Here is how to follow Liverpool's Premier League visit to Aston Villa on Wednesday night.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-tv-channels-how-to-follow-and-highlights-guide",
+   "tier": 1,
+   "ts": "2026-12-29T11:24:00Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Ibrahima Konate makes Liverpool exit claim as he sends message to supporters - 'What I can say'",
+   "body": "Ibrahima Konate claims he still loves Liverpool and the club's fans - despite leaving as a free agent to join Real Madrid",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/ibrahima-konate-makes-liverpool-exit-35113424",
+   "tier": 3,
+   "ts": "2026-12-29T11:15:33Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "PSG ramp up talks with record-breaking star amid Liverpool, Arsenal and Chelsea interest",
+   "body": "Paris Saint-Germain insist they are not concerned by growing Premier League interest in Warren Zaire-Emery with Arsenal, Chelsea and Liverpool all big admirers of his.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/psg-ramp-up-talks-with-record-breaking-star-amid-liverpool-arsenal-and-chelsea-interest",
+   "tier": 1,
+   "ts": "2026-12-29T11:06:00Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Alexander Isak interview | Year in review and Liverpool's targets for 2027",
+   "body": "Alexander Isak’s sights are set on improvement that can ensure 2027 is an ‘exciting’ year for Liverpool.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/alexander-isak-interview-year-in-review-liverpool-targets-for-2027",
+   "tier": 1,
+   "ts": "2026-12-29T10:30:00Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Konate on Liverpool exit and wanting to become best in the world",
+   "body": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+   "src": "BBC Sport",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o",
+   "tier": 2,
+   "ts": "2026-12-29T10:11:39Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Confirmed: Liverpool's kit for Premier League clash at Aston Villa",
+   "body": "Liverpool will again wear their white away kit for Wednesday’s Premier League clash with Aston Villa.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/confirmed-liverpool-kit-for-premier-league-clash-at-aston-villa",
+   "tier": 1,
+   "ts": "2026-12-29T09:00:00Z",
    "auto": true
   },
   {
@@ -905,16 +995,6 @@
    "auto": true
   },
   {
-   "date": "29 Dec",
-   "title": "Hugo Ekitike setback means Liverpool January transfer priority must change",
-   "body": "In his latest column, former Liverpool striker John Aldridge looks ahead to the January transfer window and a tricky trip to Aston Villa on Wednesday",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/hugo-ekitike-setback-means-liverpool-35111511",
-   "tier": 3,
-   "ts": "2026-12-29T05:00:00Z",
-   "auto": true
-  },
-  {
    "date": "28 Dec",
    "title": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
    "body": "Tottenham Hotspur are reportedly looking to sign Cody Gakpo from Liverpool. Transfer Talk has the latest.",
@@ -926,82 +1006,12 @@
   },
   {
    "date": "28 Dec",
-   "title": "Liverpool receive major boost as Alejandro Balde prefers Anfield over Manchester United",
-   "body": "Liverpool are reportedly in a strong position to sign Barcelona defender Alejandro Balde, with the Spanish international favouring Anfield over Manchester United.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-receive-major-boost-as-alejandro-balde-prefers-anfield-over-manchester-united",
-   "tier": 1,
-   "ts": "2026-12-28T14:58:00Z",
-   "auto": true
-  },
-  {
-   "date": "28 Dec",
-   "title": "Alisson Becker: Aston Villa away is tough - but we don't go to any place afraid to play",
-   "body": "Liverpool will head to in-form Aston Villa on Wednesday without fear or compromise on their fundamentals, according to Alisson Becker.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/alisson-becker-aston-villa-liverpool-preview",
-   "tier": 1,
-   "ts": "2026-12-28T13:38:00Z",
-   "auto": true
-  },
-  {
-   "date": "28 Dec",
-   "title": "Ronald Araujo interview | 'It's a real point of pride to wear the Liverpool shirt'",
-   "body": "Ronald Araujo's impact at Liverpool has been immediate, important and certainly memorable.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/ronald-araujo-interview-liverpool-supporters-anfield",
-   "tier": 1,
-   "ts": "2026-12-28T11:59:00Z",
-   "auto": true
-  },
-  {
-   "date": "28 Dec",
-   "title": "Liverpool on red alert as Brighton make huge Yankuba Minteh transfer decision - report",
-   "body": "Liverpool were seriously interested in signing Brighton & Hove Albion winger Yankuba Minteh over the summer, and now they could have a golden opportunity to finally bring him to Anfield.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-on-red-alert-as-brighton-make-huge-yankuba-minteh-transfer-decision-report",
-   "tier": 1,
-   "ts": "2026-12-28T10:46:00Z",
-   "auto": true
-  },
-  {
-   "date": "28 Dec",
-   "title": "How Isaac Mabaya is shaping his life beyond football",
-   "body": "For Liverpool's Isaac Mabaya, education has been – and continues to be – every bit as important as football.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/how-isaac-mabaya-is-shaping-his-life-beyond-football",
-   "tier": 1,
-   "ts": "2026-12-28T10:00:00Z",
-   "auto": true
-  },
-  {
-   "date": "28 Dec",
    "title": "Graham Scott Q&A: Ask ex-referee about Gomez injury row, Havertz goal and more",
    "body": "Send your questions to The Athletic's refereeing expert about the big weekend talking points and anything else that's on your mind",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7893955/2026/12/28/graham-scott-gomez-havertz-premier-league/",
    "tier": 2,
    "ts": "2026-12-28T09:54:51Z",
-   "auto": true
-  },
-  {
-   "date": "28 Dec",
-   "title": "Liverpool make fresh approach for 22-year-old Premier League winger ahead of January",
-   "body": "Liverpool have renewed their pursuit of Brighton & Hove Albion winger Yankuba Minteh as Andoni Iraola looks to strengthen his attacking options in the January transfer window.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/liverpool-make-fresh-approach-for-22-year-old-premier-league-winger-ahead-of-january",
-   "tier": 1,
-   "ts": "2026-12-28T09:42:00Z",
-   "auto": true
-  },
-  {
-   "date": "28 Dec",
-   "title": "Liverpool review of 2026: From Van Dijk's glorious winner at Everton to Araujo's surprise arrival",
-   "body": "Andy Jones recalls the highs and lows of a turbulent 12 months at Anfield...",
-   "src": "The Athletic",
-   "url": "https://www.nytimes.com/athletic/7872627/2026/12/28/liverpool-review-of-2026/",
-   "tier": 2,
-   "ts": "2026-12-28T05:17:57Z",
    "auto": true
   },
   {
@@ -1082,16 +1092,6 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
    "tier": 2,
    "ts": "2026-12-26T06:25:23Z",
-   "auto": true
-  },
-  {
-   "date": "24 Dec",
-   "title": "Liverpool favour Fajardo as new technical director",
-   "body": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
-   "src": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
-   "tier": 2,
-   "ts": "2026-12-24T12:01:03Z",
    "auto": true
   },
   {
@@ -2097,6 +2097,6 @@
   ]
  },
  "researchUpdated": "2026-12-18T14:40:00Z",
- "outUpdated": "2026-12-26T19:35:29Z",
+ "outUpdated": "2026-12-29T14:14:29Z",
  "xiRule": 1
 }
