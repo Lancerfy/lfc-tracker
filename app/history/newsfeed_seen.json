@@ -644,6 +644,11 @@
 "retry": false,
 "ts": "2026-12-24T10:00:00Z"
 },
+"https://www.liverpoolfc.com/news/aston-villa-v-liverpool-pre-match-stats-to-know": {
+"body": "Here is a statistical preview of Liverpool's Premier League trip to Aston Villa.",
+"retry": false,
+"ts": "2026-12-29T17:13:00Z"
+},
 "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-team-news-december-2026": {
 "body": "Liverpool can welcome Ronald Araujo back to the fold at Aston Villa on Wednesday night but will definitely be without Milos Kerkez.",
 "retry": false,
@@ -1458,11 +1463,6 @@
 "body": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back last summer.",
 "retry": false,
 "ts": "2026-12-17T13:00:00Z"
-},
-"https://www.skysports.com/football/news/11669/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp": {
-"body": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
-"retry": false,
-"ts": "2026-12-16T23:11:00Z"
 },
 "https://www.skysports.com/football/news/11669/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four": {
 "body": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",

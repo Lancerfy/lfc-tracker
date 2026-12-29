@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T15:55:05Z",
- "updatedLabel": "Tue 29 Dec, 3:55pm",
+ "updated": "2026-12-29T21:35:06Z",
+ "updatedLabel": "Tue 29 Dec, 9:35pm",
  "fixtures": [
   {
    "id": "villa",
@@ -856,6 +856,56 @@
  "news": [
   {
    "date": "29 Dec",
+   "title": "Ibrahima Konaté: Circumstances around Liverpool exit 'not what fans think'",
+   "body": "Ibrahima Konaté has opened up about his exit from Liverpool in the summer and subsequent move to Real Madrid as a free agent.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50911559/ibrahima-konate-liverpool-exit-real-madrid",
+   "tier": 2,
+   "ts": "2026-12-29T19:41:59Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Andoni Iraola still unsure of availability of key players for Aston Villa clash",
+   "body": "Liverpool boss Andoni Iraola could continue to be without a number of first-team regulars as the busy festive period continues with a tricky trip to Aston Villa on Wednesday.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries",
+   "tier": 2,
+   "ts": "2026-12-29T17:34:12Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Aston Villa v Liverpool: 19 pre-match stats to know",
+   "body": "Here is a statistical preview of Liverpool's Premier League trip to Aston Villa.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-pre-match-stats-to-know",
+   "tier": 1,
+   "ts": "2026-12-29T17:13:00Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "Alisson Becker is right about Alexander Isak - Liverpool problem can't be pinned on £125m man",
+   "body": "Liverpool have scored just 24 goals in the Premier League this season - it's time for an expensively assembled forward line to improve that number quickly",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-becker-right-alexander-isak-35115692",
+   "tier": 3,
+   "ts": "2026-12-29T17:10:00Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
+   "title": "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
+   "body": "The inside story of Ronald Araujo's career that has currently taken him to Merseyside and Liverpool FC, where he has already become a firm fan favourite",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/making-liverpools-new-cult-hero-35115639",
+   "tier": 3,
+   "ts": "2026-12-29T16:04:36Z",
+   "auto": true
+  },
+  {
+   "date": "29 Dec",
    "title": "Manchester United v Liverpool: Away ticket details",
    "body": "Ticket details have been released for Liverpool's Premier League clash away at Manchester United.",
    "src": "Liverpool FC",
@@ -896,16 +946,6 @@
   },
   {
    "date": "29 Dec",
-   "title": "Andoni Iraola gives Liverpool injury update ahead of Aston Villa as he sweats on four stars",
-   "body": "Liverpool head to Aston Villa on Wednesday night with head coach Andoni Iraola sweating on the fitness of a number of players",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-gives-liverpool-injury-35114623",
-   "tier": 3,
-   "ts": "2026-12-29T13:36:02Z",
-   "auto": true
-  },
-  {
-   "date": "29 Dec",
    "title": "Andoni Iraola says Liverpool squad struggling with illness: 'Every day someone comes in with a temperature'",
    "body": "Iraola's Liverpool side will slip below in-form Aston Villa if they lose at Villa Park on Wednesday.",
    "src": "The Athletic",
@@ -926,32 +966,12 @@
   },
   {
    "date": "29 Dec",
-   "title": "Alejandro Balde could give Liverpool something Milos Kerkez cannot under Andoni Iraola",
-   "body": "Out-of-favour Barcelona left-back Alejandro Balde has reportedly been offered to Liverpool by his agent",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alejandro-balde-could-give-liverpool-35111898",
-   "tier": 3,
-   "ts": "2026-12-29T12:12:17Z",
-   "auto": true
-  },
-  {
-   "date": "29 Dec",
    "title": "Aston Villa v Liverpool: TV channels, how to follow and highlights guide",
    "body": "Here is how to follow Liverpool's Premier League visit to Aston Villa on Wednesday night.",
    "src": "Liverpool FC",
    "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-tv-channels-how-to-follow-and-highlights-guide",
    "tier": 1,
    "ts": "2026-12-29T11:24:00Z",
-   "auto": true
-  },
-  {
-   "date": "29 Dec",
-   "title": "PSG ramp up talks with record-breaking star amid Liverpool, Arsenal and Chelsea interest",
-   "body": "Paris Saint-Germain insist they are not concerned by growing Premier League interest in Warren Zaire-Emery with Arsenal, Chelsea and Liverpool all big admirers of his.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/psg-ramp-up-talks-with-record-breaking-star-amid-liverpool-arsenal-and-chelsea-interest",
-   "tier": 1,
-   "ts": "2026-12-29T11:06:00Z",
    "auto": true
   },
   {
@@ -1032,26 +1052,6 @@
    "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
    "tier": 2,
    "ts": "2026-12-26T22:58:22Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
-   "body": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
-   "tier": 2,
-   "ts": "2026-12-26T21:47:25Z",
-   "auto": true
-  },
-  {
-   "date": "26 Dec",
-   "title": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
-   "body": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
-   "tier": 2,
-   "ts": "2026-12-26T21:38:29Z",
    "auto": true
   },
   {
@@ -1359,6 +1359,15 @@
    38
   ],
   [
+   "Brighton",
+   18,
+   10,
+   4,
+   4,
+   25,
+   34
+  ],
+  [
    "Man City",
    17,
    10,
@@ -1368,13 +1377,13 @@
    34
   ],
   [
-   "Brighton",
-   17,
-   10,
-   3,
+   "Leeds",
+   18,
+   8,
+   6,
    4,
-   25,
-   33
+   13,
+   30
   ],
   [
    "Liverpool",
@@ -1395,15 +1404,6 @@
    28
   ],
   [
-   "Leeds",
-   17,
-   7,
-   6,
-   4,
-   8,
-   27
-  ],
-  [
    "Brentford",
    17,
    6,
@@ -1422,15 +1422,6 @@
    26
   ],
   [
-   "Hull City",
-   17,
-   6,
-   7,
-   4,
-   6,
-   25
-  ],
-  [
    "Newcastle",
    17,
    7,
@@ -1440,13 +1431,22 @@
    25
   ],
   [
-   "Tottenham",
-   17,
+   "Hull City",
+   18,
    6,
+   7,
    5,
+   1,
+   25
+  ],
+  [
+   "Tottenham",
+   18,
+   6,
+   6,
    6,
    1,
-   23
+   24
   ],
   [
    "Bournemouth",
