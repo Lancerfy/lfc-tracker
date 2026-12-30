@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T22:59:07Z",
- "updatedLabel": "Tue 29 Dec, 10:59pm",
+ "updated": "2026-12-30T10:54:18Z",
+ "updatedLabel": "Wed 30 Dec, 10:54am",
  "fixtures": [
   {
    "id": "villa",
@@ -855,6 +855,66 @@
  ],
  "news": [
   {
+   "date": "30 Dec",
+   "title": "Liverpool and Chelsea eye €50m-rated Real Madrid star Alvaro Carreras",
+   "body": "Liverpool are reportedly considering a move for Real Madrid defender Alvaro Carreras as they look to strengthen their left-back options ahead of next summer’s transfer window.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/liverpool-and-chelsea-eye-real-madrid-star-alvaro-carreras",
+   "tier": 1,
+   "ts": "2026-12-30T10:19:00Z",
+   "auto": true
+  },
+  {
+   "date": "30 Dec",
+   "title": "Alexis Mac Allister sends contract message with Liverpool star prepared to walk away",
+   "body": "Alexis Mac Allister has once again spoken out about his future with a new Liverpool contract yet to materialise",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alexis-mac-allister-liverpool-contract-35117217",
+   "tier": 3,
+   "ts": "2026-12-30T10:00:44Z",
+   "auto": true
+  },
+  {
+   "date": "30 Dec",
+   "title": "Galatasaray agree increased clause amount for Liverpool and Tottenham target",
+   "body": "Liverpool and Tottenham Hotspur face needing to splash out €85m to trigger the release clause of Aleksey Batrakov, with Galatasaray having agreed terms with the Russian to increase it.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/galatasaray-agree-increased-clause-amount-for-liverpool-and-tottenham-target",
+   "tier": 1,
+   "ts": "2026-12-30T10:00:00Z",
+   "auto": true
+  },
+  {
+   "date": "30 Dec",
+   "title": "'It is so clever' - Keyrol Figueroa continues Port Vale form with late winner",
+   "body": "Keyrol Figueroa scored an 88th-minute winner for loan club Port Vale on Tuesday.",
+   "src": "Liverpool FC",
+   "url": "https://www.liverpoolfc.com/news/loan-watch-keyrol-figueroa-continues-port-vale-form-with-late-winner",
+   "tier": 1,
+   "ts": "2026-12-30T09:47:00Z",
+   "auto": true
+  },
+  {
+   "date": "30 Dec",
+   "title": "Dad's emotional plea to Liverpool FC as he calls on 'Scousers to try and help'",
+   "body": "Liverpool has always been central to the Wright family",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/dads-emotional-plea-liverpool-calls-35115170",
+   "tier": 3,
+   "ts": "2026-12-30T09:07:19Z",
+   "auto": true
+  },
+  {
+   "date": "30 Dec",
+   "title": "'I think we can' - Florian Wirtz defends Alexander Isak as Liverpool partnership point made",
+   "body": "Florian Wirtz has been speaking about his on-pitch Liverpool partnership with Alexander Isak, who heads to Aston Villa on Wednesday looking to end his goal drought",
+   "src": "Liverpool Echo",
+   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/i-think-can-florian-wirtz-35113041",
+   "tier": 3,
+   "ts": "2026-12-30T07:00:00Z",
+   "auto": true
+  },
+  {
    "date": "29 Dec",
    "title": "Ibrahima Konaté: Circumstances around Liverpool exit 'not what fans think'",
    "body": "Ibrahima Konaté has opened up about his exit from Liverpool in the summer and subsequent move to Real Madrid as a free agent.",
@@ -886,26 +946,6 @@
   },
   {
    "date": "29 Dec",
-   "title": "Alisson Becker is right about Alexander Isak - Liverpool problem can't be pinned on £125m man",
-   "body": "Liverpool have scored just 24 goals in the Premier League this season - it's time for an expensively assembled forward line to improve that number quickly",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/alisson-becker-right-alexander-isak-35115692",
-   "tier": 3,
-   "ts": "2026-12-29T17:10:00Z",
-   "auto": true
-  },
-  {
-   "date": "29 Dec",
-   "title": "The making of Liverpool's new cult hero - the Uruguayan spirit that sets Ronald Araujo apart",
-   "body": "The inside story of Ronald Araujo's career that has currently taken him to Merseyside and Liverpool FC, where he has already become a firm fan favourite",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/making-liverpools-new-cult-hero-35115639",
-   "tier": 3,
-   "ts": "2026-12-29T16:04:36Z",
-   "auto": true
-  },
-  {
-   "date": "29 Dec",
    "title": "Manchester United v Liverpool: Away ticket details",
    "body": "Ticket details have been released for Liverpool's Premier League clash away at Manchester United.",
    "src": "Liverpool FC",
@@ -926,52 +966,12 @@
   },
   {
    "date": "29 Dec",
-   "title": "The 14 players set to miss Liverpool's clash with Aston Villa as sickness bug ravages Anfield",
-   "body": "Andoni Iraola admitted it's \"impossible to say\" exactly who he'll have to choose from after a sickness bug ravaged the club",
-   "src": "Liverpool Echo",
-   "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/14-players-set-miss-liverpools-35115085",
-   "tier": 3,
-   "ts": "2026-12-29T14:33:36Z",
-   "auto": true
-  },
-  {
-   "date": "29 Dec",
-   "title": "Aston Villa v Liverpool: Team news",
-   "body": "Liverpool can welcome Ronald Araujo back to the fold at Aston Villa on Wednesday night but will definitely be without Milos Kerkez.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-team-news-december-2026",
-   "tier": 1,
-   "ts": "2026-12-29T14:23:00Z",
-   "auto": true
-  },
-  {
-   "date": "29 Dec",
    "title": "Andoni Iraola says Liverpool squad struggling with illness: 'Every day someone comes in with a temperature'",
    "body": "Iraola's Liverpool side will slip below in-form Aston Villa if they lose at Villa Park on Wednesday.",
    "src": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7895878/2026/12/29/liverpool-team-news-villa-iraola/",
    "tier": 2,
    "ts": "2026-12-29T13:30:42Z",
-   "auto": true
-  },
-  {
-   "date": "29 Dec",
-   "title": "Watch Andoni Iraola's pre-Aston Villa press conference",
-   "body": "Watch Andoni Iraola's press conference ahead of Liverpool's visit to Aston Villa in the Premier League.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-aston-villa-press-conference",
-   "tier": 1,
-   "ts": "2026-12-29T13:30:00Z",
-   "auto": true
-  },
-  {
-   "date": "29 Dec",
-   "title": "Aston Villa v Liverpool: TV channels, how to follow and highlights guide",
-   "body": "Here is how to follow Liverpool's Premier League visit to Aston Villa on Wednesday night.",
-   "src": "Liverpool FC",
-   "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-tv-channels-how-to-follow-and-highlights-guide",
-   "tier": 1,
-   "ts": "2026-12-29T11:24:00Z",
    "auto": true
   },
   {

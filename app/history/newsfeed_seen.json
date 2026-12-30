@@ -749,6 +749,11 @@
 "retry": false,
 "ts": "2026-12-26T20:02:00Z"
 },
+"https://www.liverpoolfc.com/news/galatasaray-agree-increased-clause-amount-for-liverpool-and-tottenham-target": {
+"body": "Liverpool and Tottenham Hotspur face needing to splash out €85m to trigger the release clause of Aleksey Batrakov, with Galatasaray having agreed terms with the Russian to increase it.",
+"retry": false,
+"ts": "2026-12-30T10:00:00Z"
+},
 "https://www.liverpoolfc.com/news/gallery-lfc-women-tommy-hilfiger-matchday-fits": {
 "body": "View our photo gallery of Liverpool FC Women’s TOMMY HILFIGER matchday styles today.",
 "retry": false,
@@ -899,6 +904,11 @@
 "retry": false,
 "ts": "2026-12-19T19:31:00Z"
 },
+"https://www.liverpoolfc.com/news/liverpool-and-chelsea-eye-real-madrid-star-alvaro-carreras": {
+"body": "Liverpool are reportedly considering a move for Real Madrid defender Alvaro Carreras as they look to strengthen their left-back options ahead of next summer’s transfer window.",
+"retry": false,
+"ts": "2026-12-30T10:19:00Z"
+},
 "https://www.liverpoolfc.com/news/liverpool-arsenal-and-man-united-eyeing-move-for-facundo-herrera": {
 "body": "Liverpool have reportedly entered the race to sign Boca Juniors defender Facundo Herrera, with Manchester United considering a January approach for the highly-rated Argentine youngster amid growing competition for his signature.",
 "retry": false,
@@ -1018,6 +1028,11 @@
 "body": "Read the latest information on injuries, suspensions and availability in the Liverpool men's squad. ​​​​​​Last updated on December 11.",
 "retry": false,
 "ts": "2026-12-18T14:02:00Z"
+},
+"https://www.liverpoolfc.com/news/loan-watch-keyrol-figueroa-continues-port-vale-form-with-late-winner": {
+"body": "Keyrol Figueroa scored an 88th-minute winner for loan club Port Vale on Tuesday.",
+"retry": false,
+"ts": "2026-12-30T09:47:00Z"
 },
 "https://www.liverpoolfc.com/news/manchester-united-v-liverpool-away-ticket-details-january-2027": {
 "body": "Ticket details have been released for Liverpool's Premier League clash away at Manchester United.",
@@ -1169,11 +1184,6 @@
 "retry": false,
 "ts": "2026-12-27T09:30:00Z"
 },
-"https://www.liverpoolfc.com/news/trey-nyoni-on-nice-goal-making-his-dad-happy-and-why-consistency-is-most-important": {
-"body": "Trey Nyoni humbly insisted his focus is on consistency after a ‘nice’ goal in Liverpool’s 4-2 win against AFC Bournemouth.",
-"retry": false,
-"ts": "2026-12-17T10:56:00Z"
-},
 "https://www.liverpoolfc.com/news/u18s-match-report-liverpool-4-0-newcastle-united": {
 "body": "Liverpool U18s rounded off the year with a comprehensive 4-0 win over Newcastle United.",
 "retry": false,
@@ -1303,11 +1313,6 @@
 "body": "Who do our writers back this week? Are they, the algorithm, a child or the subscribers top of the leaderboard? Here is The Athletic's guide",
 "retry": false,
 "ts": "2026-12-18T05:13:01Z"
-},
-"https://www.nytimes.com/athletic/7869103/2026/12/17/liverpool-bournemouth-victor-munoz-isak/": {
-"body": "The Spanish forward was electric leading the line against Bournemouth in the Carabao Cup — Andoni Iraola may have hit the jackpot",
-"retry": false,
-"ts": "2026-12-17T06:36:26Z"
 },
 "https://www.nytimes.com/athletic/7869796/2026/12/18/liverpool-anfield-home-record/": {
 "body": "The Merseysiders' famous home has been far from a fortress in 2026",
@@ -1453,11 +1458,6 @@
 "body": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
 "retry": false,
 "ts": "2026-12-19T19:25:00Z"
-},
-"https://www.skysports.com/football/news/11669/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs": {
-"body": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
-"retry": false,
-"ts": "2026-12-17T12:00:00Z"
 },
 "https://www.skysports.com/football/news/11669/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield": {
 "body": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back last summer.",
